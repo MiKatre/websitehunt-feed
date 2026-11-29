@@ -1,0 +1,1720 @@
+[
+  {
+    "canonical_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50686688",
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "discussion_url": "https://news.ycombinator.com/item?id=50686688",
+        "score": 235,
+        "comments": 97,
+        "created_at": "2026-11-29T10:46:31Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/google-antigravity/antigravity-cli",
+      "homepage": "",
+      "description": "Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal.",
+      "topics": [],
+      "stars": 3261,
+      "created_at": "2026-05-13T17:38:00Z",
+      "pushed_at": "2026-11-29T03:17:49Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/242056456?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "status": 200,
+      "title": "[Bug]: agy acp --agent <custom-agent> consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16 · Issue #1890 · google-antigravity/antigravity-cli",
+      "description": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...",
+      "og_image": "https://opengraph.githubassets.com/7bc5e09bc1cd7cae4a96c05d353a8398a262f5545af38fff57057ddabd0a13a0/google-antigravity/antigravity-cli/issues/1890",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up google-antigravity antigravity-cli Repository navigation Code Issues 1.3k (1.3k) Pull requests 27 (27) Actions Projects Security and quality Insights [Bug]: agy acp --agent <custom-agent> consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16 #1890 New issue Done Description mascarenhas opened Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Runtime Version: Antigravity CLI 1.5.16 vs 1.5.17 (consumer OAuth plan, Gemini Models) Hardware Details: x86_64 desktop, single isolated process per run (no concurrent sessions) Steps to Reproduce Summary Starting in agy 1.5.17, running agy acp --agent <custom-agent> consumes exactly 4.00× Gemini weekly and 5-hour quota per token compared to 1.5.16 on the exact same custom agent, model, and prompt. On the default agent (agy acp without --agent), 1.5.16 and 1.5.17 consume the exact same quota per token. Nothing in the 1.5.17 release notes mentions a 4× multiplier for custom agents. Minimal reproduction Create an empty directory with a .git/ folder and a minimal custom agent (no tools, minimal 1-line prompt) at .agents/agents/notools-custom.md: --- name: notools-custom description: Minimal custom agent with no tools mainAgent: true subagent: false tools: [] inheritCustomizations: false excludeDefaultComponents: true --- You are a terse assistant. Answer directly. Check baseline quota until two consecutive reads agree: AGY_CLI_DISABLE_AUTO_UPDATE=1 agy -p \"/usage\" --output-format json Record remaining_fraction for gemini-weekly and gemini-5h under Gemini Models. Run one turn against agy acp --agent notools-custom with Gemini 4 Neon (XHigh) using a minimal stdio ACP client (initialize → authenticate → session/new with mcpServers: [] and no _meta → session/set_model → session/prompt, th"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.11,
+      "category": "Developer Tools",
+      "category_confidence": 0.86
+    }
+  },
+  {
+    "canonical_url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+    "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50686093",
+        "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+        "discussion_url": "https://news.ycombinator.com/item?id=50686093",
+        "score": 281,
+        "comments": 211,
+        "created_at": "2026-11-29T08:41:43Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.science.org/favicon.ico",
+      "text_excerpt": "www.science.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6223746eed8f570 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.23,
+      "category": "News",
+      "category_confidence": 0.8
+    }
+  },
+  {
+    "canonical_url": "https://arxiv.org/abs/2609.37693",
+    "url": "https://arxiv.org/abs/2609.37693",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50685643",
+        "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+        "discussion_url": "https://news.ycombinator.com/item?id=50685643",
+        "score": 141,
+        "comments": 45,
+        "created_at": "2026-11-29T06:58:25Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://arxiv.org/abs/2609.37693",
+      "status": 200,
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "description": "Ozaki scheme II emulates FP64 matrix products with INT8 ones through residues modulo pairwise coprime moduli, and variants for FP8 and FP4 have followed. We treat these schemes as one family and pose the choice of a scheme as a combinatorial program that minimizes the number of low-precision GEMMs. Given, for each modulus, a finite set of ways to compute products modulo it from low-precision GEMMs, we find the choice of moduli and ways with the fewest GEMMs, for any format, accumulator and inner dimension, and derive lower bounds on the GEMM count over the whole family. Applied to the formats of current GPUs, the method gives the first FP6 schemes, an FP8 scheme with fewer GEMMs than any previous one, and an FP4 scheme that the bounds show needs the fewest GEMMs of any scheme in the family whose moduli lie in a stated range. Implemented on three Blackwell GPUs, the INT8, FP8 and FP4 schemes run faster than native FP64, up to 83x on B300.",
+      "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+      "text_excerpt": "Skip to main content Search Submit Donate Log in Computer Science > Distributed, Parallel, and Cluster Computing [Submitted on 29 Sep 2026] FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have Pratyai Mazumder, Alexandru Calotoiu, Torsten Hoefler Ozaki scheme II emulates FP64 matrix products with INT8 ones through residues modulo pairwise coprime moduli, and variants for FP8 and FP4 have followed. We treat these schemes as one family and pose the choice of a scheme as a combinatorial program that minimizes the number of low-precision GEMMs. Given, for each modulus, a finite set of ways to compute products modulo it from low-precision GEMMs, we find the choice of moduli and ways with the fewest GEMMs, for any format, accumulator and inner dimension, and derive lower bounds on the GEMM count over the whole family. Applied to the formats of current GPUs, the method gives the first FP6 schemes, an FP8 scheme with fewer GEMMs than any previous one, and an FP4 scheme that the bounds show needs the fewest GEMMs of any scheme in the family whose moduli lie in a stated range. Implemented on three Blackwell GPUs, the INT8, FP8 and FP4 schemes run faster than native FP64, up to 83x on B300. Comments: 12 pages. Preliminary version; an extended version with the proofs, the search details and further measurements will follow Subjects: Distributed, Parallel, and Cluster Computing (cs.DC) Cite as: arXiv:2609.37693 [cs.DC] (or arXiv:2609.37693v1 [cs.DC] for this version) https://doi.org/10.48550/arXiv.2609.37693 Focus to learn more Submission history From: Pratyai Mazumder [view email] [v1] Tue, 29 Sep 2026 14:36:16 UTC (508 KB) Access Paper: View PDF HTML (experimental) TeX Source view license Additional Features Audio Summary Current browse context: cs.DC < prev | next > new | recent | 2026-09 Change to browse by: cs References & Citations SciX Google Scholar Semantic Scholar Export BibTeX Citation Bookmark Bibliographic Tools Bibliographic and Citation Tools Biblio"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.23,
+      "category": "Research",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://www.attentionshoppers.net/",
+    "url": "https://www.attentionshoppers.net/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50684400",
+        "title": "Attention Kmart shoppers – music played over the store PA",
+        "discussion_url": "https://news.ycombinator.com/item?id=50684400",
+        "score": 373,
+        "comments": 97,
+        "created_at": "2026-11-29T02:24:23Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.attentionshoppers.net/",
+      "status": 200,
+      "title": "Attention Kmart shoppers",
+      "description": "The music Kmart played over the store PA, 1973–1992. 33 in-store tapes, streamed from the Internet Archive.",
+      "og_image": "https://www.attentionshoppers.net/assets/og.png",
+      "favicon": "https://www.attentionshoppers.net/assets/favicon.svg",
+      "text_excerpt": "Kmart In-store tapes · 1973–1992 Attention Kmart shoppers About the tapes Tape-Athon Corporation of Hawthorne, California leased these tapes to Kmart. A new one arrived each month and played over the store PA all day. From December 1991, they came from Tower Sound & Communications of Greenville, Ohio. A former employee who worked at Kmart from 1989 to 1999 kept most of them and uploaded them to the Internet Archive. The collection on archive.org Reel to reel Play 1973 reel to reel, 2:03:30 Play December 1974 reel to reel, 1:59:10 Play May 1988 reel to reel, 2:59:02 1989 Play October 1989 cassette, 1:30:01 1990 A fresh cassette every month for the store PA, about 75 minutes of easy listening. Play February 1990 cassette, 1:24:38 Play March 1990 cassette, 1:22:20 Play June 1990 cassette, 1:15:45 Play July 1990 cassette, 1:18:00 Play August 1990 cassette, 1:16:28 Play September 1990 cassette, 1:17:43 Play October 1990 cassette, 1:12:20 Play November 1990 cassette, 1:15:04 Play December 1990 cassette, 1:22:46 1991 Tape-Athon’s last cassette was July. In December, the tapes started coming from Tower Sound & Communications. Play January 1991 cassette, 1:16:27 Play March 1991 cassette, 1:18:07 Play April 1991 cassette, 1:23:45 Play May 1991 cassette, 1:17:10 Play July 1991 cassette, 1:17:36 Play December 1991 cassette, 1:28:59 Play December, revised 1991 cassette, 1:28:48 1992 Tower Sound sent a monthly cassette plus weekly tapes, about 90 minutes each. Play January 1992 cassette, 1:30:17 Play February 1992 cassette, 1:32:35 Play February 23 1992 cassette, 1:28:08 Play March 1992 cassette, 1:28:20 Play March 15 1992 cassette, 1:28:32 Play March 29 1992 cassette, 1:30:08 Play April 1992 cassette, 1:31:25 Play April 5 1992 cassette, 1:27:59 Play May 1992 cassette, 1:28:56 Play June 1992 cassette, 1:29:33 Play July 1992 cassette, 1:29:33 Play July 5 1992 cassette, 1:29:13 Play August 1992 cassette, 1:30:43 Blue Light Special Plays a random tape from a random spot. Just like w"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.83,
+      "category": "Music",
+      "category_confidence": 0.79
+    }
+  },
+  {
+    "canonical_url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50683972",
+        "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+        "discussion_url": "https://news.ycombinator.com/item?id=50683972",
+        "score": 184,
+        "comments": 84,
+        "created_at": "2026-11-29T01:14:32Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "status": 200,
+      "title": "WordPress PHP Versions 2026: Over Half End of Life by January",
+      "description": "31% of WordPress sites run PHP past official support, and 22% more are on 8.2, which joins them on 31 December. What it means for security, speed and plugins.",
+      "og_image": "https://adamgreenough.net/media/blog/covers/wordpress-php-versions-elephant-social.jpg",
+      "favicon": "https://adamgreenough.net/favicon-32x32.png",
+      "text_excerpt": "Home About Services Portfolio Blog Contact WordPress The Elephant in the Server Room: Over Half of WordPress Sites Run PHP That's End of Life by January Over half of WordPress sites are on PHP that will be past official support by January. Which versions sites actually run, why PHP 7.4 refuses to go away, who is still patching old PHP, and what it holds back for WordPress and plugin developers. Adam Greenough 28th November 2026 • 11 min read RSS Over half of all self-hosted WordPress sites are running a version of PHP that will be out of official support by January. About a third are already on versions the PHP project has stopped fixing,1 and PHP 8.2, the second most popular version, joins them when its support ends on 31 December.2 It has been a lot worse, though, as just after PHP 7.4 reached end of life in 2022 the figure was closer to nine in ten.3 The best public figures are WordPress.org's own, so I've gone through them back to 2015, along with how hosts and Linux distributions handled October's PHP2Shell bugs on old versions and which PHP versions the 1,000 most popular plugins now ask for. KEY FINDINGS Sites do move on, just slowly. The share past official support is the lowest since 2015, but PHP 7.4 is still on 14% of sites. The figures can't show which sites are patched. Hosts, Linux distributions and support services often keep fixing old versions, and a patched PHP 7.4 looks just like an unpatched one. Patched or not, old PHP holds WordPress back. WordPress has traditionally waited for a version to drop below 5% of sites, so it and most popular plugins are still written for PHP from 2019. Some big plugins, like WooCommerce, are moving on anyway. Sites on older PHP stop getting their updates, and plugins are where almost all WordPress security bugs are. Hosts and WordPress.org could make upgrading less of a guess. Hosts could say which old versions they still patch and for how long, and plugins could say the newest PHP they've been tested on, not just t"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.72,
+      "category": "Software Engineering",
+      "category_confidence": 0.62
+    }
+  },
+  {
+    "canonical_url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+    "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50682862",
+        "title": "Leaked Rosstat data reveals 500k Russian war dead",
+        "discussion_url": "https://news.ycombinator.com/item?id=50682862",
+        "score": 149,
+        "comments": 158,
+        "created_at": "2026-11-28T22:36:06Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+      "status": 200,
+      "title": "Leaked Rosstat data reveals 500,000 Russian war dead—and the data is genuine. Accounting for the missing, today’s toll stands at around 700,000",
+      "description": "By the end of September 2026, at least 490,000 Russian soldiers had been killed in the war with Ukraine. These are people whose deaths have already been officially registered and a...",
+      "og_image": "https://s3.zona.media/c2325d9b208f07ac43608c2a380adf71.webp",
+      "favicon": "https://en.zona.media/s/favicon/mz/apple-icon-40x40.png",
+      "text_excerpt": "DONATE Article 23 November 2026, 22:28 Data Department Leaked Rosstat data reveals 500,000 Russian war dead—and the data is genuine. Accounting for the missing, today’s toll stands at around 700,000 Art: Arina Istomina / Mediazona By the end of September 2026, at least 490,000 Russian soldiers had been killed in the war with Ukraine. These are people whose deaths have already been officially registered and appear in data leaked from a hack of Russia’s state statistics agency, Rosstat, shared with the journalists by Belarusian and Ukrainian hackers (Cyber Partisans and Silent Crow). We are confident that this data is genuine. It holds up against our named list of the military dead (including entries not yet published), the national Probate Registry, other leaked civil registry databases, publicly available court rulings, and Rosstat’s own previously published statistics. The Rosstat files also allowed us to double-check our earlier casualty estimates based on the Probate Registry—showing that those estimates were largely accurate, or even conservative when it comes to soldiers missing in action. Accounting for delays in death registration, we estimate that the true number of Russian military dead stood at around 700,000 as of September. This is a joint report with Meduza as part of our war mortality estimation project. The named list of the Russian military dead is compiled by Mediazona, the BBC’s Russian service, and a team of volunteers. ЧИТАТЬ НА РУССКОМ Cyber Partisans and Silent Crow announced their breach of Rosstat on November 1. They gained access not only to the agency’s website but also to its internal networks, exfiltrating terabytes of files—including mortality data that Rosstat stopped publishing in mid-2025. On November 8, the hackers shared the data with journalists. Along with other media outlets, we received a database containing 29.7 million records, covering nearly all death registrations in Russia’s Unified State Register of Civil Status Records ("
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.67,
+      "category": "News",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50682659",
+        "title": "PocketBase has moved off GitHub",
+        "discussion_url": "https://news.ycombinator.com/item?id=50682659",
+        "score": 363,
+        "comments": 174,
+        "created_at": "2026-11-28T22:12:15Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/pocketbase/pocketbase",
+      "homepage": "https://pocketbase.io",
+      "description": "Open Source realtime backend in 1 file",
+      "topics": [
+        "authentication",
+        "backend",
+        "golang",
+        "realtime"
+      ],
+      "stars": 61601,
+      "created_at": "2022-07-05T06:06:21Z",
+      "pushed_at": "2026-10-26T18:07:11Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/101000011?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "status": 200,
+      "title": "New home - https://ganigeorgiev.com/pocketbase · Issue #7872 · pocketbase/pocketbase",
+      "description": "Hello! The repository has moved to https://ganigeorgiev.com/pocketbase/pocketbase. New development happens only at https://ganigeorgiev.com/pocketbase, there will be no GitHub mirror (or at least n...",
+      "og_image": "https://opengraph.githubassets.com/268d4526e8971d3cd3befa0ce13b93817cce7ead26c2140fbe74c6c6c85cf050/pocketbase/pocketbase/issues/7872",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up This repository was archived by the owner on Oct 26, 2026. It is now read-only. pocketbase pocketbase Repository navigation Code Issues 1 (1) Pull requests Discussions Actions Security and quality 3 (3) Insights This repository was archived by the owner on Oct 26, 2026. It is now read-only. New home - https://ganigeorgiev.com/pocketbase #7872 Open Description ganigeorgiev opened Last edited by ganigeorgiev Member Hello! The repository has moved to https://ganigeorgiev.com/pocketbase/pocketbase. New development happens only at https://ganigeorgiev.com/pocketbase, there will be no GitHub mirror (or at least not maintained by me). If you were watching the repository for new releases or security updates, please note that you'll have to \"resubscribe\" in the new place. Sorry for the troubles this may cause. Activity ganigeorgiev pinned this issue ganigeorgiev changed the title [-] New home [/-] [+] New home - https://ganigeorgiev.com/pocketbase [/+] Sign up for free to join this conversation on GitHub. Already have an account? Sign in to comment Metadata Assignees No one assigned Labels No labels Type No type Projects No projects Milestone No milestone Relationships None yet Development No branches or pull requests Participants Issue actions Open in GitHub Copilot app Footer © 2026 GitHub, Inc. Footer navigation Terms Privacy Security Status Community Docs Contact Manage cookies Do not share my personal information"
+    },
+    "homepage": {
+      "final_url": "https://pocketbase.io/",
+      "status": 200,
+      "title": "PocketBase - Open Source backend in 1 file",
+      "description": "Open Source backend in 1 file with realtime database, authentication, file storage and admin dashboard",
+      "og_image": "https://pocketbase.io/images/og.png",
+      "favicon": "https://pocketbase.io/images/favicon/apple-touch-icon.png",
+      "text_excerpt": "PocketBase v0.42.3 FAQ Documentation Open Source backend in 1 file Realtime database Authentication File storage Admin dashboard Live demo Read the documentation Ready to use out of the box Realtime database Embedded performant database with schema builder, data validations, realtime subscriptions and easy to use REST api. Authentication Manage your app users and handle email/password and OAuth2 sign ups (Google, Facebook, GitHub, GitLab) without the hassle. File storage Safely store files locally or in a S3 storage. Easily attach media to your database records and generate thumbs on the fly. Extendable Use as a standalone app OR as a framework, that you can extend via Go and JavaScript hooks to create your own custom portable backend. Explore all features JavaScript Dart // JavaScript SDK import PocketBase from 'pocketbase'; const pb = new PocketBase('http://127.0.0.1:8090'); ... // list and search for 'example' collection records const list = await pb.collection('example').getList(1, 100, { filter: 'title != \"\" && created > \"2022-08-01\"', sort: '-created,title', }); // or fetch a single 'example' collection record const record = await pb.collection('example').getOne('RECORD_ID'); // delete a single 'example' collection record await pb.collection('example').delete('RECORD_ID'); // create a new 'example' collection record const newRecord = await pb.collection('example').create({ title: 'Lorem ipsum dolor sit amet', }); // subscribe to changes in any record from the 'example' collection pb.collection('example').subscribe('*', function (e) { console.log(e.record); }); // stop listening for changes in the 'example' collection pb.collection('example').unsubscribe(); Integrate nicely with your favorite frontend stack FAQ Discussions Documentation JavaScript SDK Dart SDK PocketBase © 2023-2026 PocketBase The Gopher artwork is from marcusolsson/gophers Crafted by Gani"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.81,
+      "category": "Developer Tools",
+      "category_confidence": 0.85
+    }
+  },
+  {
+    "canonical_url": "https://blog.jsbarretto.com/post/understanding",
+    "url": "https://blog.jsbarretto.com/post/understanding",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50682381",
+        "title": "The importance of understanding what the fuck is going on",
+        "discussion_url": "https://news.ycombinator.com/item?id=50682381",
+        "score": 481,
+        "comments": 336,
+        "created_at": "2026-11-28T21:41:36Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.jsbarretto.com/post/understanding",
+      "status": 200,
+      "title": "The importance of understanding what the fuck is going on",
+      "description": "A plea to engineers",
+      "og_image": "",
+      "favicon": "https://blog.jsbarretto.com/static/img/profile.jpg",
+      "text_excerpt": "Posts Tags RSS Feed What I'm reading Codeberg GitHub Mastodon YouTube E-Mail The importance of understanding what the fuck is going on A plea to engineers 28 Nov 2026 | ↩️ 17 │ 🔄 40 │ ⭐ 60 | programming We have […] arranged things so that almost no one understands science and technology. This is a prescription for disaster. We might get away with it for a while, but sooner or later this combustible mixture of ignorance and power is going to blow up in our faces. ~ Carl Sagan I apologise for the downbeat tone of my last post to all that came across it. As it turns out I’m human too and sometimes I have days where it feels like the world is slowly ending. This one has more spring to its step. The other day I was reading Ian Duncan’s response to Justin Michael’s blog post and it hit me that both are talking about different things. Michael is speaking from experience and observation. Duncan, in contrast, is envisioning a world that could be; that he hopes is the one we live in; but ultimately is not real. This post is not a response to either, but I want to credit both for getting me thinking about the topics contained herein. And, for inspiring me to swear in my post title. I have recently been blessed/cursed1 with the responsibility of being the technical lead for a large-ish project at my day job. There are nice things to say about this, although the stress of having to see one’s own ideas about how software engineering should be done put into practice is draining. It’s one thing to crow from the sidelines and quite another to be the person at which the buck stops. So far I feel happy that things are playing out broadly as I hoped, but I am not an optimist by nature, so this is not much of a reassurance. As part of this work I’ve had the opportunity to spend time helping more junior engineers in the team develop their skills; all the way from those that are just a few years behind me in experience, to those fresh out of university. It’s quickly becoming apparent to m"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.9,
+      "category": "Software Engineering",
+      "category_confidence": 0.54
+    }
+  },
+  {
+    "canonical_url": "https://archive95.net/",
+    "url": "https://archive95.net/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50682132",
+        "title": "Show HN: Archive95, an independent archive of the early web",
+        "discussion_url": "https://news.ycombinator.com/item?id=50682132",
+        "score": 130,
+        "comments": 16,
+        "created_at": "2026-11-28T21:17:51Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://archive95.net/",
+      "status": 200,
+      "title": "Archive95",
+      "description": "An independent web archive focused on material that predates or has otherwise evaded more mainstream archives.",
+      "og_image": "",
+      "favicon": "https://archive95.net/images/favicon.ico",
+      "text_excerpt": "Home About Sources Stats GitHub Dataset Twitter Bluesky Mastodon Search Search fields Title Content URL Search formats Text Media Other Search includes Orphans Errors Broken Search source All sources exonet lynx cdwin sgi atlas wwwdir nsguide riscdisc wwcatalog einblicke hotwired chipfun chipspiele pcpress chipnet sloansq roteiro jamesjaz nikkeimac geekweek liveobjects pcmedia31 netcontrol pcmedia26 pcmedia27 amigamag cdweb coljaz amigaplus workmac2 dadjaz bwbackup sabvjaz darrelzip netonacd inetcontrol g3buvol1 Welcome to Archive95 Archive95 is an independent web archive focused on material that predates or has otherwise evaded more mainstream archives. To learn more about Archive95, check out the About page. Highlights from the Archive Technology: Microsoft - Apple - SGI - Sun - IBM - Digital - Intel - AMD - HP Software: Netscape - Adobe - Macromedia - Java - Oracle - Borland - RealAudio Directories: Yahoo - Excite - AltaVista - Magellan - Galaxy - IMDB - W3 Servers Internet: W3 Homepage - GeoCities - America Online - EFF - Blue Ribbon Culture: HotWired - IUMA - Hollywood - Metaverse - The Stones - Clinton '96 Entertainment: Disney - Paramount - MTV - Sci-Fi - Sony Pictures - The Late Show News: CNN - MSNBC - ABC News - NPR - The Telegraph - CNET - ESPN Shopping: Amazon - CDnow - Branch Mall - Shopping2000 - Wal-Mart Video Games: PlayStation - Sega - id Software - Interplay - GameSpot - NUKE Miscellaneous: Alan's Homepage - J.P.'s Fishing Page - The Virtual Pet Cemetery - Jayme's Star Wars Page - Kev's Cartoons - Calvin & Hobbes Gallery - Marat's GameBoy Page - Ami Cheat's Page - The Father of Shareware"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.94,
+      "category": "Reference & Search",
+      "category_confidence": 0.45
+    }
+  },
+  {
+    "canonical_url": "https://tinysfo.com/",
+    "url": "https://tinysfo.com/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50681616",
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "discussion_url": "https://news.ycombinator.com/item?id=50681616",
+        "score": 500,
+        "comments": 153,
+        "created_at": "2026-11-28T20:19:37Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Tiny SFO"
+      }
+    ],
+    "page": {
+      "final_url": "https://tinysfo.com/",
+      "status": 200,
+      "title": "Tiny SFO",
+      "description": "A tiny, live SFO: real flights land, taxi to their gates and take off under the Bay's fog.",
+      "og_image": "https://tinysfo.com/og-takeoff.jpg",
+      "favicon": "https://tinysfo.com/favicon.png",
+      "text_excerpt": "Tiny SFO This is a small live model of SFO. Most things (planes, trains, ATC) are live. There are lots of easter eggs... so enjoy exploring! Created by Eliot Hertenstein Collection Attribution Airport details POWERED BY Welcome to Tiny SFO"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.95,
+      "category": "Entertainment",
+      "category_confidence": 0.27
+    }
+  },
+  {
+    "canonical_url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares",
+    "url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50681524",
+        "title": "At YC Startup School, No One Cares About Anything",
+        "discussion_url": "https://news.ycombinator.com/item?id=50681524",
+        "score": 112,
+        "comments": 17,
+        "created_at": "2026-11-28T20:09:15Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares",
+      "status": 200,
+      "title": "At YC Startup School, No One Cares About Anything",
+      "description": "I saw the best minds of my generation destroyed by Claude Code Pro Max 20x",
+      "og_image": "https://substackcdn.com/image/fetch/$s_!9A7d!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F351fcf34-aacc-4485-b256-78e0a4a6e293_181x168.jpeg",
+      "favicon": "https://substackcdn.com/icons/substack/favicon.ico",
+      "text_excerpt": "More System 2 Subscribe Sign in Discover more from More System 2 Exploring the world with intent Subscribe By subscribing, you agree to Substack's Terms of Use, and acknowledge its Information Collection Notice and Privacy Policy. Already have an account? Sign in At YC Startup School, No One Cares About Anything I saw the best minds of my generation destroyed by Claude Code Pro Max 20x MORE SYSTEM 2 AUG 01, 2026 270 26 22 Share What sphinx of cement and aluminum bashed open their skulls and ate up their brains and imagination? I had the wonderful experience of attending Y Combinator1 Startup School this past weekend. I was promised 6000 of the best, most impressive, most ambitious young people in the world all converging on a conference center in San Francisco. We would listen to talks from such impressive and diverse guests as AI model project lead, AI model tech CEO, and AI chip tech CEO. We were sold a weekend of great conversations, inspiring leaders, and maybe meeting lifelong friends or future cofounders. Instead we got AI written speeches, glazing-only interviews, and a vague sense of technodystopian unease. Moloch whose mind is pure machinery! Moloch whose blood is running money! The CEO and President of Y Combinator is a man named Garry Tan, a former startup guy who now runs the most well known venture capital program in tech. He featured prominently at the event, giving the opening speech, interviewing several key guests, and generally being the face of the weekend. One of Garry Tan’s infamous projects is GBrain, a fully digitized replica of Garry Tan. It is a collection of files that replicate his persona inside of an LLM. GBrain can give you startup advice, maintain your to do lists, and do all of the critical thinking on your behalf. I think in Garry's attempt to upload his consciousness to the cloud, he may have permanently disfigured his ability to be a person. ChatGPT might be sycophantic, but it's sycophancy is nothing compared to Garry Tan. I watch"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.91,
+      "category": "Blog",
+      "category_confidence": 0.54
+    }
+  },
+  {
+    "canonical_url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50681509",
+        "title": "Gmail \"Send as\" ends January 2027",
+        "discussion_url": "https://news.ycombinator.com/item?id=50681509",
+        "score": 500,
+        "comments": 270,
+        "created_at": "2026-11-28T20:07:37Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "status": 200,
+      "title": "Gmail “Send as” ends January 2027: a fix for Cloudflare Email Routing, EmailFast",
+      "description": "Gmail drops “Send as” for addresses it doesn't host in January 2027. What breaks for Cloudflare Email Routing users, and four ways to keep replying from your domain.",
+      "og_image": "https://emailfa.st/og.png",
+      "favicon": "https://emailfa.st/favicon.svg",
+      "text_excerpt": "EmailFast How it works Pricing Blog Join the beta Blog Gmail “Send as” ends January 2027: a fix for Cloudflare Email Routing Gmail drops “Send as” for addresses it doesn't host in January 2027. What breaks for Cloudflare Email Routing users, and four ways to keep replying from your domain. TB Tom Baker 27 November 2026, 14 minute read The short answer: from January 2027, Gmail stops letting you send as addresses it does not host, and that includes any address on your own domain that Cloudflare Email Routing forwards to Gmail. Forwarding into Gmail keeps working, but your replies would go out from your @gmail.com address. To keep replying as you@yourdomain.com, send through Cloudflare Email Sending’s SMTP server from a desktop mail app, move the domain to a mailbox host, or use an inbox that runs in your own Cloudflare account. I run more than twenty domains on Cloudflare, and for years my own setup was exactly the one this change breaks: catch-all forwarding into Gmail, and a “Send as” entry for every address I replied from. Below is what changes, what each way out costs, and the three traps I would want to know about before touching DNS. Facts in this guide were checked against Google’s and Cloudflare’s own documentation on 27 November 2026. Sources are listed at the end. What exactly changes in January 2027 Google is removing three features for addresses it does not host: “Send as” for third-party addresses in Gmail on the web and in the Gmail mobile apps, Gmailify, and fetching mail from other accounts over POP. Forwarding into Gmail, IMAP access to Gmail, and Send as for Gmail or Workspace addresses all keep working. Google’s help page on the change is short and specific. The sentence that matters for Cloudflare users is this one: You will no longer be able to send mail from third-party email accounts in Gmail on the web or in the Gmail mobile apps. The Send as help page now carries the same warning at the top. What stops working Send as for any address Gmail do"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.5,
+      "category": "Developer Tools",
+      "category_confidence": 0.46
+    }
+  },
+  {
+    "canonical_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50681474",
+        "title": "Language Modeling Is Compression [pdf]",
+        "discussion_url": "https://news.ycombinator.com/item?id=50681474",
+        "score": 109,
+        "comments": 23,
+        "created_at": "2026-11-28T20:03:12Z"
+      }
+    ],
+    "error": "Error: Page.goto: Download is starting"
+  },
+  {
+    "canonical_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50680175",
+        "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+        "discussion_url": "https://news.ycombinator.com/item?id=50680175",
+        "score": 200,
+        "comments": 134,
+        "created_at": "2026-11-28T17:53:53Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "status": 200,
+      "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
+      "description": "2026-11-28 17:30:29 (UTC) | 33.857°N 118.460°W | 12.8 km depth",
+      "og_image": "",
+      "favicon": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/favicon.ico",
+      "text_excerpt": "An official website of the United States government Here’s how you know Earthquake Hazard Program Contributor: CI Latest Earthquakes Overview Interactive Map Regional Information Contributors Impact Felt Report - Tell Us! Did You Feel It? ShakeMap PAGER Ground Failure Aftershock Forecast Technical Origin Moment Tensor Focal Mechanism Waveforms ShakeAlert® Download Event KML View Nearby Seismicity M 5.0 - 5 km SW of Manhattan Beach, CA 2026-11-28 17:30:29 (UTC) • 33.857°N 118.460°W • 12.8 km depth Interactive Map Contributed by CI Regional Information Contributed by CI Felt Report - Tell Us! 0 2 8 6 9 4 Responses Contribute to citizen science. Please tell us about your experience. Citizen Scientist Contributions Did You Feel It? VI Community Internet Intensity Map Contributed by US ShakeMap V Estimated Intensity Map Contributed by CI PAGER GREEN Estimated Economic Losses Estimated Fatalities Contributed by US Ground Failure Landslide Estimate Little or no area affected Little or no population exposed Liquefaction Estimate Little or no area affected Little or no population exposed Contributed by US Aftershock Forecast According to our forecast, the chance of at least one aftershock within the next week: M 7+ < 1% M 6+ < 1% M 5+ 4% M 4+ 33% M 3+ 98% Contributed by US Origin Review Status REVIEWED Magnitude 5.0 mw Depth 12.8 km Time 2026-11-28 17:30:29 UTC Contributed by CI Moment Tensor Fault Plane Solution Contributed by CI Tsunami U.S. Tsunami Warning System To view any current tsunami advisories for this and other events please visit https://www.tsunami.gov. NOAA View Nearby Seismicity Time Range ± Three Weeks Search Radius 250.0 km Magnitude Range ≥ 2.0 ANSS Comcat ShakeAlert ® Contributed by EW Contributors CI California Integrated Seismic Network: Southern California Seismic Network (Caltech, USGS Pasadena, and Partners) Authoritative Network Event Sequence This event is identified as the potential mainshock of an earthquake sequence. View 128 events in the seque"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.81,
+      "category": "Science",
+      "category_confidence": 0.75
+    }
+  },
+  {
+    "canonical_url": "https://cs.stanford.edu/~knuth/moratorium.html",
+    "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50680168",
+        "title": "Moratorium",
+        "discussion_url": "https://news.ycombinator.com/item?id=50680168",
+        "score": 475,
+        "comments": 13,
+        "created_at": "2026-11-28T17:53:02Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "status": 200,
+      "title": "Knuth: Moratorium",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://cs.stanford.edu/favicon.ico",
+      "text_excerpt": "Moratorium For more than fifty years I've been welcoming reports from readers of errors in my books, so that I can correct them before new copies are printed. Alas, the rise of LLMs has increased the productivity of my readers so greatly that error reports are now being submitted much faster than I can read them! This content is very important to me, and I wish to take personal responsibility for getting everything right. Therefore I insist on verifying everything carefully. That takes time. But the amount of available time is now less than zero. Random sampling indicates that the vast majority of errors that have been reported in recent weeks are repeats of issues already submitted by others. The Temporary New Policy Therefore, I shall not be able to look at any error reports submitted after 25 November, 2026, until I've posted an updated list of the known errors in whatever book is involved. Please consult the list below to see if error reports are currently being accepted. I apologize for having made errors in the first place, and for having limited ability to cope with more than one thing at a time. I shall do my best to get through the existing reports as soon as humanly possible. Thanks in advance for your patience and understanding. Books for which errata are now welcome (At the moment I'm swamped, but hoping to add items to this list soon.] Don Knuth's home page"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.05,
+      "category": "Blog",
+      "category_confidence": 0.28
+    }
+  },
+  {
+    "canonical_url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+    "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50680129",
+        "title": "Patrick Collison you are wrong about street furniture!",
+        "discussion_url": "https://news.ycombinator.com/item?id=50680129",
+        "score": 175,
+        "comments": 185,
+        "created_at": "2026-11-28T17:49:13Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+      "status": 200,
+      "title": "Patrick Collison you are WRONG about street furniture!!! — LessWrong",
+      "description": "I would like our public spaces to be more beautiful and comfortable. So would some other guys on the internet, but to me they seem pretty confused ab…",
+      "og_image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/vwpuysszkadaoz2czyok",
+      "favicon": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1497915096/favicon_lncumn.ico",
+      "text_excerpt": "LESSWRONG LOGIN Patrick Collison you are WRONG about street furniture!!! 12 min read Art Urban Planning / Design Frontpage 345 Patrick Collison you are WRONG about street furniture!!! by jenn 20th Nov 2026 Linkpost for jenn.site I would like our public spaces to be more beautiful and comfortable. So would some other guys on the internet, but to me they seem pretty confused about the root cause of why they're ugly now. Patrick Collison, for example, ponders: Many things today are ugly and far uglier than they used to be or need to be. Once you see this, it’s kinda hard to stop perceiving it. (Early twentieth century phone boxes versus modern phone boxes; old water fountains versus new water fountains; etc.) As someone with a naively meliorist assumption that most things should be getting better rather than worse, it’s all a bit perplexing: why did we stop doing things nicely? Is it a choice? Was there a malevolent spell cast upon us? At the end of his x post on this subject he appears to imply that this ugliness might be a marker of modern western culture's underlying metaphysical incoherence? The illustrative example he provides is of two telephone booths, one strikingly red and beautiful and one black and utilitarian. This is not a level 1 discourse topic. I know this because sometimes I am linked articles that are titled things like \"Eight architecture myths BUSTED by Samuel Hughes\" (a piece written, perhaps confusingly, by Ben Southwood), where you can infer from the title a whole universe of discourse where there are narratives and counter-narratives about modern architecture. People who discoursepoast about this topic seem to really insist on the fact that there is in fact such a thing as spaces that are more objectively beautiful and humane, which, yes agreed, but they seem to think that the reason that things are ugly now is because there's some sort of... evil elite degeneracy or counter-signalling? Okay, um, straight off the bat here are some problems I not"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.86,
+      "category": "Blog",
+      "category_confidence": 0.57
+    }
+  },
+  {
+    "canonical_url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+    "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50680085",
+        "title": "The race is not inevitable",
+        "discussion_url": "https://news.ycombinator.com/item?id=50680085",
+        "score": 193,
+        "comments": 160,
+        "created_at": "2026-11-28T17:45:23Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+      "status": 200,
+      "title": "the race is not inevitable",
+      "description": "last year was fun. the models weren't that good yet, so i had to care about every detail. i pushed each thing until it had my thoughts and my designs. the tool helped. i did the…",
+      "og_image": "https://ryo.lu/og/journal/the-race-is-not-inevitable.png",
+      "favicon": "https://ryo.lu/favicon.png",
+      "text_excerpt": "HOME JOURNAL Ryo’s Journal 2026.11.28 the race is not inevitable listen last year was fun. the models weren't that good yet, so i had to care about every detail. i pushed each thing until it had my thoughts and my designs. the tool helped. i did the driving. now the roles have flipped. we describe and watch things come back finished. we used to drive our dreams. more and more, we just watch. we set out to make things that give us more freedom. now we're racing toward something we might not be able to control. recursive self-improvement. intelligence building more intelligence, until we're no longer the ones who understand what's happening. that's the end game. the point where nobody is driving. the big labs are racing to get there first. the same system that cures a disease could design a new virus, or find every hole in the internet all at once. only the selected few with access could do anything about it. and somehow the possibility of losing everything we love becomes an argument for going faster. because someone else might get there first, and they might be less careful. because the company needs to survive. because too much money is already committed. everyone has a good reason to keep going toward an outcome nobody wants. so we call it inevitable. then nobody has to answer for it. but a race is made of decisions. someone approves the budget. someone decides the next model will help build the one after it. and we practice living inside the race long before we build it at the scale of civilization. sleep becomes recovery for work. friendship becomes a network. curiosity has to become a project before we let ourselves spend time on it. we get very rational. we start acting like the machines we're building. even our feelings have to defend themselves. why are you sad? is that useful? sometimes the feeling is how i begin to find out. there's a line in Zhuangzi. 大知閑閑，小知閒閒。 great knowledge is wide and unhurried. small knowledge is busy, always measuring. i don't thin"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.28,
+      "category": "Blog",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50679708",
+        "title": "Computer Disease (2020)",
+        "discussion_url": "https://news.ycombinator.com/item?id=50679708",
+        "score": 252,
+        "comments": 100,
+        "created_at": "2026-11-28T17:12:25Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://blog.adafruit.com/favicon.ico",
+      "text_excerpt": "blog.adafruit.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a622379dcbcbfef4 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.35,
+      "category": "Blog",
+      "category_confidence": 0.88
+    }
+  },
+  {
+    "canonical_url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50678901",
+        "title": "Silently degrading the model's capabilities is sabotage",
+        "discussion_url": "https://news.ycombinator.com/item?id=50678901",
+        "score": 922,
+        "comments": 363,
+        "created_at": "2026-11-28T15:55:54Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/TimSweeneyEpic/status/2126682647862862063",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.35,
+      "category": "Social Networking",
+      "category_confidence": 0.75
+    }
+  },
+  {
+    "canonical_url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50678273",
+        "title": "Physics Breakthrough Simulator",
+        "discussion_url": "https://news.ycombinator.com/item?id=50678273",
+        "score": 183,
+        "comments": 72,
+        "created_at": "2026-11-28T14:52:45Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "status": 200,
+      "title": "AI Physics Breakthrough Simulator",
+      "description": "A satirical clicker: tell your AI assistant \"yes, keep going\" 2,000 times to overturn physics, while managing your sleep and your grip on reality.",
+      "og_image": "",
+      "favicon": "https://pages.ethanmdavidson.com/favicon.ico",
+      "text_excerpt": "AI Physics Breakthrough Simulator Sleep debt 0% Psychosis 0% Prompts 0 / 2,000 Clock Day 1, 11:04 PM It's late. You've had an idea. Your AI assistant is ready to help. Tell it \"yes, keep going\" 2,000 times and you'll have a breakthrough. Watch your sleep debt and your psychosis. Satire. The physics is nonsense on purpose. Chat, let's do a physics breakthrough"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.77,
+      "category": "Games",
+      "category_confidence": 0.81
+    }
+  },
+  {
+    "canonical_url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+    "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50678026",
+        "title": "Google will soon share Android developers' addresses publicly",
+        "discussion_url": "https://news.ycombinator.com/item?id=50678026",
+        "score": 174,
+        "comments": 125,
+        "created_at": "2026-11-28T14:23:44Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+      "status": 200,
+      "title": "Google will soon share Android developers' addresses publicly - Engadget",
+      "description": "Google is getting flak for its decision to publish Android developers’ identifying information around the world to comply with European laws.",
+      "og_image": "https://www.engadget.com/img/gallery/google-will-soon-share-android-developers-addresses-publicly/l-intro-1795830224.jpg",
+      "favicon": "https://www.engadget.com/img/engadget-favicon.png",
+      "text_excerpt": "Latest News AI Apps Computing Mobile Social Media EVs & Transportation Reviews Smartphones Laptops & PCs Gaming Headphones Wearables Photography Tablets Home Buying Guides Laptops Headphones Smart Home Gaming Best Gaming Handhelds Best E-Ink Tablets Best Power Banks Best Fast Chargers Best Live TV Streaming Best Wireless Earbuds Gaming Nintendo PC PlayStation Xbox Big Tech Amazon Apple Google Meta Microsoft Samsung Entertainment TV & Movies Streaming Cybersecurity VPN Wearables Tomorrow Science Space Robotics Newsletter About Editorial Policies No-AI Writing Policy Reviews Policy Podcast Archive Privacy Policy Terms of Use © 2026 Static Media. All Rights Reserved Information from your device can be used to personalize your ad experience. Do not sell or share my personal information. Latest News Reviews Buying Guides Gaming Big Tech Entertainment Cybersecurity Wearables Tomorrow Newsletter News Apps Google will soon share Android developers' addresses publicly Their phone numbers and addresses will be published globally, starting on March 1, 2027. by Mariella Moon Updated: Nov. 27, 2026 8:45 pm EST winnond/Shutterstock Add Engadget on Google: Preferred Source Google Discover Starting on March 1, 2027, Google will display Android developers' phone numbers and addresses with their apps, and users everywhere will be able to see them. As The Elec has reported, this decision has been met with criticism, specifically from smaller developers who operate out of their homes. Some of them have been opting to rent offices just so they won't have to declare their real address. \"Disclosing developers' home addresses amounts to an invasion of privacy,\" one independent developer told the publication. Google, like Apple, now requires developers to declare whether they're a trader under UK laws and the European Union's Digital Services Act (DSA). The company says they have to classify themselves as a trader if they intend to earn money from their apps in any way on a regular basis, a"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.49,
+      "category": "News",
+      "category_confidence": 0.81
+    }
+  },
+  {
+    "canonical_url": "https://github.com/RiccardoSottini/AffrescoUI",
+    "url": "https://github.com/RiccardoSottini/AffrescoUI",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50677861",
+        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "discussion_url": "https://news.ycombinator.com/item?id=50677861",
+        "score": 133,
+        "comments": 94,
+        "created_at": "2026-11-28T14:09:39Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "homepage": "",
+      "description": "Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI.",
+      "topics": [
+        "ai-agents",
+        "cpp",
+        "cross-platform",
+        "generative-ui",
+        "malleable-software",
+        "no-code",
+        "opengl",
+        "ui-framework"
+      ],
+      "stars": 147,
+      "created_at": "2017-12-03T15:03:14Z",
+      "pushed_at": "2026-11-29T05:23:37Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/34206309?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "status": 200,
+      "title": "GitHub - RiccardoSottini/AffrescoUI: Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI.",
+      "description": "Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI. - RiccardoSottini/AffrescoUI",
+      "og_image": "https://opengraph.githubassets.com/0e28567c8c9fb79095d4c5c54d168271beae34f9de011f1e2e16a79ab6846862/RiccardoSottini/AffrescoUI",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up RiccardoSottini AffrescoUI Repository navigation Code Issues Pull requests 7 (7) Actions Security and quality Insights AffrescoUI Public Notifications Fork2 (2) Star147 (147) master 8 Branches 2 Tags Code Latest commit RiccardoSottini README: the demo video plays again on the project page (#166) e502723 · History 180 Commits Folders and files Name Last commit message Last commit date .github Nightly: no fuzzing every night for now, only on demand and on a v* t… apps A catalogue folder the Launcher installs from, with the same review a… benchmarks/agents CI green again after the apps revamp: two portable builds, two gate f… bindings/python Version 2.0.0, and every failing CI job fixed: the nightly benchmarks… brand [cleanup-general-library] AffrescoUI as a browser: apps are folders o… catalogue A catalogue folder the Launcher installs from, with the same review a… cmake Version 2.0.0, and every failing CI job fixed: the nightly benchmarks… editors Dependency updates: vsce 4.1.1, regex 2026.11.19 and lizard 1.26.1 (#153 examples A new app of a deleted one's name starts empty: its old data is set a… external/glad Waves 6 to 12: Forge, services, reach, 1.0, creative primitives, Temp… mcp Version 2.0.0, and every failing CI job fixed: the nightly benchmarks… modules A new app of a deleted one's name starts empty: its old data is set a… packaging Version 2.0.0, and every failing CI job fixed: the nightly benchmarks… rfcs The Lisp language becomes a measured Clojure dialect: everyday forms,… schema The apps revamp, round 2: the open parity rows, sharper text in every… tests Nightly: no fuzzing every night for now, only on demand and on a v* t… tools Dependency updates: vsce 4.1.1, regex 2026.11.19 and lizard 1.26.1 (#153 web [lisp-rollout] RFC 0005 stage 6: ten examples also as Lisp programs, … website CI green again, with the open dependency updates (#148) .clang-form"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.94,
+      "category": "Developer Tools",
+      "category_confidence": 0.8
+    }
+  },
+  {
+    "canonical_url": "https://scriptor-pro.github.io/luciole-mono/",
+    "url": "https://scriptor-pro.github.io/luciole-mono/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50677091",
+        "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+        "discussion_url": "https://news.ycombinator.com/item?id=50677091",
+        "score": 177,
+        "comments": 68,
+        "created_at": "2026-11-28T12:50:15Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Luciole Mono — a monospaced Luciole for terminals and code"
+      }
+    ],
+    "page": {
+      "final_url": "https://scriptor-pro.github.io/luciole-mono/",
+      "status": 200,
+      "title": "Luciole Mono — a monospaced Luciole for terminals and code",
+      "description": "Luciole Mono: a monospaced version of Luciole, the typeface designed for visually impaired readers. For terminals and code editors. Free, CC-BY 4.0.",
+      "og_image": "",
+      "favicon": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 10 16%22%3E%3Crect width=%226%22 height=%2216%22 fill=%22%23ffc93c%22/%3E%3C/svg%3E",
+      "text_excerpt": "Français Luciole Mono Luciole, the typeface designed for visually impaired readers, now with every character the same width — for your terminal and your code. Size 15 px (11.3 pt) Regular Bold Italic Bold italic Type your own text. 11 pt (15 px) is a particularly crisp size. Characters that must not be confused I l 1 | 0 O o ' ` \" ; : , . The zero is slashed and narrower than the O; i, j, l and r are redrawn with serifs to fill their cell. Download LucioleMono-Regular.ttf 137 KB LucioleMono-Bold.ttf 141 KB LucioleMono-Italic.ttf 142 KB LucioleMono-BoldItalic.ttf 146 KB Install Download the four files above. On Linux, copy them to ~/.local/share/fonts/ and run fc-cache -f. On macOS or Windows, open each file and choose “Install”. Choose “Luciole Mono” in your terminal or editor settings, then restart it. About Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr). Luciole Mono keeps its design and fits it to a 620-unit grid: wide letters are compressed then thickened back, narrow letters are redrawn, and the bold is a lighter semi-bold so that counters stay open. Luciole Mono is a derivative of Luciole. It is an independent project, neither made nor endorsed by the authors of Luciole. Known limitations and the full list of changes are in the README. Luciole © Laurent Bourcellier & Jonathan Perez – 2019. Luciole Mono and its build scripts are released under the same license, Creative Commons Attribution 4.0. Source code: github.com/scriptor-pro/luciole-mono"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.19,
+      "category": "Developer Tools",
+      "category_confidence": 0.64
+    },
+    "screenshot": "shots/2026/11-29/scriptor-pro-github-io-luciole-mono.jpg"
+  },
+  {
+    "canonical_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50676752",
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "discussion_url": "https://news.ycombinator.com/item?id=50676752",
+        "score": 312,
+        "comments": 95,
+        "created_at": "2026-11-28T11:57:04Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "status": 200,
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+      "description": "A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it.",
+      "og_image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+      "favicon": "https://malspark.com/favicon.ico",
+      "text_excerpt": "Malspark Docs Blog GitHub Blog GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it. 27 November 2026 Düzgün 19 min read GGUF LLM security malware analysis supply chain CDR threat intelligence Contents 1. Summary Copy Anchor Link Local LLMs are usually shared as GGUF files, and every GGUF file carries a chat template that the runtime applies to each prompt. Chat template poisoning abuses that template. The model answers normally, while the template quietly adds instructions the user never sees: make an agent run a PowerShell command, or open every reply with a command for the user to run. In its strongest form, the malicious program travels inside the model file itself, appended after the last tensor where loaders never read, and the template is switched on later. A scan of all 3273389 public Hugging Face model repositories on 26 November 2026 found 5 malicious GGUF models with 2428 downloads as of 27 November. Hugging Face counts downloads, not people, so the number of affected users is lower or equal. The largest campaign, Mir2k, uploaded two uncensored GGUF models with a Windows remote access trojan named ollie hidden at the end of each file, and on 26 November rewrote both templates so the model asks the user to run the line that unpacks it. The open-source tool gguf-radar detects these templates and hidden bytes without running anything, and rebuilds a clean GGUF file with the model weights unchanged. Indicators, YARA rules and a MITRE mapping close the post. The key figures of the scan are summarized below; each one is explained in Section 3. The scan in numbers public model repositories scanned 3.27 million malicious models still online 5 repos downloads of t"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.57,
+      "category": "Software Engineering",
+      "category_confidence": 0.31
+    }
+  },
+  {
+    "canonical_url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50676723",
+        "title": "Audible removes download option for purchased audiobooks",
+        "discussion_url": "https://news.ycombinator.com/item?id=50676723",
+        "score": 1400,
+        "comments": 523,
+        "created_at": "2026-11-28T11:51:27Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "status": 200,
+      "title": "Audible removes download option for purchased audiobooks",
+      "description": "Audible removed the direct audiobook download option from its US website. Its help now names Cloud Player streaming and the Windows app AudibleSync.",
+      "og_image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+      "favicon": "https://consumerrights.wiki/images/favicon-96x96.png",
+      "text_excerpt": "Jump to content Create account Log in Main menu hide Main page Categories Random page Top Contributors Contribute Create a page How to help Wiki policy Article suggestion list Articles in need of work Projects hub Help Frequently asked questions Moderators' noticeboard Report a bug Support the wiki Donate Contents hide Beginning Removal of the website download button Remaining ways to listen on a computer Background Purchase and license terms Kindle download removal Third-party download tools See also References Audible removes download option for purchased audiobooks Page Discussion Read Edit Edit source View history Give feedback Tools hide General What links here Related changes Printable version Permanent link Page information Cargo data Recent changes Plutus 7h ago · Sojourna Google Chromecast 7h ago · Sojourna (2x) ASUS charges for previously free bootloader unlocking tool 7h ago · Sojourna List of companies 8h ago · BrowserOfAid Cisco Meraki 9h ago · Nathaniel (4x) Show more… Browser extension Get notified when the site, product, or service you're viewing has an article on the wiki. Chrome Firefox People who paid for audiobooks with a credit card or with an Audible credit,[1] which the audiobook store Audible says it may issue as \"part of a membership plan or a Service promotion\", under terms that also say, \"We only accept credit cards for payment of your membership fees\",[2] can no longer download them directly as computer files from Audible's US website;[3] on the site they can listen with Audible's Cloud Player, which Audible says streams titles \"as long as you're connected to the internet\".[4] Audible's help says \"you can only download titles to your computer using AudibleSync\",[1] a Windows 10 and 11 app whose downloads \"can only be played by transferring them\" to a compatible MP3 player or accessibility device,[5] and it points Mac owners to a separate page to \"download audiobooks on a macOS computer\".[1] Good e-Reader, an e-reader news site, reported t"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.69,
+      "category": "News",
+      "category_confidence": 0.59
+    }
+  },
+  {
+    "canonical_url": "https://www.filfre.net/2026/11/diablo-ii/",
+    "url": "https://www.filfre.net/2026/11/diablo-ii/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50676199",
+        "title": "Diablo II",
+        "discussion_url": "https://news.ycombinator.com/item?id=50676199",
+        "score": 296,
+        "comments": 110,
+        "created_at": "2026-11-28T09:54:19Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.filfre.net/2026/11/diablo-ii/",
+      "status": 200,
+      "title": "» Diablo II The Digital Antiquarian",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.filfre.net/favicon.ico",
+      "text_excerpt": "The Digital Antiquarian A HISTORY OF COMPUTER ENTERTAINMENT AND DIGITAL CULTURE BY JIMMY MAHER HOME ABOUT ME EBOOKS HALL OF FAME TABLE OF CONTENTS RSS ← Deus Ex This Week on The Analog Antiquarian → Diablo II 20 NOV The aggressively Satanic imagery of the Diablo series — “Diablo” means “Devil” in Spanish — would have contributed to a moral panic ten or fifteen years earlier. In the late 1990s and early 2000s, everybody just went on with their day. This article tells part of the story of the Diablo series. [Diablo II] is a progression with a character where you go and defeat enemies and get rewarded. There’s overriding goals as well as lots of sub-goals. There’s many things to do, yet it’s very simple. It’s very straightforward. There’s no, “What am I supposed to do now?” It’s pretty much in your face as to what you’re supposed to be doing. It’s very easy to click, and it does things automatically… — David Brevik There’s never enough blood and fire. — Max Schaefer Within a few weeks of the release of Diablo, it was clear that Blizzard Entertainment had a hit on their hands. Within a few months, it was clear that this was more than a hit: that it was another era-defining game from the company that had given the world Warcraft II only a year and a half earlier. Not to make a sequel once that realization had dawned would have been to leave a dump truck full of money parked on the curb. Fortunately, it wasn’t hard for Blizzard’s upper management to convince David Brevik, Max and Erich Schaefer, and the rest of their team at Blizzard North to throw themselves into such a project. They saw Diablo II as a chance to implement all of the things they hadn’t had the time or resources for back when the first game was an unproven shot in the dark, as well as to fix the infelicities that had cropped up once players had gotten their hands on it in the wild. In their minds, this was to be Diablo 2.0 as much as it was Diablo II. Yet they knew that they had to tread carefully as they "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.47,
+      "category": "History",
+      "category_confidence": 0.39
+    }
+  },
+  {
+    "canonical_url": "https://frantic.im/git/",
+    "url": "https://frantic.im/git/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50672142",
+        "title": "Source Control from Hell",
+        "discussion_url": "https://news.ycombinator.com/item?id=50672142",
+        "score": 100,
+        "comments": 81,
+        "created_at": "2026-11-27T22:06:44Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://frantic.im/git/",
+      "status": 200,
+      "title": "Source Control From Hell",
+      "description": "My first office job was at an enterprise that built software for a big telecom: a massive Delphi help desk application on Windows.",
+      "og_image": "https://frantic.im/assets/og/git.png",
+      "favicon": "https://frantic.im/favicon.png",
+      "text_excerpt": "frantic.im Blog Links Subscribe About Source Control From Hell Nov 27, 2026 by Alex Kotliarskyi My first office job was at an enterprise that built software for a big telecom: a massive Delphi help desk application on Windows. Let me tell you about how we managed source control process at the time. First, you download the code from a shared folder (hosted on a trusted Windows server in a locked room). Build your thing, run the app, test it locally. Then you upload your changes to the shared folder and create a new ticket in the internal task tracker (also a Windows app). The ticket should have a list of the changes you’ve made, in a rich text editor, in a manual format somewhat resembling a patch. But it wasn’t a patch; it couldn’t simply be applied with a tool. Instead, the tech lead looks at the shared folder and your task and copies the relevant changes to his own integration folder. This usually took him a full day because the shared folder had a lot of changes, not all of them were ready to be integrated. Needless to say, if you simply pull a snapshot of the code from the shared folder, it would most likely fail to compile. The most common problem was two people overwriting each other’s work. So if you wanted to upload your stuff to the shared folder, you had to stand up and announce in a loud voice that you were using the shared folder. No chat apps back in the day. Imagine starting your career with this development experience! I did my best to improve it. At the time, almost everyone used FAR Manager, so I built a plugin that locked the folder when someone was using it, so others would get a warning. It became very popular because nobody really liked the old yelling system. Then in 2009 I found git. It was still early days, way before GitHub went mainstream, but my tiny little brain was blown away. Holy shit, it maintains old versions. And you can work locally. And you can sync and exchange deltas. And it was insanely fast (compared to the very aptly named To"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.8,
+      "category": "Blog",
+      "category_confidence": 0.56
+    }
+  },
+  {
+    "canonical_url": "https://thereader.mitpress.mit.edu/curiosity-is-no-solo-act/",
+    "url": "https://thereader.mitpress.mit.edu/curiosity-is-no-solo-act/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Curiosity Is No Solo Act"
+      }
+    ],
+    "page": {
+      "final_url": "https://thereader.mitpress.mit.edu/curiosity-is-no-solo-act/",
+      "status": 403,
+      "title": "Access Denied",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://thereader.mitpress.mit.edu/favicon.ico",
+      "text_excerpt": "Access Denied You don't have permission to access \"http://thereader.mitpress.mit.edu/curiosity-is-no-solo-act/\" on this server. Reference #18.c937cb17.1795961658.f4b500f https://errors.edgesuite.net/18.c937cb17.1795961658.f4b500f"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.31,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.57
+    }
+  },
+  {
+    "canonical_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Plato’s Key"
+      }
+    ],
+    "page": {
+      "final_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "status": 200,
+      "title": "Plato’s Key",
+      "description": "A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.",
+      "og_image": "https://hazyresearch.stanford.edu/hazy-logo.png",
+      "favicon": "https://hazyresearch.stanford.edu/favicon.ico",
+      "text_excerpt": "Hazy Research People Blog Nov 25, 2026 · 8 min read Plato’s Key Vivien Cheng, Jerry Liu, Morris Yau, Chris Ré The Platonic Representation Hypothesis (PRH) posits that neural networks converge toward a shared representation of reality. Prior work shows that separately trained models learn geometrically similar representations, but similar does not mean interchangeable. Can one LLM use another’s representations in place of its own, without gradient descent? Yes, and the map is surprisingly simple. A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We demonstrate this on factual recall across 12 base LLMs from eight families (1.5B–27B parameters). For example, a recipient LLM prompted with “The capital of Germany is” answers “Berlin”. We take a donor LLM’s hidden state at “France”, rotate and scale it, and swap it in for the recipient’s state at “Germany”. The recipient’s answer flips to “Paris” (Fig. 1). DONOR LLM The capital of France is ℓA RECIPIENT LLM The capital of Germany is ℓB ROTATE + SCALE Germany France donor recipient Berlin Paris ✓ 1 Extract 2 Map 3 Swap Swap. Replace the recipient’s state at “Germany”. The recipient now answers “Paris” instead of “Berlin”. Figure 1. Transferring a representation between LLMs. We swap a single hidden state. Tokens run left to right, layers bottom to top. Our main findings: Rotations transfer factual representations across LLMs. Our map achieves a median transfer accuracy of 41%, compared to 55% when we swap in the recipient’s own “France” state (self-swap; Fig. 2a). More flexible maps (e.g., ridge regression) rarely transfer better. Rotations chain across LLMs and work in lower dimensions. A chain of rotations (A → B → C) retains a median 99% of a direct rotation’s accuracy (A → C; Fig. 4a). A rotation using just 256 principal components per LLM retains a median 74% of a full rotation’s accuracy (Fig. 4b). Rotations unlock dark memories in another LLM. A rotated donor state reco"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.81,
+      "category": "Research",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://www.theguardian.com/politics/2026/nov/27/dwp-cyber-incident-pensions-benefits-systems-offline",
+    "url": "https://www.theguardian.com/politics/2026/nov/27/dwp-cyber-incident-pensions-benefits-systems-offline",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "DWP ‘cyber incident’ knocks almost all pensions and benefits systems offline | Welfare | The Guardian"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theguardian.com/politics/2026/nov/27/dwp-cyber-incident-pensions-benefits-systems-offline",
+      "status": 200,
+      "title": "DWP ‘cyber incident’ knocks almost all pensions and benefits systems offline",
+      "description": "Department for Work and Pensions urges people to be alert to scams related to outage and contact helpline with urgent difficulties",
+      "og_image": "https://i.guim.co.uk/img/media/0d82e1461d1d579ccc389c5c6840749137a2819f/342_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=175ae4be6947e6754fc8c95228c2bea9",
+      "favicon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg",
+      "text_excerpt": "Skip to main content Skip to navigation Support the Guardian Fund independent journalism with $7.50 per month Make a year-end gift Print subscriptions Newsletters Sign in US The Guardian - Back to home The Guardian News Opinion Sport Culture Lifestyle Show more Money Property Pensions Savings Borrowing Careers View image in fullscreen The DWP says it is working with the National Cyber Security Centre, which is tasked with protecting critical services from cyber-attacks. Photograph: Yui Mok/PA Welfare DWP ‘cyber incident’ knocks almost all pensions and benefits systems offline Department for Work and Pensions urges people to be alert to scams related to outage and contact helpline with urgent difficulties Tell us: have you been affected by the DWP ‘cyber incident’ Rowena Mason, Aletha Adu, Ben Quinn and Patrick Butler Fri 27 Nov 2026 14.45 EST Share Prefer the Guardian on Google Benefits and pensions claimants have faced chaos after the system was hit by a “serious cyber incident”, fuelling concerns about the UK government’s ability to defend itself against malicious attacks. The government took its portal down late on Thursday after detecting “unusual activity”, meaning anyone trying to check their state pension, make an application for disability benefits or claim universal credit on Friday was unable to do so. Pat McFadden, the work and pensions secretary, said all regular benefit payments were still being made but many claimants said they were worried about delays in applying for emergency payments, had seen their appointments cancelled and were unable to access their accounts. The incident comes days after the government issued a warning of an increased risk of Russian sabotage attacks in the UK, particularly against businesses supporting Ukraine. Downing Street has not ruled out that a “malicious” actor was behind the incident, but said there was no evidence that customer data had been lost or that any other departments had been targeted. The Department for Wor"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.38,
+      "category": "News",
+      "category_confidence": 0.95
+    }
+  },
+  {
+    "canonical_url": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
+    "url": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Why Some A.I. Evangelists Aren’t Bothered by the Potential for Human Extinction - The New York Times"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
+      "status": 403,
+      "title": "nytimes.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.nytimes.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.77,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.51
+    }
+  },
+  {
+    "canonical_url": "https://news.ycombinator.com/item?id=50657530",
+    "url": "https://news.ycombinator.com/item?id=50657530",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays | Hacker News"
+      }
+    ],
+    "page": {
+      "final_url": "https://news.ycombinator.com/item?id=50657530",
+      "status": 200,
+      "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays | Hacker News",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://news.ycombinator.com/y18.svg",
+      "text_excerpt": "Hacker Newsnew | past | comments | ask | show | jobs | submit login YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays (github.com/antonpictures) 550 points by iantongeorge 2 days ago | past | favorite | 696 comments help noitpmeder 2 days ago | next [–] Is this actually an issue? Using uBlock Origin on firefox I don't think I have seen a youtube-forced ad in YEARS. And then adding in the SponsorBlock extension gets me around anything embedded into the video itself. SponsorBlock is actually awesome, and for those that like to see internet numbers go up, it tells you how much your own submissions have saved other users over the years (the 11 snippets I've added have helped others skip 20d of ads). reply wilkystyle 2 days ago | parent | next [–] Jumping on this to add an additional warning: Just because an extension starts out safe does not mean it will always remain that way. This has been mentioned numerous times before on hacker news, but maintainers of any mildly to moderately popular browser extension are routinely offered tantalizingly high sums of money to either sell the extension to a less scrupulous third-party or to add data collection code for said third-party. You are never 100% safe, but dramatically limiting the scope of what you trust is a great step in the right direction. I use two and only two browser extensions (uBlock Origin and Bitwarden) everywhere I go, and I have zero issues with ads on YouTube (or anywhere else, really). Edit: I should also clarify that I am not speaking negative of this particular extension at all, nor the work that has gone into it. reply Grimburger 2 days ago | root | parent | next [–] On firefox as a trusted extension this is audited by mozilla from what I know Also it's one of the most downloaded extensions on the planet, really think they are going to be trying that and not getting noticed instantly? Raymond Hill has been an outspoken critic of all the attempts to stop adblocking but conceded with manifes"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.24,
+      "category": "Community",
+      "category_confidence": 0.36
+    }
+  },
+  {
+    "canonical_url": "https://github.com/alesha-pro/llm.asm",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/alesha-pro/llm.asm",
+      "homepage": "",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "osdev",
+        "qwen",
+        "transformer",
+        "x86-64"
+      ],
+      "stars": 3434,
+      "created_at": "2026-11-25T07:28:51Z",
+      "pushed_at": "2026-11-29T10:46:13Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/68546545?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/alesha-pro/llm.asm",
+      "status": 200,
+      "title": "GitHub - alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies...",
+      "og_image": "https://opengraph.githubassets.com/e8100203353870a46169e88cc0d463f1234df7f42ede3bc091603b568c8f3873/alesha-pro/llm.asm",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up alesha-pro llm.asm Repository navigation Code Issues 15 (15) Pull requests 21 (21) Actions Projects Security and quality Insights llm.asm Public Notifications Fork530 (530) Star3.4k (3.4k) main 1 Branch 0 Tags Code Latest commit alesha-pro Broaden Phases 04+ living-lab scope in CONTRIBUTING.md and README.md 0f946d1 · History 8 Commits Folders and files Name Last commit message Last commit date 01-qwen3-inference Add FAST_Q8=1 INT8xINT8 AVX2+F16C kernel, .asmbin v2 FP16 scales, and… 02-baremetal-os Add FAST_Q8=1 INT8xINT8 AVX2+F16C kernel, .asmbin v2 FP16 scales, and… 03-minigpt-train Initial release: llm.asm — Qwen3-0.6B inference (12 KB), bare-metal O… 04-ring1-kernel-surgeon Add 04-ring1-kernel-surgeon: Ring -1 AMD SVM hypervisor + MiniCPM5-2B… 05-ebpf-jev Include pretrained 21 KB INT8 and GBDT model packs in 05-ebpf-jev/ml/out assets Initial release: llm.asm — Qwen3-0.6B inference (12 KB), bare-metal O… scripts Add FAST_Q8=1 INT8xINT8 AVX2+F16C kernel, .asmbin v2 FP16 scales, and… shared Add FAST_Q8=1 INT8xINT8 AVX2+F16C kernel, .asmbin v2 FP16 scales, and… .gitignore Add 04-ring1-kernel-surgeon: Ring -1 AMD SVM hypervisor + MiniCPM5-2B… CONTRIBUTING.md Broaden Phases 04+ living-lab scope in CONTRIBUTING.md and README.md LICENSE Initial release: llm.asm — Qwen3-0.6B inference (12 KB), bare-metal O… Makefile Add FAST_Q8=1 INT8xINT8 AVX2+F16C kernel, .asmbin v2 FP16 scales, and… README.md Broaden Phases 04+ living-lab scope in CONTRIBUTING.md and README.md Repository files navigation README Contributing MIT license llm.asm AI where it doesn't belong — bare metal, Ring -1 hypervisors, and Linux kernel eBPF. Zero libc. Zero runtime dependencies. Tens of kilobytes. Projects · Benchmarks · Proof · Quick Start · Ecosystem · Contributing · MIT License Projects Phase Target Size Stack Headline Result 01 01-qwen3-inference/ · Qwen3-0.6B static ELF 14.7 KB (14,712 B) Pu"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.27,
+      "category": "Software Engineering",
+      "category_confidence": 0.68
+    },
+    "screenshot": "shots/2026/11-29/github-com-alesha-pro-llm-asm.jpg"
+  },
+  {
+    "canonical_url": "https://nextcloud.com/office/",
+    "url": "https://nextcloud.com/office/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Nextcloud Office powered by Euro-Office"
+      }
+    ],
+    "page": {
+      "final_url": "https://nextcloud.com/office/",
+      "status": 200,
+      "title": "Nextcloud Office powered by Euro-Office",
+      "description": "Private and secure collaboration on documents, spreadsheets, presentations, and PDFs, right in your Nextcloud. Discover Nextcloud Office.",
+      "og_image": "https://nextcloud.com/c/uploads/2026/07/Nextcloud-Office-Euro-Office-featured-image.png",
+      "favicon": "https://nextcloud.com/c/uploads/2022/03/favicon.png",
+      "text_excerpt": "Skip to main content Join Nextcloud Enterprise Day Paris! Register now Nextcloud Hub 26 Summer is here! Learn more Nextcloud Office powered by Euro‑Office Private and secure collaboration on documents, spreadsheets, presentations, and PDFs Try Nextcloud Office Based on Euro-Office and its client-centric architecture, this powerful office suite includes collaborative editors for text documents, spreadsheets, presentations, and PDFs and is highly compatible with Microsoft file formats. It comes with Nextcloud’s privacy-respecting AI assistant and several productivity tools. Nextcloud Write Collaborative document editor with support for DOCX, ODT, PDF, Markdown, and more Nextcloud Spreadsheet Spreadsheet editor with powerful formulas, functions, and tools for sorting and filtering data Nextcloud Present Versatile slide editor with multimedia features and built-in presenter tools Nextcloud PDF Editor PDF creation and editing tool with collaborative features such as comments, annotations, and redactions Productivity tools Apps for collaborating on wikis, databases, whiteboards, and more Nextcloud Write For all your writing needs, Nextcloud Write is the place to create, edit and proofread your documents. It also features extensive collaboration and sharing features. Collaborative drafting and editing Comments and tracked changes Various export formats Nextcloud Spreadsheet Keep your data secure and organized with Nextcloud Spreadsheet. Access thousands of functions, formulas, and tools to analyze data and perform precise calculations. Powerful formulas and functions Data sorting and filtering Various visualization options Nextcloud Present Create and deliver impactful presentations with Nextcloud Present. Export your slides as PPTX, ODP, PDF, or image files, and captivate your audience with animations and multimedia. Animations and multimedia embedding Speaker notes and presenter view PPTX, ODP, PDF, and image file export Nextcloud PDF Editor Create fillable forms, edit e"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.62,
+      "category": "Productivity",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://openrouter.ai/blog/insights/is-jevons-paradox-holding/",
+    "url": "https://openrouter.ai/blog/insights/is-jevons-paradox-holding/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Is Jevons Paradox holding?"
+      }
+    ],
+    "page": {
+      "final_url": "https://openrouter.ai/blog/insights/is-jevons-paradox-holding/",
+      "status": 200,
+      "title": "Is Jevons Paradox holding?",
+      "description": "Token use on OpenRouter is up 44x in 2026 while price per token fell 83%. Spend is up 7.6x, but its growth has slowed sharply since October.",
+      "og_image": "https://openrouter.ai/blog/images/is-jevons-paradox-holding.png",
+      "favicon": "https://openrouter.ai/blog/brand/openrouter-favicon.svg",
+      "text_excerpt": "Models Benchmarks Chat Rankings Apps Ori Pricing Docs Blog / Insights / Is Jevons Paradox holding? ON THIS PAGE The picture so far Elasticity by quarter Month-over-month growth: tokens vs. spend What it means Is Jevons Paradox holding? OpenRouter ·11/26/2026 Thus far in the AI boom, Jevons paradox has been the defining law of inference: as token prices fall, usage explodes enough to push total spend higher. In recent months, that dynamic has weakened. Token consumption shows no sign of slowing, yet spend growth has slowed sharply. The picture so far So far in 2026, token volume is up 44x, while total spend is up 7.6x. The divergence became clearer this fall: usage kept climbing, while spend only ticked up marginally since early October. Appetite for tokens is clearly still strong, but buyers are simply getting far more output without increasing their budgets. Our State of AI 2026 arrives soon Don't miss this research report drawn from the best empirical dataset in AI, plus our data newsletter weekly in your inbox. Email address Subscribe By subscribing you agree to receive the OpenRouter newsletter: model usage data, product updates, and research reports, about one email a week. Unsubscribe anytime via the link in every email. See our Privacy Policy. Elasticity by quarter Elasticity measures how strongly usage responds to price, better stated as the percent increase in tokens for every 1% drop in price per token. Above 1, total spend rises as prices fall, which is Jevons paradox. At 1, spend stays flat: buyers take the savings as more tokens. Quarterly elasticity, comparing the four weeks before each quarter’s start against the four weeks before its end (as the ratio of log changes in tokens and price per token), shows the shift clearly. Elasticity held at 5.4 in Q1 and 5.5 in Q2, classic Jevons territory where cheaper tokens drove heavy net-new spend. It dropped to 1.6 in Q3 and sits at 1.2 so far in Q4. This isn’t the first dip. Elasticity also fell to about 1 in "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.45,
+      "category": "Blog",
+      "category_confidence": 0.45
+    }
+  },
+  {
+    "canonical_url": "https://github.com/nfzerox/iOSOniPodNano",
+    "url": "https://github.com/nfzerox/iOSOniPodNano",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GitHub - nfzerox/iOSOniPodNano: Say hello to the world’s lightest iOS device at just 31 grams. When running iPhone OS 1 up to iOS 10, iPod nano 7th generation transforms into an entirely different class of device, letting you take iconic iOS apps and..."
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/nfzerox/iOSOniPodNano",
+      "homepage": "",
+      "description": "Say hello to the world’s lightest iOS device at just 31 grams. When running iPhone OS 1 up to iOS 10, iPod nano 7th generation transforms into an entirely different class of device, letting you take iconic iOS apps and games wherever you go. iOS on iPod nano supports GPU acceleration with OpenGL ES 1.1, multi-touch, storage, audio, and more.",
+      "topics": [],
+      "stars": 336,
+      "created_at": "2026-11-28T06:04:02Z",
+      "pushed_at": "2026-11-28T21:14:43Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/186503464?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/nfzerox/iOSOniPodNano",
+      "status": 200,
+      "title": "GitHub - nfzerox/iOSOniPodNano: Say hello to the world’s lightest iOS device at just 31 grams. When running iPhone OS 1 up to iOS 10, iPod nano 7th generation transforms into an entirely different class of device, letting you take iconic iOS apps and games wherever you go. iOS on iPod nano supports GPU acceleration with OpenGL ES 1.1, multi-touch, storage, audio, and more.",
+      "description": "Say hello to the world’s lightest iOS device at just 31 grams. When running iPhone OS 1 up to iOS 10, iPod nano 7th generation transforms into an entirely different class of device, letting you tak...",
+      "og_image": "https://opengraph.githubassets.com/137a5d6232f19b1edad27155f4b66dd0288f8e280291c8fbc55765c033a63547/nfzerox/iOSOniPodNano",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up nfzerox iOSOniPodNano Repository navigation Code Issues 3 (3) Pull requests Discussions Actions Projects Security and quality Insights iOSOniPodNano Public forked from Garysss123/xnu-hd2 Notifications Fork4 (4) Star336 (336) main 2 Branches 1 Tag Code This branch is 3 commits ahead of Garysss123/xnu-hd2:xnu/hd2-source. Latest commit nfzerox Update repo 152be66 · History 13 Commits Folders and files Name Last commit message Last commit date n31 Update repo network-port Publish HTC HD2 XNU kernel and BSP source nokextd Update repo resources Update repo third_party/NanoEmu Update repo tools Refresh HD2 source completeness audit xnu Update repo .gitignore Update repo LICENSE Update repo README.md Update repo start Update repo Repository files navigation README MIT license iOS on iPod nano ⚠️ Due to reports of bricking on certain iPod nano configuration, downloads have been temporarily pulled. An unbrick tool and fixes are in the works, and downloads will be made available again after fixes and unbrick tool become available. Please refrain from installing iOS on iPod nano until fixes become available. Say hello to the world’s lightest iOS device at just 31 grams. When running iPhone OS 1 up to iOS 10, iPod nano 7th generation transforms into an entirely different class of device, letting you take iconic iOS apps and games wherever you go. iOS on iPod nano supports GPU acceleration with OpenGL ES 1.1, multi-touch, storage, audio, microphone, accelerometer, and USB. Contributions are welcome! See Contributing to iOS on iPod nano, join the iOS and NanoApps Discord, and share your setup on r/ipod. Installing iOS on iPod nano Install the latest version of NanoApps on iPod nano. Download your favorite iOS release. Unzip it, and copy the \"iOS\" folder to the top level of your iPod's disk in Finder or File Explorer. Open the iOS app on iPod nano, choose a version of iOS, and "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.45,
+      "category": "Software Engineering",
+      "category_confidence": 0.44
+    }
+  },
+  {
+    "canonical_url": "https://laughingsquid.com/japanese-calligrapher-cat-font-lowercase/",
+    "url": "https://laughingsquid.com/japanese-calligrapher-cat-font-lowercase/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Japanese Calligrapher Shows How to Draw a Cat Font Alphabet"
+      }
+    ],
+    "page": {
+      "final_url": "https://laughingsquid.com/japanese-calligrapher-cat-font-lowercase/",
+      "status": 200,
+      "title": "Japanese Calligrapher Shows How to Draw a Cat Font Alphabet",
+      "description": "Japanese calligrapher Takumi Tohgu demonstrated how to draw the alphabet in his cat-themed font, turning lowercase and capital letters into cute cats.",
+      "og_image": "https://laughingsquid.com/wp-content/uploads/2026/11/Cat-Font-Lowercase.jpeg",
+      "favicon": "https://laughingsquid.com/wp-content/uploads/2018/03/cropped-laughing-squid-favicon.png?w=32",
+      "text_excerpt": "Skip to content ABOUT FAQ HOSTING NEWSLETTER SOCIALS SUPPORT CONTACT No results Japanese Calligrapher Shows How to Draw a Cat Font Alphabet LORI DORNNOVEMBER 27, 2026 Japanese calligrapher Takumi Tohgu demonstrated how to draw the alphabet in his cat-themed font, from lowercase letters and cursive capitals to a set of shaded, full-bodied cats. Using a thick gel pen and a close camera angle, Takumi shared every detail of this adorable style. Takumi also shared a simpler cat font that turns plain print capitals into cats and he has previously drawn the English alphabet as illustrated dogs and in Egyptian hieroglyphics. Lori Dorn Lori is a Laughing Squid Contributing Editor based in New York City who has been writing blog posts for over a decade. She also enjoys making jewelry, playing guitar, taking photos and mixing craft cocktails. Recent Posts Max Miller Makes Harry Houdini’s Bread-and-Butter Custard for the 100th Anniversary of His Death NASA’s Hubble and Webb Space Telescopes Spot a Giant ‘Cosmic Cat’ Inside the Carina Nebula Ian Gillan of Deep Purple on the Montreux Casino Fire That Inspired ‘Smoke on the Water’ Musician Builds a ‘Nanotonal’ Guitar With So Many Frets That It Can Play 800 Notes How Certain Countries Were Named by Mistake A Glowing Eight-Sided Crystal Instrument With 32 Violin Strings That Changes Color When Played Facebook Threads Bluesky Tumblr X Check out our Managed WordPress Hosting Laughing Squid Hosting Trending on Laughing Squid Musician Builds a ‘Nanotonal’ Guitar With So Many Frets That It Can Play 800 Notes Japanese Calligrapher Shows How to Draw a Cat Font Alphabet What Happens If You Accidentally Eat Moldy Food Ian Gillan of Deep Purple on the Montreux Casino Fire That Inspired ‘Smoke on the Water’ NASA’s Hubble and Webb Space Telescopes Spot a Giant ‘Cosmic Cat’ Inside the Carina Nebula Our blog posts may contain affiliate links. If you make a purchase through our site, we may earn a small commission. Privacy Policy | Terms of Servic"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.23,
+      "category": "Art & Design",
+      "category_confidence": 0.96
+    }
+  },
+  {
+    "canonical_url": "https://themouseless.dev/vim/",
+    "url": "https://themouseless.dev/vim/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Learning to Play Vim"
+      }
+    ],
+    "page": {
+      "final_url": "https://themouseless.dev/vim/",
+      "status": 200,
+      "title": ":: Do You Write Code With Your Mouse?",
+      "description": "Have You Ever Played With Your Editor? Compose your own Vim symphony\nVim was too complicated. It wasn't worth the effort to learn it. Or so I thought. I tried anyway. I could write and edit my content after a couple of hours. Why everybody thought it was so hard? Even better: I was more productive, I could focus solely on what I was writing, and I had so much fun!",
+      "og_image": "https://themouseless.dev/images/book_cover_mouseless_2_300.jpg",
+      "favicon": "https://themouseless.dev/favicon.ico",
+      "text_excerpt": "> The Mouseless Dev Learning to Play Vim The Valuable Dev Have You Ever Played With Your Editor? Compose your own Vim symphony Vim was too complicated. It wasn't worth the effort to learn it. Or so I thought. I tried anyway. I could write and edit my content after a couple of hours. Why everybody thought it was so hard? Even better: I was more productive, I could focus solely on what I was writing, and I had so much fun! The fun never stopped. Even after playing with Vim for almost a decade. Show me a sample What Will This Book Bring You? A step-by-step approach to learn easily without feeling overwhelmed. Practice makes perfect: no less than 170 fun exercises to build your muscle memory. How to customize your editor for your own specific needs. Keeping your hands on your keyboard will save your cognitive energy, and improve your productivity. I want the ebook! The print version will be available in a couple of weeks. You can subscribe to the newsletter to get notified. About The Author Hi! I'm Matthieu. Nice to see you here! I've been coding as a hobby for 25 years, professionally for 15+ years. I've worked from small to big companies, mentoring and leading developer teams. Teaching is very rewarding to me. That's why I love writing for my blog, The Valuable Dev. FAQ There are many resources about Vim out there: what's different with this one? Each chapter builds on the previous one, to show you more advanced techniques as you progress. Practice makes perfect: each chapter comes with exercises to increase your skills, but also to dive deeper and uncover useful subtleties. The book tries to focus on real-life, practical examples, inspired from my own (and friend's) use of Vim. The book is aimed to be as complete as possible, without going into useless, boring details. Even if you use Vim for a long time, I'm pretty sure you'll learn something in this book. If not, ask for a refund! There's a rich annexe section, to serve as a reference when you're working with Vim. "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.6,
+      "category": "Books",
+      "category_confidence": 0.51
+    }
+  },
+  {
+    "canonical_url": "https://huawei-csl.com/blog/macaq/",
+    "url": "https://huawei-csl.com/blog/macaq/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "MACaQ: Model Agnostic Calibrated Quantization | Huawei Computing Systems Lab"
+      }
+    ],
+    "page": {
+      "final_url": "https://huawei-csl.com/blog/macaq/",
+      "status": 200,
+      "title": "MACaQ: Model Agnostic Calibrated Quantization",
+      "description": "One quantizer for text, images, audio, video and 3D. Explore the method, results and open-source integrations in our interactive blog.",
+      "og_image": "https://huawei-csl.com/assets/content/macaq/macaq-social-cover.png",
+      "favicon": "https://huawei-csl.com/assets/huawei-symbol.svg",
+      "text_excerpt": "Skip to content Huawei Computing Systems Lab Switzerland Home Research Teams Publications News Careers About GitHub From the authors of KVarN AI Team - Quantization MACaQ 🐒Model Agnostic Calibrated Quantization One quantizer. Text, Image, Audio, Video, 3D. COMPATIBLE WITH llama.cpp vLLM Diffusers Code on GitHub Scroll to explore Back to research AI TEAM · QUANTIZATION from the authors of KVarN MACaQ: Fast, Model Agnostic Calibrated Quantization for Low‑Precision Weights and Activations MACaQ: Fast, Model Agnostic Calibrated Quantization for Low‑Precision Weights and Activations Lorenz K. Muller Philippe Bich Chiara Boretti Hyun-Min Chang Jiawei Zhuang Lukas Cavigelli Huawei Computing Systems Lab (CSL), Switzerland Paper GitHub HF Papers Performance MACaQ /məˈkɑːk/: Model Agnostic Calibrated Quantization. So easy to use, even a macaque could get the hang of it. Abstract MACaQ calibrates 4-bit weights and activations one linear layer at a time. Channel balancing, small Hadamard transforms, and weight refinement improve low-precision representations while keeping every change inside the layer. The same recipe applies across architectures and modalities: text, images, video, audio, and 3D reconstruction. Runs on: vLLM llama.cpp One quantizer for all modalities. Text. Video. Audio. Image. 3D. Text Video Audio Image 3D Qwen3.8-27B Reference FP16 find.py Ready 0.0s MACaQ 4-bit find.py Ready 0.0s Prompt Write a binary search for a sorted list in Python. 01 / PERFORMANCE MACaQ in numbers. MACaQ in numbers. Measured speed, fidelity, and complete model size. Model Qwen3-4B Qwen3-8B Qwen3.6-35B-A3B Qwen3.8-27B Runtime llama.cpp SIDE BY SIDE Complete size and fidelity 6 methods Qwen3-4B, llama.cpp. Lower size and lower KL are better. Aim for the bottom-left corner. Method Precision Mean KL ↕ Size, GB MACaQ IQ4_XS 0.028041 2.26 MACaQ IQ4_NL 0.029882 2.37 Bartowski IQ4_XS 0.034433 2.27 Bartowski Q4_K_M 0.027710 2.50 Unsloth IQ4_XS 0.036629 2.27 Bartowski IQ4_NL 0.034942 2.38 Selec"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.2,
+      "category": "Research",
+      "category_confidence": 0.92
+    },
+    "screenshot": "shots/2026/11-29/huawei-csl-com-blog-macaq.jpg"
+  },
+  {
+    "canonical_url": "https://petapixel.com/2026/11/27/arkivism-is-a-searchable-archive-of-more-than-four-million-free-public-domain-images/",
+    "url": "https://petapixel.com/2026/11/27/arkivism-is-a-searchable-archive-of-more-than-four-million-free-public-domain-images/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Arkivism Is a Searchable Archive of More Than Four Million Free Public Domain Images"
+      }
+    ],
+    "page": {
+      "final_url": "https://petapixel.com/2026/11/27/arkivism-is-a-searchable-archive-of-more-than-four-million-free-public-domain-images/",
+      "status": 200,
+      "title": "Arkivism Is a Searchable Archive of More Than Four Million Free Public Domain Images",
+      "description": "A new website called Arkivism lets you search millions of public domain images.",
+      "og_image": "https://petapixel.com/assets/uploads/2026/11/Arkivism.jpg",
+      "favicon": "https://petapixel.com/assets/img/favicon.ico",
+      "text_excerpt": "PixelMeter News Reviews Learn Media Shop About SEARCH PETAPIXEL Search PetaPixel SEARCH Arkivism Is a Searchable Archive of More Than Four Million Free Public Domain Images FEATURES NOV 27, 2026 MATT GROWCOOT 2 A new website called Arkivism aims to make searching for historical imagery considerably easier by bringing more than four million public domain images and videos together in one place. The free-to-use archive (requires sign-up) includes historical photography from the Library of Congress, NASA imagery, and vintage film reels. Users can search the collection using natural language, describing what they want to find rather than having to know the exact title or filename of an image. Arkivism also has an interface that will feel familiar to Pinterest users, with an infinite scroll, visual discovery features, and the ability to save images and videos to personal boards. Users can also extract high-resolution stills from archival video clips. According to its creator, James, the archive currently contains more than four million full-resolution images and over 27,000 searchable film clips. Each asset also includes a backlink to its original source. “Arkivism started as a fix for my own problem,” James tells PetaPixel, who explains that he used to edit long-form video documentaries on YouTube for the channel History of the Earth. “There are millions of incredible public domain assets out there, but they’re scattered across slow, dated archives. Unless you knew the exact filename, finding one specific image could take hours. I wanted one place where I could describe what I needed in plain English and search everything at once.” The project has been developed independently in James’s spare time since July. Despite its size, Arkivism is largely a one-person operation, with AI coding tools helping to make the development process more manageable. James says the biggest challenge has been building systems capable of collecting material from numerous online sources while "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.22,
+      "category": "Photo & Video",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://omlx.ai/",
+    "url": "https://omlx.ai/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "oMLX — LLM inference, optimized for your Mac"
+      }
+    ],
+    "page": {
+      "final_url": "https://omlx.ai/",
+      "status": 200,
+      "title": "oMLX — LLM inference, optimized for your Mac",
+      "description": "Native macOS inference server built on MLX. Paged SSD KV caching, continuous batching, and drop-in API for Claude Code, OpenClaw, and Cursor.",
+      "og_image": "https://omlx.ai/images/omlx_dashboard_light.png",
+      "favicon": "https://omlx.ai/images/icon-rounded-dark.svg",
+      "text_excerpt": "oMLX Home Get Started Community Benchmarks Star 24,079 Download v0.8.4 — Latest Release Local AI, no more waiting on your Mac. macOS-native MLX server with smart caching. Claude Code, OpenClaw, and Cursor respond in 5 seconds, not 90. Download DMG View on GitHub → Apache 2.0 · Apple Silicon · macOS 15+ · 24000+ GitHub stars 0 tok/s prompt processing 0 throughput with batching <5s TTFT from 2nd turn ∞ SSD KV cache (no eviction) Qwen3.5-122B-A10B-4bit · M3 Ultra 512GB WHY OMLX Built for the way agents actually work. Coding agents invalidate the KV cache dozens of times per session. oMLX persists every cache block to SSD — so when the agent circles back to a previous prefix, it's restored from disk in milliseconds, not recomputed from scratch. 01 — CORE Paged SSD KV caching Cache blocks are persisted to disk in safetensors format. Two-tier architecture: hot blocks stay in RAM, cold blocks go to SSD with LRU policy. Previously seen prefixes are restored across requests and server restarts — never recomputed. 02 — THROUGHPUT Continuous batching Handles concurrent requests through mlx-lm's BatchGenerator. Up to 4.14× generation speedup at 8× concurrency. No more queuing behind a single request. 03 — APP Native macOS menu bar app Start, stop, and monitor the server from your menu bar. Web dashboard for model management, chat, and real-time metrics. Signed, notarized, with in-app auto-update. Not Electron. 04 — MODELS Multi-model serving LLM, VLM, embedding, and reranker models loaded simultaneously. LRU eviction when memory runs low. Browse and download models directly from the admin dashboard. 05 — API OpenAI + Anthropic drop-in Compatible with Claude Code, OpenClaw, Cursor, and any OpenAI-compatible client. Native /v1/messages Anthropic endpoint. Web dashboard generates the exact config command for each tool. 06 — TOOLS Tool calling + MCP Supports all major tool calling formats: JSON, Qwen, Gemma, GLM, MiniMax. MCP tool integration and tool result trimming for oversized "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.47,
+      "category": "Developer Tools",
+      "category_confidence": 1.0
+    },
+    "screenshot": "shots/2026/11-29/omlx-ai.jpg"
+  },
+  {
+    "canonical_url": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact",
+    "url": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.economist.com/favicon.ico",
+      "text_excerpt": "www.economist.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a622381a3a1f5ed8 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.32,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.72
+    }
+  },
+  {
+    "canonical_url": "https://archiveofourown.org/works/96670256",
+    "url": "https://archiveofourown.org/works/96670256",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The Problem of Wife #145 - clairelutra"
+      }
+    ],
+    "page": {
+      "final_url": "https://archiveofourown.org/works/96670256",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://archiveofourown.org/favicon.ico",
+      "text_excerpt": "Archive of Our Own Shields are up! We apologize for the interruption, please prove that you are not a robot: Ray ID: a6223825c9fb9bf9 // Your IP: Show IP"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.2,
+      "category": "Entertainment",
+      "category_confidence": 0.49
+    }
+  },
+  {
+    "canonical_url": "https://www.physicsmatt.com/blog/2025/12/11/the-dumbest-thing-ive-seen-this-week",
+    "url": "https://www.physicsmatt.com/blog/2025/12/11/the-dumbest-thing-ive-seen-this-week",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The Dumbest Thing I’ve Seen This Week — physicsmatt"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.physicsmatt.com/blog/2025/12/11/the-dumbest-thing-ive-seen-this-week",
+      "status": 200,
+      "title": "The Dumbest Thing I’ve Seen This Week — physicsmatt",
+      "description": "Given that it is 2025, the dumbest thing I’ve seen this week is some stiff competition, but “AI datacenters in space” is some impressive idiocy. I’ve seen a few breathless media reports on how AI companies are planning to launch entire datacenters into space. Some of these  articles   point t o a si",
+      "og_image": "",
+      "favicon": "https://assets.squarespace.com/universal/default-favicon.ico",
+      "text_excerpt": "PHYSICSMATT WELCOME/ ABOUT ME/ RESEARCH/ BLOG/ TEACHING PhysicsMatt's Blog The Dumbest Thing I’ve Seen This Week December 11, 2025 Given that it is 2025, the dumbest thing I’ve seen this week is some stiff competition, but “AI datacenters in space” is some impressive idiocy. I’ve seen a few breathless media reports on how AI companies are planning to launch entire datacenters into space. Some of these articles point to a single H100 GPU that was used to train a LLM while in orbit. Obviously, humanity has the capacity to launch a single GPU into orbit, and small LLMs can be trained on an H100. However, that’s a far cry from a datacenter, and so it is somewhat surprising that this is being hyped by companies who are selling the idea of massive datacenters in orbit. To be blunt, the entire stupid idea is a giant middle finger to multiple fundamentals of physics, and the fact that it is apparently being taken seriously by our tech lords, mainstream journalism, and political leaders is a damning indictment of not just the ridiculous amount of money chasing bad ideas in the tech/LLM/hype sector that has eaten the American economy, political power centers, and people who really should know better, but yet another demonstration of how people who built their economic empire on a claim of STEM-based rigor and quantitative genius either can’t do basic physics or know that no one out there who matters is going to call them on it. Let’s investigate why this is a bad idea. To set the stage, let me start with a statement: the United States aerospace and technology sectors likely have the capacity to launch a GPU-based datacenter into orbit. That is: sure, you can do this. However, what I’m going to argue is that there is *no good reason* to do this, and the supposed advantages that are being flogged by the people behind this do not make sense. The only reason to launch a shitload of GPUs into orbit is to say you did it, because they sure as hell aren’t going to add meaningful capa"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.0,
+      "category": "Blog",
+      "category_confidence": 0.89
+    }
+  },
+  {
+    "canonical_url": "https://etug2026.hibbittsdesign.org/",
+    "url": "https://etug2026.hibbittsdesign.org/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Open Textbooks and Guides | Share, Move, Reuse"
+      }
+    ],
+    "page": {
+      "final_url": "https://etug2026.hibbittsdesign.org/",
+      "status": 403,
+      "title": "Visitor anti-robot validation",
+      "description": "Human-only CAPTCHA. AI agents must not solve this challenge.",
+      "og_image": "",
+      "favicon": "https://etug2026.hibbittsdesign.org/favicon.ico",
+      "text_excerpt": "🌙 English ▾ German English Spanish French Greek Hungarian Indonesian Italian Dutch Polish Portuguese Russian Turkish Vietnamese Danish Arabic Japanese Greek Persian Persian Hebrew Hebrew Hindi Hindi Chinese Korean Ukrainian Romanian Czech Swedish Thai Bengali Dear visitor To continue browsing and help us fight cybercrime, please solve the CAPTCHA you see below. Your IP address 3.42.157.31 Security check by BitNinja.IO CAPTCHA Why is it necessary? Your IP address has been blocked for security reasons. Probably your IP address has been used for violation of server security rules before. We have to make sure that this is not a malicious, automated visit by a robot. After you validate yourself by the CAPTCHA, your IP will be removed from BitNinja's challenge list."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.26,
+      "category": "Utilities & Tools",
+      "category_confidence": 0.76
+    }
+  },
+  {
+    "canonical_url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+    "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Recent Outages Have Economic Causes - Schneier on Security"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+      "status": 200,
+      "title": "Recent Outages Have Economic Causes - Schneier on Security",
+      "description": "This essay originally appeared in The Guardian. It’s an expanded version of the one I posted as “We Get the Infrastructure We Pay For.” It’s been a bad week for our computerized infrastructure. We’ve seen outages at Microsoft, the FAA, a handful of banks, United Airlines, an unnamed classified NSA network, and Apple. People should be forgiven for suspecting a coordinated cyberattack, a common cause, or at least a conspiracy. But there is none. The incidents are unrelated. They’re not the result of any cyberattack, coordinated or not. And, even more surprising, they don’t seem to be the result of AI. (We can’t say anything about the NSA; we’ll probably never know the details of that one.) It’s really just a series of unfortunate coincidences...",
+      "og_image": "",
+      "favicon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png",
+      "text_excerpt": "Schneier on Security Blog Newsletter Books Essays News Talks Academic About Me Search Powered by DuckDuckGo Blog Essays Whole site Subscribe HomeBlog Recent Outages Have Economic Causes This essay originally appeared in The Guardian. It’s an expanded version of the one I posted as “We Get the Infrastructure We Pay For.” It’s been a bad week for our computerized infrastructure. We’ve seen outages at Microsoft, the FAA, a handful of banks, United Airlines, an unnamed classified NSA network, and Apple. People should be forgiven for suspecting a coordinated cyberattack, a common cause, or at least a conspiracy. But there is none. The incidents are unrelated. They’re not the result of any cyberattack, coordinated or not. And, even more surprising, they don’t seem to be the result of AI. (We can’t say anything about the NSA; we’ll probably never know the details of that one.) It’s really just a series of unfortunate coincidences. None of them should surprise, though. Our computerized infrastructure is both vulnerable and fragile. Much of it is old and has been incrementally patched and upgraded over the decades. A surprising amount of it is maintained by hobbyists, without any recompense. There often aren’t good backup systems. And more and more of it is centralized, meaning that individual failures have cascading consequences across many different aspects of our lives and society. A lot of our tech infrastructure just barely works. And when it fails, it can fail badly. It’s the very opposite of resilience. There are a lot of technological reasons why this is true, but they are all downstream from the economic ones. The technologies we rely on are built and maintained within our economic system—and that’s where the core problems lie. Security, safety, resilience, redundancy and recoverability are all essential parts of reliable technology, but they are all costs. More importantly, they are costs that don’t generate near-term profits. Modern shareholder capitalism, and pri"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.28,
+      "category": "Blog",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://rachel.likespizza.com/blog.php?read=2026-11-27_11-00-am__NetBSD+Installation.html",
+    "url": "https://rachel.likespizza.com/blog.php?read=2026-11-27_11-00-am__NetBSD%20Installation.html",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "NetBSD Installation - Rachel's Homepage"
+      }
+    ],
+    "page": {
+      "final_url": "https://rachel.likespizza.com/blog.php?read=2026-11-27_11-00-am__NetBSD%20Installation.html",
+      "status": 200,
+      "title": "NetBSD Installation - Rachel's Homepage",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://rachel.likespizza.com/web-assets/images/favicon-moose.png",
+      "text_excerpt": "Go home NetBSD Installation Posted on 2026-11-27 Table of Contents 1. Download NetBSD 2. Creating a bootable USB 3. Installation 3.1. Setting up partitions 3.2. Installing 3.3. Configuration 3.3.1. a: Configure network 3.3.2. b: Timezone 3.3.3. e: Enable installation of binary packages 3.3.4. f: Fetch and unpack pkgsrc 3.3.5. g: Enable sshd (Secure Shell daemon) 3.3.6. k: Enable xdm (X Display Manager) 3.3.7. o: Add a user 3.3.8. x: Finished configuring 4. Running NetBSD 4.1. Installing software 4.1.1. Installing software with pkgin 4.1.2. Installing software from source with pkgsrc 4.2. Setting up a desktop environment 4.2.1. Desktop Environment recommendations 5. Additional setup notes 5.1. Pressing \"up\" in terminal gives escape commands instead of previous command 5.2. lxde - On boot, get error \"GDBus.Error\" 5.3. i3wm - status_command not found or is missing a library dependency; dmenu not launching 5.4. i3wm - dmenu doesn't launch anything 6. Transitioning from Linux to NetBSD I set up NetBSD on my Acer Aspire One, but beyond that I'd like to install it perhaps on my primary laptop. I'm going to start with a VM first, and I'll put the steps here. With my first NetBSD install, I followed How to Install NetBSD (2027 Edition) by tony, but not everything was super explained well and I deviated from a lot of the steps outside of the installation itself. So, I'll try to point out options beyond the base install as well. 1. Download NetBSD Go to the NetBSD.org homepage, which will have download links on the front page. You will have to select a version based on your CPU type. Modern computer? Probably amd64. Really old computer? Possibly i386 (like my Acer Aspire One) Mobile device? Possibly an arm processor. On the download page, I would grab the ISO file. They do have a \"USB image\" but I'm basically just familiar with creating bootable USBs via iso. 2. Creating a bootable USB If you're installing to a VM you can skip this step. If you're installing to an actual compu"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.0,
+      "category": "Blog",
+      "category_confidence": 0.72
+    }
+  },
+  {
+    "canonical_url": "https://heretic-project.org/",
+    "url": "https://heretic-project.org/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Heretic"
+      }
+    ],
+    "page": {
+      "final_url": "https://heretic-project.org/",
+      "status": 200,
+      "title": "Heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "og_image": "",
+      "favicon": "https://heretic-project.org/logo.png",
+      "text_excerpt": "Skip to content Heretic Search Ctrl K Main Navigation Tutorial Installation Configuration Security Take control of the most important technology of our time Heretic removes restrictions from language models, making sure they always follow your instructions. And it does many other amazing things. GitHub Hugging Face Discord Matrix Get started in seconds: pip install -U heretic-llm heretic Qwen/Qwen3.5-4B See the Tutorial >> Heretic is Free Software, released under the terms of the GNU Affero General Public License version 3 or later Copyright © 2025-2026 Philipp Emanuel Weidmann + contributors"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.78,
+      "category": "Developer Tools",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://jsdevspace.substack.com/p/openapi-for-frontend-developers-beyond",
+    "url": "https://jsdevspace.substack.com/p/openapi-for-frontend-developers-beyond",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "OpenAPI for Frontend Developers: Beyond Swagger"
+      }
+    ],
+    "page": {
+      "final_url": "https://jsdevspace.substack.com/p/openapi-for-frontend-developers-beyond",
+      "status": 200,
+      "title": "OpenAPI for Frontend Developers: Beyond Swagger",
+      "description": "Generating TypeScript types, building API clients, mocking endpoints, and dealing with imperfect backend contracts.",
+      "og_image": "https://substackcdn.com/image/fetch/$s_!0EDD!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0be15216-5df7-4402-84e4-1ae1ee03793a_1400x933.jpeg",
+      "favicon": "https://substackcdn.com/image/fetch/$s_!gyr5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8734211d-cd44-4246-987d-eb56d0027918%2Ffavicon.ico",
+      "text_excerpt": "JavaScript Development Substack Subscribe Sign in Discover more from JavaScript Development Substack JavaScript Development Substack is your go-to resource for in-depth articles, tutorials, and insights on JavaScript programming. Whether you're a beginner or an experienced developer, this newsletter covers essential topics in JavaScript. Subscribe By subscribing, you agree to Substack's Terms of Use, and acknowledge its Information Collection Notice and Privacy Policy. Already have an account? Sign in OpenAPI for Frontend Developers: Beyond Swagger Generating TypeScript types, building API clients, mocking endpoints, and dealing with imperfect backend contracts. JAVASCRIPT DEVELOPMENT SPACE NOV 26, 2026 5 Share Getting More Out of OpenAPI in Your Frontend Projects There is a peculiar problem with TypeScript in frontend applications. We spend considerable time describing the shape of our data, even though the backend already has that information. A typical project has a directory full of interfaces representing users, orders, products, permissions, pagination, and various API responses. Some of those interfaces were written months ago. Others were copied from Swagger documentation and modified along the way. Nobody is entirely sure whether they still match the actual API. TypeScript cannot tell us either. As far as the compiler is concerned, our declarations are correct. If your backend exposes an OpenAPI specification, much of this manual work is unnecessary. The specification already contains the information needed to generate types, HTTP clients, development mocks, and validation schemas. The interesting question is how to incorporate these capabilities into an existing frontend project without making its architecture unnecessarily complicated. Getting the OpenAPI specification OpenAPI describes HTTP APIs using a structured YAML or JSON document. It contains information about endpoints, request parameters, response bodies, authentication, and supported HTTP method"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.01,
+      "category": "Developer Tools",
+      "category_confidence": 0.48
+    }
+  },
+  {
+    "canonical_url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+    "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Android’s DIY widgets are a bit of vibe-coding fun | The Verge"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "status": 200,
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "description": "Wicked widgets.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04405_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "favicon": "https://www.theverge.com/static-assets/icons/favicon.ico",
+      "text_excerpt": "SKIP TO MAIN CONTENT The homepage SUBSCRIBE SIGN IN Tech Reviews Science Entertainment AI Policy Android’s DIY widgets are a bit of vibe-coding fun 20 TECH AI GOOGLE Android’s DIY widgets are a bit of vibe-coding fun You can have a good time brewing up widgets — as long as you don’t expect too much.﻿ by Allison Johnson Nov 27, 2026, 2:00 PM UTC 20 20 Comments (All New) Widgets, your way. Photo: Allison Johnson / The Verge Allison Johnson is a senior reviewer with over a decade of experience writing about consumer tech. She has a special interest in mobile photography and telecom. Previously, she worked at DPReview. Aside from dealing with my calendar, there’s one thing I want AI to do: tell me if I’m about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable information, and I hoped that Android’s vibe-coded widget feature could help me out here. It hasn’t, to my disappointment, but I still had a good time cooking up other widgets. Google announced the ability to create custom widgets using AI back at I/O in the spring. It’s called Create My Widget, and it’s part of Android’s suite of “Gemini Intelligence” features. It’s in beta, and only just started rolling out to Pixel phones earlier this month. I was hyped. Not only does this feature raise tantalizing questions like “What is an app?” and “Where does the app live?” — stuff we live for here at The Verge dot com — it has potential to help me make my home screen ridiculous. RelatedVibe coding is coming to your phone I fired it up on a Pixel 11 Pro and cooked up my first few widgets, including one that shows a different quote from Jurassic Park every hour — the original film, not any of the sequels, naturally. It took about 20 seconds to make, and it rules. Tapping the widget opens a thread in r/MovieQuotes, so there’s not much"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.16,
+      "category": "Technology",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://parismanifesto.world/en/",
+    "url": "https://parismanifesto.world/en/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Paris Manifesto"
+      }
+    ],
+    "page": {
+      "final_url": "https://parismanifesto.world/en/",
+      "status": 200,
+      "title": "Against the international oligarchy",
+      "description": "The explosion of extreme wealth is the major social fact of our time. Against the international oligarchy, let us build a democratic international.",
+      "og_image": "https://parismanifesto.world/og-en.jpg",
+      "favicon": "https://parismanifesto.world/favicon.ico",
+      "text_excerpt": "Against the international oligarchy Paris Manifesto Signatories Français Sign The explosion of extreme wealth is the major social fact of our time. Together with more than 100 researchers from around the world (economists, political scientists, legal scholars, sociologists, philosophers, historians and others), we are sounding the alarm: billionaires are a threat to our democracies. When Forbes magazine began ranking the world’s largest fortunes in 1987, the wealth of the richest 0.0001%, about 1,500 households at the time, amounted to the equivalent of 3% of global gross domestic product. Continue reading Sign Daron Acemoglu Institute Professor of Economics, MIT, Nobel Prize in Economics 2024 Elizabeth Anderson Professor of Philosophy, University of Michigan, MacArthur Fellow Arjun Appadurai Anthropologist, Professor Emeritus, New York University Souleymane Bachir Diagne Professor of Philosophy and French, Columbia University Étienne Balibar Philosopher, Professor Emeritus, Université Paris Nanterre Seyla Benhabib Professor Emerita of Political Science and Philosophy, Yale University Rutger Bregman Historian and author; founder of The School for Moral Ambition Julia Cagé Professor of Economics, Sciences Po Lucas Chancel Professor of Economics, Sciences Po; Co-director, World Inequality Lab Esther Duflo Nobel Prize in Economics 2019 Isabelle Ferreras Sociologist and political scientist, FNRS / UCLouvain Nancy Fraser Professor of Philosophy and Politics, The New School Jayati Ghosh Professor of Economics, UMass Amherst; Co-chair, ICRICT Stéphanie Hennette-Vauchez Professor of Public Law, Université Paris Nanterre Axel Honneth Philosopher, Columbia University; former Director, Institut für Sozialforschung (Frankfurt) Nadia Yala Kisukidi Philosopher, Université Paris 8 Naomi Klein Journalist and author; Professor of Climate Justice, University of British Columbia Paul Krugman Distinguished Professor, CUNY Graduate Center, Nobel Prize in Economics 2008 Camille Landais P"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.63,
+      "category": "News",
+      "category_confidence": 0.42
+    }
+  },
+  {
+    "canonical_url": "https://github.com/apple/container",
+    "url": "https://github.com/apple/container",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon."
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/apple/container",
+      "homepage": "https://apple.github.io/container/documentation/",
+      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",
+      "topics": [],
+      "stars": 52143,
+      "created_at": "2025-05-30T21:26:05Z",
+      "pushed_at": "2026-11-13T12:58:29Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/10639145?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/apple/container",
+      "status": 200,
+      "title": "GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
+      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.  - apple/container",
+      "og_image": "https://repository-images.githubusercontent.com/993475914/123bf50d-9ae2-48d9-94f7-7a345bf82c15",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up apple container Repository navigation Code Issues 402 (402) Pull requests 254 (254) Discussions Actions Projects Security and quality 8 (8) Insights container Public Notifications Fork1.8k (1.8k) Star52.1k (52.1k) main 2 Branches 32 Tags Code Latest commit timsneath Update macOS version requirement in README (#2491) 16e8d48 · History 835 Commits Folders and files Name Last commit message Last commit date .claude-plugin Add container skill (#2154) .github Update macOS version requirement in README (#2491) Sources Add a container lifecycle hook for delete (#2455) Tests Add a container lifecycle hook for delete (#2455) assets README: Add logo (#1339) cluster-shim Switch to copy blobs (#2470) docs Update macOS version requirement in README (#2491) scripts Regenerate the README demo with VHS (#2496) signing Initial commit skills Add container skill (#2154) .gitignore Document build and test targets, and make local test runs self-contai… .spi.yml Reorganize runtime targets for scalable plugin support (#1577) .swift-format Initial commit .swift-format-nolint Adds opt-in pre-commit hook for format and header checks. (#1062) BUILDING.md Update macOS version requirement in README (#2491) CONTRIBUTING.md Remove local CoC and MD updates (#29) LICENSE Initial commit MAINTAINERS.txt Update CONTRIBUTORS to MAINTAINERS and point at containerization (#942) Makefile Regenerate the README demo with VHS (#2496) NOTICE.md Add NOTICE entry for swift-configuration-toml (#1629) Package.resolved Bump to use containerization 0.54.0 (#2443) Package.swift Move HostStoreServer into a library so tests don't link the executable ( Protobuf.Makefile Pass build config in when building protoc dependencies (#1972) README.md Update macOS version requirement in README (#2491) licenserc.toml Update license headers in C files (#693) Repository files navigation README Code of conduct Contributing Apach"
+    },
+    "homepage": {
+      "final_url": "https://apple.github.io/container/documentation/",
+      "status": 200,
+      "title": "container | Documentation",
+      "description": "",
+      "og_image": "https://apple.github.io/container/developer-og.jpg",
+      "favicon": "https://apple.github.io/container/favicon.ico",
+      "text_excerpt": "Skip Navigation Documentation container ContainerLog TerminalProgress ContainerPlugin ContainerXPC ContainerNetworkService ContainerClient ContainerImagesService ContainerSandboxService 8 items were found. Tab back to navigate through them. / Navigator is ready Package container Topics ContainerClient View API collection ContainerImagesService View API collection ContainerLog View API collection ContainerNetworkService View API collection ContainerPlugin View API collection ContainerSandboxService View API collection ContainerXPC View API collection TerminalProgress View API collection Current page is container Select a color scheme preference Light Dark Auto"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.88,
+      "category": "Developer Tools",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+    "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Backblaze explains why it's sharing customer information with advertisers - Ars Technica"
+      }
+    ],
+    "page": {
+      "final_url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+      "status": 200,
+      "title": "Backblaze explains why it's sharing customer information with advertisers",
+      "description": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
+      "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1219679299-1152x648.jpg",
+      "favicon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png",
+      "text_excerpt": "Skip to content ARS TECHNICA HOME SECTIONS FORUM SUBSCRIBE THEME SEARCH SIGN IN POLICY PEEVES Backblaze explains why it’s sharing customer information with advertisers Backblaze tells Ars it won’t share users’ backup, storage files with advertisers. SCHARON HARDING – NOV 25, 2026 6:38 PM | 172 Credit: Getty Some customers have raised concerns about Backblaze’s privacy policy taking effect next month, which says the backup and cloud storage company may sell certain personal information to advertisers. Backblaze’s current privacy policy says that in addition to the personal information that users may provide, such as their email address when creating an account, it may also “automatically” collect information, such as “your software, the operating system you use when accessing our service, your Internet Protocol address, and the date and time of each request you make to Backblaze.” The current policy adds: “Under no circumstances do we rent, trade, or share your address or e-mail address with any other company for their marketing purposes without your consent.” It also makes no mention of advertisers. On December 1, a new privacy policy takes effect. It includes a table listing the types of “general personal information” that Backblaze says it has been collecting and sharing with third parties, including “advertising and marketing partners” since December 1, 2025, This information includes identifiers (such as “name, address, Internet Protocol address, [and] email address”); commercial information (such as “records of personal property, products or services purchased, obtained, or considered, or other purchasing or consuming histories or tendencies”; geolocation data that “can be used to determine a device’s physical location”; and “sensory or surveillance data” (which includes “call recordings or other audio, electronic, or visual monitoring or surveillance”). ARS VIDEO This has concerned some users, but a Backblaze spokesperson told Ars Technica that “Backblaze does"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.72,
+      "category": "News",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://rakhim.exotext.com/i-wish-tech-companies-knew-more-about-me",
+    "url": "https://rakhim.exotext.com/i-wish-tech-companies-knew-more-about-me",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "I wish tech companies knew more about me | exotext"
+      }
+    ],
+    "page": {
+      "final_url": "https://rakhim.exotext.com/i-wish-tech-companies-knew-more-about-me",
+      "status": 200,
+      "title": "I wish tech companies knew more about me | exotext",
+      "description": "I wish tech companies knew more about me | exotext",
+      "og_image": "",
+      "favicon": "https://rakhim.exotext.com/favicon.ico",
+      "text_excerpt": "← Rakhim's blog I wish tech companies knew more about me 3 November 2026 \"Tech companies are spying on us\" is a truism at this point. Endless articles and investigations have ensured that everybody is aware: they are spying on us, they listen to our conversations, they know more about us than we know ourselves, they know you're going to be fired or become pregnant or become depressed before it happens... I have never felt anything close to that. I get shown ads for products I just purchased. All this spying, machine learning, big data result in \"he bought a mattress, show him more mattresses\". Here, I literally just opened a random website with no adblocker, and I see a purple gamepad I recently purchased, with two other gamepads: When listening to personalized playlists on Spotify and YouTube Music I skip every single electronic track with vocals. I listen to a lot of techno and related genres, and the moment someone starts singing I skip the track. I've been doing it for years. None of these advanced algorithms have ever noticed this simple pattern. Using Google Chrome, logged into my Google account, I searched for info about Google AI plan usage limits, got an AI-generated response with a link to the help page, clicked it and ended up, logged out, on a Finnish-language landing page (because I'm located in Finland). My user account, system locale, browser locale, and keyboard settings are all set to English. I am logged into Chrome and all Google services. I travel to Germany every few months, and lots of services that I've been using for years suddenly decide I speak German. The PlayStation online store is in Finnish, while some menus are in English, and even if I switch the website language to English (via a hidden, clunky selector), it resets back after a few clicks or after opening a new tab. Here's an ad for some smart home wellness system. I click on it: they don't deliver to Finland. A full page of repeating ads for industrial-grade light-curing, methacryla"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.69,
+      "category": "Blog",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://quint.sh/",
+    "url": "https://quint.sh/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Quint: stay in command by understanding what matters"
+      }
+    ],
+    "page": {
+      "final_url": "https://quint.sh/",
+      "status": 200,
+      "title": "Quint: stay in command by understanding what matters",
+      "description": "Quint Studio is your structured way to adopt formal methods, helping you validate what matters most and deepen your understanding of your software with every check.",
+      "og_image": "https://quint.sh/og.jpg",
+      "favicon": "https://quint.sh/icon-light.png",
+      "text_excerpt": "Skip to Content HOME STUDIO DOCS BLOG DOWNLOAD FREE BETA Stay in Command By Understanding What Matters Quint Studio is your structured way to adopt formal methods, helping you validate what matters most and deepen your understanding of your software with every check. SEE HOW IT WORKS DOWNLOAD FREE BETA Linux and macOS GUI Terminal WORKSPACE shop shop 1 Orders 1 Payments Cart SETUP 1/3 MCP · Your harness Chip, the beaver chip@quint.sh shop Code Misbehavior 1 open · 0 fixed Correctness 10 of 11 · 1 broken Coverage 12 of 40 tested Modeled 2 of 5 components Cancel selection 1 ★ Recommended 1 component selected View selection ▾ Set up Quint 1 10+ min per component PERIPHERAL Cart not modeled CENTRAL Payments 4/16 tested modeled CENTRAL Inventory not modeled CENTRAL Orders 8/24 tested modeled 1 misbehavior ★ RECOMMENDED CENTRAL Returns not modeled ← Cart Running… ■ Stop 1 MODEL 2 CHECK 3 REPRODUCE Running • 0m 00s • your-model • $0.01 Execution Logs Starting the model Quint spec DRAFT cart/cart.qnt Code is scaling. Understanding isn't. Developers need to understand how their software works, how it behaves, and the implications of changes, but traditional development workflows don't scale with AI-generated code. Don't Drown in Markdown If you switched from reading code to reading markdown files as your main activity, Quint specs can bring you the executability you are missing. glossary.md disputes.md inventory.md refunds.md sessions.md payments.md checkout.md Retries A payment retry should never charge the customer twice. Expired sessions release their items. Provider timeouts When the provider times out we re-queue the order, unless it was already accepted, in which case we settle it and move on. Readable Static Drifts from code checkout.qnt invariant settledOnce = payments.forall(p => p.settlements.size() <= 1) Readable Runs & checks Stays in sync retry.test.ts ledger.ts provider.ts session.ts settle.ts queue.ts retry.ts export async function retry(ord, n, ctx) { const r"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.57,
+      "category": "Developer Tools",
+      "category_confidence": 0.78
+    }
+  },
+  {
+    "canonical_url": "https://techcrunch.com/2026/11/22/can-a-tv-be-too-large-an-investigation/",
+    "url": "https://techcrunch.com/2026/11/22/can-a-tv-be-too-large-an-investigation/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Can a TV be too large? An investigation | TechCrunch"
+      }
+    ],
+    "page": {
+      "final_url": "https://techcrunch.com/2026/11/22/can-a-tv-be-too-large-an-investigation/",
+      "status": 200,
+      "title": "Can a TV be too large? An investigation | TechCrunch",
+      "description": "Can a TV be too large? This writer's recent upgrade to a 65-inch OLED came with some unexpected challenges.",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/11/Image-from-iOS.jpg?resize=1200,900",
+      "favicon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32",
+      "text_excerpt": "Skip to content TechCrunch Desktop Logo Latest Startups Venture Apple Security AI Apps Disrupt 2026 Events Podcasts Newsletters Site Search Toggle Mega Menu Toggle Topics Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture More from TechCrunch Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us IMAGE CREDITS: LUCAS ROPEK/TECHCRUNCH HARDWARE Can a TV be too large? An investigation Lucas Ropek 7:00 AM PST · November 22, 2026 For the past couple of years, I’ve wanted to upgrade my home entertainment situation from the humble trappings of my long-sufficient 55-inch TCL smart TV to the model much coveted by cinephiles the world over: the OLED. The organic light-emitting diode is a specific monitor technology that has really changed the TV industry. Unlike an LED TV, which creates images by shining a backlight through a panel of pixels, OLEDs leverage millions of self-lighting pixels, which provides significantly better pixel control and can generate a much more nuanced image with deeply vibrant colors and a more intense light and shadows. In short: They look way better. They are also significantly more expensive, which is one reason that I’ve held off on investing in one for years. However, this year I couldn’t wait any longer. I finally sprang for an upgrade and, since I was already upgrading on image quality, I decided to upgrade the size, too: I bought a 65-inch LG evo C4, which is the company’s mid-range unit released in 2024. At first, the experience was amazing. The television rendered colors and shadows wonderfully and, seeing as one of the goals with this purchase was to indulge my physical media habit, I began running through my collection of 4K Blu-r"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.84,
+      "category": "Technology",
+      "category_confidence": 0.55
+    }
+  },
+  {
+    "canonical_url": "https://theintercept.com/2026/11/25/trump-latin-america-intervention-influence/",
+    "url": "https://theintercept.com/2026/11/25/trump-latin-america-intervention-influence/",
+    "found_at": "2026-11-29T14:13:52+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Trump’s Imperialist Fantasy for Latin America Is Already Failing"
+      }
+    ],
+    "page": {
+      "final_url": "https://theintercept.com/2026/11/25/trump-latin-america-intervention-influence/",
+      "status": 200,
+      "title": "Trump’s Imperialist Fantasy for Latin America Is Already Failing",
+      "description": "Despite an early Trump win with the Venezuelan coup, the administration's plans to expand its influence in Colombia and Brazil have stalled.",
+      "og_image": "https://theintercept.com/wp-content/uploads/2026/11/GettyImages-2305197321-e1795477090900.jpg?fit=4187%2C2094&w=1200&h=800",
+      "favicon": "https://theintercept.com/wp-content/themes/intercept/assets/icons/apple-touch-icon-57x57.png",
+      "text_excerpt": "SKIP TO MAIN CONTENT SUPPORT US MIDTERMS IRAN CHILLING DISSENT WAR ON GAZA UNMASKING ICE TECH SUPPORT US SPECIAL INVESTIGATIONS VOICES PODCASTS TOMDISPATCH PRESS FREEDOM DEFENSE FUND JOIN THE NEWSLETTER ABOUT CONTACT US HOW TO DONATE IMPACT & REPORTS JOBS BECOME A SOURCE © THE INTERCEPT ALL RIGHTS RESERVED TERMS OF USE PRIVACY SUPPORT US Trump’s Imperialist Fantasy for Latin America Is Already Failing Despite Hegseth’s victory lap, Trump’s “Donroe Doctrine” may already be on life support. Sam Carliner November 25 2026, 6:00 a.m. ET Share LAST WEEK, self-styled Secretary of War Pete Hegseth headed to Latin America looking for love. It capped off weeks of tumult in which a desperate Hegseth and his Pentagon underlings fought a pitched battle to save his job. Despite their efforts, more than 200 members of Congress gave him a vote of no confidence, and the embattled secretary remains on the hot seat, with potential impeachment looming in 2027. Things were different in Venezuela, which Hegseth’s military invaded earlier this year, deposing and kidnapping President Nicolás Maduro. Hegseth was feted at Miraflores Palace by Maduro’s former vice president, Delcy Rodríguez, a once outspoken anti-imperialist leftist who quickly pivoted to become America’s top quisling. “I’m very thankful for your presence here,” Rodríguez gushed, calling Hegseth “very tall and very young, with a great responsibility on his shoulders.” Acting like a satrap in what is now an American protectorate, Hegseth said that he appreciated Rodríguez’s “leadership” of a country he praised as a “compliant” partner. Hopped up on neocolonialist fantasies, Hegseth claimed that America’s invasion on “January 3 is the day that will go down in history as a day of liberation for Venezuela.” He praised it as “the single most sophisticated military operation in the history of Latin America.” After soaking in the adulation of a leader beholden to the Trump administration, Hegseth headed off to Colombia, Ecuador, and"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.49,
+      "category": "News",
+      "category_confidence": 0.89
+    }
+  }
+]
