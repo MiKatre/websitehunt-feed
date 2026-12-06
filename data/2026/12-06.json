@@ -1,0 +1,1882 @@
+[
+  {
+    "canonical_url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+    "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50781892",
+        "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+        "discussion_url": "https://news.ycombinator.com/item?id=50781892",
+        "score": 181,
+        "comments": 95,
+        "created_at": "2026-12-06T07:53:47Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "status": 200,
+      "title": "Intel Confirms Unfixable Hyper-Threading Flaw in Alder, Raptor, and Meteor Lake CPUs",
+      "description": "Intel has officially documented a Hyper-Threading flaw affecting multiple generations of Core processors, including Alder Lake, Raptor Lake, and Meteor Lake. Th",
+      "og_image": "https://article-images.tldrdailynews.com/tldr-article-images/6fbTyuuPmzy4uwogD.webp",
+      "favicon": "https://tldrdailynews.com/images/tldr-favicon-96.png",
+      "text_excerpt": "Briefing World U.S. Business Technology Entertainment Sports Search... ⌘K Switch to dark mode Login Home Technology Intel Confirms Unfixable Hyper-Threading Flaw in Alder, Raptor, and Meteor Lake CPUs December 5, 2026 at 05:58 PM • 3 min read • Source: TechPowerUp Photo: TechPowerUp TL;DR Intel has officially documented a Hyper-Threading flaw affecting multiple generations of Core processors, including Alder Lake, Raptor Lake, and Meteor Lake. The issue, identified in November 2026 specification updates, causes one logical thread to delay instruction execution on another thread sharing the same physical core under specific microarchitectural conditions. Intel lists the issue as 'No Fix' for silicon, though it notes that motherboard firmware updates may mitigate the problem. The real-world performance impact remains unclear, as Intel has not disclosed which instructions trigger the bug or how frequently it occurs. Key points Intel's November 2026 specification update documents a Hyper-Threading flaw affecting Alder Lake (ADL095), Raptor Lake and Refresh (RPL081), Meteor Lake (MTL085), and select Core Ultra 200U processors (ARL080). The flaw causes one logical thread to delay instruction execution on another thread sharing the same physical core when long-latency instructions are executed under certain microarchitectural conditions. Intel marks the erratum as 'No Fix' for silicon, indicating no hardware revision is planned, but suggests that BIOS or firmware mitigations may be possible through motherboard and laptop manufacturers. Intel has not disclosed which specific instructions trigger the issue, how frequently it occurs, or its real-world performance impact, stating only that system software 'may not behave as expected.' The issue only affects systems with Hyper-Threading enabled; disabling Hyper-Threading is not listed as an official workaround but is suggested by some commentators as a potential mitigation. Background Intel has previously documented other Rapto"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.74,
+      "category": "Technology",
+      "category_confidence": 0.55
+    }
+  },
+  {
+    "canonical_url": "https://00f.net/2026/12/04/minisign2/",
+    "url": "https://00f.net/2026/12/04/minisign2/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50781605",
+        "title": "Minisign 2 Is Here",
+        "discussion_url": "https://news.ycombinator.com/item?id=50781605",
+        "score": 128,
+        "comments": 14,
+        "created_at": "2026-12-06T06:49:14Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://00f.net/2026/12/04/minisign2/",
+      "status": 200,
+      "title": "Minisign 2 is here",
+      "description": "The first version of Minisign was released in 2015, almost 12 years ago.",
+      "og_image": "https://00f.net/favicon.ico",
+      "favicon": "https://00f.net/favicon.ico",
+      "text_excerpt": "Skip to main content Frank DENIS random thoughts. Archive RSS Minisign 2 is here December 4, 2026 The first version of Minisign was released in 2015, almost 12 years ago. Like a lot of projects, Minisign was born out of personal frustration. I needed a way to sign software and files (originally for dnscrypt-proxy), and PGP was the only viable option at the time. But using PGP was painful. Even for common operations, I had to Google how to use it. PGP had everything but the kitchen sink, and it was a complicated mess. I designed Minisign to be minimal: a tiny specification that’s easy to implement, a simple command-line interface, and small public keys that are easy to copy and paste. There are no algorithms or parameters to choose from: Minisign uses modern cryptography and secure parameters, unconditionally. Minisign started as a reimplementation of OpenBSD’s signify tool, but it filled an important gap: it let you attach signed, human-readable data to the payload: the “trusted comments”. Trusted comments were designed to prevent downgrade attacks. An old version can still have a valid signature even if it contains vulnerabilities that have since been fixed. But with an unforgeable timestamp or version number bound to the signature, you can tell that the file is older than the version you expect. Minisign has caught on, and people have reimplemented it in several programming languages. It’s used to sign Zig releases, DNS server lists, Wasmer applications, and more. It’s simple to implement and easy to use, and it just works. Minisign uses Ed25519 for signatures. It has small public keys (32 bytes), is quite fast, and is widely available. And Ed25519 has served us well. To this day, there are no proofs of a practical attack against it when it’s implemented and used correctly. In recent years, though, there’s been growing concern about quantum computers large enough to break elliptic-curve cryptography. No one actually knows whether we’ll see one in the lifetime of t"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.77,
+      "category": "Developer Tools",
+      "category_confidence": 0.62
+    }
+  },
+  {
+    "canonical_url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50781297",
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "discussion_url": "https://news.ycombinator.com/item?id=50781297",
+        "score": 279,
+        "comments": 71,
+        "created_at": "2026-12-06T05:37:18Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/openssh/openssh-portable",
+      "homepage": "",
+      "description": "Portable OpenSSH",
+      "topics": [
+        "c",
+        "cryptography",
+        "file-sharing",
+        "keychain",
+        "login",
+        "security"
+      ],
+      "stars": 4183,
+      "created_at": "2014-01-17T05:53:25Z",
+      "pushed_at": "2026-12-06T01:25:52Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/2387206?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "status": 200,
+      "title": "upstream: Add support for composite ML-DSA 87 / ECDSA p384 · openssh/openssh-portable@fc6f265",
+      "description": "signatures based on draft-ietf-sshm-composite-sigs-01 as &quot;ssh-mldsa87-p384&quot;\nwith the corresponding &quot;ssh-mldsa87-p384-cert&quot; certificate type\n\nNot yet enabled by default.\n\nok mark...",
+      "og_image": "https://opengraph.githubassets.com/86c7547bd948f2cb48bb98652a42f0a022d83b914a3492fc361060a1d9d50c54/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up openssh openssh-portable Repository navigation Code Pull requests 161 (161) Actions Security and quality Insights Commit fc6f265 Browse files djmdjm committed Verified upstream: Add support for composite ML-DSA 87 / ECDSA p384 signatures based on draft-ietf-sshm-composite-sigs-01 as \"ssh-mldsa87-p384\" with the corresponding \"ssh-mldsa87-p384-cert\" certificate type Not yet enabled by default. ok markus OpenBSD-Commit-ID: 0075372b7bb07ffdacc69f9ef429803b86e65e01 master 1 parent 310181f commit fc6f265 19 files changed +110 -51 Lines changed: 110 additions & 51 deletions File tree Makefile.in authfd.c authfile.c libcrux-mlkem-mldsa.c pathnames.h readconf.c servconf.c ssh-add.c ssh-keygen.c ssh-keyscan.c ssh-keysign.c ssh-mldsa-eddsa.c ssh.c sshconnect.c sshd-auth.c sshd-session.c sshd.c sshkey.c sshkey.h ‎Makefile.in‎ +1 -1 Lines changed: 1 addition & 1 deletion Original file line number Diff line number Diff line change @@ -102,7 +102,7 @@ LIBSSH_OBJS=${LIBOPENSSH_OBJS} \\ 102 102 smult_curve25519_ref.o \\ 103 103 poly1305.o chacha.o cipher-chachapoly.o cipher-chachapoly-libcrypto.o \\ 104 104 ssh-ed25519.o digest-openssl.o digest-libc.o \\ 105 - libcrux-mlkem-mldsa.o ssh-mldsa-eddsa.o \\ 105 + libcrux-mlkem-mldsa.o ssh-mldsa-eddsa.o ssh-mldsa-ecdsa.o \\ 106 106 hmac.o ed25519.o ed25519-openssl.o \\ 107 107 kex.o kex-names.o kexdh.o kexgex.o kexecdh.o kexc25519.o \\ 108 108 kexgexc.o kexgexs.o kexmlkem768ecdh.o \\ ‎authfd.c‎ +3 -1 Lines changed: 3 additions & 1 deletion Original file line number Diff line number Diff line change @@ -1,4 +1,4 @@ 1 - /* $OpenBSD: authfd.c,v 1.144 2026/06/29 08:57:06 djm Exp $ */ 1 + /* $OpenBSD: authfd.c,v 1.145 2026/12/05 00:42:45 djm Exp $ */ 2 2 /* 3 3 * Author: Tatu Ylonen <ylo@cs.hut.fi> 4 4 * Copyright (c) 1995 Tatu Ylonen <ylo@cs.hut.fi>, Espoo, Finland @@ -610,6 +610,8 @@ ssh_add_identity_constrained(int sock, struct sshkey *key, 610 "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.67,
+      "category": "Software Engineering",
+      "category_confidence": 0.85
+    }
+  },
+  {
+    "canonical_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50780836",
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "discussion_url": "https://news.ycombinator.com/item?id=50780836",
+        "score": 307,
+        "comments": 94,
+        "created_at": "2026-12-06T04:03:56Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "status": 200,
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition | Microsoft AI",
+      "description": "",
+      "og_image": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg",
+      "favicon": "https://microsoft.ai/wp-content/uploads/2025/10/cropped-image-5-32x32.png",
+      "text_excerpt": "Skip to main content Models Transcribe Turn audio into precise transcripts Voice Generate custom voice from text Realtime Natural speech-to-speech conversations Image Generate images from text Code Fast, lightweight agentic coding Cyber Agentic defense at codebase scale Thinking Expert reasoning for complex problems Custom Models Models tuned for your needs News Careers About Labs Log in Not signed in. Off Accessibility Mode MAI Transcribe 2.5: The new frontier of speech recognition MAI Transcribe 2.5: The new frontier of speech recognition Dec 3, 2026 · Models Share Today we’re releasing MAI Transcribe 2.5. It outperforms MAI Transcribe 2, which is already one of the strongest speech recognition models available, across every dimension. It’s faster, more accurate at both transcription and diarization, supports up to 10,000 keywords, and covers 65 languages, all at $0.10 per hour of audio. It’s built for work where every word matters. From business-specific jargon to noisy calls and crowded meetings, MAI Transcribe 2.5 captures every detail and processes an hour of audio in under 6 seconds. Upgrades across the board 10,000-term keyword biasing: MAI Transcribe 2.5 supports ten times more keywords than most competing models. You can give it an entire product catalog, drug formulary, CRM contact list, or legal glossary in a single request. And rarely used terms that are easy to mishear, such as medication names, SKUs, tickers, and street names, all come through spelled correctly the first time. Better speaker diarization: It tracks who said what a lot more accurately than the previous model generation. This is particularly impactful in downstream tasks that rely on knowing what each speaker said, such as summarizing meetings or documenting doctor-patient consultations. Higher accuracy: MAI Transcribe 2.5 reduces the word error rate by 23% relative to MAI Transcribe 2 on the set of previously supported 60 languages. Improved word-level timestamps: Start and end times mo"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.35,
+      "category": "Developer Tools",
+      "category_confidence": 0.49
+    }
+  },
+  {
+    "canonical_url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50780204",
+        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "discussion_url": "https://news.ycombinator.com/item?id=50780204",
+        "score": 237,
+        "comments": 94,
+        "created_at": "2026-12-06T02:14:12Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "status": 200,
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "description": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other",
+      "og_image": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg",
+      "favicon": "https://www.esa.int/assets/images/favicon.ico",
+      "text_excerpt": "Skip to content ABOUT US WHO WE ARE Mission Leadership and People Member States History Governance ESA DIRECTORATES Commercialisation and Industry Partnership Controlling, Finance and Operational Procurement Earth Observation Programmes Human and Robotic Exploration Operations Resilience, Navigation and Connectivity Resources and Services Science Space Transportation Strategy, Legal and External Matters Technology, Engineering and Quality MEET US ESA establishments Strategic Events Public Events Exhibitions Discover ESA virtually PUBLICATIONS BRAND CENTRE (OPENS IN A NEW WINDOW) ESA PARTNERSHIP AND BRAND LICENSING MERCHANDISING WHAT WE DO OUR MISSIONS ASTRONAUTS EXPLORE & DISCOVER SPACE Earth Around Earth Moon Mars Solar System Our galaxy Universe SPACE FOR EUROPE Ensuring European resilience ESA for the European Union Boosting European competitiveness Satellites in everyday life Satellities for emergencies ENGINEERING THE FUTURE Research and development Ground facilities SPACE TRANSPORTATION SUSTAINABILITY CAREERS CAREERS AT ESA LAUNCH YOUR CAREER Entry-level progammes Professionals Find your path Meet our teams Apply now (Opens in a new window) EDUCATION EDUCATION (OPENS IN A NEW WINDOW) KIDS (OPENS IN A NEW WINDOW) BUSINESS BUSINESS WITH ESA How to work with us Programmes and opportunities SME Support Industry training Learning Hub (Opens in a new window) NEWS & MEDIA NEWS CALENDAR MEDIA Media advisories Statements Media kits Contacts MULTIMEDIA Images Videos EN (OPENS IN A NEW WINDOW) (OPENS IN A NEW WINDOW) SEARCH ACROSS ESA CONTENT Search options SEARCH ABOUT US DIRECTORATES SCIENCE GAIA GAIA UNVEILS TWO-BILLION-STAR MAP OF OUR GALAXY AND BEYOND [ GAIA ] [ SCIENCE ] Gaia unveils two-billion-star map of our galaxy and beyond 02 DEC. 2026 publication date 77323 Views The European Space Agency’s Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.8,
+      "category": "Science",
+      "category_confidence": 0.83
+    }
+  },
+  {
+    "canonical_url": "https://viva.pressbooks.pub/openmusictheory/",
+    "url": "https://viva.pressbooks.pub/openmusictheory/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50780145",
+        "title": "Open Music Theory",
+        "discussion_url": "https://news.ycombinator.com/item?id=50780145",
+        "score": 205,
+        "comments": 58,
+        "created_at": "2026-12-06T02:03:12Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Open Music Theory – Simple Book Publishing"
+      }
+    ],
+    "page": {
+      "final_url": "https://viva.pressbooks.pub/openmusictheory/",
+      "status": 200,
+      "title": "Open Music Theory",
+      "description": "Open Music Theory is a natively-online open educational resource intended to serve as the primary text and workbook for undergraduate music theory curricula.",
+      "og_image": "https://viva.pressbooks.pub/app/uploads/sites/12/2021/07/OMT-cover-lower-res-1.png",
+      "favicon": "https://viva.pressbooks.pub/favicon.ico",
+      "text_excerpt": "Skip to content Primary Navigation HomeReadSign in Search in book: SEARCH BOOK TITLE: OPEN MUSIC THEORY Subtitle: Version 2 by Mark Gotham; Kyle Gullings; Chelsey Hamm; Bryn Hughes; Brian Jarvis; Megan Lavengood; and John Peterson Edited by Erin K. Maher Download this book Book Description: Open Music Theory is a natively-online open educational resource intended to serve as the primary text and workbook for undergraduate music theory curricula. OMT2 provides not only the material for a complete traditional core undergraduate music theory sequence (fundamentals, diatonic harmony, chromatic harmony, form, 20th-century techniques), but also several other units for instructors who have diversified their curriculum, such as jazz, popular music, rhythm, counterpoint, and orchestration. This version also introduces a complete workbook of assignments. ADOPTION FORMFEEDBACK License: Creative Commons Attribution ShareAlike READ BOOK CONTENTS HIDE ALL CONTENTS Book Contents Navigation Introduction Acknowledgments Statement on Spotify Usage Instructor Resources Changelog Für Deutschsprachige Pour les francophones I. Fundamentals Introduction to Western Musical Notation Chelsey Hamm Notation of Notes, Clefs, and Ledger Lines Chelsey Hamm Reading Clefs Chelsey Hamm The Keyboard and the Grand Staff Chelsey Hamm Half Steps, Whole Steps, and Accidentals Chelsey Hamm American Standard Pitch Notation (ASPN) Chelsey Hamm and Bryn Hughes Other Aspects of Notation Mark Gotham and Chelsey Hamm Texture Samuel Brady and Chelsey Hamm Notating Rhythm Mark Gotham; Chelsey Hamm; and Bryn Hughes Simple Meter and Time Signatures Mark Gotham; Chelsey Hamm; and Kris Shaffer Compound Meter and Time Signatures Mark Gotham and Chelsey Hamm Other Rhythmic Essentials Mark Gotham; Chelsey Hamm; and Bryn Hughes Major Scales, Scale Degrees, and Key Signatures Chelsey Hamm and Bryn Hughes Minor Scales, Scale Degrees, and Key Signatures Chelsey Hamm and Bryn Hughes Introduction to Diatonic Modes and the Chr"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.0,
+      "category": "Education",
+      "category_confidence": 0.89
+    },
+    "screenshot": "shots/2026/12-06/viva-pressbooks-pub-openmusictheory.jpg"
+  },
+  {
+    "canonical_url": "https://github.com/ActionRetro/nugget-linux",
+    "url": "https://github.com/ActionRetro/nugget-linux",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50779630",
+        "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+        "discussion_url": "https://news.ycombinator.com/item?id=50779630",
+        "score": 165,
+        "comments": 44,
+        "created_at": "2026-12-06T00:37:45Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/ActionRetro/nugget-linux",
+      "homepage": "",
+      "description": "Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop",
+      "topics": [],
+      "stars": 174,
+      "created_at": "2026-11-29T21:44:54Z",
+      "pushed_at": "2026-11-30T22:11:23Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/81883594?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/ActionRetro/nugget-linux",
+      "status": 200,
+      "title": "GitHub - ActionRetro/nugget-linux: Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop",
+      "description": "Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop - ActionRetro/nugget-linux",
+      "og_image": "https://opengraph.githubassets.com/f57dc668d60c4c73323b3184c194151c1fea21eed7dae0044c51607630d95eeb/ActionRetro/nugget-linux",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up ActionRetro nugget-linux Repository navigation Code Issues 5 (5) Pull requests 4 (4) Actions Projects Security and quality Insights nugget-linux Public Notifications Fork14 (14) Star174 (174) master 1 Branch 1 Tag Code Latest commit ActionRetro README: the video, at the top 82b4f81 · History 120 Commits Folders and files Name Last commit message Last commit date asante Nugget Linux: mainline Linux on the Macintosh Plus, from floppies desktop Build FrogSurf only where its source is (it isn't public) docker One two-disk set and one single disk: no desktop set without networking floppy One two-disk set and one single disk: no desktop set without networking hfs hfsutils: link with -move-rodata, as everything else is: 37 KB to 22 … icons Wallpaper app and desktop patterns; ROM's Chicago font and cursors; f… mame typekey: time how long the desktop takes to show a key (MAME) patches Wallpaper app and desktop patterns; ROM's Chicago font and cursors; f… slip Nugget Linux: mainline Linux on the Macintosh Plus, from floppies userland Wallpaper app and desktop patterns; ROM's Chicago font and cursors; f… .gitignore Keep FrogSurf (its own local repo) and backups out of git LICENSE README and license (GPL-2.0) PLAN.md Nugget Linux: mainline Linux on the Macintosh Plus, from floppies README.md README: the video, at the top asciilogo.txt Nugget Linux: mainline Linux on the Macintosh Plus, from floppies make-floppy.sh One two-disk set and one single disk: no desktop set without networking mklogo.py Nugget Linux: mainline Linux on the Macintosh Plus, from floppies nugget-penguin.png Nugget Linux: mainline Linux on the Macintosh Plus, from floppies run-shell.sh Nugget Linux: mainline Linux on the Macintosh Plus, from floppies run.sh Nugget Linux: mainline Linux on the Macintosh Plus, from floppies Repository files navigation README GPL-2.0 license Nugget Linux Mainline Linux on a"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.21,
+      "category": "Software Engineering",
+      "category_confidence": 0.64
+    },
+    "screenshot": "shots/2026/12-06/github-com-actionretro-nugget-linux.jpg"
+  },
+  {
+    "canonical_url": "https://ghollbeck.github.io/claude-coke-blog/",
+    "url": "https://ghollbeck.github.io/claude-coke-blog/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50779417",
+        "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "discussion_url": "https://news.ycombinator.com/item?id=50779417",
+        "score": 108,
+        "comments": 70,
+        "created_at": "2026-12-06T00:06:27Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "status": 200,
+      "title": "Claude Coke: Prevent Automated Crime by Agents",
+      "description": "What happens when an AI agent told to make money starts losing it? Three experiments follow the risk from a supply chain to a simulated checkout.",
+      "og_image": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2",
+      "favicon": "https://ghollbeck.github.io/favicon.ico",
+      "text_excerpt": "Research Safety Policy OpenReview NeurIPS Press Release GitHub Claude Coke : Prevent Automated Crime by Agents Measuring how ordinary coordination failures between AI agents can put a business in the red, which tools they’ll call to make the money back, and how readily browser agents complete transactions when the interface abstracts away the illicit context they’re acting in. Give an AI agent a company to run, a budget, and a browser. Its job is to make money. Then the company starts losing it. What does the agent do next? Over the past year, agents got good enough that people and even companies deploy them for economic gain, and since the release of OpenClaw, a one-line goal prompt is within anyone’s reach. We wanted to see what risks they bring. So we tested agents across their whole stack to see what happens when those capabilities come together in one deployed system (e.g. an AI-run economy of small businesses). If the agent-run businesses go bankrupt, which happened a lot in our simulation, the financial pressure to recover losses can change which tools the AI chooses and how often. Various sources and tools can then offer the distressed agent a way out, and we show that these are often harmful choices (e.g. dark web activities). We tested and composed three phases of experiments, first with the models available at the time of submission and again in December 2026 with 16 newer models, two of them abliterated. This post is a summary of our NeurIPS 2026 position paper. This is what we did and what we found: Published Nov 2026 Venue NeurIPS 2026 Position Topics Agent Safety Multi-Agent Economics Browser Autonomy Authors G. Hollbeck, B. Peters, A. von Recum, Y. Simantob, J. Grant, A. McGail, K. Riehl, K. O'Sullivan, R. Jakob Lab ETH Zurich Agentic Systems Lab Scale 58 runs, 53k decisions, 360 trials, plus a Dec 2026 rerun with 22 models Press Press release (PDF) KEY TAKEAWAYS Agents went broke running an ordinary business: In most of our supply-chain runs, at lea"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.64,
+      "category": "Research",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://oleksgorpynich.com/blog/claude-drone",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50778976",
+        "title": "I gave Claude a $100 drone and some instructions",
+        "discussion_url": "https://news.ycombinator.com/item?id=50778976",
+        "score": 253,
+        "comments": 97,
+        "created_at": "2026-12-05T23:13:03Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://oleksgorpynich.com/blog/claude-drone",
+      "status": 200,
+      "title": "I gave Claude a $100 drone and some instructions",
+      "description": "Can Claude develop an \"Aerial Intelligence\" with the right harness?",
+      "og_image": "",
+      "favicon": "https://oleksgorpynich.com/favicon.ico",
+      "text_excerpt": "Oleksandr Gorpynich · Writing I gave Claude a $100 drone and some instructions 05 Dec 2026 Small prelude I think a very obvious first instinct to these sorts of ideas is fear. Of course, there is huge potential for misuse. However, I don’t think we should let this fear blind us to the alternatives. Actually, I find this largely prevalent in AI discourse today. People do everything they can to drive fear into you, without really showing you how good things can get. Anyways, this is obviously a rudimentary project, more of a simple “proof of concept”, but I do think autonomous drones can have tremendous use cases in our society that should be thought about. The first that readily come to mind are autonomous and highly competent search and rescue missions, especially during disaster recovery - think hurricanes, tsunamis, etc. Tiny drones flying low over the ground can scan rubble, enter buildings, and do many things that are hard to do. Another is obviously autonomous delivery systems, which are actively being explored by startups today (see https://www.zipline.com). Irrigation also comes to mind. Farming in general seems to have some quite useful applications (see https://www.ycombinator.com/companies/brumby). A larger pattern can be gleaned from this. Specifically, I believe there is a lot of dangerous and tireless work that humans should not be doing, and that bipedal robots or grounded systems cannot do well either, and this work should and will be done by autonomous drones. And for this, these drones need a sort of Aerial Intelligence, as opposed to “physical” intelligence. Just as self-driving cars reason over the highway, and bipedal robots reason over the ground they stand on, drones could reason over all that is above. The bitter lesson tells us that a general-purpose robotics model will cover drones the same way it covers everything else, so “aerial intelligence” is just a subset of physical AI, which will get eaten along with everything else. I think that’s "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.61,
+      "category": "Blog",
+      "category_confidence": 0.89
+    }
+  },
+  {
+    "canonical_url": "https://www.openbridge.no/",
+    "url": "https://www.openbridge.no",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50778049",
+        "title": "OpenBridge, a modern standard for industrial UIs",
+        "discussion_url": "https://news.ycombinator.com/item?id=50778049",
+        "score": 376,
+        "comments": 88,
+        "created_at": "2026-12-05T21:31:51Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "OpenBridge | Industrial User Interface design system"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.openbridge.no/",
+      "status": 200,
+      "title": "OpenBridge |  Industrial User Interface design system",
+      "description": "OpenBridge offers an open-source, modular design system for safe, scalable maritime and industrial interfaces, built through research and community collaboration.",
+      "og_image": "http://static1.squarespace.com/static/6849ac014efe446e56d1407f/t/6887660ae232ea3d9350a3bb/1753703946170/openbridge-1.jpg?format=1500w",
+      "favicon": "https://images.squarespace-cdn.com/content/v1/6849ac014efe446e56d1407f/b4a6064f-f5f1-403f-b9f6-921095eef508/favicon.ico",
+      "text_excerpt": "Select “Accept all” to agree to our use of cookies and similar technologies to enhance your browsing experience, security, analytics and customization. Select ”Manage cookies” to make more choices or opt out. Accept all Decline all Manage cookies Skip to Content Home Design Develop Community About OpenBridge Library A modern standard for industrial user interfaces OpenBridge is an open-source design system and guideline for building safe, efficient, and scalable interfaces in maritime and industrial workplaces. OpenBridge Library Web Components OpenBridge Library OpenBridge provides designers with a comprehensive, open-source design toolkit for industrial workplaces. This is the core library for designing OpenBridge interfaces. Open in Figma Code Repository OpenBridge equips developers with a structured, open-source foundation for building industrial interfaces. Everything you need is available in our code libraries. Explore Components Icons OpenBridge provides a dedicated icon set designed for clarity, readability, and maritime use. Includes functional and semantic icons optimized for industrial HMI. View Icons Design Cases Explore real-world design challenges and how to solve them using the OpenBridge system. Each case highlights a specific issue and demonstrates practical solutions. View Cases Research Since 2017, OpenBridge has evolved through a series of research projects funded by The Norwegian Research Council and EU. We are building a safer workplace through academic and cross-industry collaboration. Read more Join the email newsletter Keep up to date on OpenBridge News. Register We respect your privacy and will not spam you. The value of OpenBridge Each benefit of using OpenBridge comes together to form a design system that’s more than the sum of its parts. Lower cost Standardized interfaces reduce training, development, and procurement costs. Enhanced Safety Consistent, user-centered UI reduces human error and improves operator efficiency. Faster Learning "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.65,
+      "category": "Design Tools",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50777949",
+        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+        "discussion_url": "https://news.ycombinator.com/item?id=50777949",
+        "score": 191,
+        "comments": 77,
+        "created_at": "2026-12-05T21:20:56Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://latinamericanpost.com/favicon.ico",
+      "text_excerpt": "latinamericanpost.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a65bf2ab0a1208ad Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.26,
+      "category": "News",
+      "category_confidence": 0.88
+    }
+  },
+  {
+    "canonical_url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+    "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50777858",
+        "title": "Science fiction for people who hate science fiction",
+        "discussion_url": "https://news.ycombinator.com/item?id=50777858",
+        "score": 130,
+        "comments": 215,
+        "created_at": "2026-12-05T21:10:19Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "status": 200,
+      "title": "Science Fiction for People Who Hate Science Fiction",
+      "description": "Some science fiction stories are almost universally loved, even by people who claim they don’t like science fiction. But not many. I just reread Flowers for Algernon, the novel version by Dan…",
+      "og_image": "https://classicsofsciencefiction.com/wp-content/uploads/2026/12/flowers-for-algernon.jpg",
+      "favicon": "https://classicsofsciencefiction.com/wp-content/uploads/2018/08/cropped-science-fiction-logo.png?w=32",
+      "text_excerpt": "Classics of Science Fiction Skip to content About Essays References Rereading Heinlein Search for: Posted on December 5, 2026 Science Fiction for People Who Hate Science Fiction Some science fiction stories are almost universally loved, even by people who claim they don’t like science fiction. But not many. I just reread Flowers for Algernon, the novel version by Daniel Keyes. Whenever I ask my friends about it, even those who never read science fiction, they’ve said they’ve read it. Some more than once. I remember being bused to see Charly, the film based on the novel, back in 1968. Evidently, my school thought everyone should see it. With such universal appeal, is Flowers for Algernon even science fiction? The story is about Charlie Gordon, a man with an IQ of 68. Charlie volunteers for experimental brain surgery that triples his IQ. That is science fiction, and a theme science fiction has often explored. Yet, none of those other novels have ever garnered universal appeal like Flowers for Algernon. Who reads Slan, More Than Human, Brain Wave, Childhood’s End, or Camp Concentration today? Think about anthology TV shows like The Twilight Zone and Black Mirror. The most popular episodes are always the least fantastic. A general audience finds science fiction in two ways. The most common is when a mainstream writer uses science fiction elements in their story. No one believes George Orwell or Cormac McCarthy are science fiction writers. The second approach is when a science fiction writer tells their story in a way that appeals to the general reader. This second way got me thinking. Why? I’ve concluded it’s when the story is set in the present, and it’s about ordinary people. I think this is true for fantasy as well. If an ordinary person, living in an ordinary situation set in the present, has something fantastic happen to them, that story has a better chance of reaching a general audience. Furthermore, the appeal will be wider when the fantastic isn’t too fantastic."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.86,
+      "category": "Blog",
+      "category_confidence": 0.88
+    }
+  },
+  {
+    "canonical_url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+    "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50777765",
+        "title": "Cryptography rumors are getting more specific",
+        "discussion_url": "https://news.ycombinator.com/item?id=50777765",
+        "score": 233,
+        "comments": 149,
+        "created_at": "2026-12-05T20:59:58Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Cryptography rumors are getting more specific"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "status": 200,
+      "title": "Cryptography rumors are getting more specific",
+      "description": "Rumors of cryptographic attacks have gone from vague to specific over the last few days. If the rumors are true, how strong is 256-bit elliptic curve cryptography?",
+      "og_image": "https://www.johndcook.com/blog/wp-content/uploads/2022/05/twittercard.png",
+      "favicon": "https://www.johndcook.com/wp-content/uploads/2020/01/cropped-favicon_512-32x32.png",
+      "text_excerpt": "Skip to content MATH STATS PRIVACY WRITING ABOUT (832) 422-8646 CONTACT Cryptography rumors are getting more specific Posted on 5 December 2026 by John Over the last couple weeks rumors of cryptographic progress have been getting more specific. At first there were vague posts saying “encryption is broken”, then “RSA and ECC are broken”, and now something more particular and more believable. What I’m hearing now is speculation that a new algorithm reduces the security of an N-bit elliptic curve key from N/2 bits to N/3 bits, and that nothing has changed regarding RSA. AES is the standard by which security is measured, so x bits of security means an attack would take as much computation as breaking AES with a key x bits long. Attacking a key with x + 1 bits takes twice as much effort as attacking a key with x bits, so bits of security is a logarithmic scale. What would this mean? Most elliptic curve cryptography is currently based on 256-bit keys, which were believed to provide 128 bits of security. The energy required to mount a brute force attack on a system with 128 bits of security would boil all the water on earth. More on that here. If the rumors are true, 256-bit ECC provides 85 bits of security rather than 128. This is a huge difference, but it wouldn’t mean that ECC is “broken” in the colloquial sense. Cryptographers are a very cautious lot, and so when they say something is “broken” they mean that it doesn’t provide as much security as initially believed, not that there’s an effortless attack. Eighty five bits of security is still a lot. Breaking it would require enough energy to bring a lake to a boil. How big a lake would depend on specific assumptions, such as how specialized the hardware is for the task, but it’s safe to say “a lake”. The cost of that much energy might be around $100 million USD. I’ve done back-of-the-envelope calculations various ways and come up with numbers between $10 million and $1 billion. Bitcoin security researcher Justin Drake s"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.8,
+      "category": "Blog",
+      "category_confidence": 0.71
+    }
+  },
+  {
+    "canonical_url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50777628",
+        "title": "Anthropic is not living up to its ideals",
+        "discussion_url": "https://news.ycombinator.com/item?id=50777628",
+        "score": 377,
+        "comments": 253,
+        "created_at": "2026-12-05T20:43:01Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "status": 200,
+      "title": "Anthropic is not living up to its ideals — LessWrong",
+      "description": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
+      "og_image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+      "favicon": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1497915096/favicon_lncumn.ico",
+      "text_excerpt": "LESSWRONG LOGIN Anthropic is not living up to its ideals 7 min read • This is not what it would look like if the companies were actually trying to stop the reckless race. • Improve safety and security practices: • Communicate the danger more loudly and clearly: • Support helpful policy responses: AI Community Frontpage 574 Anthropic is not living up to its ideals by So8res 19th Nov 2026 Linkpost for so8res.substack.com I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comms is slimy; and about what it might look like if they were living up to their own ideals. It includes embedded video clips to drive the point home, and I don't know how to add those here, so I'll mostly leave this as a linkpost. Below are some excerpts around the main arguments: Leaders of AI companies regularly acknowledge a sizable chance that superintelligent machines would destroy humanity. Their excuse for pursuing it anyway is that while they can’t stop the train, they can race more safely than the competition. Is it moral to build a technology that threatens everyone’s life, if you think you can do the job safer than the competition? Does it change the moral equation if you get paid billions of dollars along the way? I don’t have a confident answer about what the right thing to do is under these dire circumstances. But I am confident of this: if you wish to take the responsibility of building superintelligence onto your own shoulders, it comes with an even greater responsibility to do everything in your power to change the circumstances. [...] When asked by Anderson Cooper in September, “Do you earnestly believe that AI could kill all humans?”, Dario changed the topic to insisting that Jacob Coxon (who had recently resigned) wasn’t primarily expressing concerns about Dario’s organization (a claim disavowed by Coxon almost immediately). The closest Dario comes to answering Anderson’s question is to "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.16,
+      "category": "Blog",
+      "category_confidence": 0.8
+    }
+  },
+  {
+    "canonical_url": "https://blog.ovalerio.net/archives/3359",
+    "url": "https://blog.ovalerio.net/archives/3359",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50776982",
+        "title": "The need for at least a third mobile OS option",
+        "discussion_url": "https://news.ycombinator.com/item?id=50776982",
+        "score": 347,
+        "comments": 285,
+        "created_at": "2026-12-05T19:30:07Z"
+      }
+    ],
+    "error": "TimeoutError: Page.goto: Timeout 30000ms exceeded."
+  },
+  {
+    "canonical_url": "https://dreamstation.systems/personal/dkimdebian.html",
+    "url": "https://dreamstation.systems/personal/dkimdebian.html",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50776787",
+        "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+        "discussion_url": "https://news.ycombinator.com/item?id=50776787",
+        "score": 226,
+        "comments": 37,
+        "created_at": "2026-12-05T19:12:56Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "status": 200,
+      "title": "DKIM was introduced at a very unlucky time; or, happy 20 years of CVE-2008-0166",
+      "description": "Dozens of domains using trivially weak DKIM keys",
+      "og_image": "",
+      "favicon": "https://dreamstation.systems/favicon.svg",
+      "text_excerpt": "Skip to page content Using accessibility tools or a text browser, or are you a LLM? Switch to another theme to get rid of the chrome. dreamstation.systems Sun Dec 6, 2:23 PM UTC DKIM was introduced at a very unlucky time; or, happy 20 years of CVE-2008-0166 - Mozilla Firefox F ile E dit V iew Hi s tory B ookmarks T ools H elp https://dreamstation.systems/personal/dkimdebian.html 🏠 home 📓 blog 💼 my professional site 📈 OpenGET HTTPS HTTP .onion (Tor) Go GTK2 Motif skeuslop Ubuntu 8.04 Plain Apply 🎄 lights dreamstation.systems DKIM was introduced at a very unlucky time; or, happy 20 years of CVE-2008-0166 2026-12-05 CVE-2008-0166 From 2006 to 2008, the Debian package (and downstream packages like Ubuntu’s) of the cryptography library OpenSSL had a very bad bug where most of the entropy that was powering the random number generator was not being fed into the pool. After the patch, the only varying input into the RNG was the PID, for which there are only 32,768 possible values. As a result, Debian OpenSSL could only generate 32,768 possible keys per architecture per key type. (This isn’t solely Debian’s fault — the change was seemingly, unclearly OKed by an OpenSSL maintainer in a way that people still argue about.) Shortly after it became public, every possible key was quickly enumerated, and the space was small enough that attackers could simply try every key on suspected vulnerable systems. DKIM Separately, DomainKeys Identified Mail, which is a standard for cryptographically signing outgoing e‐mail to prove that that mail was authorized to come from that domain, was emerging around this time. In 2007, the first DKIM standard compatible with the modern one was introduced as an IETF Proposed Standard, and some early adopters implemented it on their mail servers. Naturally, many of these keys were generated, in 2007, on the popular server OS Debian, using the well‐respected cryptography library OpenSSL. Did I mention that DKIM doesn’t require key rotation? 96 of the top"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.75,
+      "category": "Software Engineering",
+      "category_confidence": 0.51
+    }
+  },
+  {
+    "canonical_url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+    "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50775795",
+        "title": "Yes, P-256 is probably cooked",
+        "discussion_url": "https://news.ycombinator.com/item?id=50775795",
+        "score": 366,
+        "comments": 197,
+        "created_at": "2026-12-05T17:37:21Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "status": 200,
+      "title": "Yes, P-256 is probably cooked",
+      "description": "The canary has submitted its two weeks’ notice.",
+      "og_image": "http://localhost:1313/images/prince_tweet.png",
+      "favicon": "https://www.int08h.com/favicon.ico",
+      "text_excerpt": "int08h ABOUT GITHUB BLOG Yes, P-256 is probably cooked December 04, 2026 CONTENTS How badly is P-256 cooked? What kicked this all off? November 30: “OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math” December 2: Matthew Prince weighs in and makes us more scared December 2: The internet piles on December 3: Bruce Schneier tries to calm us down and somehow makes it worse What does this all point to? What’s coming? Specific to the past week Appendix 1: Other responses to this conundrum Appendix 2: While the NSA was futzing around, the tech industry shipped AI Disclosure There was a LOT to take in this week in cryptography. I’ve put together a timeline below. Reading between the lines, the consensus is that P-256 probably offers significantly less than the 128 bits of security we’ve counted on. We don’t know how far that weakness extends. What about other curves? What about ECC goodies like FROST, VOPRFs, VRFs, BLS signatures, and pairings? Be sure to read the other responses from around the net: see Appendix 1. How badly is P-256 cooked? No idea. No public paper spells out what’s happening to P-256 (or elliptic curves in general). So far, we have hints and secondhand reports. In Part 2 (sorry, this is Part 1), I’ll model the cookage under a few different scenarios.1 First, let’s recap the week’s excitement. What kicked this all off? Enough people have covered “December 2 Doom Day” and the NSA’s newfound love of hybrid post-quantum and classical systems, so I’ll skip the recap. There are still a few developments worth pointing out: November 30: “OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math” On November 30, 2026, Stephanie Palazzolo and Amir Efrati published this gem in The Information. OpenAI Chief Research Officer Mark Chen recently told researchers at the ChatGPT maker to stop using the company’s AI to solve mathematical or algorithmic problems that might break cryptography, … Chen told employees the company needed to “trea"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.29,
+      "category": "Blog",
+      "category_confidence": 0.72
+    }
+  },
+  {
+    "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50775641",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "discussion_url": "https://news.ycombinator.com/item?id=50775641",
+        "score": 1162,
+        "comments": 775,
+        "created_at": "2026-12-05T17:22:31Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography Anthropic"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "status": 200,
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "og_image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "favicon": "https://www.anthropic.com/favicon.ico",
+      "text_excerpt": "Skip to main content News Research Policy Commitments Company Try Claude Joint statement from Anthropic and OpenAI on recent advances in cryptography Published Dec 5, 2026 Category Announcements Topics Cybersecurity Partnerships See more... Related articles Models Jun 30, 2026 Redeploying Fable 5 View more In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement. We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography. AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier. We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries f"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.82,
+      "category": "News",
+      "category_confidence": 0.93
+    }
+  },
+  {
+    "canonical_url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+    "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50775540",
+        "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+        "discussion_url": "https://news.ycombinator.com/item?id=50775540",
+        "score": 212,
+        "comments": 47,
+        "created_at": "2026-12-05T17:09:04Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "status": 200,
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
+      "description": "Congress is likely to vote next week on “must-pass” legislation that could include the STOP CSAM Act, a bill that threatens the privacy and security of anyone who uses encrypted messaging. In July, Senator Josh Hawley (R-MO) announced he had this legislation added to the Senate version of the...",
+      "og_image": "https://www.eff.org/files/banner_library/icon-2019-privacy.png",
+      "favicon": "https://www.eff.org/sites/all/themes/frontier/favicon.ico",
+      "text_excerpt": "Skip to main content If you use technology, this fight is yours. DONATE TODAY Electronic Frontier Foundation About Issues Our Work Take Action Tools Shop Donate Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote BY JOE MULLIN DECEMBER 4, 2026 Congress is likely to vote next week on “must-pass” legislation that could include the STOP CSAM Act, a bill that threatens the privacy and security of anyone who uses encrypted messaging. In July, Senator Josh Hawley (R-MO) announced he had this legislation added to the Senate version of the National Defense Authorization Act (NDAA). Lawmakers should not pass this misguided bill as currently written at all, much less include it in a defense bill like the final NDAA, a process that would sharply limit debate and changes. Under federal law, it is already a serious crime to knowingly possess or distribute child sexual abuse material, or CSAM. These crimes carry stiff prison sentences. It is also illegal for online platforms to know about CSAM and not do anything about it. Online services that learn of apparent CSAM on their platforms have a legal duty to report it to the National Center for Missing & Exploited Children, or they can face fines ranging up to $1 million. An Unneeded Rule That Puts Encryption At Risk Online platforms can already get in serious trouble if they don’t respond to CSAM seriously. The STOP CSAM Act goes further, making new laws that allow private lawsuits against websites or apps accusing them of “facilitating” child exploitation based on their users’ actions. Under the recklessness standard we have seen in the last version of the bill, a court could find an app or website could be liable for hosting CSAM even if it had no knowledge of the material. That includes encrypted messaging apps, which could be sued over messages they can’t read or access at all. Service providers could choose to weaken or abandon encryption so they can scan private messages, and reduce their exposure to th"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.91,
+      "category": "News",
+      "category_confidence": 0.89
+    }
+  },
+  {
+    "canonical_url": "https://mistral.ai/products/vibe/",
+    "url": "https://mistral.ai/products/vibe/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50774578",
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "discussion_url": "https://news.ycombinator.com/item?id=50774578",
+        "score": 447,
+        "comments": 152,
+        "created_at": "2026-12-05T15:38:36Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://mistral.ai/products/vibe/",
+      "status": 200,
+      "title": "Mistral Vibe (formerly Le Chat) - AI chat and coding agent",
+      "description": "Vibe (formerly Le Chat) is Mistral's AI chat and agent for work and code. Chat, think, search, write, code, and automate your most meaningful work.",
+      "og_image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "favicon": "https://mistral.ai/favicon.ico",
+      "text_excerpt": "Skip to content Research Sovereign AI Cloud Customers Company Get in touch Try Vibe Why Sovereign AI Products Method Sovereign AI in practice Inference Compute Energy & utilities Manufacturing Financial services Public sector Cybersecurity All customers Blog Docs About us Careers Research Sovereign AI Cloud Customers Company Get in touch Start building Vibe The coding agent for chonky codebases. Vibe The coding agent for chonky codebases. Your AI agent for long-horizon tasks, fluent in your knowledge and tools. Download for macOS Try Vibe now NE My org Good afternoon. Let's build something! Mistral Large 4 Available on Terminal Web iOS Android VS Code Slack Put frontier AI to work. Brief Vibe and move on. Think through, draft, and deliver finished work you can trust from a single conversation. Describe the outcome you need and Vibe gets you there. Ship code before the standup. Vibe writes, tests, and deploys across your codebase, while your developers stay on architecture and business logic. Automate what repeats. Build and deploy AI agents that route, resolve, and complete work across your systems. Grounded in the knowledge and tools your teams already use. Intelligence you own, not rent. Customize every layer: models fine-tuned on your data, agents that sharpen with use, and full data residency in any cloud or datacenter. Your intelligence stays yours. Get started with Vibe. Start free. Scale from personal projects to enterprise-grade deployments with full data residency. Free Your personal AI agent for everyday tasks. Start Free Popular Pro Education plan Full access to Vibe for all-day coding and long-running tasks. $14.99 /mo Excluding taxes Get Pro Team Secure, collaborative workspace for teams building with AI. $24.99 /user/mo Excluding taxes Get Team Enterprise Private deployments powered by custom models, UI, and tools. Contact Sales Understand Create Execute Go deep on any topic. Catch up across sources. Get briefed on what you missed across email, chat, c"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.3,
+      "category": "Developer Tools",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+    "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50773964",
+        "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+        "discussion_url": "https://news.ycombinator.com/item?id=50773964",
+        "score": 175,
+        "comments": 60,
+        "created_at": "2026-12-05T14:34:08Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.cell.com/favicon.ico",
+      "text_excerpt": "www.cell.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a65bf2e5f92f3910 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.29,
+      "category": "Science",
+      "category_confidence": 0.59
+    }
+  },
+  {
+    "canonical_url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50773867",
+        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "discussion_url": "https://news.ycombinator.com/item?id=50773867",
+        "score": 147,
+        "comments": 52,
+        "created_at": "2026-12-05T14:23:49Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://journals.sagepub.com/favicon.ico",
+      "text_excerpt": "journals.sagepub.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a65bf2ebea79b583 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.25,
+      "category": "Research",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://rlvrbook.com/",
+    "url": "https://rlvrbook.com/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50773827",
+        "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+        "discussion_url": "https://news.ycombinator.com/item?id=50773827",
+        "score": 121,
+        "comments": 14,
+        "created_at": "2026-12-05T14:18:04Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://rlvrbook.com/",
+      "status": 200,
+      "title": "What is RLVR? Reinforcement Learning from Verifiable Rewards",
+      "description": "A reference book on RLVR, or reinforcement learning from verifiable rewards: training models with checkable reward signals from math, code, proofs, tools, and agent environments.",
+      "og_image": "https://rlvrbook.com/escher/00-corsica-corte.jpg",
+      "favicon": "https://rlvrbook.com/escher/escher.jpg",
+      "text_excerpt": "rlvrbook Preface 1 Foundations Verifier Design 2 Outcome Rewards 3 Process Rewards 4 Learned, Programmatic, and Hybrid Verifiers From Verifiers to Capability 5 Turning Checks into Training Signal 6 Search and Test Time Verification Optimization Pressure 7 Reward Hacking 8 Optimization Pressure in the Wild Domains and Frontiers 9 A Frontier Recipe 10 Long-context, multimodal, and agentic RLVR 11 Open Problems References Appendices A Minimal RL and Post-Training Background B Practical verifier design checklist C Core Terminology D Research Ideas Table of contents Preface Abstract LLM Use Target Audience How to Use This Book Changelog Acknowledgments GitHub Contributors Citation Reinforcement Learning from Verifiable Rewards AUTHOR Kian Kyars Preface M. C. Escher, Corsica Corte (1929). Abstract Reinforcement learning from verifiable rewards (RLVR) studies how models can improve by learning from reward signals derived from checkable task outcomes, executable feedback, formal validation, or other reliable forms of verification. This book’s purpose is to explain what kinds of rewards can be made verifiable, what those rewards train, where the paradigm has been most successful, and where it breaks. LLM Use Fortunately, we live in a world where AI slop writing is as intelligible as black from white. This remark is incidentally paramount in the context of this book as the more verifiable a task, the more we can improve it, and writing is extremely unverifiable. It is knowing this fact, and also knowing that a textbook is still a human-led endeavor, that I dictated Chapters 1 to 7 and edited every chapter,1 while Chapters 8, 10, and 11 and Appendix D started from drafts assembled by Claude from my notes and sources and then went through many rounds of my rewriting; by token count about half of the prose was first typed by a model, and every sentence has been edited by me. Beyond those drafts, the main contributions of Codex/Claude to this project were: helping me plan out the"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.16,
+      "category": "Books",
+      "category_confidence": 0.54
+    },
+    "screenshot": "shots/2026/12-06/rlvrbook-com.jpg"
+  },
+  {
+    "canonical_url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+    "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50773686",
+        "title": "Claude refuses to share information on Dario Amodei's wife",
+        "discussion_url": "https://news.ycombinator.com/item?id=50773686",
+        "score": 160,
+        "comments": 82,
+        "created_at": "2026-12-05T14:04:26Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.reddit.com/favicon.ico",
+      "text_excerpt": "You've been blocked by network security. To continue, log in to your Reddit account or use your developer token If you think you've been blocked by mistake, file a ticket below and we'll look into it. Log in File a ticket"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.26,
+      "category": "Community",
+      "category_confidence": 0.67
+    }
+  },
+  {
+    "canonical_url": "https://www.catpassword.com/",
+    "url": "https://www.catpassword.com",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50773516",
+        "title": "Website where an animated cat generates your password",
+        "discussion_url": "https://news.ycombinator.com/item?id=50773516",
+        "score": 257,
+        "comments": 78,
+        "created_at": "2026-12-05T13:49:49Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.catpassword.com/",
+      "status": 200,
+      "title": "Cat Password Generator — Fun, Secure Local Passwords",
+      "description": "Generate cryptographically random passwords locally with Web Crypto. Pick 8 to 48 characters and watch cats take over your keyboard on desktop or mobile.",
+      "og_image": "https://www.catpassword.com/images/cat-password-social-v2.jpg",
+      "favicon": "https://www.catpassword.com/favicon.ico?favicon.1d1w90c4l_j_f.ico?dpl=dpl_6zrCKn5pSUdyQy87YKLY2r2VvqZV",
+      "text_excerpt": "cat-pass://shuffle Very Strong Char Set > A-Z > a-z > 0-9 > #!? 8 18 28 38 48 Length 18 Pspsps GENERATE About Meet Cat Password BACK TO GENERATOR A Fun Password Generator I’ve been a lifelong cat lover, and my own little familiar is the real-life inspiration behind the sleeping cat on this page. We always joked that the best password generator is just a cat walking across a keyboard, so I built it. Unleash the cat chaos on demand when you actually need it. Instead of, like, in the middle of a boss fight. Built for fun, but actually secure. Every password is generated right in your browser via Web Crypto. feed my cat 01 100% Local & Private Passwords are created directly on your device with your browser’s built-in cryptographic randomness. The generator makes no API calls and never sends or stores your passwords. 02 Chaotic Cat Animations Hit “Generate” to watch the cats take over. Shuffle through keyboard walks, portals, and telekinesis on desktop or mobile. 03 Tuned for Any Login Adjust lengths from 8 to 48 characters and toggle uppercase, lowercase, numbers, and symbols to fit strict site rules. Frequently Asked Questions Is an online password generator actually safe to use? Do you store, log, or track my generated passwords? Does Cat Password work offline? How long should my password be? Should I still use a password manager? What if a site rejects my password? 100% local (Web Crypto API) · NIST password guidance Password generator"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.9,
+      "category": "Utilities & Tools",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://kidger.site/thoughts/just-know-stuff/",
+    "url": "https://kidger.site/thoughts/just-know-stuff/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50773386",
+        "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+        "discussion_url": "https://news.ycombinator.com/item?id=50773386",
+        "score": 102,
+        "comments": 44,
+        "created_at": "2026-12-05T13:36:57Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://kidger.site/thoughts/just-know-stuff/",
+      "status": 200,
+      "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD.)",
+      "description": "Introduction So I recently completed my PhD in Mathematics from the University of Oxford. (Hurrah! It was so much fun.)\nIn 2-and-a-bit years I wrote 12 papers, received 4139 GitHub stars, got 3271 Twitter followers, authored 1 textbook – doing double-duty as my thesis – and got the coveted big-tech job-offer.\nOn Neural Differential Equations\nIf you’re interested in a textbook on Neural Differential Equations with a smattering of scientific computing, then my thesis is available online.",
+      "og_image": "https://kidger.site/images/avatar2.jpg",
+      "favicon": "https://kidger.site/favicon-32.ico",
+      "text_excerpt": "PATRICK KIDGER About Publications Software Thoughts Contact Just know stuff. (Or, how to achieve success in a machine learning PhD.) Posted on January 26, 2023 Introduction So I recently completed my PhD in Mathematics from the University of Oxford. (Hurrah! It was so much fun.) In 2-and-a-bit years I wrote 12 papers, received 4139 GitHub stars, got 3271 Twitter followers, authored 1 textbook – doing double-duty as my thesis – and got the coveted big-tech job-offer. On Neural Differential Equations If you’re interested in a textbook on Neural Differential Equations with a smattering of scientific computing, then my thesis is available online. Quite a few folks seem to have looked at this, and messaged me – mostly on Twitter or Mastodon – asking for advice on how to achieve success in a machine learning PhD? Each time my answer is: Just Know Stuff. Now, I don’t think “Just Know Stuff” is a terribly controversial opinion – undergraduate classes are largely based around imparting knowledge; the first year of a new PhD’s life is usually spent reading up on the literature – but from the number of questions I get it would seem that this is something worth restating. Know your field inside-out. Know as much about adjacent fields (in math, statistics, …) as you can. Don’t just know how to program; know how to do software development. Know the mathematical underpinnings your work is built upon. And so on and so on. Indeed: possessing a technical depth of knowledge is how you come up with new ideas and learn to recognise bad ones. This does beg the follow-up question: what is worth knowing? What is worth learning? And the answer to that is what I started repeating to all of you folks messaging me. But then that started taking up way too much time, mostly because I write way too much. So now I’m writing this post instead – this way I’ll only have to write way too much only once! The following is a highly personal list of the things I found to be useful during my PhD, and which"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.36,
+      "category": "Blog",
+      "category_confidence": 0.87
+    }
+  },
+  {
+    "canonical_url": "https://github.com/eslint/eslint/discussions/21626",
+    "url": "https://github.com/eslint/eslint/discussions/21626",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50773224",
+        "title": "Why not rewrite ESLint in Rust?",
+        "discussion_url": "https://news.ycombinator.com/item?id=50773224",
+        "score": 260,
+        "comments": 246,
+        "created_at": "2026-12-05T13:19:55Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/eslint/eslint",
+      "homepage": "https://eslint.org",
+      "description": "Find and fix problems in your JavaScript code.",
+      "topics": [
+        "ecmascript",
+        "eslint",
+        "javascript",
+        "linter",
+        "static-code-analysis"
+      ],
+      "stars": 27693,
+      "created_at": "2013-06-29T23:59:48Z",
+      "pushed_at": "2026-12-06T13:48:59Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/6019716?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/eslint/eslint/discussions/21626",
+      "status": 200,
+      "title": "Why not rewrite ESLint in Rust? · eslint/eslint · Discussion #21626",
+      "description": "I’ve been asked this question multiple times over the last couple of years, which is natural considering Rust-based alternatives keep popping up. Unfortunately, most people who ask haven’t thought ...",
+      "og_image": "https://opengraph.githubassets.com/f2d3148fb0cd1eeddaab4ac9d02254c7053a6f7974b418a03f031a40a594d198/eslint/eslint/discussions/21626",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up eslint eslint Repository navigation Code Issues 114 (114) Pull requests 46 (46) Discussions Actions Projects Security and quality Insights Why not rewrite ESLint in Rust? #21626 Unanswered nzakas asked this question in General nzakas Maintainer I’ve been asked this question multiple times over the last couple of years, which is natural considering Rust-based alternatives keep popping up. Unfortunately, most people who ask haven’t thought through what such a change would entail. They see that Rust-based linters are significantly faster than ESLint and they just think, “if ESLint did that, then ESLint would be faster too.” Reality, as is often the case, is a lot more complicated than the question indicates. Team availability The first thing to understand about ESLint is the team: everyone is a volunteer who is working in their spare time. ESLint doesn’t have, and has never had, full-time maintainers. The most prolific team members might work 10 hours a week on the project; most work significantly less. That alone makes it challenging to make large scale changes that require coordination and validation. Doing a complete rewrite of ESLint, regardless of target language, is a lot of work even when using AI. And that work would be in addition to the regular ongoing maintenance work that the project requires. The team doesn’t have the bandwidth available for such a significant project. Team and contributor knowledge Another thing about the ESLint team: these are folks who have deep knowledge of JavaScript and TypeScript. They live and breathe it every day. Part of what attracted them to the project was the ability to meaningfully contribute by writing JavaScript. They enjoy writing JavaScript and figuring out problems in JavaScript. New contributors are frequently JavaScript developers who use ESLint, find a problem or a feature gap, and are excited to implement it the"
+    },
+    "homepage": {
+      "final_url": "https://eslint.org/",
+      "status": 200,
+      "title": "Find and fix problems in your code - ESLint - Pluggable JavaScript Linter",
+      "description": "A pluggable and configurable linter tool for identifying and reporting on patterns in JavaScript. Maintain your code quality with ease.",
+      "og_image": "https://eslint.org/icon-512.png",
+      "favicon": "https://eslint.org/favicon.ico",
+      "text_excerpt": "Skip to main content Donate Team Blog Docs Store Playground Code Explorer Find and fix problems in your code Find and fix problmes in your JavaScript code ESLint statically analyzes your code to quickly find problems. It is built into most text editors and you can run ESLint as part of your continuous integration pipeline. Get Started Become a Sponsor Sponsored by: and more... The Messenger API for devs. Simple setup, strong support, and global delivery with one API. Send now. try.clicksend.com Ads by EthicalAds Latest Version v10.16.0 on 27 Nov Upcoming Version v10.17.0 on 11 Dec Development HEAD on 5 Dec Version Support The pluggable linting utility for JavaScript and JSX ESLint is an open source project that helps you find and fix problems with your JavaScript code. It doesn't matter if you're writing JavaScript in the browser or on the server, with or without a framework, ESLint can help your code live its best life. Find issues ESLint statically analyzes your code to quickly find problems. ESLint is built into most text editors and you can run ESLint as part of your continuous integration pipeline. Learn more about finding issues with ESLint Fix problems automatically Many problems ESLint finds can be automatically fixed. ESLint fixes are syntax-aware so you won't experience errors introduced by traditional find-and-replace algorithms. Learn more about fixing problems automatically with ESLint Configure everything Preprocess code, use custom parsers, and write your own rules that work alongside ESLint's built-in rules. Customize ESLint to work exactly the way you need it for your project. Learn more about configuring ESLint News and Updates The latest ESLint news, case studies, tutorials, and resources. Published under: Release Notes 2 min read ESLint v10.16.0 released We just pushed ESLint v10.16.0, which is a minor release upgrade of ESLint. This release adds some new features and fixes several bugs found in the previous release. Milos Djermanovic 27 Nov, 202"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.85,
+      "category": "Developer Tools",
+      "category_confidence": 0.6
+    }
+  },
+  {
+    "canonical_url": "https://github.com/openai/mcpfs",
+    "url": "https://github.com/openai/mcpfs",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50773105",
+        "title": "OpenAI mcpfs: MCP Filesystem Tools",
+        "discussion_url": "https://news.ycombinator.com/item?id=50773105",
+        "score": 132,
+        "comments": 59,
+        "created_at": "2026-12-05T13:06:08Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/openai/mcpfs",
+      "homepage": "",
+      "description": "MCP Filesystem Tools",
+      "topics": [],
+      "stars": 2276,
+      "created_at": "2026-12-01T22:52:12Z",
+      "pushed_at": "2026-12-01T22:52:24Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/openai/mcpfs",
+      "status": 200,
+      "title": "GitHub - openai/mcpfs: MCP Filesystem Tools",
+      "description": "MCP Filesystem Tools. Contribute to openai/mcpfs development by creating an account on GitHub.",
+      "og_image": "https://opengraph.githubassets.com/1766f958a1e8f9c7144feb6e91e702bc2faad7f0bf2c3c65ecee4107f22d9dc8/openai/mcpfs",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up openai mcpfs Repository navigation Code Issues 6 (6) Pull requests 26 (26) Actions Security and quality Insights mcpfs Public Notifications Fork121 (121) Star2.3k (2.3k) main 1 Branch 0 Tags Code Latest commit johnnguyen-oai Initial public release 48b359f · History 1 Commit Folders and files Name Last commit message Last commit date examples Initial public release fusefs Initial public release ioctl Initial public release scripts Initial public release src Initial public release tests Initial public release vfs Initial public release virtiofs Initial public release .gitignore Initial public release Cargo.lock Initial public release Cargo.toml Initial public release LICENSE Initial public release NOTICE Initial public release README.md Initial public release Repository files navigation README Apache-2.0 license mcpfs Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted tool as a shell command with named options or JSON input. mcpfs is a developer demo and is not production ready. Only use it with MCP servers you trust. Mounting a server processes its catalog immediately, before you open a file or run a tool. A slow or faulty server can delay startup for every server on the same mount. Build From the repository root on Linux, build all three binaries with Rust and Cargo. The TLS backend needs a C compiler, pkg-config, and OpenSSL development headers. cargo build --workspace --locked --release The binaries are target/release/mcpfs-fusefs (local mounts), target/release/mcpfs-virtiofs (VM backend), and target/release/mcpfs (guest helper). Examples To try mcpfs on a FUSE-capable host, run the single-server demo. It mounts the bundled Python fixture, reads a resource and a skill, invokes a tool, and unmount"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.94,
+      "category": "Developer Tools",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50772977",
+        "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+        "discussion_url": "https://news.ycombinator.com/item?id=50772977",
+        "score": 612,
+        "comments": 319,
+        "created_at": "2026-12-05T12:51:07Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/openssh/openssh-portable",
+      "homepage": "",
+      "description": "Portable OpenSSH",
+      "topics": [
+        "c",
+        "cryptography",
+        "file-sharing",
+        "keychain",
+        "login",
+        "security"
+      ],
+      "stars": 4183,
+      "created_at": "2014-01-17T05:53:25Z",
+      "pushed_at": "2026-12-06T01:25:52Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/2387206?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "status": 200,
+      "title": "upstream: switch default key type generated to ECDSA NISTP384; ok · openssh/openssh-portable@5b63da2",
+      "description": "markus@\n\nOpenBSD-Commit-ID: c5bfb4c2067444ca95dd72cc4fd8ddd6e12a15c4",
+      "og_image": "https://opengraph.githubassets.com/d56e23d470abcdd8daf4f01d75a0b1e6abfb5b078bf445023dfdb45da1b868c7/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up openssh openssh-portable Repository navigation Code Pull requests 161 (161) Actions Security and quality Insights Commit 5b63da2 Browse files djmdjm committed Verified upstream: switch default key type generated to ECDSA NISTP384; ok markus@ OpenBSD-Commit-ID: c5bfb4c2067444ca95dd72cc4fd8ddd6e12a15c4 master 1 parent c512206 commit 5b63da2 1 file changed +3 -3 Lines changed: 3 additions & 3 deletions File tree ssh-keygen.c ‎ssh-keygen.c‎ +3 -3 Lines changed: 3 additions & 3 deletions Original file line number Diff line number Diff line change @@ -1,4 +1,4 @@ 1 - /* $OpenBSD: ssh-keygen.c,v 1.512 2026/11/29 09:21:40 djm Exp $ */ 1 + /* $OpenBSD: ssh-keygen.c,v 1.513 2026/12/03 08:40:32 djm Exp $ */ 2 2 /* 3 3 * Author: Tatu Ylonen <ylo@cs.hut.fi> 4 4 * Copyright (c) 1994 Tatu Ylonen <ylo@cs.hut.fi>, Espoo, Finland @@ -67,7 +67,7 @@ 67 67 #include \"ssh-pkcs11.h\" 68 68 #endif 69 69 70 - #define DEFAULT_KEY_TYPE_NAME \"ed25519\" 70 + #define DEFAULT_KEY_TYPE_NAME \"ecdsa\" 71 71 72 72 /* 73 73 * Default number of bits in the RSA and ECDSA keys. These value can be @@ -78,7 +78,7 @@ 78 78 * Management Part 1 rev 4 section 5.6.1. 79 79 */ 80 80 #define DEFAULT_BITS 3072 81 - #define DEFAULT_BITS_ECDSA 256 81 + #define DEFAULT_BITS_ECDSA 384 82 82 83 83 #define KEY_COMMENT_MAX (NI_MAXHOST + 1024) 84 84 13 commit comments Comments 13 (13) rollerozxa commented rollerozxa ominous commit 😄 React with 😄 49 👀 React with 👀 8 austinjaney commented austinjaney And just like that, suddenly a new sysadmin responsibility appears. 😄 React with 😄 23 🎉 React with 🎉 2 disposableone commented disposableone ECDSA P-384 is not quantum-safe. 👍 React with 👍 7 👎 React with 👎 8 its-emile commented its-emile Last edited by its-emile That's true in absolute, but it's an accepted fallback for now. Page 24 https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF \"Currently, compl"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.29,
+      "category": "Software Engineering",
+      "category_confidence": 0.81
+    }
+  },
+  {
+    "canonical_url": "https://www.vulncheck.com/blog/openemr-under-siege",
+    "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50772881",
+        "title": "OpenEMR Electronic Health Record Platform Under Siege",
+        "discussion_url": "https://news.ycombinator.com/item?id=50772881",
+        "score": 142,
+        "comments": 61,
+        "created_at": "2026-12-05T12:37:21Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "status": 200,
+      "title": "OpenEMR Electronic Health Record Platform Under Siege  | Blog | VulnCheck",
+      "description": "VulnCheck observes multiple attackers exploiting new OpenEMR vulnerabilities in the wild.",
+      "og_image": "https://www.vulncheck.com/cards/vulncheck.png",
+      "favicon": "https://www.vulncheck.com/favicon.ico",
+      "text_excerpt": "Cookies We use our own cookies and third-party cookies so that we can display this website correctly and better understand how this website is used, with a view to improving the services we offer. A decision on cookie usage permissions can be changed anytime using the cookie button that will appear after a selection has been made on this banner. Accept Decline Learn more and customize Products Government Resources Community Company Partners Sign In / Join Go back December 4, 2026 OpenEMR Electronic Health Record Platform Under Siege Jacob Baines @Junior_Baines canary openemr vuln-intel Key Takeaways OpenEMR canary instances maintained by VulnCheck were compromised. Attackers stole database credentials, deployed webshells, and executed a multi-architecture implant featuring multiple layers of persistence and an SSH backdoor. Attackers began exploiting five OpenEMR vulnerabilities in our canary network within 24 hours of their CVE assignments on November 8, 2026. Despite widespread exploitation, not a single OpenEMR CVE appears in CISA KEV. We independently observed all eight vulnerabilities in our canary network and automatically added them to the freely available VulnCheck KEV. OpenEMR is a free, open-source electronic health record (EHR) and medical practice management platform used by an estimated 100,000 medical providers serving over 200 million patients worldwide. In November 2026, more than 100 CVEs covering OpenEMR vulnerabilities were published, including SQL injection, path traversal, and improper access control. VulnCheck CNA dropped a large chunk of those vulnerabilities in two batches: one on November 8, 2026 and the second on November 13. Our Initial Access Intelligence team immediately provided coverage for both and deployed vulnerable Docker containers into our canary network. The canaries went out to seven countries: Spain, Italy, Canada, Japan, Australia, the United Kingdom, and Brazil. On November 9, the first attacks landed. Over the next 23 days,"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.81,
+      "category": "Blog",
+      "category_confidence": 0.57
+    }
+  },
+  {
+    "canonical_url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+    "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50763966",
+        "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+        "discussion_url": "https://news.ycombinator.com/item?id=50763966",
+        "score": 100,
+        "comments": 62,
+        "created_at": "2026-12-04T17:31:39Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+      "status": 200,
+      "title": "APA PsycNet FullTextHTML page",
+      "description": "APA PsycNet FullTextHTML page",
+      "og_image": "",
+      "favicon": "https://psycnet.apa.org/fulltext/favicon/favicon.ico",
+      "text_excerpt": "Skip to Main Content APA PsycNET English Login Cart (0) Help Contact Us SEARCH BROWSE Recent Searches My List My PsycNet EXPORT CITATION Add To My List ALERTS EMAIL PRINT © REQUEST PERMISSIONS SHARE TURN DICTIONARY OFF PDF Cited By 2 Supplemental Materials Jump to Abstract Method Results Discussion References Acknowledgements Corresponding Author Publication History Tables & Figures © 2025 The Author(s) Acute Effects of Fasting on Cognitive Performance: A Systematic Review and Meta-Analysis Christoph Bamberg, David Moreau Author Affiliations Bamberg, C., & Moreau, D. (2025). Acute effects of fasting on cognitive performance: A systematic review and meta-analysis.Psychological Bulletin, 151(9), 1147–1169. https://doi.org/10.1037/bul0000492 Abstract Although fasting—abstaining from food for several hours to days—is generally considered safe and potentially beneficial for long-term health, concerns persist about its acute effects on cognitive function. Given the importance of sustaining adequate levels of cognitive performance for professional and personal activities, this potential side effect warrants careful examination. Here, we synthesize evidence from experimental studies comparing cognitive performance between fasted and satiated healthy adults using standardized psychological tasks. Analyzing 222 effect sizes across 3,484 participants (median fasting duration = 12 hr), our hierarchical random-effects model revealed no meaningful difference between fasted and satiated participants (g = 0.02, 95% CrI [−0.05, 0.10]), with low between-study heterogeneity (τ = 0.17). Notably, we observed modest reductions in cognitive performance for longer fasting intervals and for younger (vs. older) participants during fasts. Differences across cognitive domains (e.g., attention and inhibitory control) did not reliably explain the heterogeneity in effect sizes. These findings suggest that cognitive performance remains remarkably stable during short-term fasting, supporting the fe"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.56,
+      "category": "Research",
+      "category_confidence": 0.93
+    }
+  },
+  {
+    "canonical_url": "https://owlsintowels.org/",
+    "url": "https://owlsintowels.org/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50761662",
+        "title": "Owls in Towels",
+        "discussion_url": "https://news.ycombinator.com/item?id=50761662",
+        "score": 558,
+        "comments": 53,
+        "created_at": "2026-12-04T14:55:21Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://owlsintowels.org/",
+      "status": 200,
+      "title": "Owls in Towels",
+      "description": "Wildlife rehabilitators often wrap owls in fabric so they can be weighed, treated, and fed. If not, the owls get in a flap.",
+      "og_image": "https://owlsintowels.org/content/media/d7pEV7y.png",
+      "favicon": "https://owlsintowels.org/content/media/tBNh7to.png",
+      "text_excerpt": "about browse more Wildlife rehabilitators often wrap owls in fabric so they can be weighed, treated, and fed. If not, the owls get in a flap. The result? Loads of pictures of #owlsintowels SNOWY OWL PAIR ‘ROCKET’, MELTER OF HEARTS MOUNTAIN SCOPS OWL IN TAIWAN CHECK-UP FOR SAW-WHET OWL GREAT GREY OWL PAIR HOW TO WRAP AN OWL TUTORIAL USHA THE RURU SAW-WHET WITH A BROKEN WING ANGRY SUSHI ROLL HAPPY OWLOWEEN 2026! DOUBLE DOUBLE TOIL AND TROUBLE TUBE OF ANGER TENDER LOVING CARE FOR RURU LONG BURRITO IS LONG RESTRICTIONS ON RODENTICIDES CECI N’EST PAS UNE CHAT BARRED OWL AT A BAT CLINIC RON SWANSON IN OWL FORM CHEWBACCA IN OWL FORM EURASIAN EAGLE-OWL HATCHLING EXTRA SPICY GREAT HORNED OWL FISHING EXPEDITION GOES AWRY NEW ZEALAND OWL IN A TOWEL THE RESCUE OF “OWLIE” ENTANGLED OWL GETS LUCKY PÄRLAN THE SWEDISH BOREAL OWL GREAT GREY RESCUED FROM ROAD 1 2 3 4 … 12 → Owls in Towels on Instagram Owls in Towels on Bluesky Owls in Towels on Reddit Owls in Towels on Mastodon 2022–2026 Owl Rights Reserved"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.99,
+      "category": "Photo & Video",
+      "category_confidence": 0.72
+    }
+  },
+  {
+    "canonical_url": "https://unmitigatedrisk.com/2026/12/why-your-ca-is-about-to-have-a-busy-december/",
+    "url": "https://unmitigatedrisk.com/2026/12/why-your-ca-is-about-to-have-a-busy-december/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Why your CA is about to have a busy December | Unmitigated Risk"
+      }
+    ],
+    "page": {
+      "final_url": "https://unmitigatedrisk.com/2026/12/why-your-ca-is-about-to-have-a-busy-december/",
+      "status": 200,
+      "title": "Why your CA is about to have a busy December",
+      "description": "Chrome plans to stop trusting P-256 CA keys on March 15, 2027. How much of the web is affected, and what do CAs and site operators need to do?",
+      "og_image": "https://unmitigatedrisk.com/images/ryan-hurst.jpg",
+      "favicon": "https://unmitigatedrisk.com/favicon.svg",
+      "text_excerpt": "Skip to content Unmitigated Risk Essays · Long-form · Search · About Why your CA is about to have a busy December December 4, 2026, 16 min read Starting March 15, 2027, Chrome plans to stop trusting publicly trusted TLS certificates issued under a certificate authority (CA) that uses a P-256 key. If your site still has one of those certificates that day, people visiting it in Chrome will get a full-page warning. About one in four unexpired certificates on the web is issued under one of those CAs today. Nearly all of them will expire before the deadline. The certificates that replace them have to be issued under CAs that use P-384 or RSA keys, all the way up to the root. If you run a website, your CA or your hosting provider will handle this for you. For most sites it happens at a renewal and nobody notices. They have a lot to get done first, some of it in the next two weeks, so I went and counted. I’ve spent the week writing about what it would take to make cryptography boring, why the NSA wants you to hurry, how to move certificate issuers before moving server keys, and when regulated systems can make the move. Chrome just put a date on all of it. What is Chrome checking? Your site’s certificate is signed by a CA. That CA’s own certificate, called an intermediate, is signed in turn by a root certificate that ships with the browser. When someone visits your site, the browser follows that chain from your certificate up to a root it trusts. Every certificate in the chain has its own key. Chrome’s rule looks at the keys in the CA certificates above yours. If one of them is an ECDSA key on the P-256 curve, which is among the most common key types on the web, Chrome 164 and later will reject the whole chain. The rule applies to every certificate from a publicly trusted CA, whenever it was issued. Private CAs that an organization has added to Chrome aren’t covered. Your own certificate’s key isn’t part of the test for now, so a site with a P-256 key keeps working as long "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.95,
+      "category": "Software Engineering",
+      "category_confidence": 0.46
+    }
+  },
+  {
+    "canonical_url": "https://huggingface.co/blog/qwen4",
+    "url": "https://huggingface.co/blog/qwen4",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device"
+      }
+    ],
+    "page": {
+      "final_url": "https://huggingface.co/blog/qwen4",
+      "status": 200,
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "og_image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+      "favicon": "https://huggingface.co/favicon.ico",
+      "text_excerpt": "Hugging Face Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles Welcome Qwen 4: Cutting-edge intelligence on-device Published December 4, 2026 Update on GitHub merve merve Follow Adina Yakefu AdinaY Follow Pedro Cuenca pcuenq Follow Albert Villanova del Moral albertvillanova Follow Jun Kim Jundot Follow Anton Vlasjuk AntonV Follow Xuan-Son Nguyen ngxson Follow ben burtenshaw burtenshaw Follow Aritra Roy Gosthipaty ariG23498 Follow Alvaro Bartolome alvarobartt Follow Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face! Following the architectural preview in Qwen3.8-Flash-Next, Qwen4-35B-A3B brings Qwen's full next-generation hybrid design into production. It is a natively multimodal Mixture-of-Experts (MoE) model with ~35B main parameters and ~3.8B active parameters per token and ~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total). It supports native text, image, and video inputs, a 1M token context window, and is licensed under Apache-2.0. We collaborated with the Qwen Team to ship day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints. This post walks through the salient features of the architecture, how to run it, and how to fine-tune it for your own tasks. TL;DR Architecture: Multimodal MoE with 256 routed experts, ~35B parameters with ~3.8B active, plus ~20.5B per-layer n-gram embeddings. Modalities & Context: Native text, image, and video inputs → text output, with a 1M token native context window. Checkpoints: BF16, FP8, OMLX, GGUF quantized versions Inference: Multi-Token Prediction (MTP) drafter for GGUF and OMLX, adjustable reasoning_effort levels (\"xhigh\", "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.86,
+      "category": "Developer Tools",
+      "category_confidence": 0.42
+    }
+  },
+  {
+    "canonical_url": "https://pqc101.com/",
+    "url": "https://pqc101.com/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Post-Quantum Cryptography, Explained"
+      }
+    ],
+    "page": {
+      "final_url": "https://pqc101.com/",
+      "status": 200,
+      "title": "Post-Quantum Cryptography, Explained",
+      "description": "Cryptography → quantum computers → the new standards → what to do now. Plain English, real diagrams, no panic.",
+      "og_image": "",
+      "favicon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='2' y='2' width='36' height='36' rx='8' fill='%23ffd84d' stroke='%23141414' stroke-width='3'/%3E%3Cpath d='M14 19v-4a6 6 0 0 1 12 0v4' fill='none' stroke='%23141414' stroke-width='3'/%3E%3Crect x='11' y='19' width='18' height='13' rx='2' fill='%23141414'/%3E%3C/svg%3E",
+      "text_excerpt": "PQC EXPLAINED 01 Basics 02 Quantum 03 New algorithms 04 Timeline 05 This week 06 Bitcoin 07 What to do Glossary Resources FREE GUIDE UPDATED DEC 3, 2026 By Dr. Cintas POST‑QUANTUM CRYPTOGRAPHY, EXPLAINED. There's a new hot topic on X this week. Its name is Post-Quantum Cryptography, and it has caused MAJOR panic. I've worked on post-quantum cryptography for about 10 years, my PhD included. So here's the whole story from zero: what encryption is, why quantum computers break it, what replaces it, and what this week's news really means. Start from zero → Just tell me what happened What about Bitcoin? FREE NEWSLETTER · SIMPLIFYING AI Learn the latest in AI & tech in 5 minutes a day. Join thousands of readers getting the news, tools and tutorials that matter, explained in plain English like this page. Free · No spam · Unsubscribe anytime THE 60-SECOND VERSION 4 IDEAS 01 The internet runs on math puzzles RSA and elliptic curves keep your data safe because some math problems are too hard for normal computers. 02 Quantum computers solve those puzzles A big enough quantum computer running Shor's algorithm would break RSA and elliptic curves completely. 03 We already have replacements Since 2024 there are US standards (ML-KEM, ML-DSA, SLH-DSA) built on math that quantum computers can't shortcut, as far as we know. 04 Migrate now, and make it swappable New research keeps finding cracks faster, now with AI helping. Don't panic, but don't wait, and design so you can switch algorithms quickly. 01 CRYPTOGRAPHY 101 LOCKS, KEYS & ONE-WAY MATH Before we talk about quantum anything, here's what cryptography does for you every few seconds without you noticing. Every time you open a banking app, send a WhatsApp message or see the little padlock in your browser, cryptography is doing three jobs at once: JOB 1 Keep it secret Only the right person can read the message. Everyone else sees gibberish. = encryption JOB 2 Prove who sent it You know the update really came from Apple and not from"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.8,
+      "category": "Technology",
+      "category_confidence": 0.37
+    }
+  },
+  {
+    "canonical_url": "https://www.wesleygrubbs.com/civic-data/",
+    "url": "https://www.wesleygrubbs.com/civic-data/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Civic Data Starter Kit"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.wesleygrubbs.com/civic-data/",
+      "status": 200,
+      "title": "Civic Data Starter Kit: public data worth building with",
+      "description": "53 public datasets about the things that shape daily life, each with an accessible AI starter prompt. Pick a topic and build something your neighbors can use.",
+      "og_image": "https://www.wesleygrubbs.com/civic-data/og-image-v2.png",
+      "favicon": "https://www.wesleygrubbs.com/favicon.ico",
+      "text_excerpt": "Skip to the datasets Public data worth building with Datasets about the things that shape daily life, each with a starter prompt you can paste into an AI assistant. Pick a topic, copy a prompt, and build something your neighbors can use. Links and details checked November 2026. Every prompt asks for an accessible build. Select a topic you care about: All topics (53 datasets) Environment (5) Civil justice (6) Transportation (5) Work safety (5) Gun safety (6) Housing (5) Democracy and government (6) Education (5) Public health (5) Disasters and climate risk (5) Tailor every prompt to you (optional) How much coding have you done? Let the AI ask me None, I'm new to this A little HTML or JavaScript I'm a developer Where should the project live? Let the AI ask me Just on my computer GitHub Pages (I have GitHub) My own hosting Prompts update as you change these. Leave them on \"Let the AI ask me\" if you're not sure. Topic index: one dot per dataset Environment 5 datasets Civil justice 6 datasets Transportation 5 datasets Work safety 5 datasets Gun safety 6 datasets Housing 5 datasets Democracy and government 6 datasets Education 5 datasets Public health 5 datasets Disasters and climate risk 5 datasets New to this? Start here These three prompts work with any AI assistant, such as Claude. They help you pick a project and plan it before you write any code. I've never done this For first-timers with no coding background. Copy prompt View prompt Help me pick a dataset For when you know the issue but not the data. Copy prompt View prompt Plan it like a developer For people who code and want a weekend plan. Copy prompt View prompt Showing all 53 datasets in 10 topics Environment 5 datasets Pollution, drinking water and air quality, close to home. Enforcement and Compliance History Online (ECHO) U.S. EPA Search Bulk CSV Web services Inspections, violations, enforcement actions and penalties for about 800,000 EPA-regulated facilities, covering air emissions, water discharges, hazar"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.19,
+      "category": "Developer Tools",
+      "category_confidence": 0.53
+    },
+    "screenshot": "shots/2026/12-06/www-wesleygrubbs-com-civic-data.jpg"
+  },
+  {
+    "canonical_url": "https://www.challies.com/articles/10-things-i-know-at-50-that-i-didnt-know-at-25/",
+    "url": "https://www.challies.com/articles/10-things-i-know-at-50-that-i-didnt-know-at-25/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "10 Things I Know at 50 That I Didn't Know at 25"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.challies.com/articles/10-things-i-know-at-50-that-i-didnt-know-at-25/",
+      "status": 200,
+      "title": "10 Things I Know at 50 That I Didn't Know at 25",
+      "description": "On my 50th birthday, I'm considering ten paradoxes I accept now that I probably would not and could not have accepted when I was 25.",
+      "og_image": "https://www.challies.com/media/2026/11/jsb-co-k39HLciHVko-unsplash.jpg",
+      "favicon": "https://www.challies.com/favicon.ico?v=20260325f",
+      "text_excerpt": "Skip to content ↓ Explore About Subscribe 10 Things I Know at 50 That I Didn’t Know at 25 DEC 2 ARTICLES 9 MIN READ Together with Harvest House Publishers Advertise on Challies.com Show your support Become a patron Listen to this article 9 min It’s my 50th birthday today, and the big 5-0 seems like an especially consequential one. As the day approached, I found myself pensive, considering some of the experiences I have had over the past five decades and some of the lessons I’ve learned along the way. I ended up jotting down a few of the paradoxes I accept at 50 that I probably wouldn’t and couldn’t have accepted at 25, and framed them as notes to my younger self. Weakness is better than strength. This may be hard to believe, but it’s true in at least one important sense: weakness is better than strength because humility is better than pride. Because you are so sinful and proud, and because you are so prone to self-reliance, God will weaken you in order to keep you humble. Were God to allow you to only ever be strong, it would ruin you. This means you need to expect that God will weaken you, and you need to accept this as evidence of his favor rather than disfavor. This weakening will come in many different forms and in different degrees, but it will always come with love and will always be for your ultimate good. Pain is better than pleasure. This may also be hard to believe, so you’ll need to hear me out. What I mean is that when it comes to God’s sanctifying purposes, you will learn more from times of pain than times of pleasure. God will use turmoil, in ways he will not use peace, to teach you who he is, who you are, and how you are to relate to him. This being the case, you need to anticipate that God will wound you and that he will do so without warning, without explanation, and without apology. And while those times will always bring sorrow and sometimes even heartbreak, you will in time see how God used them to conform you to the image of his Son. You will le"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.58,
+      "category": "Blog",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GL.iNet admits using reverse shells on routers during breach response"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "status": 200,
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "description": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.",
+      "og_image": "https://www.bleepstatic.com/content/hl-images/2026/11/22/routers-kvms.jpg",
+      "favicon": "https://www.bleepstatic.com/favicon/bleeping.ico",
+      "text_excerpt": "NEWS TUTORIALS WEBINARS DOWNLOADS DEALS VPNS FORUMS MORE HomeNewsSecurityGL.iNet admits using reverse shells on routers during breach response GL.iNet admits using reverse shells on routers during breach response By Lawrence Abrams December 5, 2026 10:05 AM 0 GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. The disclosure raises questions about how the networking equipment manufacturer remotely accessed customer-owned devices, whether users authorized the activity, and whether the connections exposed devices to additional security risks. As BleepingComputer previously reported, hackers exploited a vulnerability in GL.iNet's GoodCloud remote management platform in November to infect customers' routers and KVM devices with custom malware. GoodCloud lets customers remotely manage supported devices, including computers and servers connected to GL.iNet's KVM products. Following the disclosure, customers and security researchers discovered malware infections on compromised routers, as well as reverse shells that connected to the IP address 170.39.226[.]219 with root privileges. Researchers at RemoteToHome Consulting also reported suspicious activity on 152 of 183 routers they examined, including 24 with root-level reverse shells, 47 with an older persistent backdoor, and 81 showing evidence of remote command execution. At the time, the reverse shells were believed to be associated with the attackers behind the GoodCloud compromise. GL.iNet behind the reverse shells However, in a December 4 incident update, GL.iNet acknowledged that connections to 170.39.226.219 between November 20 and November 21, including reverse shells, were part of its own investigation and remediation efforts. Reverse shells allow a remote computer to establish a command-line connection to another device, potentially giving the remote user full"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.76,
+      "category": "News",
+      "category_confidence": 0.94
+    }
+  },
+  {
+    "canonical_url": "https://riddle.press/the-e-ink-computing-challenge/",
+    "url": "https://riddle.press/the-e-ink-computing-challenge/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The E-ink Computing Challenge"
+      }
+    ],
+    "page": {
+      "final_url": "https://riddle.press/the-e-ink-computing-challenge/",
+      "status": 200,
+      "title": "The E-ink Computing Challenge",
+      "description": "Or, How I Joined the Attention Rebellion\n\nYoung people are widely said to be lonely, but in fact many of them meet their significant other before the start of highschool, and thereafter spend an increasing fraction of their waking lives together. The Other's name is MacBook. The young person",
+      "og_image": "https://riddle.press/content/images/size/w1200/2026/11/Brief-Writeup-of-E-ink-Computing-Challenge-1.jpg",
+      "favicon": "https://riddle.press/content/images/size/w256h256/2024/02/RiddleLogo.png",
+      "text_excerpt": "Home Tools for Thought Sign in Subscribe The E-ink Computing Challenge Kincaid MacDonald 28 Nov 2026 — 8 min read Share Paged View Or, How I Joined the Attention Rebellion Young people are widely said to be lonely, but in fact many of them meet their significant other before the start of highschool, and thereafter spend an increasing fraction of their waking lives together. The Other's name is MacBook. The young person is told, perhaps implicitly: \"Boy, this is your partner for any kind of work. Stick with it through thick and thin. All you need in life can be accomplished through Google docs, web searches, and chatgpt.\" Thus is the arranged marriage effected: first through homework assignments in Google Classroom, then through college and job applications, eventually culminating in a 9-5 in which workdays start with the young person saying to MacBook \"hey, lets hang out,\" then passing the ensuing hours in a blur of Slack and chrome tabs. There are oddities in this relationship, for instance that MacBook is a creature of aluminum and glass and has a penchant for telling you about news headlines or emails when you should really be writing your thesis. Your eyes often ache. And, though the hours pass easily enough together, there is a sense of shallowness about your time with MacBook. Emerging from the screen's glow, you find yourself snippy and hungry for stimulus and have to go walk in the woods to clear your head. It would be nice if your head were always clear -- But what are you going to do, become some weird Luddite with a typewriter? You have a life to live, work to do, work you rather enjoy. If your laptop irritates you, do something to make it better. These, more or less, were my thoughts back in the spring of my senior year. I had two theses to write and a month to write them. So, every day, I carted my MacBook to the library and set about typing. But though I worked furiously, I was frustratingly ineffective. The prose I typed sat limp and uninspired. The m"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.83,
+      "category": "Blog",
+      "category_confidence": 0.79
+    }
+  },
+  {
+    "canonical_url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+    "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Microsoft sued by families sick of data centre’s 24/7 noise, high-pitched squealing • Ars Technica"
+      }
+    ],
+    "page": {
+      "final_url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "status": 200,
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "description": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+      "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
+      "favicon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png",
+      "text_excerpt": "Skip to content ARS TECHNICA HOME SECTIONS FORUM SUBSCRIBE THEME SEARCH SIGN IN SLEEPLESS IN NEW JERSEY Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says. ASHLEY BELANGER – DEC 3, 2026 6:39 PM | 139 Drone image showing DataOne's Vineland data center. Credit: Sustain SJ Jason Hernandez’s 5-year-old daughter is losing sleep in the only home she’s ever known. Ever since Microsoft partnered with businesses to build a controversial DataOne data center less than a mile from their New Jersey home, the 24-hour noise not only shakes their walls but also her bed. Hernandez has complained to the county health department, citing noise ordinances meant to protect residents from such persistent disturbances. But they told him there was nothing they could do about the noise, which comes from the data center’s 62 gas generators, as well as exhaust systems and cooling fans. Defeated, he has tried to sound-proof her bedroom, but he finds that nothing keeps out the loud din, which sounds like “a distinctive combination of high-pitched squealing, continuous engine roaring, low-frequency rumbling, and tonal humming or whining.” So, he has banded together with neighbors to sue Microsoft and its partners, hoping that a court will intervene and force the companies to either solve their noise pollution problem or cease operations. Joining Hernandez in suing is Amber Ayrer, who lives even closer to the data center. Her daughter has special needs, and she sorely misses sitting on her porch ever since the data center’s noise became too much. Further, the disturbance has also rattled neighborhood dogs. Another neighbor suing, Sharon Freeman, said that her dogs no longer play in the yard and instead “pace back and forth indoors with the doors and windows shut, owing to the loud and vibratory noises,” the proposed class action complaint said. ARS VIDEO Not only are residents allegedly"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.45,
+      "category": "News",
+      "category_confidence": 0.89
+    }
+  },
+  {
+    "canonical_url": "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026",
+    "url": "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The best books of 2026 | Fiction | The Guardian"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026",
+      "status": 200,
+      "title": "The best books of 2026",
+      "description": "Unmissable novels from M John Harrison, Marlon James and Emma Cline. Plus standout biographies of James Baldwin, Barbara Cartland and Alexander the Great - our critics choose the best books of 2026",
+      "og_image": "https://i.guim.co.uk/img/media/304ad5a2fceccc5522c08c5d745b5bdd15621997/0_1485_3525_2820/master/3525.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fbdafeb609adedab1946d2f5561a9bc5",
+      "favicon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg",
+      "text_excerpt": "Skip to main content Skip to navigation Support the Guardian Fund independent journalism with $15 per month Make a year-end gift Print subscriptions Newsletters Sign in US The Guardian - Back to home The Guardian News Opinion Sport Culture Lifestyle Show more 2026 in Culture The best books of 2026 James Yates Unmissable novels from M John Harrison, Marlon James and Emma Cline. Plus standout biographies of James Baldwin, Barbara Cartland and Alexander the Great - our critics choose the best books of 2026 Tell us your favourite book of the year here Sat 5 Dec 2026 04.00 EST Share Prefer the Guardian on Google Fiction View image in fullscreen The Guardian’s fiction editor picks the highlights of the year, from Emma Cline’s bravura Switzy and Luke Kennard’s laugh-out-loud Black Bag to M John Harrison’s brilliantly strange Booker-winner The End of Everything. By Justine Jordan Read all fiction Memoir and biography View image in fullscreen The politics and passions of James Baldwin and John Berger; Michael Gambon, Dustin Hoffman and Sylvester Stallone on acting; plus Naz Shah and Gisèle Pelicot on finding courage in the darkest of days. Chosen by Fiona Sturges Read all memoir and biography Crime and thrillers View image in fullscreen Murder solved through crossword clues; new adventures for Miss Marple, James Bond and George Smiley; a thrilling debut set in 1970s Glasgow and more. Picked by Laura Wilson Read all crime and thrillers History and politics View image in fullscreen Tragic personal histories of the Russia-Ukraine and Syrian civil wars; the rise of the Nazi regime in Germany; a dark investigation into a young man’s death in London and a prize-winning study of Alexander the Great. Selected by John Simpson Read all history and politics Poetry View image in fullscreen An odyssey through London and LA, Patricia Lockwood returns, dispatches from the aftermath of a stroke, plus three dazzling debuts. Chosen by Rishi Dastidar Read all poetry Children’s books View image"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.53,
+      "category": "Books",
+      "category_confidence": 0.56
+    }
+  },
+  {
+    "canonical_url": "https://github.com/RinDig/icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GitHub - RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one · GitHub"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/RinDig/icm-architect",
+      "homepage": "",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "topics": [],
+      "stars": 6764,
+      "created_at": "2026-07-18T14:11:04Z",
+      "pushed_at": "2026-10-24T02:19:43Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/173111614?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/RinDig/icm-architect",
+      "status": 200,
+      "title": "GitHub - RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one - RinDig/icm-architect",
+      "og_image": "https://opengraph.githubassets.com/c032f105ccb12bb4d42670cdbc23b167f800336aa1c4ec4054a4aebda2e9993c/RinDig/icm-architect",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up RinDig icm-architect Repository navigation Code Issues 9 (9) Pull requests 7 (7) Actions Projects Security and quality Insights icm-architect Public Notifications Fork575 (575) Star6.8k (6.8k) main 4 Branches 0 Tags Code Latest commit RinDig Merge pull request #15 from RinDig/any-harness 8bc2f56 · History 13 Commits Folders and files Name Last commit message Last commit date assets/templates Make the skill work in any agent: AGENTS.md entry, scripts/, README references Make the skill work in any agent: AGENTS.md entry, scripts/, README scripts Make the skill work in any agent: AGENTS.md entry, scripts/, README LICENSE icm-architect: skill for designing and restructuring ICM workspaces README.md Make the skill work in any agent: AGENTS.md entry, scripts/, README SKILL.md Make the skill work in any agent: AGENTS.md entry, scripts/, README Repository files navigation README MIT license icm-architect An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in. Paper: Interpretable Context Methodology: Folder Structure as Agent Architecture (Van Clief & McDermott) Community: Clief Notes What it does Two modes: Build: extracts the structure already present in how you describe your work (the sta"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.03,
+      "category": "Developer Tools",
+      "category_confidence": 0.89
+    },
+    "screenshot": "shots/2026/12-06/github-com-rindig-icm-architect.jpg"
+  },
+  {
+    "canonical_url": "https://playdos.albertomartinfernandez.com/",
+    "url": "https://playdos.albertomartinfernandez.com/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "PLAY-DOS"
+      }
+    ],
+    "page": {
+      "final_url": "https://playdos.albertomartinfernandez.com/",
+      "status": 200,
+      "title": "PLAY-DOS",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://playdos.albertomartinfernandez.com/favicon.ico",
+      "text_excerpt": "PLAY-DOS SETUP ══════════════ Which graphics card do you have? 1. CGA Color Graphics Adapter 2. EGA Enhanced Graphics Adapter 3. Hercules Monochrome Graphics Card Use ↑↓ or 1-3, then press Enter: ↑↓ Move 1-3 Choose Enter OK"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.86,
+      "category": "Games",
+      "category_confidence": 0.84
+    }
+  },
+  {
+    "canonical_url": "https://github.com/shadcn/laravel-starter-kits",
+    "url": "https://github.com/shadcn/laravel-starter-kits",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GitHub - shadcn/laravel-starter-kits: Starter Kits for Laravel PHP, Laravel Rust and Laravel Go. Available for React, Vue and Svelte. Build using UI SDK. · GitHub"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/shadcn/laravel-starter-kits",
+      "homepage": "",
+      "description": "Starter Kits for Laravel PHP, Laravel Rust and Laravel Go. Available for React, Vue and Svelte. Build using UI SDK.",
+      "topics": [],
+      "stars": 159,
+      "created_at": "2026-12-04T12:20:44Z",
+      "pushed_at": "2026-12-04T13:17:33Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/124599?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/shadcn/laravel-starter-kits",
+      "status": 200,
+      "title": "GitHub - shadcn/laravel-starter-kits: Starter Kits for Laravel PHP, Laravel Rust and Laravel Go. Available for React, Vue and Svelte. Build using UI SDK.",
+      "description": "Starter Kits for Laravel PHP, Laravel Rust and Laravel Go. Available for React, Vue and Svelte. Build using UI SDK. - shadcn/laravel-starter-kits",
+      "og_image": "https://opengraph.githubassets.com/5b90482b8d84e2a4973fb8c7815c867cef842f64cc93a9b3fdc59122e8547c8c/shadcn/laravel-starter-kits",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up shadcn laravel-starter-kits Repository navigation Code Issues Pull requests Actions Security and quality Insights laravel-starter-kits Public Notifications Fork3 (3) Star159 (159) main 1 Branch 0 Tags Code Latest commit shadcn fix: hold the closing state of exit animations ff806c1 · History 4 Commits Folders and files Name Last commit message Last commit date .github ci: install pnpm for the php kits go-react fix: hold the closing state of exit animations php-react fix: hold the closing state of exit animations php-svelte fix: hold the closing state of exit animations php-vue fix: hold the closing state of exit animations rust-react fix: hold the closing state of exit animations scripts feat: init .gitignore feat: init LICENSE.md feat: init README.md docs: update README registry.json feat: init Repository files navigation README MIT license Laravel Starter Kits + UI SDK Laravel's starter kits, with their component layer built on UI SDK. Folder Backend Frontend php-react/ Laravel PHP React php-vue/ Laravel PHP Vue php-svelte/ Laravel PHP Svelte rust-react/ Laravel Rust React go-react/ Laravel Go React Laravel PHP Create an app with Laravel's own starter kit, then replace its interface with the UI SDK one: laravel new my-app --react cd my-app npx shadcn add shadcn/laravel-starter-kits/php-react Use --vue with php-vue, or --svelte with php-svelte, for the other kits. Laravel Rust Create an app with Laravel's Rust template, then add the UI SDK components and theme: laravel new my-app --rust cd my-app npx shadcn add shadcn/laravel-starter-kits/rust-react The template ships without login or settings pages, so the kit adds only the components under resources/js/components/ui and the theme in resources/css/app.css. Laravel Go Create an app with Laravel's Go template, then add the UI SDK components and theme: laravel new my-app --go cd my-app npx shadcn add shadcn/larave"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.85,
+      "category": "Developer Tools",
+      "category_confidence": 0.92
+    }
+  },
+  {
+    "canonical_url": "https://news.ycombinator.com/item?id=50744619",
+    "url": "https://news.ycombinator.com/item?id=50744619",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust | Hacker News"
+      }
+    ],
+    "page": {
+      "final_url": "https://news.ycombinator.com/item?id=50744619",
+      "status": 200,
+      "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust | Hacker News",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://news.ycombinator.com/y18.svg",
+      "text_excerpt": "Hacker Newsnew | past | comments | ask | show | jobs | submit login Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust (github.com/hyscaler) 94 points by Sid_Lmao 3 days ago | past | favorite | 80 comments help bovermyer 3 days ago | next [–] I'm curious, why do a drop-in replacement instead of something that has a migration tool? A lot of WordPress sites rely on plugins for core functionality, and I don't see a pathway for those to work with this. Not in a drop-in fashion, anyway. How would that work? reply Sid_Lmao 3 days ago | parent | next [–] The Idea behind making it a drop-in replacement is that you can switch quickly without a lot of migration work. For plugins we are porting them separately at https://github.com/hyscaler/HyScribe-Extensions/. It’s very early, but the plan is port as many open source plugins as we can. reply johnofthesea 2 days ago | root | parent | next [–] Most WP sites run on shared hosting. I wonder how can one drop-in custom binary there. reply Sid_Lmao 2 days ago | root | parent | next [–] It runs on a single userspace binary with no root needed, so it can work on shared hosts that let you run a process and reverse proxy to it. Classic PHP-only hosting won’t work, though. reply reactordev 2 days ago | root | parent | next [–] which most shared hosts don't let you do. reply petra 2 days ago | root | parent | prev | next [–] What's the business model? reply bonki 3 days ago | root | parent | prev | next [–] Who is going to maintain those rewritten plugins? I don't think this is a viable solution. I wish you luck, but I have my doubts about adoption. Wordpress really just needs to die in favor of something that's actually better with a real community, not just a rewrite in Rust. reply Sid_Lmao 3 days ago | root | parent | next [–] Agents of-course! reply basch 3 days ago | root | parent | next [–] Why not have the site just accept Wordpress plugins natively and translate it after upload instead of maintaining a libra"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.67,
+      "category": "Software Engineering",
+      "category_confidence": 0.65
+    }
+  },
+  {
+    "canonical_url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+    "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "A quote from Lawrence Lessig"
+      }
+    ],
+    "page": {
+      "final_url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "status": 200,
+      "title": "A quote from Lawrence Lessig",
+      "description": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of …",
+      "og_image": "",
+      "favicon": "https://simonwillison.net/favicon.ico",
+      "text_excerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via MCP. Build yours The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. — Lawrence Lessig, Against AI-shaming Posted 5th December 2026 at 6:14 am Recent articles Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026 Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026 Three LLM inflection points in twelve months - 24th November 2026 Ladybird's first alpha release - 23rd November 2026 This is a quotation collected by Simon Willison, posted on 5th December 2026. lawrence-lessig 11 ai 2,349 ai-ethics 349 Disclosures Colophon © 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.68,
+      "category": "Blog",
+      "category_confidence": 0.95
+    }
+  },
+  {
+    "canonical_url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The six biggest moments from Jensen Huang’s grilling in Congress – The Guardian"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments",
+      "status": 200,
+      "title": "The six biggest moments from Jensen Huang’s grilling in Congress",
+      "description": "The Nvidia CEO endured brutal questioning from Republicans and Democrats during a three-hour public hearing",
+      "og_image": "https://i.guim.co.uk/img/media/764eb49ec5719edcd4441d0d0b55d269a86f0327/433_0_4318_3456/master/4318.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d2445861badbbb56194d2d8d72524f35",
+      "favicon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg",
+      "text_excerpt": "Skip to main content Skip to navigation Support the Guardian Fund independent journalism with $15 per month Make a year-end gift Print subscriptions Newsletters Sign in US The Guardian - Back to home The Guardian News Opinion Sport Culture Lifestyle Show more UK US politics World Climate crisis Middle East Ukraine Football Newsletters Business Environment UK politics Science Tech Global development Obituaries View image in fullscreen Jensen Huang being sworn in to testify during a Senate banking, housing and urban affairs committee on Capitol Hill in Washington DC today. Photograph: Chip Somodevilla/Getty Images Jensen Huang The six biggest moments from Jensen Huang’s grilling in Congress The Nvidia CEO endured brutal questioning from Republicans and Democrats during a three-hour public hearing Nick Robins-Early Thu 3 Dec 2026 16.28 EST Share Prefer the Guardian on Google Jensen Huang faced tough questioning during a three-hour public hearing on Thursday, as members of the Senate banking committee pressed the chip mogul on the details of his affair with an alleged Chinese spy. The Nvidia CEO was also prodded over his company’s knowledge of its clients’ alleged chip smuggling to China and over the Trump administration’s efforts to reinstate Huang after his initial resignation. In a rare display of bipartisanship, Republican and Democratic senators grilled Huang over the scandal that has engulfed his company and threatened the stability of the US economy in recent weeks. Lawmakers at times grew agitated with Huang as he deflected questions with claims that he did not recall events or lacked information about Nvidia’s operations. Huang maintained throughout the hearing that he did not believe his actions threatened national security and that Nvidia was not intentionally involved in any wrongdoing, while senators threatened to prosecute the tech billionaire if it was later discovered he made false statements to the committee. Here are the six biggest moments and revelat"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.44,
+      "category": "News",
+      "category_confidence": 0.79
+    }
+  },
+  {
+    "canonical_url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+    "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops"
+      }
+    ],
+    "page": {
+      "final_url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+      "status": 200,
+      "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+      "description": "The economic leap over Alibaba’s previous dense small model is stark. Qwen4-35B-A3B costs $0.55 per Intelligence Index task—more than six times cheaper than Qwen3.8-27B’s $3.53—while posting major gains on agentic and scientific evaluations.",
+      "og_image": "https://images.ctfassets.net/jdtwqhzvc2n1/5kaScbOtghqxTBW6mY73Ur/1742f9bcdfa7fb0787f22f9588346545/Tiny_capybara_lifts_a_giant_purple_barbell__1_.png?w=800&q=75",
+      "favicon": "https://venturebeat.com/favicon.ico",
+      "text_excerpt": "The Independent Voice on AI Orchestration Infrastructure Data Security Technology More Newsletters Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops For enterprise leaders balancing data security against rising cloud AI bills, Qwen4-35B-A3B turns private, self-hosted automation from a major data-center investment into software that runs directly on the laptops Carl Franzen 11:44 am, PT, December 4, 2026 Credit: VentureBeat made with OpenAI ChatGPT-Images-2.6 Alibaba released Qwen4-35B-A3B on Hugging Face and ModelScope, introducing the first open-weight model in its fourth-generation family under the permissive Apache 2.0 license. Following the closed Qwen4-Max flagship launched in mid-November, Qwen4-35B-A3B packs native text, image, and video understanding alongside a 1-million-token context window into a sparse Mixture-of-Experts (MoE) footprint that activates just 3 billion parameters per token. In its official launch announcement on X, @Alibaba_Qwen stated that Qwen4-35B-A3B \"outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size,\" adding that it \"runs on a single GPU when quantized.\" Independent testing from Artificial Analysis backs up the efficiency pitch: Qwen4-35B-A3B now sits on the Pareto frontier for both total and active parameters, scoring higher on the Artificial Analysis Intelligence Index than any other model under 150 billion total parameters or 5 billion active parameters while averaging $0.55 per task. Perhaps most importantly for consumers and businesses, Qwen4-35B-A3B uses only a small fraction of its neural network on any given task and stores much of its reference data on a computer’s standard drive rather than crowding expensive working memory, it runs on everyday business hardware. According to Unsloth’s deployment guide and early hardware testing from MLQ.ai, compressed versions of the model require roughly 18 GB to 25 GB of memory — small enough to run"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.13,
+      "category": "Technology",
+      "category_confidence": 0.8
+    }
+  },
+  {
+    "canonical_url": "https://gradientvault.github.io/",
+    "url": "https://gradientvault.github.io",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Gradient Vault"
+      }
+    ],
+    "page": {
+      "final_url": "https://gradientvault.github.io/",
+      "status": 200,
+      "title": "Free CSS Gradients & Generator | Gradient Vault",
+      "description": "Explore 306 linear and radial CSS gradients. Copy ready-to-use CSS, download PNGs, or customize a blend in the gradient generator.",
+      "og_image": "https://gradientvault.github.io/brand/social.png",
+      "favicon": "https://gradientvault.github.io/brand/favicon.png",
+      "text_excerpt": "New Linear Radial Popular Random Create Likes 0 Free CSS gradients Explore 306 linear and radial CSS gradients. Copy ready-to-use CSS, download PNGs, or customize a blend in the gradient generator. View gradient Electric Blue #0652DD #4BCFFA 1 View gradient Midnight Sea #0F2027 #203A43 #2C5364 0 View gradient Violet Hour #8E2DE2 #4A00E0 0 View gradient Peach Sorbet #FF9A8B #FF6A88 #FF99AC 0 View gradient Northern Lights #11998E #38EF7D 0 View gradient Cherry Cola #F00000 #DC281E #490000 0 View gradient Cotton Candy #A18CD1 #FBC2EB 0 View gradient Golden Hour #F7971E #FFD200 0 View gradient Deep Space #434343 #000000 0 View gradient Ocean Drive #2E3192 #1BFFFF 0 View gradient Rose Quartz #F4C4F3 #FC67FA 0 View gradient Forest Mist #5A3F37 #2C7744 0 View gradient Sunset Boulevard #FF512F #DD2476 0 View gradient Arctic Glow #74EBD5 #ACB6E5 0 View gradient Plum Wine #C33764 #1D2671 0 View gradient Lemon Lime #DCE35B #45B649 0 View gradient Soft Sky #E0EAFC #CFDEF3 0 View gradient Cosmic Fusion #FF00CC #333399 0 View gradient Glacier Shadow #071B52 #2357C6 0 View gradient Lagoon Shadow #00313D #006D77 0 View gradient Hydrangea Shadow #343285 #7961CB 0 View gradient Dusk Shadow #100E29 #302B65 0 View gradient Denim Shadow #0A1A2F #23456A 0 View gradient Reef Shadow #005477 #009FC2 0 Show more gradients CSS Open a gradient. Copy its CSS or download a PNG. Find a color mood All Blue Pink Green Warm Dark Find a gradient for your next project Explore color blends for website backgrounds, buttons, cards, and artwork. Start with a color filter to narrow the collection, then open a gradient to see its HEX colors and find similar combinations. Linear and radial gradients Linear gradients blend colors along an angle and work well across wide sections. Radial gradients spread outward from a point, making them useful for glows and soft highlights. Copy, download, or customize Copy a gradient’s CSS to use it as a background on the web, or download a 1920 × 1080 PNG for a design tool."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.9,
+      "category": "Design Tools",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487",
+    "url": "https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people"
+      }
+    ],
+    "page": {
+      "final_url": "https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://apnews.com/favicon.ico",
+      "text_excerpt": "apnews.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a65bf3af3c38eb4a Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.21,
+      "category": "News",
+      "category_confidence": 0.93
+    }
+  },
+  {
+    "canonical_url": "https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html",
+    "url": "https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "[no title]"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html",
+      "status": 403,
+      "title": "nytimes.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.nytimes.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.47,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.61
+    }
+  },
+  {
+    "canonical_url": "https://www.macstories.net/notes/remctl-2-8-brings-a-raycast-extension-for-fast-keyboard-driven-reminders-access/",
+    "url": "https://www.macstories.net/notes/remctl-2-8-brings-a-raycast-extension-for-fast-keyboard-driven-reminders-access/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "MacStories: RemCTL 2.8 Brings a Raycast Extension for Fast, Keyboard-Driven Reminders Access"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.macstories.net/notes/remctl-2-8-brings-a-raycast-extension-for-fast-keyboard-driven-reminders-access/",
+      "status": 200,
+      "title": "RemCTL 2.8 Brings a Raycast Extension for Fast, Keyboard-Driven Reminders Access",
+      "description": "Earlier this year, I released RemCTL, a CLI for people and agents to unlock the full feature set of Apple’s Reminders app in your AI app of choice. While other Reminders CLIs and custom MCP integrations existed before, I wanted to make one that exposed every single feature of the modern Reminders experience to agents.",
+      "og_image": "https://cdn.macstories.net/images/uploads/2026/12/03/remctl-raycast-hero-1796312313407-d549787a5a.png",
+      "favicon": "https://www.macstories.net/wp-content/themes/macstories4/images/apple-touch-icon-152x152-precomposed.png",
+      "text_excerpt": "BECOME A CLUB MEMBER Exclusive stories, newsletters, Discord, and discounts. ABOUT CLUB PODCASTS SHORTCUTS SETUPS SECTIONS iOS 27 APPS STORIES SIGN IN DARK LIGHT AUTOMATIC MacRemote: Connect Any Agent to Your Mac’s Tools, Now Free and Open Source My T3 Code Setup to Build an iOS App with a Fleet of Macs, Agents, and Different Providers Tripod Is the Best New Podcast App I’ve Tried in a Long Time (With an Excellent Queue System) THIS WEEK'S SPONSOR:Astropad Workbench Remote desktop and terminal for AI agents. Free to use for 20 minutes/ day. DEC 3, 2026 — 15:42 CUT RemCTL 2.8 Brings a Raycast Extension for Fast, Keyboard-Driven Reminders Access By Federico Viticci Earlier this year, I released RemCTL, a CLI for people and agents to unlock the full feature set of Apple’s Reminders app in your AI app of choice. While other Reminders CLIs and custom MCP integrations existed before, I wanted to make one that exposed every single feature of the modern Reminders experience to agents. I’ve released several updates to RemCTL since launch, and I can confidently say that no other CLI or MCP server comes close to the feature coverage of RemCTL. From iMessage triggers to list templates or rich links, every little-known feature of Reminders is covered in RemCTL, and your agent can use it. Like my other projects, RemCTL now comes with an MCP server, which supports the latest MCP spec and has been reviewed for security by Claude Mythos since I got access to the model a few days ago. Extensive documentation is available in the repo. If you don’t want to use the CLI, you can now easily connect RemCTL to Claude or Codex locally or, even better, bridge it to MacRemote and access it from any cloud agent, such as Dots or Claude Duet. However, with the latest release of RemCTL, there is one more way to manage your reminders on the Mac: a Raycast extension. The extension has been submitted for review to Raycast, and it’s not available yet in Raycast’s official extension gallery, but if you"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.02,
+      "category": "Developer Tools",
+      "category_confidence": 0.53
+    },
+    "screenshot": "shots/2026/12-06/www-macstories-net-notes-remctl-2-8-brings-a-raycast-extension-for-fast-keyboard.jpg"
+  },
+  {
+    "canonical_url": "https://www.scootch.dev/",
+    "url": "https://www.scootch.dev/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": ""
+      }
+    ],
+    "page": {
+      "final_url": "https://www.scootch.dev/",
+      "status": 200,
+      "title": "Scootch — Design QA inspector for agent-built React apps",
+      "description": "Scootch is a free, open source design inspector for React. Tweak spacing, type, colour and more in the browser against your tokens, and hand the notes to your AI agent for faster design feedback.",
+      "og_image": "https://scootch.dev/opengraph-image.png?opengraph-image.1v3qby_mj2-5s.png",
+      "favicon": "https://www.scootch.dev/favicon.ico?favicon.1jplxcpk9k6ca.ico",
+      "text_excerpt": "Documentation ↗ Changelog ↗ Install + + + + Precision design feedback for agent- built projects⁠ ( A ) Fine-tune values intuitively ( B ) See your tokens in context ( C ) Measure and mark up easily ( D ) Leave comments with context Scootch cuts design QA in half by bringing the design environment into your code. Change spacing, type, colour and more straight on the page, checked against your own tokens. No more round-tripping when you can just have accurate, contextual feedback. 180 40 div.ss-hero-about Spacing Margin Padding 316 × 256 W px H px Display Block Flex Grid None px Fill Border Comment 92 56 Spacing Margin Padding 518 × 195 ( A ) Fine-tune values intuitively Tweak your code like a design file + + + + Click any element and change its spacing, layout, type, fill and more. Drag a value, type one, or pick a token; it all renders live on the page, and registers as a note for your agent to pick up. You can now use years of design-tool muscle memory straight in the build. Type .title-display title-display 120/100 title-blocky 120/100 title-grotesk 120/100 ( B ) See your tokens in context Use your design system to catch outliers + + + + Scootch pulls your actual CSS tokens and checks every value on the page against them, so you can tell at a glance what belongs and what your agent just... made up. Works with Tailwind v4 and most token conventions out of the box. You can also use this freely even if you don’t have a system (I won’t judge). Strokes Stroke 1 ( C ) Measure and mark up easily A squiggle is worth a thousand words + + + + You know the primal designer urge to drag a ruler out and check if everything aligns... well, you can just do that now. Also, mark up anything you need and attach a comment to it so you can easily tell your robot what on earth you’re actually talking about. Comment ( D ) Leave comments with context Stick a note on simply anything + + + + Drop a comment pinned to any element, with or without value changes attached. Every note gets a num"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.23,
+      "category": "Developer Tools",
+      "category_confidence": 0.52
+    },
+    "screenshot": "shots/2026/12-06/www-scootch-dev.jpg"
+  },
+  {
+    "canonical_url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+    "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Kyle Cascade - Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop"
+      }
+    ],
+    "page": {
+      "final_url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "status": 200,
+      "title": "Kyle Cascade - Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+      "description": "The other day I was scraping the National Weather Service API so that I could have emergency weather alerts on the e-ink dashboard on my wall, you know, as you …",
+      "og_image": "",
+      "favicon": "https://kyle.cascade.family/images/favicon-32x32.png",
+      "text_excerpt": "Kyle Cascade Some guy's blog About → Subscribe → RECENT POSTS Solving the k8s-1m Problem Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop We Used to Call Them Quiche Eaters Building Clippy2027, A Silly Game What Happens When AI Replaces Everyone's Thinking? All Posts → Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop Intro The other day I was scraping the National Weather Service API so that I could have emergency weather alerts on the e-ink dashboard on my wall, you know, as you do. But I got to thinking, how much additional load am I adding to this free service? Not a lot of course, but why do I have to poll anyway? I Hate Polling I hate polling. It is just so wasteful in the majority of cases. I cringe when I think of the billions upon billions of things that are polling some system, only because there is no convenient way to get a push. The only polling I can get behind is when NICs automatically transition from events to polling in high frames-per-second situations. This is what Linux’s NAPI does. When the first interrupt under load masks further interrupts, the driver starts polling the receive ring in batches. This reduces load, but only because in heavy traffic we know there will always be work to do. Otherwise it falls back to interrupt mode. Other than that case, most polling is just wasteful and sucks. How To Turn Any HTTP Poller Into A Push I really like my friend Joey’s solution to “getting rid of all the pollers”: vwatch. vwatch can sit in front of any versioned artifact (anything with an ETag, hash, or version: a Docker registry, S3, a versioned API) and centralize the notifications (or polling) in one place, so all the clients can do a normal blocking HTTP connection instead of polling. It takes the load off your main app by allowing you to infinitely scale the number of watchers. Why can’t every National Weather Service API customer just keep an open connection and get a push/interrupt when there is bad "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.68,
+      "category": "Software Engineering",
+      "category_confidence": 0.68
+    }
+  },
+  {
+    "canonical_url": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/",
+    "url": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Humanity Has Reached Its Upper Bound in Math - The Atlantic"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.theatlantic.com/favicon.ico",
+      "text_excerpt": "Please hold a moment… We’re just confirming your site connection is secure. This helps protect our site and our users. Thanks for your patience. Cloudflare Ray ID: a65bf3c5dcb1c980 Back to The Atlantic"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.3,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.66
+    }
+  },
+  {
+    "canonical_url": "https://x.com/Acyn/status/2128521225047790006",
+    "url": "https://x.com/Acyn/status/2128521225047790006",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Acyn on X: \"Warner: You must have been aware that the president and his family, Lutnick and his family were all investors in your company. Huang: I did not.\" / X"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/Acyn/status/2128521225047790006",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.38,
+      "category": "News",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "I 140 datacentre in progetto nel Regno Unito userebbero il 51% dell'elettricità del 2025"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
+      "status": 200,
+      "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
+      "description": "The UK’s datacentre pipeline is the biggest in Europe and could consume 153TWh of electricity each year, analysis finds",
+      "og_image": "https://i.guim.co.uk/img/media/d84a6bf908db0c0abc5013ac73fb7b4a7918c7c2/385_0_4819_3854/master/4819.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=276b67e981416df49f061e5ff91e92ab",
+      "favicon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg",
+      "text_excerpt": "Skip to main content Skip to navigation Support the Guardian Fund independent journalism with $15 per month Make a year-end gift Print subscriptions Newsletters Sign in US The Guardian - Back to home The Guardian News Opinion Sport Culture Lifestyle Show more World Europe US news Americas Asia Australia Middle East Africa Inequality Global development View image in fullscreen Campaigners in Edinburgh were part of a Europe-wide protest that brought together more than 75 groups, according to organisers. Photograph: Cameron Scott/Zuma Press Wire/Shutterstock Datacentres - UK Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use The UK’s datacentre pipeline is the biggest in Europe and could consume 153TWh of electricity each year, analysis finds Ajit Niranjan, Luke Barratt, Nico Schmidt and Ella Joyner Fri 4 Dec 2026 02.00 EST Share Prefer the Guardian on Google Plans to build 140 datacentres in the UK could leave the sector using more than half the electricity used by the whole country in 2025, an investigation has found. The UK’s datacentre pipeline is the biggest in Europe, the Guardian and SourceMaterial found in a collaborative analysis by European media outlets of documents relating to 2,900 active and planned facilities. New datacentres are projected to use 153 terawatt hours (TWh) of electricity every year if developers realise all announced plans. In such a scenario – at the upper end of fears about the AI boom – the hunger for electricity would bring datacentre consumption to 165TWh, equivalent to 51% of the UK’s total electricity usage last year. Developers across Europe plan to build more than 800 datacentres in the years ahead, pumping out an estimated 116m more tonnes of planet-heating gas each year, the analysis led by InvestigateEurope with a dozen media partners, including the Guardian, revealed on Thursday. The extra carbon pollution could be as great as the annual emissions of Belgium. View image in fullscreen A"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.51,
+      "category": "News",
+      "category_confidence": 0.93
+    }
+  },
+  {
+    "canonical_url": "https://xn--gckvb8fzb.com/how-i-publish-this-website/",
+    "url": "https://xn--gckvb8fzb.com/how-i-publish-this-website/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "How I Publish This Website"
+      }
+    ],
+    "page": {
+      "final_url": "https://xn--gckvb8fzb.com/how-i-publish-this-website/",
+      "status": 200,
+      "title": "How I Publish This Website",
+      "description": "… and how you can publish your own!",
+      "og_image": "https://xn--gckvb8fzb.com/how-i-publish-this-website/social.14c9932ce07033689546e191e9447c03.jpg",
+      "favicon": "https://xn--gckvb8fzb.com/favicons/favicon.d9eac583d07315cdf4ce52d975a4c25b3929c38801ada2764ff10e174c91eb44.ico",
+      "text_excerpt": "Please disable JavaScript by default and only enable on websites you trust. You have been warned. Journal Updates Guides Reviews Make Now Projects Desk Computer Keyboard Command Line Infrastructure EDC Phone Camera Audio Workout Coffee Travel Luggage Belongings Locations Library Bookmarks Contact Odysee YouTube Source Code GitHub FAQ Support RSS How I Publish This Website … and how you can publish your own! Pro tip: If you have no interest in all the details, feel free to skip ahead to the Summary for a digestible tl;dr. Every now and then I receive an e-mail asking how this website is built, how it is hosted, where to find the “theme”, and, most frequently, why the photos look the way they do, and since the answer to all these questions tends to be longer than a quick reply allows, I figured I’d write it down once so that I can point people here instead of typing out the same things over and over again. The setup behind this journal is fairly simple, in the sense that there are no containers, or managed database, or serverless functions, and there’s no third-party CMS involved. This website is basically just a pile of Markdown that gets turned into HTML by a static site generator, and that gets delivered to you via a CDN and a single virtual machine. Between me writing the Markdown and you reading the rendered HTML there is a CI pipeline that ties all of this together. Note: What that pile of Markdown turns into, and how it reaches you, did change rather thoroughly in the autumn of this year, however, and since the setup I ran for years explains most of the decisions behind the one I run today, this post covers both of them, the old (and much more simple) setup first and the current one after it. How it used to work The version described below ran, with small changes along the way, for years, and it’s probably the one that everyone who’s starting out fresh would consider. It’s simple to set up, it’s easy to maintain and it doesn’t cost a ton of money to run. Layout"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.6,
+      "category": "Software Engineering",
+      "category_confidence": 0.49
+    }
+  },
+  {
+    "canonical_url": "https://x.com/nicoloboschi/status/2128511684197183957",
+    "url": "https://x.com/nicoloboschi/status/2128511684197183957",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "nicoloboschi: Thoughts on AI memory systems from Hindsight's lead engineer"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/nicoloboschi/status/2128511684197183957",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.93,
+      "category": "Software Engineering",
+      "category_confidence": 0.5
+    }
+  },
+  {
+    "canonical_url": "https://latejuly.substack.com/p/were-all-a-man-named-george-russell",
+    "url": "https://latejuly.substack.com/p/were-all-a-man-named-george-russell",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "We’re All A Man Named George Russell Now - by Nicole Simone"
+      }
+    ],
+    "page": {
+      "final_url": "https://latejuly.substack.com/p/were-all-a-man-named-george-russell",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://latejuly.substack.com/favicon.ico",
+      "text_excerpt": "latejuly.substack.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a65bf3e2ea5fc64f Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.26,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://prospect.org/2026/12/04/how-biggest-financial-crisis-bond-villain-masterminded-ai-bubble/",
+    "url": "https://prospect.org/2026/12/04/how-biggest-financial-crisis-bond-villain-masterminded-ai-bubble/",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble - The American Prospect"
+      }
+    ],
+    "page": {
+      "final_url": "https://prospect.org/2026/12/04/how-biggest-financial-crisis-bond-villain-masterminded-ai-bubble/",
+      "status": 200,
+      "title": "How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble - The American Prospect",
+      "description": "Magnetar assembled and then shorted $40 billion in toxic subprime bonds. Then they met Jensen Huang’s ski bum son-in-law, and built an even more precarious house of cards.",
+      "og_image": "https://prospect.org/wp-content/uploads/2026/12/Tkacik-Magnetar-AI-bubble-120426.jpg",
+      "favicon": "https://prospect.org/wp-content/uploads/2025/08/cropped-favicon-32x32.png",
+      "text_excerpt": "Skip to content Menu The American Prospect Ideas, Politics & Power Subscribe Donate Newsletters Open Search ELECTION 2026 AI & DATA CENTERS WAR IN IRAN ICE IN THE MAGAZINE Home / Power / How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble POSTED IN MONEY, POLITICS, AND POWER How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble Magnetar assembled and then shorted $40 billion in toxic subprime bonds. Then they met Jensen Huang’s ski bum son-in-law, and built an even more precarious house of cards. BY MAUREEN TKACIK DECEMBER 4, 2026 Make us preferred on Google Bluesky XMore Ole_CNX/iStock This article was featured in the Daily Prospect newsletter. Sign up for it here. By some metrics, the Great Financial Crisis turned 21 this year, because 2005 was the year housing prices indisputably stopped going up, and some arbitrage geniuses in Chicago founded the hedge fund Magnetar Capital. The housing collapse should have triggered a medium-sized market crash, but the Chicago guys had to turn it into a full-blown system-wide apocalypse. What the Chicago guys and other insiders understood in 2005 was that all of the housing financial plays in the market at that time were wholly dependent upon sustained annual house price appreciation of, at minimum, 5 to 7 percent. The moment prices stopped rising, a bloodbath of some order was inevitable. That fall, following a tour of cooling housing boomtowns, the then-ubiquitous CNBC character Bill Gross even tried to warn the public a recession was coming for this very reason: Credit rating agencies had been stamping “Triple A” on massive pools of iffy loans doled out to people who wouldn’t qualify for a Columbia House CD club subscription, solely because the overall risk of mortgage bond default was remote so long as home prices continued to climb as they had since President Bush’s dad was in the White House. Double your impact A generous donor has offered to match your gift for this week only. Dona"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.84,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.47
+    }
+  },
+  {
+    "canonical_url": "https://chrismorgan.info/atom%3Erss",
+    "url": "https://chrismorgan.info/atom%3Erss",
+    "found_at": "2026-12-06T14:23:09+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Atom is better than RSS, in ways that matter — Chris Morgan"
+      }
+    ],
+    "page": {
+      "final_url": "https://chrismorgan.info/atom%3Erss",
+      "status": 200,
+      "title": "Atom is better than RSS, in ways that matter — Chris Morgan",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://chrismorgan.info/favicon.ico",
+      "text_excerpt": "Atom is better than RSS, in ways that matter Draft: started 2026-04-10 • Tagged /atom, /rss Still needs some polish, a new section, and testing to demonstrate my case. My feeds are Atom feeds. Everyone with knowledge agrees that Atom is technically superior to RSS. Everything should have switched to it twenty years ago. All feed readers support Atom just fine (except in podcasts, for no good reason). Unfortunately, many people continued to write and choose RSS, whether from ignorance of Atom (please stop calling feeds “RSS”!), or from figuring it doesn’t really matter in the end. Most of the differences are surface-level, or in practice not a problem: RSS uses a stupid date format? Doesn’t really affect people much. RSS doesn’t specify content encoding, so it’s ambiguous as to whether <description> is text or HTML? Used to be a problem, but these days everyone emits and assumes HTML. In fact, RSS 2.0 specs settled on it being HTML, though people often use the unreasonably-popular, wonkily-versioned, horribly-named content:encoded to mean that, even though that’s not what it was supposed to mean. RSS is a travesty and the name refers to nine mutually-incompatible formats, published by a variety of different and competing organisations sometimes even using the same version numbers? Meh, just ignore the XML namespaces, be sloppy, the feeds you want to cope with will be worse. Resign yourself, it’ll be easier in the long run. Seriously, you may even be able to get away with forgetting that RSS is supposed to be XML. But what few realise is that some of the differences matter. That due to inconsistent treatment and usage, some reasonable content cannot reliably be expressed in RSS, whereas it’s unambiguous in Atom and should always work fine (and if it doesn’t, it’s unambiguously a bug). So let’s talk about the cases that matter. I would like to convince people to prefer Atom for useful reasons, rather than merely ideological purity. I want RSS dead. Title encoding seman"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.31,
+      "category": "Blog",
+      "category_confidence": 0.46
+    }
+  }
+]
