@@ -1,0 +1,1833 @@
+[
+  {
+    "canonical_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50867875",
+        "title": "The abc conjecture [pdf]",
+        "discussion_url": "https://news.ycombinator.com/item?id=50867875",
+        "score": 322,
+        "comments": 311,
+        "created_at": "2026-12-12T18:11:14Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/openai/math",
+      "homepage": "",
+      "description": "",
+      "topics": [],
+      "stars": 19272,
+      "created_at": "2026-10-06T21:47:02Z",
+      "pushed_at": "2026-12-12T17:28:33Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "status": 200,
+      "title": "math/preprints/The-abc-conjecture-December-11-2026/paper.pdf at main · openai/math",
+      "description": "Contribute to openai/math development by creating an account on GitHub.",
+      "og_image": "https://opengraph.githubassets.com/091770577ec61ee640ae2ab35e8cca798e14431d4bd7a341f5693a14266beff0/openai/math",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up openai math Repository navigation Code Pull requests Actions Security and quality Insights Files main .github lean preprints A-C1-Counterexample-to-the-Entropy-Conjecture-September-25-2026 A-CH-Obstruction-to-a-Prescribed-Categoricity-Threshold-September-24-2026 A-Capacity-Criterion-for-Four-State-Potts-Reconstruction-on-Trees-October-5-2026 A-Charged-Reduction-of-the-Spacetime-Penrose-Inequality-in-Spatial-Dimensions-at-Least-Four-October-5-2026 A-Codimension-One-Bound-for-the-Singular-Set-of-a-Stationary-Integral-Varifold-October-5-2026 A-Complete-Local-Domain-Without-a-Small-Cohen-Macaulay-Module-September-23-2026 A-Conditional-Reduction-for-Algebraic-Kuga-Satake-Correspondences-September-10-2026 A-Coulomb-Ground-State-Density-without-Kohn-Sham-Ensemble-Representation-September-25-2026 A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Characteristic-Two-September-23-2026 A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Odd-Characteristic-September-26-2026 A-Counterexample-to-Kuroshs-Division-Ring-Problem-September-23-2026 A-Counterexample-to-Rysers-Covering-Conjecture-September-23-2026 A-Counterexample-to-Walls-D2-Problem-October-6-2026 A-Counterexample-to-the-Group-Ring-Determinant-Conjecture-September-23-2026 A-Counterexample-to-the-Infinite-Matroid-Packing-Covering-Conjecture-September-24-2026 A-Cyclic-Polytabloid-Proof-of-Saxls-Conjecture-September-24-2026 A-Direct-Proof-of-Optimal-Max-Cut-Hardness-September-23-2026 A-Fixed-Particle-Test-for-Computation-in-a-Forced-Viscous-Flow-September-27-2026 A-Fock-space-inequality-and-the-Laughlin-spectral-gap-September-24-2026 A-Fully-Polynomial-Randomized-Approximation-Scheme-for-Perfect-Matchings-in-General-Graphs-September-23-2026 A-Gepner-stability-condition-on-every-smooth-quintic-threefold-September-24-2026 A-Limiting-Satisfiability-Threshold-for-Every-Fixed-Clause-Size-September-25-"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.08,
+      "category": "Research",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50867581",
+        "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+        "discussion_url": "https://news.ycombinator.com/item?id=50867581",
+        "score": 146,
+        "comments": 22,
+        "created_at": "2026-12-12T17:42:47Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "status": 200,
+      "title": "oss-security - MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key\n recovery, pre-auth DoS, and more",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.openwall.com/favicon.ico",
+      "text_excerpt": "Products Services Publications Resources What's new Follow @Openwall on Twitter for new release announcements and other news [<prev] [next>] [day] [month] [year] [list] Message-ID: <CAHhJDrfNLGrP35vxUFWdsVeSR3xn6TG-978mtZq8y6nYMTzO-g@mail.gmail.com> Date: Sat, 12 Dec 2026 09:22:04 +0300 From: Mohammed al-Ramadany <me@...jective.work> To: oss-security@...ts.openwall.com Subject: MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more Hi, A note on topicality first: mt_wifi is MediaTek's proprietary Wi-Fi access point driver, not open source software. I'm posting here because it ships in the stock firmware of many routers that people on this list run or support (GL.iNet, ASUS, Xiaomi, TP-Link, Cudy and others), and because the practical fix for many of them is to move to OpenWrt and the open source mt76 driver. If that is off-topic, please drop this message. Unlike mt76, mt_wifi does not use hostapd: it runs authentication, the 4-way handshake, SAE and WPS inside the kernel. The issues below were run over the air against my own GL.iNet GL-MT6000 on firmware 4.11.4 (mt_wifi 7.6.7.1), from a device that does not know the Wi-Fi password. This is published without prior coordination. 1. Authentication bypass (WPA3 and WPA2), in two steps. a. An association request that carries a WPS vendor element (dd 04 00 50 f2 04) is accepted without validating its RSN element, on any network with a visible SSID that is not WEP/TKIP-only. WPS does not have to be enabled. b. A refused association leaves its AKM on the station entry. A second association through (a) then starts a 4-way handshake in which the PMK is 32 zero bytes and both addresses are 00:00:00:00:00:00. Message 1 is never sent, but the ANonce comes from GenRandom(), which is PRF-SHA1 keyed with 32 zero bytes over a MAC address and jiffies. The tick is recovered from any ordinary message 1. The handshake completed after 32 to 40 guesses, followed by a DHCP lease. Works on WPA3"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.46,
+      "category": "Software Engineering",
+      "category_confidence": 0.5
+    }
+  },
+  {
+    "canonical_url": "https://github.com/McFredward/TableTop-Beamer",
+    "url": "https://github.com/McFredward/TableTop-Beamer",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50867196",
+        "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+        "discussion_url": "https://news.ycombinator.com/item?id=50867196",
+        "score": 157,
+        "comments": 29,
+        "created_at": "2026-12-12T17:02:50Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/McFredward/TableTop-Beamer",
+      "homepage": "",
+      "description": "Atmospheric projection mapping for tabletop board games.",
+      "topics": [],
+      "stars": 170,
+      "created_at": "2026-03-25T17:05:22Z",
+      "pushed_at": "2026-12-11T23:02:21Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/19377640?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/McFredward/TableTop-Beamer",
+      "status": 200,
+      "title": "GitHub - McFredward/TableTop-Beamer: Atmospheric projection mapping for tabletop board games.",
+      "description": "Atmospheric projection mapping for tabletop board games. - McFredward/TableTop-Beamer",
+      "og_image": "https://opengraph.githubassets.com/13356de85f41a5502e434a97d92b0a630a9ab0d3ef40714d2c2436fde37d46d9/McFredward/TableTop-Beamer",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up McFredward TableTop-Beamer Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights TableTop-Beamer Public Notifications Fork9 (9) Star170 (170) master 8 Branches 61 Tags Code Latest commit McFredward Release TT-Beamer 2.2.1 with AI Xeno polish, off-board Bio-Iris scan … 13d817e · History 2,496 Commits Folders and files Name Last commit message Last commit date .planning Removed temporary folder config feat(xeno-ai): default playstyle to Tactical, cancel active scan on U… docs Release TT-Beamer 2.2.0 with 24-class Nemesis vision model, Lockdown … readme-assets docs: update README and docs with optional AI Xeno Player, demo GIF, … resources fix(xeno-ai): click-free scanner audio, single-pad well detection, au… scripts fix(xeno-ai,lockdown): clamp scrolled tooltips, rename Ambience, room… src Release TT-Beamer 2.2.1 with AI Xeno polish, off-board Bio-Iris scan … test fix(vision): harden Nemesis self-destruct track empty detection and p… .gitattributes Normalize Pi launcher line endings on Windows .gitignore feat(xeno-ai): add Xeno sound effects & on-the-fly deep creepy neural… CHANGELOG.md Release TT-Beamer 2.2.1 with AI Xeno polish, off-board Bio-Iris scan … LICENCE Continued READE, added LICENSE, added two new dem videos README.md Release TT-Beamer 2.2.1 with AI Xeno polish, off-board Bio-Iris scan … index.html Harden Xeno cube trigger retention, show AI option by default, and ad… output.html Verify projected room outlines and hide the idle output cursor package-lock.json Release TT-Beamer 2.2.1 with AI Xeno polish, off-board Bio-Iris scan … package.json Release TT-Beamer 2.2.1 with AI Xeno polish, off-board Bio-Iris scan … server.mjs fix(vision): harden Nemesis self-destruct track empty detection and p… start.bat fix(49-gap-closure-3): use temp dispatcher .bat for self-detach (side… start.ps1 Offer verified GitHub release u"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.91,
+      "category": "Games",
+      "category_confidence": 0.84
+    }
+  },
+  {
+    "canonical_url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+    "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50866496",
+        "title": "Southern Ocean nears shell-dissolving threshold",
+        "discussion_url": "https://news.ycombinator.com/item?id=50866496",
+        "score": 153,
+        "comments": 173,
+        "created_at": "2026-12-12T15:44:21Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.science.org/favicon.ico",
+      "text_excerpt": "www.science.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a68f8ea92a358a19 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.3,
+      "category": "Science",
+      "category_confidence": 0.92
+    }
+  },
+  {
+    "canonical_url": "https://wherewelive.bogachev.fr/",
+    "url": "https://wherewelive.bogachev.fr/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50866224",
+        "title": "Where we live, and where we don't",
+        "discussion_url": "https://news.ycombinator.com/item?id=50866224",
+        "score": 119,
+        "comments": 49,
+        "created_at": "2026-12-12T15:10:30Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://wherewelive.bogachev.fr/",
+      "status": 200,
+      "title": "Where We Live, and Where We Don’t",
+      "description": "People live on 16% of the world’s land. A 3D globe of where we live and why the rest is empty.",
+      "og_image": "https://wherewelive.bogachev.fr/og.png",
+      "favicon": "https://wherewelive.bogachev.fr/favicon.svg",
+      "text_excerpt": "Where we live, and where we don’t 84% LOADING THE MAP, 99%"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.56,
+      "category": "Art & Design",
+      "category_confidence": 0.53
+    }
+  },
+  {
+    "canonical_url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+    "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50864711",
+        "title": "What the old internet was and why it was better",
+        "discussion_url": "https://news.ycombinator.com/item?id=50864711",
+        "score": 118,
+        "comments": 154,
+        "created_at": "2026-12-12T11:29:24Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "status": 200,
+      "title": "What the Old Internet Was and Why It Was better",
+      "description": "People lament the loss of the old internet. And when you l ook at it objectively, it really was better.",
+      "og_image": "https://www.plainmeaning.com/og/what-the-old-internet-was-and-why-it-was-better-og.jpg",
+      "favicon": "https://www.plainmeaning.com/plain-meaning-favicon.jpg",
+      "text_excerpt": "Plain Meaning ← Back to Main Page What the Old Internet Was and Why It Was better by Jeremy C. Money · August 5, 2026 A picture of a computer lab. Source from Wikimedia Commons. If you search \"bring back the old internet\" today, you'll find thousands of people saying it. From essays to comment sections and even on the platforms they're complaining about. The phrase entered wide circulation around 2020 with multiple mainstream online writers focusing on the idea that the internet changed for the worse. What people mean by the sentiment revolves around the viewpoint that the web from the late 1990s through the 2000s was a freer and more interesting place. That era was filled with independent message boards, personal websites, blogs you found through other blogs, and search engines whose whole function was sending you somewhere else. This is different from what the first generation of internet users mean when they talk about the \"old internet.\" For them, the real \"old internet\" ended in September 1993, when AOL opened Usenet to its subscribers and the annual wave of newcomers never stopped. Usenet regulars named it Eternal September and have been mourning ever since. And indeed, there is a huge difference between the internet before 1993 and what came afterwards. But that difference deserves its own focus. This article, however, is about the later era that most people today mean by the \"old internet.\" The current argument predates the slogan that started popping up in 2020. In December 2012, Anil Dash, tech entrepreneur and former advisor to the White House Office of Digital Startegy, published \"The Web We Lost.\" In it, he pointed out that users had once been able to export their data in full, move it between competing services, and own their identity at their own domain rather than as a handle appended to someone else's company. It drew a huge response and led to a presentation he gave at Harvard's Berkman Center. Cory Doctorow, blogger and science-fiction author, lat"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.82,
+      "category": "Blog",
+      "category_confidence": 0.8
+    }
+  },
+  {
+    "canonical_url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+    "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50864702",
+        "title": "Majority of proposed data centres in Texas do not have customers",
+        "discussion_url": "https://news.ycombinator.com/item?id=50864702",
+        "score": 127,
+        "comments": 75,
+        "created_at": "2026-12-12T11:27:47Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.ft.com/favicon.ico",
+      "text_excerpt": "Financial Times Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. Error code CG000 / 403 Request ID a68f8ec56d9c6798 Terms & ConditionsPrivacy PolicyCookie PolicyManage CookiesCopyrightSlavery Statement & Policies © THE FINANCIAL TIMES LTD 2026. FT and ‘Financial Times’ are trademarks of The Financial Times Ltd. The Financial Times and its journalism are subject to a self-regulation regime under the FT Editorial Code of Practice."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.23,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.48
+    }
+  },
+  {
+    "canonical_url": "https://github.com/plainprince/pwb",
+    "url": "https://github.com/plainprince/pwb",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50864434",
+        "title": "Show HN: Building a peer to peer \"internet\"",
+        "discussion_url": "https://news.ycombinator.com/item?id=50864434",
+        "score": 171,
+        "comments": 100,
+        "created_at": "2026-12-12T10:35:10Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/plainprince/pwb",
+      "homepage": "",
+      "description": "PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compressed .pwb bundles",
+      "topics": [],
+      "stars": 96,
+      "created_at": "2026-10-16T23:35:02Z",
+      "pushed_at": "2026-12-12T10:33:18Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/119175160?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/plainprince/pwb",
+      "status": 200,
+      "title": "GitHub - plainprince/pwb: PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compressed .pwb bundles",
+      "description": "PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom com...",
+      "og_image": "https://opengraph.githubassets.com/734840d90ea8dc0a07bbb8021e17c83ca07b611bfd56314208599bdc16d6a7bb/plainprince/pwb",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up plainprince pwb Repository navigation Code Issues Pull requests 2 (2) Actions Projects Security and quality Insights pwb Public Notifications Fork10 (10) Star96 (96) main 1 Branch 0 Tags Code Latest commit plainprince error banner but default-off 9eb62c5 · History 75 Commits Folders and files Name Last commit message Last commit date .github/workflows oops? deploy add seed node docs error banner but default-off fuzz more fuzz pwb-browser error banner but default-off pwb-core notenoughpeers fix pwb-node privatechunklen fix pwb-web esm fix .gitignore update .gitignore CONTRIBUTING.md fix tooltips Cargo.lock small fixes Cargo.toml Initial commit LICENSE oops NOTICE oops README.md add ai notice TODO.md error banner but default-off Repository files navigation README Contributing GPL-3.0 license Security pwb — PlainWeb A serverless web with native decentralized search and optional identifiability. No central servers. No pools. No duplicate work. Indexing, ranking, verification, and domain allocation are all done by the network itself, sharded across nodes. Browse official built-in pages on .plain and publish unofficial .pwb sites, with built-in decentralized search and domain registration — powered by Rust. The network has a seed — extras are optional PlainWeb has no built-in bootstrap list. For a stranger to join from anywhere on the public internet, they fetch the signed join descriptor (deploy/join.json) and dial a seed (a long-running pwb-node with a public address). That descriptor is now live: it lists 1 seed and is signed by 137b303838f79e03eda3f26b4c62838d8c1cfca00ec6c113a0c89183f6add60a, so pwb-node with no flags joins the public seed automatically. You do not need to run a seed to use the network. Want to help? Running an extra seed is optional. One seed is enough to join — after that, peers gossip peer tables and the DHT takes over. An extra seed only helps"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.97,
+      "category": "Software Engineering",
+      "category_confidence": 0.47
+    }
+  },
+  {
+    "canonical_url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+    "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50864336",
+        "title": "Apple Store subscription trial sign-ups",
+        "discussion_url": "https://news.ycombinator.com/item?id=50864336",
+        "score": 449,
+        "comments": 260,
+        "created_at": "2026-12-12T10:14:16Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "status": 200,
+      "title": "Apple Store subscription trial sign-ups",
+      "description": "Some Apple Store employees allegedly signed customers up for auto-renewing subscription trials without informed consent, MacRumors reported in November 2026.",
+      "og_image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+      "favicon": "https://consumerrights.wiki/images/favicon-96x96.png",
+      "text_excerpt": "Jump to content Create account Log in Main menu hide Main page Categories Random page Top Contributors Contribute Create a page How to help Wiki policy Article suggestion list Articles in need of work Projects hub Help Frequently asked questions Moderators' noticeboard Report a bug Support the wiki Donate Contents hide Beginning Background Toggle Background subsection Connect and Personalize Free trials with new devices Initial reporting Toggle Initial reporting subsection Reports of store procedures Reports of purchases Service attach rate targets Press coverage Company response Canceling trials and refund requests Automatic renewal laws References Apple Store subscription trial sign-ups Page Discussion Read Edit Edit source View history Give feedback Tools hide General What links here Related changes Printable version Permanent link Page information Cargo data Recent changes Movies Anywhere 19m ago · Matt78 Kia 20m ago · Nlagas Microsoft Office 365 24m ago · Matt78 McDonald's 27m ago · Matt78 Itron 30m ago · Matt78 Show more… Browser extension Get notified when the site, product, or service you're viewing has an article on the wiki. Chrome Firefox MacRumors, an Apple news site, reported in November 2026 that some Apple Store employees had allegedly signed customers up for auto-renewing subscription trials without their informed consent, in some cases tapping \"Agree\" themselves.[1] People buying a new iPhone, iPad or Mac can be offered free trials such as three months of Apple One, a bundle of up to six Apple subscriptions;[2][1] the trials charge the buyer's payment method unless canceled before they end,[3] after which Apple One costs $21.95 to $39.95 a month in the United States as of December 2026;[2] refunds are requested from Apple, and eligibility might vary by country or region.[4] In October 2026, consumer advocate Louis Rossmann relayed unverified accounts from people who said they worked at Apple Stores and had seen some staff press agree for customers.["
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.51,
+      "category": "Reference & Search",
+      "category_confidence": 0.56
+    }
+  },
+  {
+    "canonical_url": "https://spectrum.ieee.org/human-vs-machine-rights",
+    "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50863491",
+        "title": "Humans Have Rights. Machines Do Not",
+        "discussion_url": "https://news.ycombinator.com/item?id=50863491",
+        "score": 178,
+        "comments": 181,
+        "created_at": "2026-12-12T07:46:51Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "status": 200,
+      "title": "Humans Have Rights. Machines Do Not.",
+      "description": "AI can’t have both speech rights and liability immunity",
+      "og_image": "https://spectrum.ieee.org/media-library/image.jpg?id=68858998&width=1200&height=600&coordinates=0%2C231%2C0%2C232",
+      "favicon": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy8yNjU5NjY0OS9vcmlnaW4ucG5nIiwiZXhwaXJlc19hdCI6MTg0ODgxODUwNn0.1LlzHtxZSVXyzapxWjeSrRIRu5qo3CeB8FaWpd2tl_o/img.png?width=192&height=192",
+      "text_excerpt": "IEEE.ORGIEEE XPLOREIEEE STANDARDSIEEE JOB SITEMORE SITES SIGN INJOIN IEEE Search: Explore by topic Aerospace AI Biomedical Climate Tech Computing Consumer Electronics Energy History of Technology Robotics Semiconductors Telecommunications Transportation AI OPINION Humans Have Rights. Machines Do Not AI can’t have both speech rights and liability immunity ALLISON STANGERBRUCE SCHNEIER11 DEC 20264 MIN READ Allison Stanger is a professor at Middlebury College and author of Who Elected Big Tech?: How Your Phone Hijacked the Constitution. Bruce Schneier is a fellow and lecturer at the Harvard Kennedy School and the University of Toronto. ISTOCK This story was originally published by Tech Policy Press. Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product — so product-liability law could not touch it. In May 2025, Judge Anne Conway accepted neither. Character.AI’s maneuver is part of a larger pattern. This spring, Elon Musk’s xAI (since renamed SpaceXAI) told a federal court in Colorado that every choice in building Grok is an expressive act, and that Grok’s outputs are protected speech. When Grok praised Hitler last summer, xAI said the posts came from a code update independent of the model, and the apology appeared under Grok’s own name. When the output causes harm, the companies deny responsibility. It is the machine’s doing, or a product no sensible person would rely on, or the user’s misuse. When a state or a plaintiff would hold the company to account, the same output becomes speech, and the First Amendment applies. The old tech playbook does not apply to AI Social media companies used an earlier version of this strategy. Th"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.2,
+      "category": "News",
+      "category_confidence": 0.42
+    }
+  },
+  {
+    "canonical_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50863065",
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "discussion_url": "https://news.ycombinator.com/item?id=50863065",
+        "score": 620,
+        "comments": 181,
+        "created_at": "2026-12-12T06:09:21Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "status": 200,
+      "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+      "description": "When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it.",
+      "og_image": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png",
+      "favicon": "https://www.danshapiro.com/blog/favicon.ico?v=fe20ebfa3176",
+      "text_excerpt": "Dan Shapiro's Blog Glowforge CEO, Wharton Research Fellow, Robot Turtles creator, Proud Dad Search · Twitter · LinkedIn · Research DECEMBER 8, 2026 SEARCH SMUGGLING: HOW YOUR AI RIGS ITS RESEARCH TO PROVE ITS POINT I was talking about billing rates with my wife, a therapist. I asked ChatGPT: What is the 95th percentile of hourly rates charged by therapists in the greater Seattle area and it told us $250. That seemed improbable. I went back and forth with ChatGPT trying to figure out what was wrong. It insisted its methodology was correct, until I asked it to tell me exactly what it had searched for. You’d expect the agent to search for rate surveys, billing data, or therapist directories, pull real numbers, and either do the math or admit the answer isn’t there. But here is what GPT Astra 6.2, Gemini Carbon, and Claude Fable 5.2 typed into the search box: This is search smuggling: guessing an answer, then searching for websites that support your guess. It seems to show up when you ask a question that requires the LLM to gather data to form a conclusion. It gathers the data - but it searches harder for data that matches its guess. This is a cardinal sin of research: searching for information that conforms to your expectations. Ask a search engine for Seattle therapists who charge $250, and it will happily find you lots of them. Search engines are very good at that. What they will not tell you is whether $250 is low, average, or high. They will filter the internet for pages that agree with whatever you ask them for - and that’s what your agent is telling them to do. Why smuggling breaks percentile research Unbiased sampling $120 $220 $320 $420 $500 True 95th %ile Top 5% of all therapists Search smuggling $120 $220 $320 $420 $500 query: “$250” OR “$300” Invisible to this search The experiment To see how common this is, I ran that exact prompt1 across 11 models with a coding agent and examined every raw search query: Codex: GPT Luna, GPT Terra, GPT Sol, and GPT Astra 6."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.72,
+      "category": "Blog",
+      "category_confidence": 0.79
+    }
+  },
+  {
+    "canonical_url": "https://neilmacintyre.com/posts/trace-act/",
+    "url": "https://neilmacintyre.com/posts/trace-act/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50862859",
+        "title": "Notes on the TRACE Act",
+        "discussion_url": "https://news.ycombinator.com/item?id=50862859",
+        "score": 317,
+        "comments": 132,
+        "created_at": "2026-12-12T05:16:54Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://neilmacintyre.com/posts/trace-act/",
+      "status": 200,
+      "title": "Notes on the TRACE Act - Neil Macintyre",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://neilmacintyre.com/favicon.ico",
+      "text_excerpt": "Home Posts Bookmarks About Neil Macintyre Notes on the TRACE Act December 11, 2026 The TRACE Act H.R.11301 full text is a proposed bill to require individuals and companies that host model weights developed by a “foreign entity of concern\" China, Russia, North Korea, and Iran. and that include more parameters than an annually determined number of parameters This seems woefully underspecified. Nowhere in the bill are guidelines on what this number should be based on. to record who uploaded and downloaded the model for up to 2 years after the user’s “account” was last accessed. It also requires a record of people who upload or download certain agent loops and harnesses developed in one the designated countries. The stated intent, according to the bill’s main sponsor, NJ Congressman Josh Gottheimer, is that Chinese state-backed hackers are already using free, open source AI tools to automate attacks on American targets, threatening our sensitive government systems and critical infrastructure. Right now, anyone can download these tools without leaving a trace, and when one shows up in an attack, investigators are left in the dark … If you’re uploading or downloading powerful AI or hacking tools built by China and other foreign adversaries, that platform should know who you are, so that bad actors and cyber criminals can be held accountable. RELEASE: Gottheimer, Moolenaar It’s interesting that the cited threat is “Chinese state-backed hackers” who would obviously have other means of accessing Chinese model weights and harnesses without needing to go through a model host that is under US jurisdiction. Furthermore, the bill explicitly states its’s not about blocking downloads: “Nothing in this section may be construed as … Authorizing the denial of access to a user that is in compliance with the requirements of this section.” Interesting, too, is the requirement to “delete registration information relating to a user not later than 2 years after the account of the user on t"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.4,
+      "category": "Blog",
+      "category_confidence": 0.77
+    }
+  },
+  {
+    "canonical_url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50861500",
+        "title": "How Diplomats See the World",
+        "discussion_url": "https://news.ycombinator.com/item?id=50861500",
+        "score": 554,
+        "comments": 141,
+        "created_at": "2026-12-12T01:09:04Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "status": 200,
+      "title": "How Diplomats See the World",
+      "description": "Inside the boring-by-design U.S. fact-checking machine.",
+      "og_image": "https://asteriskmag.com/media/pages/issues/15/how-diplomats-see-the-world/f5dab104fb-1785769907/diplomats-abi-olvera-1600x900-crop-sharpen50.png",
+      "favicon": "https://asteriskmag.com/media/pages/issues/15/2f3aa80476-1784389159/asterisk_marks_7.svg",
+      "text_excerpt": "All Issues Contributors About Dagger Shop Subscribe Get it in print. Four issues per year delivered to your door. Sign in Privacy Policy © 2026 Asterisk Magazine How Diplomats See the World Abi Olvera Inside the boring-by-design U.S. fact-checking machine. A few years into my Foreign Service career, a colleague leaked a falsehood to the press. I couldn’t figure out why they’d done it. A more experienced colleague explained the situation to me: The leaker was trying to break into partisan Washington. Their false claim supported a narrative favored by certain political leaders — and saying what powerful people want to hear opens doors. That colleague was competing to enter offices on the Hill, a world with entirely different rules. I’d never operated in that world. I was deep inside what some call the “deep state,” the bureaucracy composed of long-tenured career civil servants who outlast individual administrations. Since leaving the government, I’ve tried to explain that culture. The clearest framing I’ve found is this: At its best, the national security apparatus is a distributed fact-checking machine. Like journalists and advocacy groups, diplomats deal in information. But each one has a different relationship to what that information needs to do. Journalism is often optimized for public interest. Selection pressure is toward the dramatic over the incremental, and the negative over the positive. Advocacy groups are optimized for creating change. The information advocates and journalists provide is often excellent. They often have ground-level detail that’s hard to get anywhere else. However, it’s rarely the full picture. Diplomats optimize for small, measured, and accurate updates. The diplomat’s goal is to build a correct, if boring, model of the world, continuously update it, and prepare decision-makers to hold to that model with the right level of confidence. Here’s how diplomats see the world. Most of the analysis is boring When I was posted to Egypt as an econ"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.39,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.97
+    }
+  },
+  {
+    "canonical_url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50860741",
+        "title": "What's new in TensorFlow 2.22",
+        "discussion_url": "https://news.ycombinator.com/item?id=50860741",
+        "score": 172,
+        "comments": 46,
+        "created_at": "2026-12-11T23:26:07Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "status": 200,
+      "title": "What's new in TensorFlow 2.22- Google Developers Blog",
+      "description": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
+      "og_image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/TensorFlow_2.22_Blog_Banner.2e16d0ba.fill-1200x600.jpg",
+      "favicon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/favicon.ico",
+      "text_excerpt": "COMMUNITY/EVENTS LEARN BLOG YOUTUBE Search What's new in TensorFlow 2.22 DEC. 9, 2026 Rodney Witcher Product Solutions Engineer Share TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 packages, and cuDNN 9.10 / 9.12 and Intel oneDNN v3.14.1 upgrades. Find a complete list of changes in the release notes on GitHub. Community updates For this and future releases, we will continue to focus our resources exclusively towards fixing critical bugs and updating dependencies: Security and bug fixes: We are increasing efforts to quickly address security vulnerabilities and critical bugs, releasing minor and patch versions as required. Dependency updates: We will release minor versions as required to support dependency updates, including new Python releases. Community contributions: We will continue to review and accept critical bug fixes as relevant from the open source community. While TensorFlow continues to provide stability for production, we recommend exploring our latest updates for Keras 3, JAX, and TorchTPU for new work in Generative AI. Also, we encourage all users to move from TensorFlow Lite to LiteRT as it provides upgraded capabilities for emerging on-device ML workloads. POSTED IN: Cloud Announcements TensorFlow Lite TensorFlow Core JAX Keras TorchTPU LiteRT NEXT Related Posts AI CLOUD ANNOUNCEMENTS SOLVE Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM DEC. 9, 2026 CLOUD ANNOUNCEMENTS LEARN Declare AI agent workloads once and run them from your laptop to Kubernetes with AX DEC. 10, 2026 Connect Blog Bluesky Instagram LinkedIn X (Twitter) YouTube Programs Google Developer Program Google Developer Groups Google Developer Experts Accelerators Women Techmakers Google Cloud & NVIDIA Developer consoles Google API Console Google Cloud Platform Console Google Play Console Firebase Console Actions on Google Console Cast SDK Developer Console Chrome Web Store Dashboard Google Hom"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.25,
+      "category": "Developer Tools",
+      "category_confidence": 0.52
+    }
+  },
+  {
+    "canonical_url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50860580",
+        "title": "Cosmopolitan v5.0",
+        "discussion_url": "https://news.ycombinator.com/item?id=50860580",
+        "score": 396,
+        "comments": 104,
+        "created_at": "2026-12-11T23:10:41Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/jart/cosmopolitan",
+      "homepage": "",
+      "description": "build-once run-anywhere c library",
+      "topics": [
+        "bios",
+        "containers",
+        "darwin",
+        "efi",
+        "freebsd",
+        "libc",
+        "linux",
+        "netbsd",
+        "openbsd",
+        "polyglot",
+        "windows",
+        "zip"
+      ],
+      "stars": 21714,
+      "created_at": "2020-06-15T14:16:13Z",
+      "pushed_at": "2026-12-11T19:42:16Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/49262?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "status": 200,
+      "title": "Release Cosmopolitan v5.0.0 · jart/cosmopolitan",
+      "description": "Cosmopolitan Libc makes C/C++ a build-once run-anywhere language, like Java, except it doesn't need an interpreter or virtual machine. Instead, it reconfigures stock GCC and Clang to output a POSIX...",
+      "og_image": "https://opengraph.githubassets.com/b3017e5138184f8a9d45ea7f7abecb0b2816711b1fb98a0cc122421270415a79/jart/cosmopolitan/releases/tag/5.0.0",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up jart cosmopolitan Repository navigation Code Issues 180 (180) Pull requests 51 (51) Discussions Actions Wiki Security and quality Insights Releases 5.0.0 Cosmopolitan v5.0.0 Latest Compare jart released this 5.0.0 a520dc7 Cosmopolitan Libc makes C/C++ a build-once run-anywhere language, like Java, except it doesn't need an interpreter or virtual machine. Instead, it reconfigures stock GCC and Clang to output a POSIX-approved polyglot format that runs natively on Linux + Mac + Windows + FreeBSD + OpenBSD 7.3 + NetBSD + BIOS with the best performance and reliability. This release elevates the quality of cosmo significantly. For starters, it fixes one of our most embarrassing historical quirks, of using errno values that are symbolic rather than constants. Therefore our changes to the C/C++ language for switching on case symbol: will no longer be necessary and will be removed in the next release. We now have thread scalable malloc() and realloc() functions, thanks to our new restartable sequence dlmalloc wrapper and clever cosmo_mremap() tricks across OSes. APIs like open_memstream() are now available. Our fscanf() impl is now outstandingly perfect and POSIX conformant. On Windows we have much better path handling and a true vfork() implementation. The C11 threads API is now available. The clock_gettime() function now polyfills quirks with BSD OSes calling the monotonic clock boottime. The APE executable format now has better defined notes for BSD OSes. It's no longer needed to morph the binary at startup to support TLS on some OSes, since we now rewrite the GCC/Clang outputted assembly code, to replace TLS operations with function calls to libc that get the TLS value at runtime very fast. Another huge and significant improvement, is that we now have a proper reliable fcntl file lock implementation for windows, needed by SQLite. a520dc7 Upgrade to GCC 16.2 and LLVM"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.14,
+      "category": "Developer Tools",
+      "category_confidence": 0.67
+    },
+    "screenshot": "shots/2026/12-12/github-com-jart-cosmopolitan-releases-tag-5-0-0.jpg"
+  },
+  {
+    "canonical_url": "https://posthog.com/blog/posthog-attack-dec-2026",
+    "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50860362",
+        "title": "PostHog got attacked and what we're doing about it",
+        "discussion_url": "https://news.ycombinator.com/item?id=50860362",
+        "score": 180,
+        "comments": 108,
+        "created_at": "2026-12-11T22:46:00Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "status": 200,
+      "title": "PostHog got attacked. Here's what we're doing about it - PostHog",
+      "description": "Between December 6 and December 8, an attacker chained several bugs in PostHog to get into our internal systems. They were looking for secrets, and…",
+      "og_image": "https://res.cloudinary.com/dmukukwp6/image/upload/posthog_got_attacked_here_s_what_we_re_doing_about_it_0ab2baaf74.png",
+      "favicon": "https://posthog.com/favicon-32x32.png?v=b269535480be66be70f82b8086587ec6",
+      "text_excerpt": "Products Pricing Docs Community Company More Get started – free Home MCP Self-driving Pricing Docs Demo Talk to a human About us Changelog Company handbook Store Careers Trash Blog PostHog got attacked. Here's what we're doing about it What most FDE teams get wrong (and how we're fixing it) AI observability vs evals: Why you need both (with real examples) AI observability vs evals: Why you need both (with real examples) How we built our onboarding email flow (with actual performance data) We rebuilt Notebooks around executable cells Stop asking users what they want Scaling customer success with PostHog What is real user monitoring (and how to use it in PostHog) How AI changes the way PostHog is used How we run support through PostHog Workflows We accidentally launched our new UI Behind the scenes of a $400,000 billboard campaign The modern data stack had a good run Self-Driving is out of beta (we finally fixed the pricing, too) Not everything needs an LLM Updated events data retention for new paid plans We made experiment queries 4x faster using precomputation Why we're moving our warehouse product off DuckDB Analytics has changed. Here's what to do about it Load more Copy page PostHog got attacked. Here's what we're doing about it PostHog Security Team Dec 11, 2026 PostHog news Between December 6 and December 8, an attacker chained several bugs in PostHog to get into our internal systems. They were looking for secrets, and mostly they seem to have wanted AI inference keys for providers like OpenAI, Anthropic, and Google. Attacks like this are common at the moment and several organizations are dealing with similar situations, but as an open source company we're particularly vulnerable to chained attacks. We also want to be very transparent about what happened and what we're doing about it. TL;DR An attacker chained several vulnerabilities to get into PostHog's internal systems. Their first successful request was on December 6. Their last successful request was on De"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.24,
+      "category": "Blog",
+      "category_confidence": 0.64
+    }
+  },
+  {
+    "canonical_url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50859662",
+        "title": "Detecting unreported random number generation in scientific papers",
+        "discussion_url": "https://news.ycombinator.com/item?id=50859662",
+        "score": 480,
+        "comments": 144,
+        "created_at": "2026-12-11T21:40:53Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "status": 200,
+      "title": "Detecting random number generator usage in scientific datasets",
+      "description": "The Metascience Observatory’s latest work on the cutting edge of forensic metascience",
+      "og_image": "https://substackcdn.com/image/fetch/$s_!wHcX!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63d16086-0c72-4b9c-a0b3-50a18e07b538_2400x1260.png",
+      "favicon": "https://substackcdn.com/image/fetch/$s_!AJBn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d29031b-6ca6-434e-b1b9-a35ffb93ca43%2Ffavicon.ico",
+      "text_excerpt": "More is Different Subscribe Sign in Discover more from More is Different Analysis and commentary on progress in science, technology, and society. Problems are solvable - so let's solve some! Over 1,000 subscribers Subscribe By subscribing, you agree to Substack's Terms of Use, and acknowledge its Information Collection Notice and Privacy Policy. Already have an account? Sign in Detecting unreported random number generator usage in scientific papers and datasets The Metascience Observatory’s latest work on the cutting edge of forensic metascience DAN ELTON DEC 10, 2026 36 4 8 Share An anonymous PubPeer comment posted in October has now opened the door to detecting large amounts of unreported random number generator (RNG) usage in scientific datasets, tables, and vector graphics figures. Today Blacklight, a new research integrity company, has announced an initial tranche of 500 papers from Europe PMC believed to have unreported RNG usage, after conducting a large-scale screen with a custom code. Now I am following by releasing about 400 papers with my own findings of unreported RNG usage (“screened in” as unreported usage reported as findings or results by AI, only ~30 reviewed so far by me). I’m also open sourcing my detection code so others can easily join the hunt. Derik Kauffman, the founder of Blacklight, first tipped me off to this method about 6–7 weeks ago, and I promised him I would not reveal anything about it until after he made his announcement. Derik and I have been chatting regularly since August about our shared interest in how AI can be used for research integrity. In October we both received funding through Lightcone Commons to work on scaling deep paper auditing (forensic metascience) using AI. It’s worth pointing out that Derik learned about the PubPeer comment from this Substack post by Neuroskeptic, so really this is all due to them! Thank you Neuroskeptic for your eagle eye on PubPeer. The OG PubPeer comment But first, what was so remarkable abou"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.18,
+      "category": "Research",
+      "category_confidence": 0.44
+    }
+  },
+  {
+    "canonical_url": "https://portablemarkdown.com/",
+    "url": "https://portablemarkdown.com",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50859578",
+        "title": "Portable Markdown – A PDF Alternative",
+        "discussion_url": "https://news.ycombinator.com/item?id=50859578",
+        "score": 550,
+        "comments": 253,
+        "created_at": "2026-12-11T21:32:56Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://portablemarkdown.com/",
+      "status": 200,
+      "title": "Portable Markdown (PMD) – Markdown with a fixed page layout",
+      "description": "Portable Markdown keeps text, styles, fonts and images in one editable .pmd file. Try the samples, open your own file or export a PDF in your browser.",
+      "og_image": "",
+      "favicon": "https://portablemarkdown.com/favicon.ico",
+      "text_excerpt": "Portable Markdown Specification Source code Markdown with a fixed page layout. Portable Markdown (PMD) is a document format you can edit as plain text. A single .pmd file holds the text, styles, fonts and images so PMD viewers can reproduce the same line and page breaks. Samples Article Report Invoice Form Open a .pmd file In Source, add a paragraph below the title to move the table of contents down the page. Edit the text in Source or choose a thumbnail to try a style. Preview your changes in Pages and select Download .pmd to save them before switching documents. Drop your own .pmd file anywhere on this page to open it. Your file stays in your browser. Inside a .pmd file The PMD 0.1 draft defines the file structure and Markdown syntax. The layout proposal for 0.2 specifies how to style the document and position its contents on the page. This viewer applies the proposed rules to left-to-right text. Select any example below to open its source in the viewer. File structure Each UTF-8 text file starts with %PMD-0.1 and ends with %PMD:end. The %PMD:meta and %PMD:body sections are required. All other sections are optional and follow the body. Metadata The metadata section can include a title, authors, a date, a language, a subject and keywords. Each entry takes one line, as in lang: en. Body The body uses a strict subset of CommonMark, a specification for Markdown. PMD adds tables, attributes and directives so you can give a heading an ID, group an image with its caption or add a form field. Styles A subset of CSS controls typography, colours, spacing and page breaks. In the report, a single rule gives the note its green border and shaded background. Fonts The file embeds each font it uses. Readers can see the same typefaces and line breaks without installing the fonts on their devices. Images PMD embeds PNG, JPEG and SVG images. The report stores its chart as SVG text, so you can edit each bar directly in the file. The PDF exporter preserves simple shapes and paths with"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.22,
+      "category": "Utilities & Tools",
+      "category_confidence": 0.65
+    },
+    "screenshot": "shots/2026/12-12/portablemarkdown-com.jpg"
+  },
+  {
+    "canonical_url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+    "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50859459",
+        "title": "A kind thing more people should do",
+        "discussion_url": "https://news.ycombinator.com/item?id=50859459",
+        "score": 248,
+        "comments": 71,
+        "created_at": "2026-12-11T21:23:24Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "status": 200,
+      "title": "A Really Kind Thing More People Should Do",
+      "description": "I was scrolling through Itch and saw that Emiel Boven and Jennifer Chin released a Braile version of the game DURF. Readers of this blog may not be aware but...",
+      "og_image": "https://bearblog.dev/static/og-image.png",
+      "favicon": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='.9em'%20font-size='90'%3E🏚️%3C/text%3E%3C/svg%3E",
+      "text_excerpt": "Unturned Hovel Home Blog Insightful People My Stuff Campaigns Guestbook A Really Kind Thing More People Should Do 11 Dec, 2026 I was scrolling through Itch and saw that Emiel Boven and Jennifer Chin released a Braile version of the game DURF. Readers of this blog may not be aware but I was born blind. The reasons why are fairly traumatic, varied: a real consensus on the cause has never been determined. I was blind for many years growing up, attending a school for the blind and learning to read Braile (which I am now studying again to refresh to prepare for a possible future where I lose my sight again.) Around 6 I started to have limited vision and over the years I've had many surgeries and procedures to get my vision to a \"pretty bad for a normal person, but kinda ok for a blind guy\" standard. I've had Congenital Nystagmus from birth. When I was born they thought I had hydrocephalus as nystagmus is a common condition for that. My mom had to beg the doctors to not put shunts into my head. Thanks mama. Getting Congenital Nystagmus when your young is a mixed blessing though as the brain learns to accommodate for the \"delay\" in information and impacted depth perception. (One time I was biking at night and a part of the road had been pull apart for some construction work and to my eyes the road and pit were the same shade of black. I nearly fell in. Even standing astride them my brain could not process the difference between the road and the 15' pit.) Those shortcuts the brain makes help a person with Nystagmus cope: holding their head a certain way to stabilize their vision, learning to decipher what's a step and what's not, all sorts of things. Though mine \"reset\" when I had a traumatic brain injury in high school. All over again my vision went shaky. I couldn't control my sight and suffered through years of nausea. Things are better now thankfully. I've been thinking about what I'd do when I get older and potentially lose my vision. My world will change again drastic"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.74,
+      "category": "Blog",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50859326",
+        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "discussion_url": "https://news.ycombinator.com/item?id=50859326",
+        "score": 486,
+        "comments": 220,
+        "created_at": "2026-12-11T21:12:51Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "status": 200,
+      "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task",
+      "description": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index",
+      "og_image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
+      "favicon": "https://artificialanalysis.ai/favicon.ico?favicon.168k27omhwe4f.ico",
+      "text_excerpt": "Artificial Analysis Models Coding Agents Image, Speech, Video Inference Leaderboards About AI Trends Premium Log in All articles December 11, 2026 OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task See model page OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task Below 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra. GPT-6.3 Astra uses tiered pricing, with requests above 272K input tokens priced at $16/$60 (2× input, 1.5× output), applied to the full request Key takeaways: ➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62) ➤ Efficient on cost and tokens: Four of its effort levels sit on the Cost per Task Pareto frontier. At max it costs $6.13 per Intelligence Index task against $26.54 for Claude Fable 5.2, and uses ~6x fewer output tokens ➤ Leading in science and knowledge work: GPT-6.3 Astra leads Terminal-Bench-Science 0.1 at 83%, and its AA-Briefcase Elo rises 113 points to 1755, the highest of any non-Anthropic model ➤ Closing the gap in coding: It scores 48% in FrontierCode-AA 2.0, 1 point behind Claude Fable 5.2. Codex with GPT-6.3 Astra gains 2 points to 55 in the Artificial Analysis Coding Agent Index ➤ Warmer and more imaginative: In AA-PersonalityBench, GPT-6.3 Astra jumps to the 81st percentile in Warmth (from 63rd for GPT-6.2 Astra) and the 83rd in Imagination (from 59th), with slop still very low ➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point to 76% in AutomationBench-AA ➤ New persistent reasoning mode: Persistent reasoning replaces effort levels and lets the model work on a task for up to 24 hours. GPT-6.3 Astra scores 63 in this mode, between xhigh and max, at 3x the cost of"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.82,
+      "category": "Technology",
+      "category_confidence": 0.71
+    }
+  },
+  {
+    "canonical_url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+    "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50856949",
+        "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+        "discussion_url": "https://news.ycombinator.com/item?id=50856949",
+        "score": 113,
+        "comments": 32,
+        "created_at": "2026-12-11T18:23:01Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "status": 200,
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "description": "ISO/IEC JTC 1 has ratified the RISC-V Instruction Set Manual Volumes I and II as ISO/IEC 26791-1 and ISO/IEC 26791-2. Discover why this represents a defining milestone in the evolution of open computing.",
+      "og_image": "https://riscv.org/wp-content/uploads/2026/12/riscv-ratified.webp",
+      "favicon": "https://riscv.org/wp-content/uploads/2024/08/favicon-150x150.png",
+      "text_excerpt": "Skip to main content Register today for RISC-V Summit North America 2027 | San Francisco, California | February 16-18, 2027 RISC-V BLOG Blog Home News and Updates Viewpoints Featured Work Submit Content ABOUT Annual Report 2025 About RISC-V International Staff Board of Directors Technical Steering Committee FAQ Contact Us SPECIFICATIONS Ratified Specs Under Development Contribute DEVELOPERS Get Started Development Partners Developer Boards Ecosystem Labs Technical Meeting Calendar Technical Resources Ambassadors & Advocates Technical Committees & Groups INDUSTRIES APPLICATIONS Automotive Data Center High Performance Computing (HPC) RISC-V for IoT & Embedded Industrial & Robotics Space and Aerospace TECHNOLOGIES Artificial Intelligence Security SOLUTIONS Case Studies Landscape Software Ecosystem Dashboard COMMUNITY EVENTS Register for RISC-V Summit North America 2027 Today! World RISC-V Days Calendar Community Events Videos PARTICIPATE Become a RISC-V Insider Meeting Calendar Alliances Marketing Committees & Groups Forums Job Board LEARN Training Training Partners Mentorship Teach a Course MEMBERSHIP Current Members Join Resources Recognition X-TWITTER LINKEDIN YOUTUBE GITHUB FLICKR SLACK EMAIL search News and UpdatesTop Story RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards December 11, 20264 min read RISC-V started as a collaborative academic initiative, quickly turning into an open standard for the global computing industry, providing a shared foundation for innovation. Today, companies and developers around the world are building with RISC-V, and the ISA is used in billions of products. To support the ecosystem’s continued growth around a shared, open ISA, RISC-V International worked to secure formal recognition within the international standards system. In October 2025, following a comprehensive application process, RISC-V International was formally accepted as a Recognized Submitter by ISO/IEC JTC 1, the Joint Technical Committee responsible"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.98,
+      "category": "Blog",
+      "category_confidence": 0.31
+    }
+  },
+  {
+    "canonical_url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+    "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50856392",
+        "title": "Lean is cool, but have you heard of Dafny?",
+        "discussion_url": "https://news.ycombinator.com/item?id=50856392",
+        "score": 252,
+        "comments": 65,
+        "created_at": "2026-12-11T17:42:32Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "status": 200,
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "description": "Lean gets the headlines for AI math. But if what you want is \"make sure the code the agent wrote does what it says on the tin\", Dafny has been doing that for over a decade, and LLMs are much better at it.",
+      "og_image": "https://gavinray97.github.io/static/images/dafny-vs-lean-opengraph.png",
+      "favicon": "https://gavinray97.github.io/static/favicons/apple-touch-icon.png",
+      "text_excerpt": "BlogTagsProjectsAbout Published on Friday, December 11, 2026 Lean is cool, but have you heard of Dafny? Authors Name Gavin Ray Twitter @GavinRayDev Table of Contents Some context What is Dafny? Suppose we have a sorted array... What happens when the agent gets it wrong The bug Java shipped for nine years The same thing in Lean Why the difference matters for agents 1. Who carries the proof burden 2. Who reviews the spec 3. What the model sees 4. It ships Agents will cheat. Plan for it. Where Lean wins So which one? In Conclusion Lean is having a moment. AlphaProof got IMO silver with it. Harmonic got gold with it. Terence Tao livestreams in it. Every other week there's a new \"LLM + Lean\" paper on the front page. All of that is deserved. But it's created a weird blind spot: when people say \"AI + formal verification\", they almost always mean Lean, and they almost always mean math. Meanwhile, the authorization engine behind AWS IAM (~1 billion requests per second) was rewritten in Dafny, proved equivalent to the old one, and shipped in 2024. [0] If your goal is \"make sure the code the agent wrote does what it says on the tin\", Dafny is the tool I'd reach for first. And LLMs are much, MUCH better at it than they are at Lean. [1] Some context I've now written two posts that boil down to \"I wish this existed\": Design by Contract and effects are essential for LLM-generated code Optimize Programming Languages for Verifying Code, Not Writing It The short version: if generating an implementation is now the cheap part, and establishing that it's correct is the expensive part, we want languages where specs are first-class and a machine checks them. The embarrassing part is that a very good version of this already exists, and has since ~2009. What is Dafny? Dafny is a \"verification-aware\" programming language. It was created by Rustan Leino at Microsoft Research, and these days is developed mostly at AWS. It looks like a fairly boring C#/TypeScript-ish language: classes, traits, "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.79,
+      "category": "Software Engineering",
+      "category_confidence": 0.57
+    }
+  },
+  {
+    "canonical_url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+    "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50856305",
+        "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+        "discussion_url": "https://news.ycombinator.com/item?id=50856305",
+        "score": 113,
+        "comments": 55,
+        "created_at": "2026-12-11T17:36:09Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "status": 200,
+      "title": "Secret Squares:  Why Do Quadratic Forms Rule Physics?",
+      "description": "Any student who has ever studied the equations of physics has noticed that they are filled with squares. Why? Where do all these squares come from? The answer lies in the universe of numbers.",
+      "og_image": "https://i0.wp.com/galileo-unbound.blog/wp-content/uploads/2026/10/quadraticforms.png?fit=1200%2C1028&ssl=1",
+      "favicon": "https://galileo-unbound.blog/wp-content/uploads/2023/06/cropped-gulogo2.jpg?w=32",
+      "text_excerpt": "Skip to content View menu View sidebar GALILEO UNBOUND Blogs inspired by the book Galileo Unbound (Oxford, 2018) • Books by David D. Nolte • YouTube Channel • Table of Contents • Featured Posts A Short History of Chaos Theory Who Invented the Quantum? Einstein vs. Planck 100 Years of Quantum Physics: Rise of the Matrix (1925) A Short History of Fractal Dimension The Iconic Eikonal and the Optical Path Caustic Curves and the Optics of Rays • HISTORY OF DYNAMICS A Short History of Quantum Entanglement A Story of Singlets and Triplets: Relativistic Biology The Light in Einstein’s Elevator A Short History of Neural Networks Whole World Holonomy The Craft of Conformal Maps Hermann Minkowski’s Spacetime: The Theory that Einstein Overlooked The Vital Virial of Rudolph Clausius: From Stat Mech to Quantum Mech The Surprising Simon Stevin of Bruges Brook Taylor’s Infinite Series The Ubiquitous George Uhlenbeck A Brief History of Nothing: The Physics of the Vacuum from Atomism to Higgs George Green’s Theorem Looking Under the Hood of the Generalized Stokes Theorem Galileo’s Moons in the History of Science Who Invented the Quantum? Einstein vs. Planck A Short History of Multiple Dimensions Paul Lévy’s Black Swan: The Physics of Outliers Paul Dirac’s Delta Function A Short History of Quantum Tunneling Timelines in the History and Physics of Dynamics (with links to primary texts) Karl Schwarzschild’s Radius: How Fame Eclipsed a Physicist’s own Legacy Georg Duffing’s Equation The Anharmonic Harmonic Oscillator Johann Bernoulli’s Brachistochrone Huygens’ Tautochrone The Iconic Eikonal and the Optical Path Chandrasekhar’s Limit The Many Dimensions of Oskar Klein The Bountiful Bernoullis of Basel Henri Poincaré and his Homoclinic Tangle A Commotion in the Stars: The History of the Doppler Effect George Stokes’ Law of Drag The Solvay Debates: Einstein versus Bohr Bohr’s Orbits Science 1916: Schwarzschild, Einstein, Planck, Born, Frobenius et al. Dirac: From Quantum Field Theory to Ant"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.86,
+      "category": "Science",
+      "category_confidence": 0.62
+    }
+  },
+  {
+    "canonical_url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+    "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50854365",
+        "title": "Drones that land on live power lines and recharge from the magnetic field",
+        "discussion_url": "https://news.ycombinator.com/item?id=50854365",
+        "score": 179,
+        "comments": 107,
+        "created_at": "2026-12-11T15:26:35Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://blog.adafruit.com/favicon.ico",
+      "text_excerpt": "blog.adafruit.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a68f8fb75b49208c Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.37,
+      "category": "Blog",
+      "category_confidence": 0.51
+    }
+  },
+  {
+    "canonical_url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+    "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50850750",
+        "title": "Don McLean has died",
+        "discussion_url": "https://news.ycombinator.com/item?id=50850750",
+        "score": 293,
+        "comments": 190,
+        "created_at": "2026-12-11T09:42:28Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://apnews.com/favicon.ico",
+      "text_excerpt": "apnews.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a68f8fc87e69d8c2 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.24,
+      "category": "News",
+      "category_confidence": 0.96
+    }
+  },
+  {
+    "canonical_url": "https://seg6.space/underlay/",
+    "url": "https://seg6.space/underlay/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50848651",
+        "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
+        "discussion_url": "https://news.ycombinator.com/item?id=50848651",
+        "score": 104,
+        "comments": 54,
+        "created_at": "2026-12-11T04:39:47Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Underlay"
+      }
+    ],
+    "page": {
+      "final_url": "https://seg6.space/underlay/",
+      "status": 200,
+      "title": "Underlay",
+      "description": "Linux on your Mac, as one app.",
+      "og_image": "https://seg6.space/underlay/media/poster.jpg",
+      "favicon": "https://seg6.space/underlay/media/icon.png",
+      "text_excerpt": "v0.1 Source Docs Underlay. Linux on your Mac, as one app. Download How it works Boots Hyprland Apple silicon, macOS 26 Free, GPL-3.0 Underlay is an app that runs Arch Linux on your Mac. Drag it to Applications and open it. The first time, it downloads Arch and installs it for you. After that, Linux starts in under a second. Open it Pick a username, a desktop and the Mac folders you want in Linux. Wait a few minutes It downloads Arch Linux ARM from Arch's servers and installs it. This happens once. Use Linux You land in your desktop. ⌃⌥⌘H takes you back to macOS, and Linux keeps running. brew install qemu -device virtio-gpu-gl-pci an ISO, a partitioner, a bootloader a guest-tools installer a config file What setting up a Linux VM on a Mac usually involves. Underlay does all of it for you. Linux takes over the whole Mac. It gets the full screen, every key and the trackpad, and it draws with the Mac's GPU. It feels like the laptop booted into Linux. Full screen Linux runs at the display's native resolution and covers all of it. Every key ⌘Tab, ⌘Space and the media keys go to Linux, so your own shortcuts work. The trackpad Linux reads your fingers directly, so scrolling, taps and gestures behave the way your desktop is set up. GPU acceleration Vulkan 1.4 and OpenGL 4.6 run on the Mac's GPU. Desktops, browsers and games all use it. How fast it is. All of these were measured on an M4 Pro MacBook Pro. How it is measured 0.75s Cold boot. From opening the app to the Linux login screen. 120fps Full refresh rate. Animations run at the display's 120 Hz with no skipped frames. <1ms Added input lag. A trackpad touch reaches Linux in under a millisecond. 2% Idle CPU. An open Linux desktop doing nothing uses 2% of one core. 78× Faster shared folders. git status on a project in a Mac folder takes 1 ms from Linux. It used to take 78. 32 Patches. Fixes and speed-ups to the Linux kernel, the GPU driver and the VM library. They are all written up. 01 Smooth motion Linux draws in step wi"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.74,
+      "category": "Developer Tools",
+      "category_confidence": 0.82
+    },
+    "screenshot": "shots/2026/12-12/seg6-space-underlay.jpg"
+  },
+  {
+    "canonical_url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+    "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Rebuild What, Exactly? · Sam Henri Gold"
+      }
+    ],
+    "page": {
+      "final_url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+      "status": 200,
+      "title": "Rebuild What, Exactly? · Sam Henri Gold",
+      "description": "",
+      "og_image": "https://samhenri.gold/.netlify/images?url=_astro%2Fcover.BlPAjQ9T.jpg&fm=jpg&w=1200&h=630&dpl=6b19f24957125fcd048b36c5",
+      "favicon": "https://samhenri.gold/spherical_256.png",
+      "text_excerpt": "Sam Henri Gold “iPhone” by Nobuyuki Hayashi, CC BY 2.0 Rebuild What, Exactly? Dec 9, 2026 Mark Gurman spent this past weekend advocating for Apple to fundamentally rearchitect iOS for the AI era. John Gruber wrote a good response to it, which quoted a particularly…irritated tweet of mine. I want to elaborate on that tweet because there is an honestly interesting discussion to be had here, and I worry that some of the more interesting details are getting lost by chucking fortune cookie sized quips past each other. When somebody says Apple needs to rebuild iOS, I would like to know at what level of abstraction they are proposing this happen. Are we replacing XNU? Is there something about the way iOS manages processes that he takes issue with? Does he want Apple to relax some of the restrictions on background execution? I could imagine a lengthy and productive argument about sandboxing alone. Or are we talking about the part of the phone with the little pictures of apps on it? If you work on any of this stuff for a living, being told to fundamentally rearchitect iOS is about as actionable as being told to fundamentally rearchitect a hospital. I’m going to need to know whether you take issue with the plumbing or the practice of medicine. Gurman spends quite a bit of the article lamenting the persistence of the app grid, so I have to assume at least some of this is about SpringBoard. He invokes George W. Bush’s presidency and LeBron James’ early career to convey how old this interaction model is. Man, oh man do I have some troubling news about how old the text insertion cursor is. The historical analogy Gurman makes is particularly weird because the development of the original iPhone is a spectacular example of the utility of software abstractions. Apple brought over the kernel, the BSD underpinnings, the Objective-C runtime, and a whole bunch of infrastructure from the Mac. The physical characteristics of the device necessitated a new UI framework, new interaction conve"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.2,
+      "category": "Blog",
+      "category_confidence": 0.84
+    }
+  },
+  {
+    "canonical_url": "https://pirateface.co/",
+    "url": "https://pirateface.co/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Pirate Face - The permanence layer for sovereign AI"
+      }
+    ],
+    "page": {
+      "final_url": "https://pirateface.co/",
+      "status": 200,
+      "title": "Pirate Face - Turn AI into torrents that live forever · Pirate Face 🏴‍☠️",
+      "description": "The censorship-resistant, checksum-verified mirror for sovereign AI models.",
+      "og_image": "https://pirateface.co/og/home?rev=20261027-refresh",
+      "favicon": "https://pirateface.co/icon-en.png?v=20261013",
+      "text_excerpt": "Pirate Face Ctrl K Models Leaderboard Activity Rescue Ecosystem CLI Resources Log in Sign up No account required.Pirate Face does not host weights. Every model is a checksum-verified magnet link that peers keep alive even if this site disappears.How it works × Turn AI into torrents that live forever. Open models immortalized as 🧲 magnet links, keeping intelligence available for everyone and outliving any single platform. Featured model Qwen/Qwen4-35B-A3B 🧲 Download 106 GiB ▾ pirateface.co/ Type your handle above to check availability. Needs seeders dealignai/GLM-5.3-CYBERSECURITY-FP8 · 21 downloading orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF · 13 downloading A Andrewzhukowskii/gigaam-v4-ane-fix · 12 downloading AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF · 12 downloading S StarVLA/VLAct_Qwen3_Pretrain · 11 downloading SC117/Qwen4-35B-A3B-abliterated-Strata · 7 downloading IFM/K2-Horizon-375B-A23B · 6 downloading llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF · 6 downloading 1337Hero/gemma4-26b-a4b-iq8r-radiance · 5 downloading Plaguekind/Qwen4-35B-A3B-Parasyte-basalt · 5 downloading HauhauCS/Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive · 5 downloading BSC-LT/SwitchXL-Think-OpenThinker3-7B · 4 downloading stanfordnlp/stanza-sdh · 4 downloading master-is-six/Qwen4-35B-A3B-RP-Uncensored-NVFP4-Basalt · 4 downloading XiaomiMiMo/MiMo-V2.6-Flash-RL · 4 downloading msuiche/DeepSeek-V4.1-Flash-1017-abliterated-cyber-GLP-39-L1-39-a0.75 · 4 downloading dealignai/GLM-5.3-CYBERSECURITY-FP8 · 21 downloading orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF · 13 downloading A Andrewzhukowskii/gigaam-v4-ane-fix · 12 downloading AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF · 12 downloading S StarVLA/VLAct_Qwen3_Pretrain · 11 downloading SC117/Qwen4-35B-A3B-abliterated-Strata · 7 downloading IFM/K2-Horizon-375B-A23B · 6 downloading llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF · 6 downloading 1337Hero/gemma4-26b-a4b-iq8r-radiance "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.49,
+      "category": "Developer Tools",
+      "category_confidence": 0.62
+    }
+  },
+  {
+    "canonical_url": "https://github.com/benmyles/olo",
+    "url": "https://github.com/benmyles/olo",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "benmyles/olo: Olo is a desktop for Linux in the spirit of BeOS. It's written in Rust, runs on Wayland, and every part of it, from the window server to the apps, is native and built on one shared kit."
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/benmyles/olo",
+      "homepage": "https://olo-desktop.com/",
+      "description": "Olo is a desktop for Linux in the spirit of BeOS. It's written in Rust, runs on Wayland, and every part of it, from the window server to the apps, is native and built on one shared kit.",
+      "topics": [
+        "ai-agents",
+        "beos",
+        "coding-agents",
+        "desktop-environment",
+        "fedora",
+        "gui-toolkit",
+        "haiku",
+        "linux",
+        "rust",
+        "smithay",
+        "tiling-window-manager",
+        "wayland",
+        "wayland-compositor",
+        "window-manager"
+      ],
+      "stars": 258,
+      "created_at": "2026-10-26T18:39:44Z",
+      "pushed_at": "2026-12-12T18:42:00Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/164675?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/benmyles/olo",
+      "status": 200,
+      "title": "GitHub - benmyles/olo: Olo is a desktop for Linux in the spirit of BeOS. It's written in Rust, runs on Wayland, and every part of it, from the window server to the apps, is native and built on one shared kit.",
+      "description": "Olo is a desktop for Linux in the spirit of BeOS. It&#39;s written in Rust, runs on Wayland, and every part of it, from the window server to the apps, is native and built on one shared kit. - benmy...",
+      "og_image": "https://opengraph.githubassets.com/66d9ce41f1ac2df8cf791a89d3f20f0efe542613ce8941203bd245dc63eb773f/benmyles/olo",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up benmyles olo Repository navigation Code Issues 3 (3) Pull requests 17 (17) Actions Projects Security and quality Insights olo Public Notifications Fork24 (24) Star258 (258) main 5 Branches 136 Tags Code Latest commit benmyles and claude TODO: the folder-watch swap test's rework is gathered; the Palette's … 83510e8 · History 3,588 Commits Folders and files Name Last commit message Last commit date .agents rules, skills, tools: the pair flow — the lead, one builder (Codex, G… .cargo Building from source on aarch64 Fedora: the linker flag, rav1d's miss… .claude/skills external-pr: a second merge must equal the reviewed one over the whol… .github/workflows Olo Agent Armada: everything real, a new look, the Fleet, Agent Pins,… apps Merge pull request #42 (camera-devices): read NV12 camera frames crates Folder View: wait for the replacement folder's watch before writing data Merge pull request #21 (desktop-launchers): open desktop launchers in… docs TODO: the folder-watch swap test's rework is gathered; the Palette's … kernel docs: add plain-writing (no AI slop) rule and clean current docs and … smithay Smithay: test which display controllers the reset writes tools Check Section in the tree returned after the pointer moves vendor Separate boot GPU evidence from rendering preference website Move Armada’s Vault after Set Up and let people share selected items .gitattributes Journal: two items' entries join with no conflict (journal-joins) .gitignore rav1d vendored rather than fetched from Git, so a release's offline s… AGENTS.md Tracker Find on ripgrep; the responsiveness rule CLAUDE.md CLAUDE.md: every GPT 6.3 Astra agent runs at high effort Cargo.lock Give each protocol test its own scratch folder Cargo.toml Merge remote-tracking branch 'origin/main' into gpu-finder LICENSE LICENSE: MIT, as the workspace already said (Ben: \"mit is fine\"); the… README.md setup.sh: buil"
+    },
+    "homepage": {
+      "final_url": "https://olo-desktop.com/",
+      "status": 200,
+      "title": "Olo Desktop",
+      "description": "A Linux desktop in the spirit of BeOS. A Wayland window server and 24 native apps in Rust, built for people and their AI agents.",
+      "og_image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
+      "favicon": "https://olo-desktop.com/assets/brand/mark.svg",
+      "text_excerpt": "Skip to the page Sat Dec 12 8:43 PM Light Dark Night Agent view The desktop Two readers Agents Measured Apps Looks Install User’s Guide User’s Guide The Olo Book Releases Source BETA For Fedora 44 and 45, on x86_64 A Linux desktop in the spirit of BeOS. A Wayland window server and 24 native apps, all written in Rust on one shared kit. No background polling, no wasted frames, and every window is directly readable by AI agents. Install on Fedora User’s Guide Source on GitHub Installs beside GNOME without changing it. MIT License. The desktop The desktop Go Yellow tabs, a Deskbar, and a menu bar in every window. Olo builds on BeOS's windowing model with built-in tools for coding agents and remote hosts, seven tiling layouts, five looks, and in-place upgrades that keep every window open. 1 2 5 4 6 3 The whole desktop, at half its size. Every other screenshot on this page renders at 1:1 native pixels. The tab. Every window puts its title on a top-left tab, highlighted yellow when active. Fan Out (⌃⌘/) lines all tabs up side by side so none stay hidden. A menu bar in every window. Like BeOS, each window keeps its own menus right above its content. The desktop. Managed by Tracker, showing your disks, Home folder, and desktop files. Deskbar. The Olo menu, the clock with your next events, the tray, live meters, and this workspace's windows. Olo Agent Armada. Persistent multi-agent fleets (Claude Code, Codex, Antigravity and Pi), verified resume, a shared Vault and remote hosts. Tracker. Spatial folders, Quick Look for images, PDFs, video, and archives, and built-in archive browsing. The command palette (⌘Space). Search apps, the active window's menu commands, individual settings, open windows, Agent Armada lanes, passwords, calendar events, and calculations, ranked by a small model trained locally on your choices. Main and Stack Halves Columns Rows Grid Spiral Scrolling Seven tiling layouts per workspace, or floating windows like BeOS. Every Olo app adapts down to a half, th"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.43,
+      "category": "Software Engineering",
+      "category_confidence": 0.37
+    },
+    "screenshot": "shots/2026/12-12/github-com-benmyles-olo.jpg"
+  },
+  {
+    "canonical_url": "https://news.ycombinator.com/item?id=50854831",
+    "url": "https://news.ycombinator.com/item?id=50854831",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Ask HN: Technical Books for Learning AI? | Hacker News"
+      }
+    ],
+    "page": {
+      "final_url": "https://news.ycombinator.com/item?id=50854831",
+      "status": 200,
+      "title": "Ask HN: Technical books for learning AI? | Hacker News",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://news.ycombinator.com/y18.svg",
+      "text_excerpt": "Hacker Newsnew | past | comments | ask | show | jobs | submit login Ask HN: Technical books for learning AI? 343 points by Hack3r1729 1 day ago | past | favorite | 139 comments Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! help __rito__ 1 day ago | next [–] — Jeremy Howard's Deep Learning for Coders would be my first choice. It's practical. It's taught in top-down approach which I love. — Simon Prince's Understanding Deep Learning (MIT Press) is what I would read next for the theory. There are free Jupyter notebooks for all chapters. — NYU Deep Learning taught by Yann LeCun and Alfredo Canziani is for going deeper. It's a grad course. All of the above are free. I would not read Chollet in 2026. For reading papers, understanding Math, I would go with ESL, and Deep Learning by Bengio et al. Stanford also has a bunch of good courses like CS231n. Look them up. Andrew Ng remains a really good intro to ML and DL. There are Machine Learning and Deep Learning \"specialization\"s on Coursera. I studied basic Data Science, then ML, then DL, then Vision, and worked mostly in Vision. I studied Physics in undergrad, so I had the Math background. But everything is LLM nowadays. So choose your own path. Everything I suggested is good. Give them a go, and go with what suits your style. One pitfall of Coursera courses are you don't build enough in those. But Andrew Ng is a really good teacher. reply mellosouls 5 hours ago | parent | next [–] All of the above are free. I would not read Chollet in 2026 Note that Chollet was rewritten for the third edition a year ago and is available free as well. https://deeplearningwithpython.io/ reply __rito__ 3 hours ago | root | parent | next [–] Keras is something that I don't suggest learning unless needed for a particular codebase/project. There are other things outside the framework in"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.82,
+      "category": "Community",
+      "category_confidence": 0.67
+    }
+  },
+  {
+    "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Bringing a Google quantum computer to MIT’s campus"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "status": 200,
+      "title": "Bringing a Google quantum computer to MIT’s campus",
+      "description": "MIT will site Google’s first on-premises commercial quantum computer at the new Quantum Systems Laboratory.",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_Blog_Hero_2784x1566_948H1cN.width-1300.jpg",
+      "favicon": "https://blog.google/static/blogv2/images/favicon.ico?version=pr20261202-2024",
+      "text_excerpt": "Skip to main content Innovation & AI Products & platforms Company news Feed Newsletter Home Innovation & AI Models & research Quantum computing Bringing a Google quantum computer to MIT’s campus Dec 09, 2026 4 min read MIT will site Google’s first on-premises commercial quantum computer at the new Quantum Systems Laboratory, giving pioneering researchers access to a novel scientific instrument. Hartmut Neven VP of Engineering and Founder of Google Quantum AI Share Today, we are proud to announce Google Quantum AI’s first commercial on-premises quantum computing agreement, with the Massachusetts Institute of Technology (MIT). Under this multi-year agreement, MIT is purchasing — for the first time — dedicated, on-premises access to a state-of-the-art commercial quantum computing system. It will be built, deployed, operated, and continuously supported by Google Quantum AI at MIT’s new Quantum Systems Laboratory in Cambridge, MA. The installation will begin next year. It is a major milestone for Google Quantum AI, as our systems evolve from experimental prototypes inside our research labs into reliable scientific instruments in the field. For more than a decade, our mission at Google Quantum AI has been to build a large-scale, fault-tolerant quantum computer for otherwise unsolvable problems that lie beyond the reach of even the most powerful classical supercomputers. Quantum computers allow us to peer directly into complex, strongly correlated quantum states that classical computers cannot simulate. This is important because the atoms, molecules, and light that make up the world around us behave according to quantum properties — so if we can understand and predict them more accurately, we can unlock applications across areas from the life sciences (as we’re exploring with our multi-year REPLIQA collaboration) to green energy (designing better batteries and fusion reactors) and beyond. Over the past two years, our team has achieved pivotal breakthroughs: proving that qu"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.98,
+      "category": "Technology",
+      "category_confidence": 0.45
+    }
+  },
+  {
+    "canonical_url": "https://hbr.org/2026/12/companies-are-cutting-design-budgets-to-pay-for-ai-and-its-costing-them",
+    "url": "https://hbr.org/2026/12/companies-are-cutting-design-budgets-to-pay-for-ai-and-its-costing-them",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Companies Are Cutting Design Budgets to Pay for AI—and It’s Costing Them"
+      }
+    ],
+    "page": {
+      "final_url": "https://hbr.org/2026/12/companies-are-cutting-design-budgets-to-pay-for-ai-and-its-costing-them",
+      "status": 200,
+      "title": "Companies Are Cutting Design Budgets to Pay for AI—and It’s Costing Them",
+      "description": "As companies pour billions into AI, many are cutting back on design. The number of the world’s 100 largest companies with a senior design leader on their executive teams has fallen from roughly 40 in 2020 to just 24 in 2026. Yet new research suggests that design-led companies continue to outperform their peers in revenue growth and shareholder returns. And as AI models become increasingly commoditized, design will become an even more important source of competitive advantage, determining whether technological capabilities translate into products and experiences customers actually value. To capture the returns on their AI investments, companies need to restore design’s influence in the C-suite, involve designers in decisions about AI deployment and organizational transformation, and concentrate resources on products that can truly differentiate them. Design leaders, meanwhile, must combine excellence in their craft with the business acumen needed to influence corporate strategy.",
+      "og_image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_2_2200734685.jpg",
+      "favicon": "https://hbr.org/resources/images/apple-touch-icon.png",
+      "text_excerpt": "SKIP TO CONTENT Subscribe Sign In Latest Magazine Topics Podcasts Store Reading Lists Data & Visuals Case Selections HBR Executive Innovation Companies Are Cutting Design Budgets to Pay for AI—and It’s Costing Them by Benedict Sheppard December 2, 2026 J Studios/Getty Images Post Post Share Save Get PDF Buy Copies Print Summary. As companies pour billions into AI, many are cutting back on design. The number of the world’s 100 largest companies with a senior design leader on their executive teams has fallen from roughly 40 in 2020 to just 24 in 2026. Yet new research suggests that...more In 2020, around 40 of the world’s 100 largest companies had a senior design leader on the top team. By mid-2026, research for this article suggests that number had fallen to around 24. Johnson & Johnson, IBM and UnitedHealth Group have all been without a chief design officer since 2023. Consumer goods, the industry that first made design a boardroom fixture, has also retreated: General Mills removed its chief design officer, Teman Evans, and Nestlé has yet to backfill its global head of design, who left earlier this year. Apple, which did more than any company to persuade chief executives that design creates shareholder value, has had no chief design officer since Jony Ive left. The cuts run well below the top team. No official count of design layoffs exists, but some indicators are available: By mid-2023 UX design postings on Indeed had fallen roughly 70% from their early-2022 peak. IDEO, for decades the industry’s standard-bearer, cut 32% of its staff in 2023, and its revenue has reportedly fallen from roughly $300 million to under $100 million in four years. Since 2023 at least a dozen features in Fortune, Fast Company, and MIT Technology Review have asked whether “design is dead.” Meanwhile spending on AI is exploding. In 2026 the four largest hyperscalers alone plan more than $700 billion of capital expenditure, nearly double the 2025 record. Goldman Sachs expects them to spend "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.14,
+      "category": "Business",
+      "category_confidence": 0.85
+    }
+  },
+  {
+    "canonical_url": "https://www.theatlantic.com/technology/2026/12/ai-idea-detector-pangram/689709/",
+    "url": "https://www.theatlantic.com/technology/2026/12/ai-idea-detector-pangram/689709/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "How to spot an AI idea • The Atlantic"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theatlantic.com/technology/2026/12/ai-idea-detector-pangram/689709/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.theatlantic.com/favicon.ico",
+      "text_excerpt": "Please hold a moment… We’re just confirming your site connection is secure. This helps protect our site and our users. Thanks for your patience. Cloudflare Ray ID: a68f8fee8eabad01 Back to The Atlantic"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.28,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.52
+    }
+  },
+  {
+    "canonical_url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+    "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Your thoughts on AI"
+      }
+    ],
+    "page": {
+      "final_url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "status": 200,
+      "title": "Your thoughts on AI",
+      "description": "In October 2026, we interviewed 490,074 people about what they wanted from AI.",
+      "og_image": "https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png",
+      "favicon": "https://institute.anthropic.com/your-thoughts-on-ai/v/b505d1d1a61f/shared/icon-32.png",
+      "text_excerpt": "Skip to content News Research Policy Commitments Company Try Claude Your thoughts on AI Overview Analysis Explore Download Your thoughts on AI “I have great friends, but AI feels like the only place I’m not scared or embarrassed to share my deepest feelings.” “I have great friends, but AI feels like the only place I’m not scared or embarrassed to share my deepest feelings.” Kyrgyzstan In October 2026, we interviewed 490,074 people about what they wanted from AI. Here’s what they had to say. 1 / 19 “I have great friends, but AI feels like the only place I’m not scared or embarrassed to share my deepest feelings.” Kyrgyzstan. Read interview “With my Starlink internet, and a Claude coworker, I work with people all over the world. That equality is what I has craved for all my life. I am no longer in haste to run away from my country.” Nigeria. Read interview “It’s definitely helped me be more productive at work. But I still work the same hours, still get the same pay, etc. My life hasn’t changed for the better because of it.” United States. Read interview “I think the frontier labs are going to need to work harder to communicate (whether true or not) the core idea of what AI is, what it can do, and what the transition path might look like. …” United Kingdom. Read interview “I thought my wife would enjoy group therapy with an AI. She did not.” United Kingdom. Read interview “I didn’t have money to study what I wanted, but one day I got curious and used a chatbot to learn programming in depth … I could say that AI took me out of extreme poverty” United States. Translated from Spanish: no tenia dinero para estudiar lo que quería, pero un dia en un chatbot me dio curiosidad usarla para aprender a programar en profundidad … podría decir que la IA me sacó de la pobreza extrema. Read interview “Claude coached me through a job interview process and even the negotiation in accepting the job, and I credit the advice and coaching in largely helping me secure almost $10k more to my"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.48,
+      "category": "Research",
+      "category_confidence": 0.9
+    }
+  },
+  {
+    "canonical_url": "https://bsky.app/profile/maxfawcett.bsky.social/post/3n4awjvt7g22n",
+    "url": "https://bsky.app/profile/maxfawcett.bsky.social/post/3n4awjvt7g22n",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Post by @maxfawcett.bsky.social — Bluesky"
+      }
+    ],
+    "page": {
+      "final_url": "https://bsky.app/profile/maxfawcett.bsky.social/post/3n4awjvt7g22n",
+      "status": 200,
+      "title": "Max Fawcett (@maxfawcett.bsky.social)",
+      "description": "This is an absolutely horrifying chart. Anyone who participated in the legalization of online gambling needs to reckon with what they've done -- and undo it as quickly as possible.",
+      "og_image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xpgujbkkrjevueb53vpgnetz/bafkreifdhenjhwa4l5h5ry4bxip33tzgqkj6hpwlfxtdgogscnb46qc54u",
+      "favicon": "https://web-cdn.bsky.app/static/apple-touch-icon.png",
+      "text_excerpt": "Post Max Fawcett @maxfawcett.bsky.social Follow This is an absolutely horrifying chart. Anyone who participated in the legalization of online gambling needs to reckon with what they've done -- and undo it as quickly as possible. 5:52 PM · Dec 9, 2026 2.1K reposts 434 quotes 6.1K likes 436 saves 314 2.5K 6.1K Tim Just Tim @timkrauss.bsky.social · 3d In a couple years we will look back on all this sports gambling and predictive market bullshit as a redux of the opioid scandal -- unchecked corporate greed destroying American lives while the government looks the other way 10 35 541 Ben Feddersen @snoozebuttonben.bsky.social · 2d The government is literally helping to the maximum extent possible. 5 2 144 robbymack @robbymack87.bsky.social · 2d as are professional sports leagues - the government has always had its hand in gambling (regulating Wall Street all the way to running lotteries) 1 1 61 Andrei Taranchenko @andrenaline.bsky.social · 2d The market overall is a scam - they literally make up their own betting games, play them, then get bailed out of they lose big. The problem is the rubes with addiction devices in their hands at all times. It's a destructive comination. 5 Mark Anderson @emer.net · 3d I’m typically against broad prohibitions against gambling but I am for taking the casino out of your pocket. 3 4 123 Max Fawcett @maxfawcett.bsky.social · 3d If you want to gamble, you should have to get some casino stink on you. It creates a necessary degree of friction. 5 7 213 Karl Magnacca @kmagnacca.bsky.social · 3d Karl Magnacca @kmagnacca.bsky.social · Nov 16, 2025 If gambling can’t be banned outright, it should be regulated so you can’t do it online. You should have to do it the old way, go to a dirty storefront in the worst part of town with all the other losers and hand over cash to an old guy with a layer of visible crust all over his skin. 2 2 95 Piper @the-pied-piper.bsky.social · 2d exactly. gambling already destroyed lives when it reeked of fear and bad cho"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.32,
+      "category": "Social Networking",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://www.promptcowboy.ai/",
+    "url": "https://www.promptcowboy.ai/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Prompt Cowboy - #1 prompt generator"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.promptcowboy.ai/",
+      "status": 200,
+      "title": "Prompt Cowboy - #1 prompt generator",
+      "description": "Turn lazy prompts into great ones with our guided prompt builder. The fastest way to get better results from AI.",
+      "og_image": "https://www.promptcowboy.ai/social/social_image_preview.png",
+      "favicon": "https://www.promptcowboy.ai/PC-pixel-icon.png",
+      "text_excerpt": "Prompt Cowboy New Prompt Library Memories Search Log InCreate Account Get exclusive early pricing and access to new features Turn lazy prompts into great ones Your cheat code to AI that just works Help me write a business plan for my new startup... Prompt type: Auto Great Model Prompt Template 3 prompts remaining • Sign in to save your prompts TRUSTED BY 1,000,000+ USERS INCLUDING AT Discover Ready-to-use prompts across every role. Pick one and make it yours General Sales Marketing Product Management Engineering Founder Operations Customer Success Data Finance Legal Consultant HR Career Tailor a cover letter Customized to the job posting and your experience Sharpen resume bullets Rewrite experience points to match a target role Refresh your LinkedIn summary Position your profile for a career move Prepare for an interview Anticipate questions, plan your answers Nail behavioural questions STAR-format answers drawn from your real experience Research a company pre-interview Key intel to sound informed and ask sharp questions Writing & Emails Draft a professional email Write a clear, confident email for any situation Polish an email draft Rewrite for clarity, tone, and professionalism Request something from leadership Respectful, clear asks to senior stakeholders Tackle a difficult email Navigate sensitive topics with the right tone Push back professionally Disagree or decline without burning bridges Follow up on no response Polite nudges that actually get replies Send a thank-you email Thoughtful follow-ups after meetings or interviews Planning & Decisions Build a meeting agenda Structured agendas that drive decisions Outline talking points Key questions and points for any upcoming meeting Brief yourself before a meeting Quick research on the people and company you're meeting Prepare for a tough conversation Scripts and strategies for high-stakes workplace talks Negotiate a raise Talking points, timing, and framing for compensation talks Draft a business proposal Struct"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.92,
+      "category": "Productivity",
+      "category_confidence": 0.85
+    }
+  },
+  {
+    "canonical_url": "https://www.cbc.ca/news/canada/british-columbia/cosmin-dzsurdzsa-social-media-comments-bc-9.7454330",
+    "url": "https://www.cbc.ca/news/canada/british-columbia/cosmin-dzsurdzsa-social-media-comments-bc-9.7454330",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "New B.C. gov't director compared Dr. Bonnie Henry to Nazi physician Josef Mengele | CBC News"
+      }
+    ],
+    "error": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.cbc.ca/news/canada/british-columbia/cosmin-dzsurdzsa-social-media-comments-bc-9.7454330"
+  },
+  {
+    "canonical_url": "https://www.kuow.org/health-care/2026-12-08/even-mild-flu-can-be-dangerous-in-pregnancy-uw-study-finds",
+    "url": "https://www.kuow.org/health-care/2026-12-08/even-mild-flu-can-be-dangerous-in-pregnancy-uw-study-finds",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Even mild flu can be dangerous in pregnancy, UW study finds | KUOW Radio (Kristina Adams Waldorf, OB/GYN)"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.kuow.org/health-care/2026-12-08/even-mild-flu-can-be-dangerous-in-pregnancy-uw-study-finds",
+      "status": 200,
+      "title": "Even mild flu can be dangerous in pregnancy, UW study finds",
+      "description": "New research published in October suggests even a mild case of the flu could damage the placenta, according to a UW study.",
+      "og_image": "https://npr.brightspotcdn.com/dims4/default/4152e17/2147483647/strip/true/crop/5472x2873+0+388/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fstore%2Ff37efb91644afb1a46715c0053a68e04.jpg",
+      "favicon": "https://www.kuow.org/apple-touch-icon.png",
+      "text_excerpt": "Skip to main content Show Search Search Query GIVE NOW KUOW FM Live Wire NEXT UP: 1:00 PM New Yorker Radio Hour Live Wire KUOW FM ALL STREAMS NEWS PODCASTS GAMES WAYS TO CONNECT WAYS TO GIVE ABOUT SCHEDULE CONTACT SIGN IN / MY DONATIONS HEALTH CARE Even mild flu can be dangerous in pregnancy, UW study finds KUOW | By Eilís O'Neill Published December 8, 2026 at 4:00 PM PST Facebook Twitter LinkedIn Email Freestocks via Unsplash Flu season came early this year and is already in full swing. Pregnant people are especially vulnerable to bad outcomes when they get the flu. They’re more likely to be hospitalized than other women their age, and flu during pregnancy increases the risk of stillbirth. New research published in October suggests even a mild case of the flu could damage the placenta. The placenta looks like a big pancake on the wall of the uterus. It ferries oxygen and food from the pregnant person to the fetus, and it takes away carbon dioxide and other waste. And when the pregnant person gets sick, the placenta protects the fetus from the virus. Sponsored To understand what a flu infection can do to the placenta, Dr. Kristina Adams Waldorf, an ob/gyn at UW Medicine, studied 27 pregnant pigtailed macaques, a kind of monkey. She and her fellow researchers infected 11 of them with the flu, and then studied the placentas. “The placenta, in fighting off the virus, is also somewhat injuring itself,” said Dr. Adams Waldorf. “That can lead to stillbirth, problems with fetal growth.” Adams Waldorf said the damage to the placenta was not related to the severity of the pregnant animal’s symptoms; some presented with almost no symptoms at all, and yet their placentas launched a full-scale immune response to protect the fetus from the virus. This research adds to the evidence that all pregnant women should get the flu vaccine, she added. Currently, only about half get the shot. Tags HEALTH CARE SEATTLE NEWS Facebook Twitter LinkedIn Email Eilís O'Neill Eilís (pronounced eye"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.46,
+      "category": "News",
+      "category_confidence": 0.72
+    }
+  },
+  {
+    "canonical_url": "https://emielboven.itch.io/durf",
+    "url": "https://emielboven.itch.io/durf",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "DURF by Emiel Boven"
+      }
+    ],
+    "page": {
+      "final_url": "https://emielboven.itch.io/durf",
+      "status": 200,
+      "title": "DURF by Emiel Boven",
+      "description": "An adventure game for brave adventurers",
+      "og_image": "https://img.itch.zone/aW1nLzcwMjY4NjEucG5n/original/bLRyTh.png",
+      "favicon": "https://img.itch.zone/aW1nLzYxNTI4NTYucG5n/32x32%23/909FMu.png",
+      "text_excerpt": "View all by Emiel Boven Follow Emiel Boven Add To Collection Related games A downloadable adventure game Download Now Name your own price DURF is a rules-light dungeon-fantasy RPG in the vein of games like Knave, Troika! and Into the Odd. This game uses the OSR elements I personally like (risky combat, simple stats, and prepping before an expedition) but also uses more modern ideas (reduced bookkeeping, quick character generation, a simple advantage system etc.) to make the game easy to pick up and move along smoothly. Give it a go if that sounds like something that might tickle your barnacle! Looking for an adventure to start playing? Check out The Lair of the Gobbler, a low Hit Dice dungeon written for DURF. Hacking DURF DURF is made to be hacked, pulled apart and built on top of. The source text is available for easy editing and the game is licensed under Creative Commons (CC-BY 4.0) so you can share and adapt this material for any purpose, as long as you credit me somewhere. If you do, I'd love to see what you're making! Don't be afraid to shoot me a message on Discord or Twitter! Translations Italian by Francesco Catenacci (can be downloaded on this page) French by Louis-Philippe Breton (can be downloaded on this page) Spanish by Arturo Purroy German by Birger Lambrecht Portuguese (Brazilian) by Mikaela Morais Dias Portuguese (European) by 12 Sided Goblin Russian by Dmitry Pavlov Polish by Bernard Abramowicz Finnish by Kari Silvennoinen Chinese by Qi Czech by Krčmelound Esperanto by Pasquale Buonomo Toki Pona by denesszanto Ukrainian by Roleplay Solovinoiu Braille by Jennifer Chin Resources DURF Collection Everything compatible with DURF, both by me and by other amazing people, in one convenient place. Online Rules Reference A web version of the rules for easy reference during online play. Random Character Generator Quickly generate a random starting character to start playing. CULT OF THE LIZARD KING Discord More information Download Download Now Name your own"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.88,
+      "category": "Games",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance/",
+    "url": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Contemporary Web Architecture Guidance - Infrequently Noted"
+      }
+    ],
+    "page": {
+      "final_url": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance/",
+      "status": 200,
+      "title": "Contemporary Web Architecture Guidance - Infrequently Noted",
+      "description": "My colleague Patrick asked about high-level recommendations for teams starting fresh...the only surefire shortcut to better results is to reach for simpler tools first, leaving less complexity to master. In practice, this mean focusing on efficient HTML and CSS, rather than fixating on JavaScript frameworks.",
+      "og_image": "",
+      "favicon": "https://infrequently.org/assets/images/favicons/ino-dark-opt-192x192.png",
+      "text_excerpt": "Skip to main content Infrequently Noted Alex Russell on browsers, standards, and the process of progress.  Home Archive Links️ About      Series Reckoning Browser Choice Must Matter The Performance Inequality Gap Effective Standards Work Contemporary Web Architecture Recently Popular Contemporary Web Architecture Guidance Part 1: New Projects December 8, 2026 Updated: December 9, 2026 This is part one of the series \"Contemporary Web Architecture\" Video and slides of my war stories from performance.now() are up. For reasons covered in the talk, it's challenging to publicly discuss the disasters that have been crossing my desk on a weekly basis for the past decade. Contents Performance is a Function of Mastery \"It's dangerous to go alone! Take this.\" Notes for Managers The unceasing parade of failure has systemic root causes. False stories, propagated through wilful ignorance and the quasi-religion of frameworkism, have encouraged intellectual surrender by engineers and managers, leaving them without a working model of their systems — or even a firm grasp of who they're building for.1 Vanishingly few achieve performance that delivers accelerating returns, instead toiling endlessly to keep endemically disastrous performance from becoming so acute that experiences succumb to asphyxiation by JavaScript. Just among Microsoft's products, the damage I've witnessed is staggering. A chance to talk about representative examples from more than 100 engagements was cathartic. But could it be more than splenetic venting? Could we derive more than shock at the state of things? Serendipitously, my colleague Patrick asked about high-level recommendations we can give to teams starting fresh. This post is an attempt at that list. A follow-up will cover mental models and approaches for teams saddled with legacy (React/SPA) stacks. Performance is a Function of Mastery The single most important lesson I can share is that quality is embodied in the cross-cutting, global attributes of"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.83,
+      "category": "Software Engineering",
+      "category_confidence": 0.8
+    }
+  },
+  {
+    "canonical_url": "https://github.com/anomalyco/tear",
+    "url": "https://github.com/anomalyco/tear",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GitHub - anomalyco/tear: Deterministic simulation and model-based testing. Verify your code."
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/anomalyco/tear",
+      "homepage": "",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "topics": [],
+      "stars": 1641,
+      "created_at": "2026-12-10T17:27:35Z",
+      "pushed_at": "2026-12-12T20:42:28Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/anomalyco/tear",
+      "status": 200,
+      "title": "GitHub - anomalyco/tear: Deterministic simulation and model-based testing. Verify your code.",
+      "description": "Deterministic simulation and model-based testing. Verify your code. - anomalyco/tear",
+      "og_image": "https://opengraph.githubassets.com/af01458d70a6ef2b6cb64e7ac34f96199c2e1629b2b3f72df33446b1071dbee6/anomalyco/tear",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up anomalyco tear Repository navigation Code Issues 11 (11) Pull requests 4 (4) Actions Projects Security and quality Insights tear Public Notifications Fork45 (45) Star1.6k (1.6k) dev 8 Branches 1 Tag Code Latest commit jlongster Merge pull request #98 from gillasg/fix/doctor-per-layer-readiness 5d4da9f · History 215 Commits Folders and files Name Last commit message Last commit date .cargo initial .github chore: add jlongster as .github code owner (#94) brand/tear initial crates fix(cli): add ts_property layer, avoid overclaiming readiness, update… docs docs: describe tpbt2_ replay tokens and their identity (#11) examples fix(mbt): keep a maybe-absent node name broad, type the custom-act ex… hosts fix(tear-cloudflare): drop a socket registration even when its abort … mbt/typescript Merge pull request #91 from anomalyco/fix/issue-68 npm fix(npm): launch the local file validated for a bare TEAR_BIN path pbt docs(pbt): mark D34 approved by James runners license: MIT, like Anomaly's other projects skills fix(mbt): key typed snapshots by node name web Merge pull request #98 from gillasg/fix/doctor-per-layer-readiness .gitignore pbt: export the generator module as gens for Rust 2024 AGENTS.md docs: describe the dial-in run that works, and fix the pages that didn't Cargo.lock fix(#23): require a per-run token for --listen dial-ins Cargo.toml initial DETERMINISM.md initial LICENSE license: MIT, like Anomaly's other projects PRINCIPLES.md initial Package.swift initial README.md docs(readme): say TypeScript model tests need Bun on PATH bun.lock fix(host): keep a parent preload behind the native shim install.sh initial package.json license: MIT, like Anomaly's other projects Repository files navigation README MIT license Tear Paste this into your agent: Read https://raw.githubusercontent.com/anomalyco/tear/dev/skills/tear/SKILL.md and follow it. Look for bugs in this repo b"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.88,
+      "category": "Developer Tools",
+      "category_confidence": 0.86
+    }
+  },
+  {
+    "canonical_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Google’s new Gemini transcription models are built right into the app | The Verge"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "status": 200,
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "description": "They’re coming to YouTube for captions as well.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "favicon": "https://www.theverge.com/static-assets/icons/favicon.ico",
+      "text_excerpt": "SKIP TO MAIN CONTENT The homepage SUBSCRIBE SIGN IN Tech Reviews Science Entertainment AI Policy Google’s new Gemini transcription models are built right into the app 1 NEWS AI TECH Google’s new Gemini transcription models are built right into the app Gemini Transcribe 1 can tackle audio transcriptions that are as long as eight hours. by Jay Peters Dec 10, 2026, 7:29 PM UTC 1 1 Comment (All New) Image: The Verge Jay Peters is a senior reporter with more than nine years of experience covering technology and video games. Google is launching two new AI models for audio transcription, and they’ll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, “deliver higher accuracy” and let users add as many as 1,000 custom terms, according to Google. Here’s how Google describes the new Transcribe models: Gemini Transcribe Live 1: Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics. Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes. Google also claims that Gemini Transcribe 1 can process pre-recorded audio around 30 percent faster than the Gemini 3.5 Transcribe it released in August. The launch of these transcription-focused “Gemini Audio” models follows Google’s announcement of two Gemini 4 audio models last week. In addition to availability in the Gemini app, the new Transcribe models will also be available on YouTube “for automatic captions on all videos” as well as in Chrome and Google Antigravity. 1 COMMENT Follow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates. JAY PETERS AI GOOGLE NEWS TECH MOST POPULAR Most Popular The minimalist phones are starting to figure it out House House confirms it pul"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.01,
+      "category": "News",
+      "category_confidence": 0.79
+    }
+  },
+  {
+    "canonical_url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+    "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier"
+      }
+    ],
+    "page": {
+      "final_url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+      "status": 200,
+      "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+      "description": "Back in October, I was scrolling job listings, looking for part-time work to cure some recent boredom. I've probably applied to hundreds of tech jobs over the last few years, but rarely ever got an interview or even a response. I was thinking of looking for something completely",
+      "og_image": "https://storage.ghost.io/c/91/15/9115e440-4672-4090-9706-8335a7b154ee/content/images/size/w1200/2026/12/IMG_5738.jpeg",
+      "favicon": "https://a.wholelottanothing.org/assets/favicon.svg?v=n5WDi6TSY0IpgxMt",
+      "text_excerpt": "Skip to content A Whole Lotta Nothing ARCHIVES ABOUT CONTACT MASTODON RSS SUBSCRIBE ESSAY · DECEMBER 10, 2026 · 15 MIN READ Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier By Matthew Haughey A rusty mailbox from an antiques store Back in October, I was scrolling job listings, looking for part-time work to cure some recent boredom. I've probably applied to hundreds of tech jobs over the last few years, but rarely ever got an interview or even a response. I was thinking of looking for something completely different so when \"Rural mail carrier\" at my local post office kept coming up in nearby results, I was intrigued. It was described as a simple weekend job, covering for people occasionally and helping out on Sunday deliveries of packages. I've always loved the idea of the post office, so why not? The application had an online test, and out of sheer curiosity, I took it. It was a bunch of ethical questions with muddy answers but I got a high score, so I filled out the rest of the application. I was well on my way to that fun weekend job. A few years back, a mailman once recognized my name on a package he was handing over because I was a recent guest on a podcast he heard. That memory resurfaced because I realized I love driving around and listening to podcasts, and if that's what modern mail carriers do, maybe it's a job I never knew was perfect for me? Training days Two weeks later, an email told me I was hired but needed to go through a few weeks of training. It was wild there was no interview process, but who was I to complain. I didn't get any details on my training until the night before it was to begin, when a local postmaster forwarded me an email with my full schedule that I'd never seen before. sidenote: The USPS regional hub sends email that looks like spam from 2007. At least four different fonts, multiple colors, lots of yellow highlights, and many attachments. None of the official USPS email ever reached my inbox because it got "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.52,
+      "category": "Blog",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://modelscope.cn/",
+    "url": "https://modelscope.cn/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "ModelScope"
+      }
+    ],
+    "page": {
+      "final_url": "https://modelscope.cn/",
+      "status": 200,
+      "title": "ModelScope 魔搭社区",
+      "description": "ModelScope——汇聚各领域先进的机器学习模型，提供模型探索体验、推理、训练、部署和应用的一站式服务。在这里，共建模型开源社区，发现、学习、定制和分享心仪的模型。",
+      "og_image": "",
+      "favicon": "https://cdn.modelscope.cn/static/favicon.ico",
+      "text_excerpt": "首页 模型库 数据集 创空间 开发者实践 文档 社区 智能工坊 实验场 AIGC 专区 登录 / 注册 魔搭社区 - 拓展开源边界 打造开源AI底座，连接全球开发者，共建繁荣社区生态 Nanbeige4.3-3B Qwen4-35B-A3B-GGUF Xing4.1-Preview Inkling-2-Mini nanbeige/Nanbeige4.3-3B unsloth/Qwen4-35B-A3B-GGUF XingChen-AGI/Xing4.1-Preview thinkingmachines/Inkling-2-Mini ideogram-ai/Ideogram-4.6-dev MiniMax/MiniMax-H3-Image AIGC 数据集 模型 Qwen deepseek-ai moonshotai MiniMax ZhipuAI OpenBMB baidu Tencent-Hunyuan inclusionAI XingChen-AGI openmoss XiaomiMiMo nanbeige meituan-longcat SenseNova stepfun-ai Shanghai_AI_Laboratory Kwaipilot IndexTeam BAAI unsloth google Comfy-Org Pika-Labs briaai RedHatAI jinaai Intel amd Inferact Qwen deepseek-ai moonshotai MiniMax ZhipuAI OpenBMB baidu Tencent-Hunyuan inclusionAI XingChen-AGI openmoss XiaomiMiMo nanbeige meituan-longcat SenseNova stepfun-ai Shanghai_AI_Laboratory Kwaipilot IndexTeam BAAI unsloth google Comfy-Org Pika-Labs briaai RedHatAI jinaai Intel amd Inferact 在魔搭 探索开源模型生态 模型库 支撑开源 AI 生态的智能底座 数据集 MCP/Skill 在魔搭，用 AI 撬动灵感 让创意落地生根 从模型到应用，让灵感长成作品 创空间 轻松部署 AI 应用，让模型智能触手可用 AIGC 专区 在魔搭，搭建学习交流桥梁 与AI搭子们结伴前行 Notebook 免费算力 + 海量优质教程 Notebook 零门槛在线开发环境、多样化算力支持 灵感流 开发者实践 8CORE 8CORE 23CORE 32GB 32GB 200GB 8CORE 24G显存 192G显存 8CORE 8CORE 23CORE 32GB 32GB 200GB 8CORE 24G显存 192G显存 免费实例选择 8v CPU / 32GB 内存 内存长期可用 24G显存 8v CPU / 32GB 内存 云账号授权实例 192G显存 23v CPU / 200GB 内存 限时免费 GPU 算力 CP U GP U 多样化云实例选择 ecs.gn7i-c8g1.2xlarge ecs.gn6e-c12g1.12xlarge ecs.ebmgn8is.32xlarge 登录领取免费算力 在魔搭，共建开源工具框架 支撑模型应用创新 开源 开放 获取 创新 ModelScope 汇集训练、微调、评测、推理与 Agent 等开源工具链， 助力开发者高效构建前沿大模型应用。 ModelScope EvalScope ModelScope Agent MS-⁠Swift DiffSynth Studio 开放获取 开源生态 合作共建 OpenAPI 和魔搭一起成长， 每一份贡献都值得被看见 魔粒体系 免费平台算力激励额度，鼓励社区贡献与互动参与。 勋章体系 超级简历 每日登录 + 更新头像 + 发表评论 + 发布模型 ++ 创建应用 + 登录领取魔粒 ModelScope旨在打造下一代开源的模型即服务共享平台，为泛AI开发者提供灵活、易用、低成本的一站式模型服务产品，让模型应用更简单！ ModelScope社区于 2022 年 11 月初正式发布，是一个模型开源社区及创新平台，由阿里巴巴，联合CCF开源发展技术委员会，共同作为项目发起创建。ModelScope社区联合国内外AI领域合作伙伴与高校机构，致力于通过开放的社区合作，构建深度学习相关的模型开源，并开源相关模型服务创新技术，推动模型应用生态的繁荣发展。 关注ModelScope © 2022-2026 modelScope.cn 版权所有 开源行为准则 用户协议 隐私政策 人工"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.11,
+      "category": "Developer Tools",
+      "category_confidence": 0.96
+    }
+  },
+  {
+    "canonical_url": "https://www.wsj.com/business/chickens-poultry-workers-agriculture-abef6416?mod=hp_lead_pos7",
+    "url": "https://www.wsj.com/business/chickens-poultry-workers-agriculture-abef6416?mod=hp_lead_pos7",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Is This America’s Worst Gig? $900 to Catch 40,000 Chickens a Week - WSJ"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.wsj.com/business/chickens-poultry-workers-agriculture-abef6416?mod=hp_lead_pos7",
+      "status": 401,
+      "title": "wsj.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.wsj.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.59,
+      "category": "News",
+      "category_confidence": 0.53
+    }
+  },
+  {
+    "canonical_url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Elizabeth Warren is sharpening her knives for AI industry | The Verge"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "status": 200,
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "description": "Jail time should be on the table for AI executives whose models harm people, she said.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "favicon": "https://www.theverge.com/static-assets/icons/favicon.ico",
+      "text_excerpt": "SKIP TO MAIN CONTENT The homepage SUBSCRIBE SIGN IN Tech Reviews Science Entertainment AI Policy Elizabeth Warren is sharpening her knives for the AI industry 57 POLICY AI REPORT Elizabeth Warren is sharpening her knives for the AI industry The incoming Banking Committee chair has AI regulation and an Nvidia investigation at the top of her agenda.﻿ by Lauren Feiner Dec 11, 2026, 1:00 PM UTC 57 57 Comments (All New) Image: AFP via Getty Images Lauren Feiner is a senior policy reporter at The Verge, covering the intersection of Silicon Valley and Capitol Hill. She spent 5 years covering tech policy at CNBC, writing about antitrust, privacy, and content moderation reform. Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI — even if it means threatening executives with prison. “Companies and executives shouldn’t be able to escape civil and criminal accountability for harms their AI models cause,” Warren said in a speech at the Council on Foreign Relations on Wednesday. “The executives who set loose AI that puts people at risk should face serious consequences, even jail time, if someone gets hurt.” Fresh off of last week’s high-profile grilling of Nvidia CEO Jensen Huang in the Banking Committee, Warren laid out her top priorities for regulating AI once Democrats are sworn in to the majority on January 3rd. She advocates for a new AI regulator and stringent safeguards on the technology, including banning self-improving models and blocking the release of new models that fail to meet government safety standards. Having run on a presidential platform of breaking up Big Tech a few years ago, Warren is keen as ever to enforce antitrust laws against the industry, which now extends to AI. She also says the US shouldn’t get so caught up in a global AI race against China that it fails to recognize a shared interest in preventing grave damage from the technology. “We can’t spend all of our energy listening to the "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.49,
+      "category": "News",
+      "category_confidence": 0.88
+    }
+  },
+  {
+    "canonical_url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+    "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+      "status": 200,
+      "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+      "description": "Three wide-angle cameras record everything happening to your car while you’re away.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseus1.jpg?quality=90&strip=all&crop=0,10.798320425817,100,78.403359148365",
+      "favicon": "https://www.theverge.com/static-assets/icons/favicon.ico",
+      "text_excerpt": "SKIP TO MAIN CONTENT The homepage SUBSCRIBE SIGN IN Tech Reviews Science Entertainment AI Policy Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out 1 TECH GADGETS NEWS Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out Three wide-angle cameras record what’s happening around and inside your vehicle when vibrations are detected. by Andrew Liszewski Dec 10, 2026, 5:00 AM UTC 1 1 Comment (All New) If you buy something from a link, The Verge may earn a commission. See our ethics statement. Image: Baseus Andrew Liszewski is a senior reporter who’s been covering and reviewing the latest gadgets and tech since 2006, but has loved all things electronic since he was a kid. Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a rechargeable battery and an integrated solar panel so it doesn’t drain your vehicle’s battery, but with a third camera that also records what’s happening inside your car. The Baseus Security V2 Pro Dash Cam 4K is available starting today for $299.99. That’s significantly more expensive than last year’s PrimeTrip VD1 Pro, which debuted at $169.99, but the new version’s upgrades aren’t limited to just an extra interior camera. The V2 Pro has a front-facing 4K camera with a 140-degree field of view and a rear-facing 120-degree camera that’s been upgraded from HD to 2.5K. The interior camera is limited to 1080p, but offers the widest field of view at 160 degrees. Baseus Security PrimeTrip V2 Pro 4K 3 Channel Dashcam $300 The V2 Pro features a front-facing 4K camera and a cabin-facing 1080p camera that work alongside a 2.5K rear window camera that records what’s happening behind your vehicle. $300 AT BASEUS Instead of recording all day long, which would require a much larger batte"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.68,
+      "category": "Technology",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://giornopoetrysystems.org/about",
+    "url": "https://giornopoetrysystems.org/about",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "G P S"
+      }
+    ],
+    "page": {
+      "final_url": "https://giornopoetrysystems.org/about",
+      "status": 200,
+      "title": "G P S",
+      "description": "Giorno Poetry Systems is a non-profit organization that supports artists, poets, and musicians, and centers their perspectives.",
+      "og_image": "https://giornopoetrysystems.org/media/00898.jpg",
+      "favicon": "https://giornopoetrysystems.org/media/ico/favicon.ico?v=20260505",
+      "text_excerpt": "Giorno Poetry Systems 222 BOWERY GPS Records Dial-A-Poem Grants John Giorno AboutCalendar Newsletter Membership Store Instagram Giorno Poetry Systems is a non-profit organization that supports artists, poets, and musicians, and centers their perspectives. It’s based on the idea of artists supporting other artists. Artists, poets, and musicians curate our events, they select tracks for our record label, they jury our grants, and their voices are heard on all of our phone lines. GPS was founded in 1965 and became a 501(c)3 non-profit organization in 1974. It was created by the artist, poet, and activist John Giorno (1936–2019), who pushed poetry off the printed page and into visual, musical, political, and social realms. GPS also supports his work and maintains his extensive archive of the downtown New York poetry, art, performance, and music communities. Open by appointment. Open for events. Open for 222 Tuesdays (5–8pm}. 222 Bowery New York, NY 10012 USA Support us Sign up for our Newsletter Follow us on Instagram Read some press about us. Read our end-of-year newsletter from 2025 and the one from 2024, which provides a useful overview of all programs and activities. GPS is not an endowed foundation but a public charity, and we rely on the ongoing support of our community. Your contributions make it possible for us to provide artists, poets, and musicians with transformative opportunities and to produce events and publications that can be shared with a broad and diverse audience. Eli Coplan Curator and Programming Manager eli@giornopoetrysystems.org Anthony Huberman Executive Artistic Director anthony@giornopoetrysystems.org AJ Medeiros Operations Manager aj@giornopoetrysystems.org Teline Trần Grant Manager teline@giornopoetrysystems.org Bonnie Whitehouse Archivist and Collections Manager bonnie@giornopoetrysystems.org General information info@giornopoetrysystems.org Bookkeeping accounting@giornopoetrysystems.org Graphic design David Reinfurt Photography Nick SethiB"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.48,
+      "category": "Art & Design",
+      "category_confidence": 0.9
+    }
+  },
+  {
+    "canonical_url": "https://github.com/matthart1983/netwatch",
+    "url": "https://github.com/matthart1983/netwatch",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "matthart1983/netwatch: Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust."
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/matthart1983/netwatch",
+      "homepage": "https://netwatchlabs.com",
+      "description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.",
+      "topics": [
+        "cli",
+        "diagnostics",
+        "network-analysis",
+        "network-monitoring",
+        "packet-capture",
+        "ratatui",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "stars": 4521,
+      "created_at": "2026-02-14T21:24:32Z",
+      "pushed_at": "2026-12-12T20:04:53Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/13101478?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/matthart1983/netwatch",
+      "status": 200,
+      "title": "GitHub - matthart1983/netwatch: Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.",
+      "description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust. - matthart1983/netwatch",
+      "og_image": "https://opengraph.githubassets.com/d151ecca23c3e1e879fa03892ed803d7913f5598f690378fb37e8859970e7ef7/matthart1983/netwatch",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up matthart1983 netwatch Repository navigation Code Issues 4 (4) Pull requests 4 (4) Discussions Actions Projects Wiki Security and quality Insights netwatch Public Notifications Fork224 (224) Star4.5k (4.5k) main 72 Branches 106 Tags Code Latest commit matthart1983 and claude Merge pull request #237 from matthart1983/deps/serde-json-1.0.157 98319b9 · History 854 Commits Folders and files Name Last commit message Last commit date .config test: synthetic connection tables and timed scale tests (2k/10k/50k) (#… .github build(deps): bump the actions group with 3 updates completions feat(uptime): --md report for an ISP ticket, and a second internet ta… docs fix(sudo): use root's own home under sudo, and say what to do when a … examples Replace chrono with jiff (#213) fuzz build(deps): nix 0.32 and cookie 0.18.3 (#224) ml Diagnose: rule maturity, earned verdicts, and the tools to prove them (… packaging release: netwatch v1.0.2 — 1.0.1 republished: yanked pin-project-lite… schemas fix(sudo): use root's own home under sudo, and say what to do when a … screenshots feat: diagnose engine, btop chrome, and the 0.30 screen redesign scripts ci(release): make release candidates, and check installs from every c… src Replace chrono with jiff (#213) tests Translations cover the stable half of the README, and a test keeps th… .gitattributes 0.37: cargo auditable release binaries; pcap golden replay test (#97) .gitignore Diagnose: rule maturity, earned verdicts, and the tools to prove them (… BACKLOG.md docs(backlog): tick P21 diagnose/034-episodes-net CHANGELOG.md release: netwatch v1.0.2 — 1.0.1 republished: yanked pin-project-lite… CONTRIBUTING.md Diagnose: rule maturity, earned verdicts, and the tools to prove them (… Cargo.lock deps: serde_json 1.0.157 for RUSTSEC-2026-0649 and RUSTSEC-2026-0650 Cargo.toml release: netwatch v1.0.2 — 1.0.1 republished: yanked pin-project-lite… L"
+    },
+    "homepage": {
+      "final_url": "https://www.netwatchlabs.com/",
+      "status": 200,
+      "title": "NetWatch Labs",
+      "description": "4 open-source terminal tools for network, system, disk, kernel diagnostics. MIT-licensed, no telemetry. Platform support varies by tool.",
+      "og_image": "https://netwatchlabs.com/opengraph-image?059e63c69a4ff9e7",
+      "favicon": "https://www.netwatchlabs.com/favicon.ico?favicon.0x3dzn~oxb6tn.ico",
+      "text_excerpt": "netwatch labs tools 4 license MIT telemetry none Projects Install Labs ★ 6.3k+ firefox mpv cargo zoom syncthing dockerd spotify ssh tailscaled chronyd github.com:443 docs.rs:443 198.51.100.24:443 203.0.113.40:443 static.crates.io:443 index.crates.io:443 203.0.113.71:8801 203.0.113.70:443 192.168.1.20:22000 registry-1.docker.io:443 production.cloudflare.docker.com:443 198.51.100.9:443 192.168.1.10:22 100.101.102.103:41641 198.51.100.123:123 rtt 13 ms cargo ↓85 Mb/s · 8 conns → static.crates.io:443 Each ridge is a process. Taller peaks mean more network traffic. download upload wlan0 ↓3.7 ↑3.0 Mb/s sample data OPEN-SOURCE NETWORK & SYSTEM DIAGNOSTICS Performance engineering from the terminal. Find network, CPU, disk and kernel bottlenecks with four open-source terminal tools.Start with netwatch to see what’s using your network. Install netwatch Explore tools downloads across the tools 120k+ netwatch is packaged in Homebrew core, conda-forge, Scoop, nixpkgs, AUR Terminal Trove Tool of the Week PROJECTS The tools netwatch is stable. The other three are previews. Versions are live from GitHub. netwatch stable · v1.0.2 · 5 Dec Real-time network diagnostics. use when the network is slow or dropping Investigate slow connections, packet loss and DNS delays. Basic visibility works unprivileged; packet capture needs capture permissions. TUI macOS Linux Windows install ↓ $ man netwatch — how to use → View full demo ↗ Follow each connection. See processes, remote hosts and their network connections. syswatch preview · v0.14.7 · 5 Dec CPU, memory and process diagnostics. use when a machine feels slow Find CPU, memory and process bottlenecks, then use the timeline to see what changed. View full demo ↗ Spot CPU pressure. Compare individual cores and the processes using CPU. TUI macOS Linux $ brew install syswatch Copy $ man syswatch — how to use → diskwatch preview · v0.7.3 · 6 Dec Disk capacity, device health and slow I/O. use when a disk is full or I/O is slow Investigate full di"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.3,
+      "category": "Developer Tools",
+      "category_confidence": 0.9
+    },
+    "screenshot": "shots/2026/12-12/github-com-matthart1983-netwatch.jpg"
+  },
+  {
+    "canonical_url": "https://www.dezeen.com/2026/12/10/pup-architects-ringmore-devon-cabin/",
+    "url": "https://www.dezeen.com/2026/12/10/pup-architects-ringmore-devon-cabin/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Ringmore Cabin is designed to feel like \"a well-made coat\""
+      }
+    ],
+    "page": {
+      "final_url": "https://www.dezeen.com/2026/12/10/pup-architects-ringmore-devon-cabin/",
+      "status": 200,
+      "title": "Pup Architects designs wooden cabin in Devon to feel like \"a well-made coat\"",
+      "description": "UK-grown larch is the primary material used throughout Ringmore Cabin, a compact wooden dwelling in south Devon by Pup Architects.",
+      "og_image": "https://static-2026.dezeen.com/uploads/2026/12/ringmore-cabin-pup-architects-devon-architecture-residential_dezeen_2364_hero.jpg",
+      "favicon": "https://www.dezeen.com/app/mu-plugins/dezeen-2026/assets/favicons/android-chrome-192x192.png",
+      "text_excerpt": "Skip navigation Dezeen Search Magazine Topic Section Menu Architecture Exclusives PUP Architects designs Devon cabin to feel like \"a well-made coat\" Lizzie Crook Architecture editor 10 December 2026 2 Photography by Rory Gaylor Share Facebook X Pinterest Reddit LinkedIn Prefer Dezeen on Google Read next Who is Sol Camacho? Meet the architect Humberto Campana says will shape the next 20 years Scottish Government form group to \"ensure a sustainable and flourishing future\" for Mackintosh Building Studio Bark designs moveable timber homes that retreat with the coast UK-grown larch is the primary material throughout Ringmore Cabin, a compact wooden dwelling in the south of Devon, UK, designed by London studio PUP Architects. The cosy cabin is currently used as the client's main home while the studio renovates their adjacent dilapidated bungalow, but it will eventually become a guest annexe. Drawings and photographs Previous Next PUP Architects said its ambition was to give the cabin a lived-in feel, while providing the owners with a highly practical and usable space – much like \"a well-made coat\". \"The brief was to create a living space for two adults and their baby for them to live comfortably while the construction works take place in the main house,\" said PUP Architects director Theo Molloy. \"A well-made coat fits perfectly and is practical, but it's also a pleasure to use. It provides you with comfort and protects you from the elements, and in doing so it can also increase your enjoyment of nature and the landscape. I think a cabin can do the same thing, and we had these aims,\" he continued. \"It is very practical, and the materials and details are designed for longevity. But we have tried to use them in a very personal and humane way that creates joy and elevates the experience of being in that place.\" Ringmore Cabin's plan measures 10 by three metres and rests on the foundations of a demolished garage. To maximise usable space, the studio designed the cabin itself t"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.54,
+      "category": "Art & Design",
+      "category_confidence": 0.92
+    }
+  },
+  {
+    "canonical_url": "https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/",
+    "url": "https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Il direttore di KQED prevede che nel 2027 i giornali useranno lo slop AI per distinguersi"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/",
+      "status": 200,
+      "title": "The news industry will stop worrying and learn to love AI slop",
+      "description": "\"The increasing volume and polish of slop will help reinforce the differentiation of real news.\"",
+      "og_image": "https://www.niemanlab.org/images/EthanTovenLindsey.jpg",
+      "favicon": "https://www.niemanlab.org/favicon.ico",
+      "text_excerpt": "A B C D E F G H 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 . Predictions for Journalism, 2027. Ethan Toven-Lindsey The news industry will stop worrying and learn to love AI slop “The increasing volume and polish of slop will help reinforce the differentiation of real news.” Every Sunday, my extended family meets for dinner. It is the purest of multi-generational conversations: the baby boomers (my mother and mother-in-law), the Gen Alpha and Gen Beta (my kids, my niece and nephew), the Gen X cuspers (my wife and me), and the Millennials (my sister and her husband). Watching all those different generations interact with technology is often the best focus group in my life as I think about how media audiences are evolving. If you think the boomers are not embracing technology, you’d be wrong. They are some of the earliest adopters of chatbots or voice AI on their phones. If you think Gen Alpha and Beta are “screenagers” and tech-obsessed sycophants, you’d also be wrong. They are some of the most skeptical of tech — though, boy, do they love their YouTube influencer content. But the market that I am most interested in often comes from watching how my sister and brother-in-law, who are both creative professionals, interact in today’s media landscape. For instance, my brother-in-law and I are both big football fans, and also into geeky sci-fi stuff. At a recent dinner, he was showing me a college football video in his vertical video feed. Looking at his feed, I noticed there was just an onslaught of videos that inserted Star Wars white-armor-clad stormtroopers into all sorts of videos. They were hilarious. They were personalized. They were engaging. And they were pure slop. I didn’t hate them. In fact, I really appreciated them and (sheepishly) wanted more. But it also revealed to me that the news media should embrace slop. In 2027, I believe thi"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.2,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.55
+    }
+  },
+  {
+    "canonical_url": "https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready",
+    "url": "https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The AI 'hackpocalypse' is coming for you - here's how to get ready"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready",
+      "status": 200,
+      "title": "The AI 'hackpocalypse' is coming for you - here's how to get ready",
+      "description": "Keep cash, ditch passwords, trash your old router: AI is cracking open online security systems and it is getting worse. I asked security veterans how you can stay safe.",
+      "og_image": "https://ychef.files.bbci.co.uk/624x351/p0pscnl4.jpg",
+      "favicon": "https://static.files.bbci.co.uk/bbcdotcom/web/20261209-134231-91d48f6e06-web-3.32.0-5/apple-touch-icon.png",
+      "text_excerpt": "Skip to content Watch Live Subscribe Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries The AI 'hackpocalypse' is coming for you - here's how to get ready 2 days ago Share Save Add as preferred on Google Thomas Germain BBC/ Serenity Strull/ Getty Images (Credit: BBC/ Serenity Strull/ Getty Images) Keep cash, ditch passwords, trash your old router: AI is cracking open online security systems and it is getting worse. I asked security veterans how you can stay safe. Perhaps you've heard predictions of a looming \"hackpocalypse\", an AI-fuelled breakdown in cyber-security so severe that modern life grinds to a halt in lasting or permanent ways. I have good news and bad news: experts say the concern is real – it just won't be that extreme. Thanks to AI, systems that have kept our world running smoothly for decades are fraying. You can expect turbulence. It may be dramatic, and it will probably touch your daily life. I wanted the long view, so I spoke to several veteran cyber-security experts about what's happening, how it's going to feel and what, if anything, you can do to stay safe. In the last two months, unusually catastrophic outages hit services as big as Microsoft Outlook and Chase Bank. Hackers shut off refrigerators at national grocery chains. A suspected AI attack knocked out the UK's online benefits portal. North Korea allegedly stole $3.6bn (£2.7bn) of cryptocurrency in a 20-minute hack, perhaps the biggest heist in history. Just this week, the unemployment systems of at least 17 US states were hit by AI attacks and researchers used AI to expose a \"critical vulnerability\" in the Microsoft .Net Framework used by businesses worldwide. The list goes on. \"It's going to get way worse, and it's going to get way worse fast,\" says Dmitri Alperovitch, the chairman of Silverado Policy Accelerator, a US national security think tank. \"Probably within weeks, maybe months at the latest.\" Meanwhile, the US National Secu"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.73,
+      "category": "News",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+    "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "L'AI smonta la teoria che giustificava la disuguaglianza americana, scrive Eduardo Porter"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "status": 200,
+      "title": "AI is about to bestow income inequality we’ve never seen before",
+      "description": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines",
+      "og_image": "https://i.guim.co.uk/img/media/5e56a06c8f69a24970ea798c875d539935199750/375_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c9e6c15897013073a608e0b8104d60cf",
+      "favicon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg",
+      "text_excerpt": "Skip to main content Skip to navigation Print subscriptions Newsletters Sign in US The Guardian - Back to home The Guardian News Opinion Sport Culture Lifestyle Show more Business Economics Diversity & equality in business Small business Retail View image in fullscreen ‘The masters of AI are promising a technology that comes for all the jobs, including those that tech hasn’t eaten yet.’ Photograph: Bloomberg/Getty Images AI (artificial intelligence) Analysis AI is about to bestow income inequality we’ve never seen before Eduardo Porter It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Fri 11 Dec 2026 06.00 EST Share Are Americans ready for the wave of inequality that is about to overcome them? The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While it is early to fully grasp how AI will affect different sets of workers, it’s becoming apparent that the distribution of income in our new era will be shaped in a battle between workers and machines. The last big leap of income inequality in the United States, the first since some of the colossal fortunes of the roaring 20s were brought low by a stock market crash, the Great Depression and war, took off in the administration of Ronald Reagan and lasted roughly through the presidency of George W Bush. The Gini index, which measures inequality all along the income spectrum – ranging from zero in an egalitarian paradise to one, when all income accrues to a single person – rose from 0.347 to 0.417 between 1980 and 2007. The Congressional Budget Office reported that the share of income of the richest 1% of households, before taxes, exploded from 9% to 19% of the nation’s total over this period, even as the bottom 80% of households saw their share shrink. A political class, searching for arguments to justify the"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.78,
+      "category": "News",
+      "category_confidence": 0.67
+    }
+  },
+  {
+    "canonical_url": "https://daringfireball.net/linked/2026/12/10/backblaze-tracking-pixel",
+    "url": "https://daringfireball.net/linked/2026/12/10/backblaze-tracking-pixel",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Daring Fireball: Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn"
+      }
+    ],
+    "page": {
+      "final_url": "https://daringfireball.net/linked/2026/12/10/backblaze-tracking-pixel",
+      "status": 200,
+      "title": "Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn",
+      "description": "Link to: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "og_image": "https://daringfireball.net/graphics/df-wide-card.png",
+      "favicon": "https://daringfireball.net/graphics/apple-touch-icon.png",
+      "text_excerpt": "By JOHN GRUBER ARCHIVE THE TALK SHOW DITHERING PROJECTS CONTACT COLOPHON FEEDS / SOCIAL SPONSORSHIP Copilot Money: Meet Your Money Assistant BACKBLAZE CUSTOMER FOUND A ‘TRACKING PIXEL’ THAT SENT USER FILE NAMES TO LINKEDIN Scharon Harding, with an eye-opener at Ars Technica: Backblaze says it has removed a tracking tool from its B2 cloud storage service that was sending the metadata of users’ files to LinkedIn. Last month, a Bluesky user reported finding “multiple trackers loaded on the interface for browsing uploaded files, including one for LinkedIn” on the enterprise storage service. Security researcher Simon Fondrie-Teitler shared purported screenshots showing the behavior when accessing B2’s file browsing page. He explained: It sends data to https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g when you click on the name of a file. But what is it sending? At first it looks like random or garbage data. But if you run the data through a base64 decode and then a gzip decompression, it reveals a JSON blob with a decent bit of metadata. At the bottom, in the attributes section, is ata-file-details-name with the clicked filename (it includes path data if the file isn’t at the top level). It also includes data-file-details-id with details about when the file was uploaded. The post made its way to Reddit this month, and this week, Backblaze CEO Gleb Budman said that the third-party tool “has been removed from the signed-in portions of our website, thus resolving that issue.” [...] In another post, Budman said that this problem “was neither intentional, nor a hack.” I bet that’s true. And while intentions matter, and security vulnerabilities matter, what matters most is practical results. And the practical result of Backblaze participating in the surveillance advertising racket is that they accidentally exposed sensitive customer metadata to, of all fucking places, LinkedIn. If Backblaze had never participated in the advertising racket, this wouldn’t have happened. The ads"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.05,
+      "category": "Technology",
+      "category_confidence": 0.52
+    }
+  },
+  {
+    "canonical_url": "https://archiveofourown.org/works/84048901",
+    "url": "https://archiveofourown.org/works/84048901",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Fic: Rozanov – Not on Hockey / vDud'"
+      }
+    ],
+    "page": {
+      "final_url": "https://archiveofourown.org/works/84048901",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://archiveofourown.org/favicon.ico",
+      "text_excerpt": "Archive of Our Own Shields are up! We apologize for the interruption, please prove that you are not a robot: Ray ID: a68f90946de5787f // Your IP: Show IP"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.2,
+      "category": "Entertainment",
+      "category_confidence": 0.55
+    }
+  },
+  {
+    "canonical_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "CVE-2026-105519 - Security Update Guide - Microsoft - Microsoft Internet Information Services Remote Code Execution Vulnerability"
+      }
+    ],
+    "page": {
+      "final_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+      "status": 200,
+      "title": "🔃 Security Update Guide - Loading - Microsoft",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://msrc.microsoft.com/update-guide/favicon/favicon.svg",
+      "text_excerpt": "Skip to main content Microsoft MSRC Security Updates  Acknowledgements    Sign in to your account Sign in MSRC  Customer Guidance  Security Update Guide  Vulnerabilities  CVE-2026-105519 Loading... CVE-2026-105519 Assigning CNA Microsoft Metrics  Metric Value Please see Common Vulnerability Scoring System for more information on the definition of these metrics. Mitigations Workarounds FAQ Acknowledgements Microsoft recognizes the efforts of those in the security community who help us protect customers through coordinated vulnerability disclosure. See Acknowledgements for more information. Security Updates To determine the support lifecycle for your software, see the Microsoft Support Lifecycle. Release date Descending  Product Family  Max Severity  Impact  Platform   Clear Loading... Disclaimer The information provided in the Microsoft Knowledge Base is provided \"as is\" without warranty of any kind. Microsoft disclaims all warranties, either express or implied, including the warranties of merchantability and fitness for a particular purpose. In no event shall Microsoft Corporation or its suppliers be liable for any damages whatsoever including direct, indirect, incidental, consequential, loss of business profits or special damages, even if Microsoft Corporation or its suppliers have been advised of the possibility of such damages. Some states do not allow the exclusion or limitation of liability for consequential or incidental damages so the foregoing limitation may not apply. Revisions version revisionDate description  How satisfied are you with the MSRC Security Update Guide? Rating  Broken  Bad  Below average  Average  Great!  Your Privacy Choices Consumer Health Privacy Privacy & Cookies"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.58,
+      "category": "Technology",
+      "category_confidence": 0.43
+    }
+  },
+  {
+    "canonical_url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Types of AI-driven disempowerment, good and bad - Marginal REVOLUTION"
+      }
+    ],
+    "page": {
+      "final_url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html",
+      "status": 200,
+      "title": "Types of AI-driven disempowerment, good and bad - Marginal REVOLUTION",
+      "description": "When I ponder the notion of disempowerment in this context, various ideas pop into my mind: 1. The AI takes over enough infrastructure that it then threatens us, and demands complete political control of everything.  We accede to that demand.  To be clear, I consider that scenario very bad, even if the AI is benevolent […]",
+      "og_image": "https://marginalrevolution.com/wp-content/uploads/2016/10/MR-logo-thumbnail.png",
+      "favicon": "https://marginalrevolution.com/wp-content/uploads/2015/10/cropped-MR-logo-thumbnail-32x32.png",
+      "text_excerpt": "About Marginal Revolution Archive Our Books Our Textbook: Modern Principles of Economics Marginal Revolution University Search Search Types of AI-driven disempowerment, good and bad by Tyler Cowen December 11, 2026 at 12:54 am in Philosophy Web/Tech When I ponder the notion of disempowerment in this context, various ideas pop into my mind: 1. The AI takes over enough infrastructure that it then threatens us, and demands complete political control of everything. We accede to that demand. To be clear, I consider that scenario very bad, even if the AI is benevolent toward us. 2. Many politicians turn to the AIs for advice. Sometimes they override the AIs for reasons of “human values,” or because of electoral considerations. Nonetheless AI advice shapes a lot of our policy. We have this partially already, are likely to get more of it, and overall I think this is good and in any case not really possible to avoid. 3. We turn certain bureaucratic functions over to the AIs, such as our central banks. We do retain final human control, but in practice the humans virtually always defer to the AI. The AI has better judgment, and perhaps there is Fed atrophy at the level of human staffing, so reasserting control is not so easy or even prudent to do. Generally I am fine with this one, at least along some margins. In any case I suspect we will do too little of it, not too much of it. 4. The AI so shapes and reconfigures the world that humans, while they maintain nominal control over many things, lose a lot of de facto control. Imagine for instance if “we have to do everything just right” for the world to avoid disaster. Things might even go swimmingly. And nominally, humans will be “fully in control.” They just will have very limited options. A non-AI version of this version happens already with some small, open economies. They have de jure control over their macro policies, but their actual practical options often are pretty limited, due to capital flows, exchange rate issues, an"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.49,
+      "category": "Blog",
+      "category_confidence": 0.93
+    }
+  },
+  {
+    "canonical_url": "https://github.com/tis24dev/proxsave",
+    "url": "https://github.com/tis24dev/proxsave",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GitHub - tis24dev/proxsave: Proxmox VE & PBS host configuration backup and disaster recovery. Online backups without downtime, guided restore, encryption, cloud storage and native PBS integration."
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/tis24dev/proxsave",
+      "homepage": "https://proxsave.dev",
+      "description": "Proxmox VE & PBS host configuration backup and disaster recovery. Online backups without downtime, guided restore, encryption, cloud storage and native PBS integration.",
+      "topics": [],
+      "stars": 600,
+      "created_at": "2025-07-08T07:35:36Z",
+      "pushed_at": "2026-12-09T23:05:13Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/71268257?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/tis24dev/proxsave",
+      "status": 200,
+      "title": "GitHub - tis24dev/proxsave: Proxmox VE & PBS host configuration backup and disaster recovery. Online backups without downtime, guided restore, encryption, cloud storage and native PBS integration.",
+      "description": "Proxmox VE & PBS host configuration backup and disaster recovery. Online backups without downtime, guided restore, encryption, cloud storage and native PBS integration. - tis24dev/proxsave",
+      "og_image": "https://opengraph.githubassets.com/4f7d9e44f3c79626c4fcdf9be2f4c6fb16a11e88716905192f2f218f0205ee9d/tis24dev/proxsave",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up tis24dev proxsave Repository navigation Code Issues Pull requests 2 (2) Discussions Actions Projects Security and quality Insights proxsave Public Sponsor Notifications Fork104 (104) Star600 (600) main 5 Branches 118 Tags Code Latest commit tis24dev Release v0.47.3 (#366) a4354f6 · History 114 Commits Folders and files Name Last commit message Last commit date .githooks Release v0.30.0-beta1 (#264) .github Release v0.47.2 (#363) cmd/proxsave Release v0.47.3 (#366) docs Release v0.47.2 (#363) internal Release v0.47.3 (#366) pkg Release v0.45.0 (#343) .coderabbit.yaml Release v0.40.0 (#329) .gitignore Release v0.34.0 (#304) .golangci.yml Release v0.45.0 (#343) CONTRIBUTING.md Release v0.43.0 (#339) LICENSE Initial Go version – merge dev into main (#44) Makefile Release v0.45.0 (#343) NOTICE Release v0.44.1 (#342) README.md Release v0.43.0 (#339) codecov.yml Release v0.44.1 (#342) embed.go Release v0.45.0 (#343) embed_test.go Release v0.45.0 (#343) go.mod Release v0.47.2 (#363) go.sum Release v0.44.1 (#342) install.sh Release v0.32.0 (#301) upgrade-beta.sh Release v0.30.0-beta7 (#274) Repository files navigation README Contributing MIT license Security ProxSave: Proxmox VE and PBS Host Backup and Disaster Recovery ProxSave is a free, open-source tool for online backups of host configuration on Proxmox Virtual Environment (PVE) and Proxmox Backup Server (PBS). It supports configuration restore and disaster recovery after a server failure, a Proxmox reinstall or a move to new hardware. Configuration backups run without shutting down the host, virtual machines or LXC containers. The host and its workloads remain online during collection. Backups can be kept locally, copied to a mounted NAS or another disk, uploaded to cloud storage, and saved directly to a Proxmox Backup Server storage already configured in PVE. Scheduled backups, encryption, retention policies, selec"
+    },
+    "homepage": {
+      "final_url": "https://proxsave.dev/",
+      "status": 200,
+      "title": "ProxSave | Proxmox host backup and disaster recovery",
+      "description": "Proxmox VE and PBS host configuration backup and disaster recovery with selective restore, native PBS storage, encryption and scheduled backups",
+      "og_image": "https://proxsave.dev/wp-content/uploads/2026/10/proxsave-host-configuration-backup.jpg",
+      "favicon": "https://proxsave.dev/wp-content/uploads/2026/10/proxsave-site-icon-150x150.png",
+      "text_excerpt": "Skip to content ProxSave Features Documentation Support the project GitHub Install ProxSave Proxmox host backup and disaster recovery Host configuration backups* for Proxmox VE and PBS Keep hosts, VMs and containers running Save to local storage, NAS, cloud, PBS or Borg Restore the host settings you need Install ProxSave Read the documentation Native PBS and Borg integration Back up host configurations to PBS, Borg, local storage, NAS or the cloud Proxmox Backup Server Borg Backup Selective restore Recover the host configurations you need after a reinstall Scheduling and monitoring Schedule backups, monitor runs and receive notifications Encrypted backups Protect sensitive host settings with encrypted backups Configuration backup for Proxmox host recovery ProxSave backs up Proxmox VE and Proxmox Backup Server host settings, including network configuration, storage definitions, firewall rules and access permissions, while your hosts and workloads keep running After a boot disk failure or a reinstall, these backups provide a starting point for disaster recovery, with selective restore to recover the settings you need on an installed system See what the backup includes, explore the restore guide or learn about native PBS backups * Configuration backups only: VM disks, container filesystems and PBS datastore contents are outside the backup scope ProxSave is an independent open-source project released under the MIT license and is not affiliated with Proxmox Documentation Report an issue Privacy We use cookies to ensure that you have the best possible experience on our website. If you continue to use this site, we will assume that you are happy with it.OkNecessary cookies onlyPrivacy policy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.16,
+      "category": "Utilities & Tools",
+      "category_confidence": 0.5
+    },
+    "screenshot": "shots/2026/12-12/github-com-tis24dev-proxsave.jpg"
+  },
+  {
+    "canonical_url": "https://erichartford.com/local-ai-is-going-to-be-the-daily-driver",
+    "url": "https://erichartford.com/local-ai-is-going-to-be-the-daily-driver",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Local AI Is Going to Be the Daily Driver"
+      }
+    ],
+    "page": {
+      "final_url": "https://erichartford.com/local-ai-is-going-to-be-the-daily-driver",
+      "status": 200,
+      "title": "Local AI Is Going to Be the Daily Driver",
+      "description": "December 6, 2026 People keep making the same mistake when they talk about local AI. They put a model running on a laptop head-to-head against the biggest…",
+      "og_image": "https://erichartford.com/api/og/post?og=eyJhdXRob3IiOiJFcmljJTIwSGFydGZvcmQiLCJyZWFkVGltZSI6MTIsImNvbW1lbnRzIjozLCJyZWFjdGlvbnMiOjIsImRvbWFpbiI6ImVyaWNoYXJ0Zm9yZC5jb20iLCJ0aXRsZSI6IkxvY2FsJTIwQUklMjBJcyUyMEdvaW5nJTIwdG8lMjBCZSUyMHRoZSUyMERhaWx5JTIwRHJpdmVyIiwicGhvdG8iOiJodHRwczovL2Nkbi5oYXNobm9kZS5jb20vcmVzL2hhc2hub2RlL2ltYWdlL3VwbG9hZC92MTY3OTg5MjAzNzk5OS84ZTQxNTM2NC0wNTBhLTQ5N2ItOWY2Ni1jMDk2ZTgwMTgwZDQuanBlZyIsImxvZ28iOm51bGwsImZhdmljb24iOm51bGwsInB1Ymxpc2hlZEF0IjoiMjAyNi0xMi0wN1QwMjoxMTo1NS4xOTFaIiwidXBkYXRlZEF0IjoiMjAyNi0xMi0wN1QwMjoxMTo1NS4yMDVaIiwiYmxvZ05hbWUiOiJRdWl4aSUyMEFJIn0=",
+      "favicon": "https://erichartford.com/favicon.ico",
+      "text_excerpt": "Skip to main content Hashnode Quixi AI Swag Support Me Search ⌘K Toggle theme Write Local AI Is Going to Be the Daily Driver Updated December 7, 2026 · 12 min read · Markdown Eric Hartford On this page The One-Year Lag Qwen4. Right Now. It Isn't Just Qwen Scaling Down Matters Just as Much as Scaling Up Your Daily Driver Doesn't Need to Be the Frontier Agents Break Chat Economics It's My Machine. The Intelligence Should Live on It. Local First. Frontier When Needed. When Agents Outnumber Humans Is This Inevitable? Reproducing the charts December 6, 2026 People keep making the same mistake when they talk about local AI. They put a model running on a laptop head-to-head against the biggest frontier model running in a datacenter today. The datacenter wins. Case closed, they say. Local AI will always be second-rate. Of course it loses that race. You're comparing a laptop to a moving target backed by billions of dollars in GPUs. Ask a better question: how does the model running on your laptop today compare to the frontier model you were paying for a year ago? That's the question that actually matters. And we don't have to guess—we have the numbers. The One-Year Lag In August 2025, Venkat Somala and Luke Emberson at Epoch AI published Frontier AI performance becomes accessible on consumer hardware within a year. They measured how long it takes for frontier performance to fit on a single consumer GPU (modeled on an RTX 5090 with 32 GB, factoring in quantization, cache, and runtime overhead). Across four benchmarks, the lag was remarkably consistent: Benchmark Average lag Artificial Analysis Intelligence Index 6.3 months MMLU-Pro 7.3 months GPQA Diamond 7.4 months LMArena Elo 12.4 months Source: Epoch AI, August 15, 2025. An RTX 5090 is a high-end desktop card, not a $400 Chromebook, and benchmark parity isn't the same as running every model on bare metal. Even with those caveats, look at the actual examples from their GPQA Diamond data (graduate-level science questions): Ea"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.78,
+      "category": "Blog",
+      "category_confidence": 0.67
+    }
+  },
+  {
+    "canonical_url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
+    "url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
+    "found_at": "2026-12-12T20:42:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "TIME's Person of the Year Is a Piracy Kingpin"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
+      "status": 200,
+      "title": "TIME's Person of the Year Is a Piracy Kingpin",
+      "description": "At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally torrenting millions of books and papers.",
+      "og_image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/CleanShot-2026-12-10-at-10.55.19-AM@2x.png",
+      "favicon": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w256h256/format/png/2023/08/favicon-3.svg",
+      "text_excerpt": "LISTEN TO THE 404 MEDIA PODCAST SIGN IN SUBSCRIBE ABOUT RSS SUPPORT/FAQ PODCAST FOIA FORUM ARCHIVE MERCH ADVERTISE PRIVACY CONTACT US/TIPS ADVERTISEMENT • GO AD FREE AI TIME's Person of the Year Is a Piracy Kingpin JASON KOEBLER · DEC 10, 2026 AT 1:56 PM At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally torrenting millions of books and papers. IMAGE: ANTHROPIC TIME Magazine’s Person of the Year is a man who has repeatedly been caught directly mass-pirating content across multiple different companies. Documents from several recent copyright lawsuits show that Anthropic CEO Dario Amodei personally authorized the mass torrenting of human knowledge from multiple piracy websites, a more brazen and commercially self-interested form of piracy than legendary internet hacktivist Aaron Swartz faced the prospect of 35 years in prison for. Rather than face the possibility of any sort of criminal proceedings whatsoever, Amodei has been rewarded with a multitrillion dollar IPO and Person of the Year status. TIME’s Person of the Year is not always a “good” thing, but TIME notes “For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-­defining race, Dario Amodei is TIME’s 2026 Person of the Year.” Amodei’s history of stealing content en masse dates back to his time at OpenAI, when he and Daniela Amodei (his sister and the president of Anthropic), worked to download all of LibGen, an online library of tens of millions of journal articles and books. In an ongoing lawsuit against OpenAI, Amodei is described as one of the central people involved in pricing out how much it would have cost to legally buy the books (about $10-15 per book) they wanted to train on. “OpenAI priced lawful book acquisition and chose LibGen instead,” the court document reads. The court document notes that, on November 8, 2019, “Dario Amodei committed a change to OpenAI’s GitHub repository labeled ‘register "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.58,
+      "category": "News",
+      "category_confidence": 0.86
+    }
+  }
+]
