@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:57:27+00:00",
+  "updated_at": "2026-12-16T17:35:05+00:00",
   "coverage_gaps": [],
   "items": [
     {
@@ -1174,6 +1174,78 @@
         "category_confidence": 0.32
       },
       "screenshot": "shots/2026/12-04/github-com-giovantenne-nixorium.jpg"
+    },
+    {
+      "canonical_url": "https://github.com/saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "found_at": "2026-12-16T17:35:05+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50920909",
+          "title": "Opensky – Open-source alternative to OpenAI Skydive",
+          "discussion_url": "https://news.ycombinator.com/item?id=50920909",
+          "score": 152,
+          "comments": 47,
+          "created_at": "2026-12-16T15:19:06Z"
+        }
+      ],
+      "github": {
+        "repo_url": "https://github.com/saadkamal/opensky",
+        "homepage": "https://saadkamal.github.io/opensky/",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "topics": [
+          "ai-agent",
+          "chatgpt",
+          "codex",
+          "computer-use",
+          "desktop-agent",
+          "desktop-automation",
+          "electron",
+          "gemini-live",
+          "hyprland",
+          "linux",
+          "macos",
+          "ollama",
+          "omarchy",
+          "openai-skydive",
+          "openrouter",
+          "skydive",
+          "skydive-alternative",
+          "voice-assistant",
+          "voice-control",
+          "windows"
+        ],
+        "stars": 2133,
+        "created_at": "2026-12-14T22:23:08Z",
+        "pushed_at": "2026-12-16T17:26:54Z",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/4406511?v=4"
+      },
+      "page": {
+        "final_url": "https://github.com/saadkamal/opensky",
+        "status": 200,
+        "title": "GitHub - saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkam...",
+        "og_image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
+        "favicon": "https://github.com/fluidicon.png",
+        "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up saadkamal opensky Repository navigation Code Issues 30 (30) Pull requests 24 (24) Discussions Actions Projects Security and quality Insights opensky Public Notifications Fork337 (337) Star2.1k (2.1k) main 36 Branches 9 Tags Code Latest commit saadkamal Merge pull request #187 from saadkamal/fix/local-voice-feedback 91c8a75 · History 383 Commits Folders and files Name Last commit message Last commit date .github Publish the reliability roadmap and set contribution and security rev… app Merge pull request #187 from saadkamal/fix/local-voice-feedback assets Release Opensky 0.3.0 with desktop control, local vision and Omarchy … bin Add a headless command line for text requests demo Show Opensky in action and explain its desktop, model and offline opt… docs Merge pull request #187 from saadkamal/fix/local-voice-feedback packaging Restore microphone access in signed Mac builds and keep permissions v… scripts Merge pull request #187 from saadkamal/fix/local-voice-feedback test Merge pull request #187 from saadkamal/fix/local-voice-feedback .editorconfig Release Opensky 0.3.0 with desktop control, local vision and Omarchy … .gitattributes Release Opensky 0.3.0 with desktop control, local vision and Omarchy … .gitignore Add local voice control, MonstarX Studio, MiniCPM Live and desktop in… .npmrc Remove the vulnerable glob tree from packaging and audit dependency i… .prettierignore Release Opensky 0.3.0 with desktop control, local vision and Omarchy … AGENTS.md Publish the reliability roadmap and set contribution and security rev… CLAUDE.md Publish the reliability roadmap and set contribution and security rev… CONTRIBUTING.md Publish the reliability roadmap and set contribution and security rev… GEMINI.md Publish the reliability roadmap and set contribution and security rev… GOVERNANCE.md Publish the reliability roadmap and set contribution and security rev… LICENSE Rele"
+      },
+      "homepage": {
+        "final_url": "https://saadkamal.github.io/opensky/",
+        "status": 200,
+        "title": "Opensky — The best open-source alternative to OpenAI Skydive",
+        "description": "Open apps, click, scroll and type by voice or text on macOS, Windows and Linux. Choose ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "og_image": "https://saadkamal.github.io/opensky/social.png",
+        "favicon": "https://saadkamal.github.io/opensky/icon.svg",
+        "text_excerpt": "Opensky Blog Latency FAQ GitHub ↗ FREE DESKTOP AI AGENT / MIT LICENSE The best open-source alternative to OpenAI Skydive Ask Opensky to open apps, click, scroll and type by voice or text. Use ChatGPT or Gemini Live, or run offline with Ollama and Whisper. Download Opensky ↓ Shopping · 0:33 ↓ Desktop demo · 3:40 ↓ macOS · Windows · Linux OPENSKY DEMO · 33 SECONDS Shopping by voice “Can you pull up the reviews?” I was looking at a pink Instax Mini 13 on JB Hi-Fi. Opensky found the single review and noticed it was for the white camera. I asked it to add the pink one to my cart and stopped before checkout. I recorded this on Linux with ChatGPT and GPT-6.3 Astra in Fast mode. The run took 73 seconds. I trimmed the pauses and added a generated voiceover and music. Download MP4 · See latency tests ↓ OPENSKY ON LINUX · 3 MIN 40 S From 2048 to a new wallpaper “Hey Opensky, can you open Chrome?” I play a few moves and hand over the game. Then I ask Opensky to put the board beside a poem, plan a night under the stars and find a new wallpaper. 0:00 · 2048 · 0:34 · Writer · 1:29 · Excalidraw · 2:29 · Wallpaper Download MP4 · English captions I recorded Opensky using ChatGPT and GPT-6.3 Astra on an isolated Linux desktop. I combined several takes, trimmed waits and added zooms, a crop outline, an ElevenLabs voiceover and music. I specified the game site in the recording preferences and named the Webb site in the spoken request. The narration is edited. For response times, see the measurements below. Wallpaper and video cover · Pillars of Creation (MIRI Image) · NASA, ESA, CSA, STScI, J. DePasquale (STScI), A. Pagan (STScI). Cropped to fit the desktop. CC BY 4.0. LATENCY TESTS How fast does Opensky respond? I measured 266 ms from the end of “scroll down” to the first changed pixels in an offscreen test window on my Mac. Whisper started during the pause. ChatGPT was connected, and the scroll ran entirely on my computer. See the setup and reproduce the test. I asked Gemini Live to l"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.35,
+        "category": "Utilities & Tools",
+        "category_confidence": 0.43
+      },
+      "screenshot": "shots/2026/12-16/github-com-saadkamal-opensky.jpg"
     },
     {
       "canonical_url": "https://github.com/rokartur/rscode",
@@ -7342,6 +7414,37 @@
         "score": 2.75,
         "category": "Software Engineering",
         "category_confidence": 0.51
+      }
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.23815",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "found_at": "2026-12-16T17:35:05+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50919789",
+          "title": "Decoupling the Unix Dynamic Linker from the C Library",
+          "discussion_url": "https://news.ycombinator.com/item?id=50919789",
+          "score": 134,
+          "comments": 44,
+          "created_at": "2026-12-16T14:01:47Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://arxiv.org/abs/2612.23815",
+        "status": 200,
+        "title": "Decoupling the Unix Dynamic Linker from the C Library",
+        "description": "The loader, or dynamic linker, builds a process's memory image before the program runs. Its work includes mapping shared libraries into memory, resolving symbols and applying relocations. On Unix-like systems, the loader is tightly coupled with the C library. A program that uses a loader of its own must therefore also bring its own libc in place of the system's, which is too great a maintenance burden for most developers. This holds back innovation in the loader.\n  This paper shows that the loader and libc can be separated. We define a small public interface between them. In it, the loader owns loading, linking and thread-local storage, and libc owns everything else. We reorganize glibc, musl and FreeBSD's libc around the interface without changing their ABIs and validate them with their own test suites. To demonstrate what the separation enables, we write a loader from scratch that works with all three C libraries. We add three features to it, such as performing a whole-program analysis at load time to strengthen control-flow protection. Each needs only a small change to the loader and none to libc. With this separation, loader ideas that required changing libc for everyone can now be explored by anyone in their own programs.",
+        "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "text_excerpt": "Skip to main content Search Submit Donate Log in Computer Science > Operating Systems [Submitted on 15 Dec 2026] Decoupling the Unix Dynamic Linker from the C Library Rui Ueyama, Takahiro Shinagawa The loader, or dynamic linker, builds a process's memory image before the program runs. Its work includes mapping shared libraries into memory, resolving symbols and applying relocations. On Unix-like systems, the loader is tightly coupled with the C library. A program that uses a loader of its own must therefore also bring its own libc in place of the system's, which is too great a maintenance burden for most developers. This holds back innovation in the loader. This paper shows that the loader and libc can be separated. We define a small public interface between them. In it, the loader owns loading, linking and thread-local storage, and libc owns everything else. We reorganize glibc, musl and FreeBSD's libc around the interface without changing their ABIs and validate them with their own test suites. To demonstrate what the separation enables, we write a loader from scratch that works with all three C libraries. We add three features to it, such as performing a whole-program analysis at load time to strengthen control-flow protection. Each needs only a small change to the loader and none to libc. With this separation, loader ideas that required changing libc for everyone can now be explored by anyone in their own programs. Comments: 14 pages Subjects: Operating Systems (cs.OS); Software Engineering (cs.SE) Cite as: arXiv:2612.23815 [cs.OS] (or arXiv:2612.23815v1 [cs.OS] for this version) https://doi.org/10.48550/arXiv.2612.23815 Focus to learn more Submission history From: Rui Ueyama [view email] [v1] Tue, 15 Dec 2026 06:05:52 UTC (32 KB) Access Paper: View PDF HTML (experimental) TeX Source view license Additional Features Audio Summary Current browse context: cs.OS < prev | next > new | recent | 2026-12 Change to browse by: cs cs.SE References & Citations SciX Google "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.75,
+        "category": "Research",
+        "category_confidence": 0.84
       }
     },
     {
@@ -15702,6 +15805,37 @@
       }
     },
     {
+      "canonical_url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+      "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+      "found_at": "2026-12-16T17:35:05+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50919111",
+          "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
+          "discussion_url": "https://news.ycombinator.com/item?id=50919111",
+          "score": 104,
+          "comments": 6,
+          "created_at": "2026-12-16T13:10:15Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+        "status": 200,
+        "title": "MailAccess: Who sent this email? - Chrome Web Store",
+        "description": "See who is really behind an email in Gmail, and if it passes the checks. Your messages never leave your browser.",
+        "og_image": "https://lh3.googleusercontent.com/uoVTVhw9nv7NPJIe9_7RzAvpPOKz312WIscdVRXiDLxAChHPUnXU1Ykvci2kwT221np7W0WtS9mZ2s2raWpcoDrzaOI=s128-rj-sc0x00ffffff",
+        "favicon": "https://ssl.gstatic.com/chrome/webstore/images/icon_48px.png",
+        "text_excerpt": "chrome web store Sign in Discover Extensions Themes To add this item to Chrome, please update your browser. Learn more MailAccess: Who sent this email? https://mailaccess.pro 14 users Nov 13, 2026 latest update Add to Chrome Extension Privacy & Security Share Overview See who is really behind an email in Gmail, and if it passes the checks. Your messages never leave your browser. Open an email in Gmail and MailAccess tells you who sent it, and whether the email is what it claims to be. Next to the sender you'll see one of these: Checks passed, Be careful, or the number of red flags. Click it for the reasons, in plain words. MailAccess checks for: - a name that says it's a company, sent from a domain that isn't theirs - domains made to look like a known brand's, or like your own company's - domains registered days ago - replies that go to a different address - personal mailboxes signing as a company - throwaway addresses - mailboxes that can't receive replies - whether the sender's domain confirmed the email Click Find out to see the person behind the address: the likely name, why we think so, and whether they fit the email they sent. It runs in the background while you keep reading. Shared addresses such as billing@ or no-reply@ are marked as shared, not people. Select an address anywhere in an email and click Check. Right-click an address on any website, or paste one into the toolbar button. MailAccess only checks the sender. Your messages never leave your browser. The subject, the body, attachments and other recipients are never sent anywhere. You need a free MailAccess account. It includes the sender checks and 3 person lookups a month. Pro adds 30 lookups a day, photos, accounts and the full report. See more 0 out of 5 No ratings Learn more about results and reviews. See all reviews Details Version 1.0.0 Updated November 13, 2026 Flag concern Size 61.28KiB Languages English Developer KATRIEL DELZYN MOSES G-175. Regal Homes Extention Khajuri Kalan Piplani. Huzur B"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.61,
+        "category": "Utilities & Tools",
+        "category_confidence": 0.88
+      }
+    },
+    {
       "canonical_url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
       "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
       "found_at": "2026-12-04T05:55:53+00:00",
@@ -17825,6 +17959,37 @@
         "score": 1.24,
         "category": "News",
         "category_confidence": 0.38
+      }
+    },
+    {
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "found_at": "2026-12-16T17:35:05+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50921547",
+          "title": "Gemini Titanium",
+          "discussion_url": "https://news.ycombinator.com/item?id=50921547",
+          "score": 260,
+          "comments": 122,
+          "created_at": "2026-12-16T16:03:28Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "status": 200,
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+        "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+        "favicon": "https://blog.google/static/blogv2/images/favicon.ico?version=pr20261214-1839",
+        "text_excerpt": "Skip to main content Innovation & AI Products & platforms Company news Feed Newsletter Home Innovation & AI Models & research Gemini Models Advancing frontier cyber defense with Gemini Titanium Dec 16, 2026 18 min read Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. Raluca Ada Popa Distinguished Research Scientist, Google DeepMind Share In this article Introducing Gemini Titanium Using Gemini Titanium at Google and with security researchers Introducing Fairwind Beacon Designing Gemini Titanium for end-to-end frontier defense Extending frontier defense capabilities Developing and deploying Gemini Titanium safely Securing your system with Gemini Titanium Building a safer future together The world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems. Today, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the Fairwind Program, our cyber defense program for trusted partners. At Google, protecting an AI-first world means taking a comprehensive approach. This means combining decades of leadership in vulnerability research with the defense-in-depth infrastructure that has safeguarded billions of users, developers, and businesses, alongside a strong foundation with Gemini models. As attackers begin using agents to automate cyberattacks, standard defense is no longer enough. Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows. Using Gemini Titanium at Google and with security researchers We’ve started rolling out Gemini Titanium to select Google teams to improve the resilience of our own "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.23,
+        "category": "Technology",
+        "category_confidence": 0.39
       }
     },
     {
@@ -24275,6 +24440,37 @@
       }
     },
     {
+      "canonical_url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "found_at": "2026-12-16T17:35:05+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50920167",
+          "title": "Micron and Apple expand partnership with American-made memory",
+          "discussion_url": "https://news.ycombinator.com/item?id=50920167",
+          "score": 202,
+          "comments": 78,
+          "created_at": "2026-12-16T14:29:14Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+        "status": 200,
+        "title": "Micron and Apple expand partnership with American-made memory",
+        "description": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+        "og_image": "https://www.apple.com/newsroom/images/default/apple-logo-og.jpg?202612161415",
+        "favicon": "https://www.apple.com/favicon.ico",
+        "text_excerpt": "Apple Store Mac iPad iPhone Watch Vision AirPods TV & Home Entertainment Accessories Support 0 + Newsroom Apple Services Apple Stories Search Newsroom PRESS RELEASE December 16, 2026 Micron and Apple expand partnership with American‑made memory The two companies will collaborate on memory for Apple cellular modems to be built in Micron’s Virginia fab BOISE, IDAHO, AND CUPERTINO, CALIFORNIA Micron Technology, Inc. (Nasdaq: MU) and Apple (Nasdaq: AAPL) today announced a set of strategic agreements that expand their long-standing partnership. At the center of the collaboration is the development of a memory solution to be integrated into Apple’s in-house 5G cellular modems. This partnership encompasses approximately $8.5 billion in direct financial commitments, which provide for memory product purchases from Micron’s Manassas, Virginia, facility. This memory solution for cellular modems will be built on Micron’s 1α (1-alpha) process technology, marking the first production of LPDDR5X in the United States and the most advanced low-power DRAM ever manufactured domestically. Production is expected to begin in 2028 and last beyond 2030. Micron will invest more than $1 billion to expand capacity in Manassas, bringing its total investment in Virginia to more than $3.5 billion over several years, and supporting more than 3,100 direct manufacturing and community jobs. It builds on the Virginia expansion plans Micron announced previously and its broader commitment to invest more than $250 billion in U.S. memory manufacturing and R & D amid robust demand that continues to exceed supply. American-made memory from Manassas will support Apple’s goal of building an end-to-end domestic semiconductor supply chain, which Apple is pursuing through its American Manufacturing Program (AMP) and $600 billion commitment to the U.S. Micron is Apple’s latest AMP partner, joining others focused on elements of silicon production ranging from bare wafers to advanced packaging, all done in America"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.56,
+        "category": "News",
+        "category_confidence": 0.92
+      }
+    },
+    {
       "canonical_url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/civilisation-is-going-to-collapse-philosopher-rethinking-fight-against-climate-catastrophe",
       "url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/civilisation-is-going-to-collapse-philosopher-rethinking-fight-against-climate-catastrophe",
       "found_at": "2026-12-03T04:58:54+00:00",
@@ -25187,6 +25383,37 @@
         "score": 0.51,
         "category": "News",
         "category_confidence": 0.82
+      }
+    },
+    {
+      "canonical_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "found_at": "2026-12-16T17:35:05+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50921426",
+          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+          "discussion_url": "https://news.ycombinator.com/item?id=50921426",
+          "score": 204,
+          "comments": 55,
+          "created_at": "2026-12-16T15:54:59Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+        "status": 401,
+        "title": "reuters.com",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://www.reuters.com/favicon.ico",
+        "text_excerpt": ""
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.51,
+        "category": "News",
+        "category_confidence": 0.88
       }
     },
     {
@@ -28228,6 +28455,37 @@
         "score": 0.37,
         "category": "News",
         "category_confidence": 0.98
+      }
+    },
+    {
+      "canonical_url": "https://www.allstate.com/serviceupdate",
+      "url": "https://www.allstate.com/serviceupdate",
+      "found_at": "2026-12-16T17:35:05+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50921788",
+          "title": "Allstate has been attacked almost continuously by AI tools",
+          "discussion_url": "https://news.ycombinator.com/item?id=50921788",
+          "score": 102,
+          "comments": 44,
+          "created_at": "2026-12-16T16:22:03Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.allstate.com/serviceupdate",
+        "status": 200,
+        "title": "Service Update | Allstate",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://delivery.contenthub.allstate.com/api/public/content/8a2419a001604261a9663de6492c6a04?v=536a1589",
+        "text_excerpt": "Skip to main content Explore Allstate Phoenix, AZ 85001 Español Log in get a quote Insurance & more Resources Claims Help & support Find an agent / Service Update Protecting Allstate's Customers 12/15/2026 To our customers, Artificial intelligence advances are here and offer both benefits and risks to our daily lives. Allstate has the technology expertise to protect and deliver value to our customers in this new world. Over the last several weeks, Allstate has been attacked almost continuously by artificial intelligence tools designed to break into or disable technology systems. We have aggressively defended against these AI-driven cyberattacks and strengthened cyber defenses. Unfortunately, this required rolling outages of operating systems, some of which support customer service. We successfully instituted operational backup plans to handle claims and customer service to minimize the impact on you. We reversed late fees and reinstated policies that expired so customers would not be financially harmed or unprotected, even if not related to operational disruptions. If any customers were further impacted by this attack, Allstate will remediate those losses. As a leading financial institution, we will also advocate for appropriate regulation of artificial intelligence. Cyberattacks are now a daily occurrence that affect access to much of our lives, from healthcare to investments to unemployment benefits. As an Allstate customer, you will be in \"Good Hands\" as we navigate the AI world! Tom Wilson Chair, President and CEO The Allstate Corporation Frequently Asked Questions What happened? Was my information accessed? What information was accessed? Is the incident related to the recent Allstate system outages? Will Allstate continue taking systems offline? Where can I go to receive updates on this situation? you're in good hands® Company Allstate corporation Underwriting companies Business to business Careers Quick links Help & support Claims Resources Sitemap All insuran"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.37,
+        "category": "News",
+        "category_confidence": 0.55
       }
     },
     {
