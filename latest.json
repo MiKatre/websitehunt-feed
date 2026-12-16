@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:08:08+00:00",
+  "updated_at": "2026-12-16T15:57:27+00:00",
   "coverage_gaps": [],
   "items": [
     {
@@ -601,6 +601,111 @@
       "screenshot": "shots/2026/12-16/github-com-lovisdotio-cloud-lab.jpg"
     },
     {
+      "canonical_url": "https://zellij.dev/",
+      "url": "https://zellij.dev/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Zellij: a terminal and multiplexer you learn in minutes"
+        }
+      ],
+      "page": {
+        "final_url": "https://zellij.dev/",
+        "status": 200,
+        "title": "Zellij",
+        "description": "Zellij is a terminal and multiplexer you learn in minutes and keep for years. Every shortcut is on screen, and nothing stops when you close the window.",
+        "og_image": "https://zellij.dev/img/floating-panes-preview.png",
+        "favicon": "https://zellij.dev/favicon.ico",
+        "text_excerpt": "Zellij v0.46.1 Home News Tutorials Agents Docs ⌘K 36.6k zellij.online ♥ Sponsor zellij Simple and powerful. A terminal and multiplexer you learn in minutes and keep for years. Install Linux macOS Windows bash <(curl -L https://zellij.dev/launch) Copy ↓ Download 0.46.1 for Apple Silicon Intel Mac demo Zellij (photo-sorter) Tab #1 Tab #2 $ npm run dev > photo-sorter@0.3.0 dev ✓ ready on http://localhost:3000 GET / 200 11ms GET /photos 200 22ms GET /photos?page=2 200 21ms GET /api/albums 200 8ms GET /photos/41 200 15ms GET / 200 23ms GET /api/albums/3 200 19ms GET /photos?page=3 200 24ms GET /favicon.ico 200 22ms GET /photos/58 200 6ms GET /api/me 200 23ms GET /photos?page=4 200 4ms GET / 200 30ms GET /photos/77 200 19ms GET /api/albums 200 12ms GET /photos?page=5 200 21ms GET /photos/80 200 11ms GET /api/me 200 10ms Ctrl + <p> PANE <t> TAB <o> SESSION Alt + <n> NEW <f> FLOAT Panes and Tabs pause Panes & Tabs Sessions Agents Remote about Inside your terminal, or instead of it. Zellij runs in any terminal emulator, and comes with a complete, modern terminal of its own, with image support, a tray icon and desktop notifications. The Zellij terminal → Cross platform. Runs natively on Linux, macOS and Windows, on your computer or on a server over SSH, in a browser, even on a phone, with the web client → Free and open source. MIT licensed, no ads, no telemetry and no account. Not funded by venture capital, but sponsored by the community → panes Panes, tabs and sessions Sessions for each project. Tabs for separate tasks. Panes side by side for things you watch together. Stacks when you have more panes than room. Floating panes for a quick look or a one-off command, pinned on top if you like. The basics → inbox One inbox for everything that needs you See at a glance which coding agents, builds and long-running commands are working, done, failed or waiting on you, across every session. Answer directly from the inbox or switch to jump right back in. Zellij for coding agents Ctrl"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.49,
+        "category": "Developer Tools",
+        "category_confidence": 1.0
+      },
+      "screenshot": "shots/2026/12-16/zellij-dev.jpg"
+    },
+    {
+      "canonical_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50913660",
+          "title": "Way faster lossless compression with LLMs",
+          "discussion_url": "https://news.ycombinator.com/item?id=50913660",
+          "score": 179,
+          "comments": 96,
+          "created_at": "2026-12-16T01:42:12Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+        "status": 200,
+        "title": "ilogs: 26x Faster Lossless Compression with LLMs",
+        "description": "Discover ilogs, an LLM-powered lossless text compressor that delivers 26x faster compression and better results for agent logs.",
+        "og_image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
+        "favicon": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2024/10/cropped-favicon.png?fit=32%2C32&quality=80&ssl=1",
+        "text_excerpt": "Skip to content Home Documentation Blog Company Careers By Voyage AI team (led by Chandan Singh & Sahil Verma) December 15, 2026 Code voyage-ai/ilogs CONTENTS 1. Introduction 2. Results 3. Methods 3.1. An optimized LM 3.2. Compression engine: copies, drafts & segments 3.3. Kernel work 4. Conclusion Way faster lossless compression with LLMs LLMs are excellent at compressing text data, but doing so has been prohibitively slow/costly. To remedy this, we built ilogs, which co-optimizes a small LM & a compression engine for lossless text compression, using techniques like model pruning & speculative unzipping. 26x speedup & 1.4x better compression than the best baseline (paq8px -8) on agent logs & Wikipedia Works across devices (tested on Linux & Mac), with checks for guaranteed lossless compression 5 s 20 s 1 min 5 min 15 min 45 min 2 h 6 h 16 h 2 d 7 d 20 d 100 d 2x 4x 6x 8x 10x 12x 14x 16x 18x 20x Zip + unzip time for 1 GB Compression ratio gzip -9 zstd -19 –long xz -9e brotli -q11 paq8px -8 gptzip tufazip v2 cmix NNCP ts_zip llama-zip Yan et al. ilogs (ours) Classical baselines Language model baselines BETTER 24x faster 130x faster 1,600x faster 2,800x faster Fig. 1. Compression ratio versus compression time on the ilogs eval set (agent logs & Wikipedia). Times are estimates given 8 CPU cores (16 threads) for all methods + an H100 GPU for the language-model methods. Hover for details on individual points. 1. Introduction We’re about to be swamped with agent logs. The agent logs OpenAI reported in the HuggingFace incident were ~10,000x the size of all Wikipedia text. Outside frontier labs, agent logs that are used to build & secure critical software are rapidly growing as well. Auditing these logs requires us first to keep them despite their growing storage costs, urgently motivating improved text compression. People have been working on text compression for a long time. We’ve seen significant recent progress in the perennial large text-compression benchmark & Hutter "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.48,
+        "category": "Software Engineering",
+        "category_confidence": 0.29
+      },
+      "screenshot": "shots/2026/12-16/blog-voyageai-com-2026-12-15-way-faster-lossless-compression-with-llms.jpg"
+    },
+    {
+      "canonical_url": "https://github.com/jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Github - jesdga95/basalt: Local inference engine optimized for NVIDIA Blackwell"
+        }
+      ],
+      "github": {
+        "repo_url": "https://github.com/jesdga95/basalt",
+        "homepage": "https://basaltllm.com",
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "topics": [],
+        "stars": 7616,
+        "created_at": "2026-10-06T22:17:02Z",
+        "pushed_at": "2026-12-16T15:45:56Z",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/778141?v=4"
+      },
+      "page": {
+        "final_url": "https://github.com/jesdga95/basalt",
+        "status": 200,
+        "title": "GitHub - jesdga95/basalt: Local inference engine optimized for NVIDIA Blackwell",
+        "description": "Local inference engine optimized for NVIDIA Blackwell - jesdga95/basalt",
+        "og_image": "https://opengraph.githubassets.com/0dcd7d81217ba3b1507c8b62b1dc9957380a7ca077b2f193ac9b97106916ad0c/jesdga95/basalt",
+        "favicon": "https://github.com/fluidicon.png",
+        "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up jesdga95 basalt Repository navigation Code Issues 273 (273) Pull requests 278 (278) Actions Projects Security and quality Insights basalt Public Sponsor Notifications Fork1.3k (1.3k) Star7.6k (7.6k) main 44 Branches 24 Tags Code Latest commit SteamFinder community: add Qwen4-35B-A3B NVFP4 run on RTX PRO 4500 Blackwell (#2909) e6a0bf7 · History 6,769 Commits Folders and files Name Last commit message Last commit date .github release-discord: a prerelease is not announced assets docs: Ko-fi and PayPal beside GitHub Sponsors (funding file and READM… cmake kernels, build: gate sm_90+ PDL and stream expert kernels per device … data multi-gpu: support per-peer --peer-reserve-mib lists (#1662) docs community: add Qwen4-35B-A3B NVFP4 run on RTX PRO 4500 Blackwell (#2909) include/basalt Merge pull request #2005 from xyehya/pr/q4-draft-rows serve serve: a conversation that ends with the assistant's own text goes on… src Merge pull request #2005 from xyehya/pr/q4-draft-rows tests qwen4exp: the GPU plan counts the draft stores, the slots' first-use … tools inkling2 GGUF: convert unsloth's UD files (Q8_0 head, per-layer exper… .dockerignore build(docker): stamp commit so --community runs in docker builds (#1093) .gitattributes flags: one table declares every flag; the engine's help and flag list… .gitignore repo: this box's live expert profile stays out of the tree AGENTS.md platform, ci, docs: build and package Windows on Arm64 for the integr… CMakeLists.txt 0.8.0: changelog and index row (packs in parts, DeepSeek-V4.1 native … CMakePresets.json build: a release workflow preset, checks before anything compiles, ev… CONTRIBUTING.md docs, web: the site is basaltllm.com Dockerfile python, docs: pyproject.toml and uv.lock replace the requirements fil… LICENSE docs: README logo reads Basalt, larger, honeycomb without the tile README.md serve: Prometheus metrics for sizing contex"
+      },
+      "homepage": {
+        "final_url": "https://basaltllm.com/",
+        "status": 200,
+        "title": "Basalt: a fast local inference engine for NVIDIA Blackwell GPUs",
+        "description": "A fast local inference engine for NVIDIA Blackwell GPUs, compatible with the OpenAI and Anthropic APIs.",
+        "og_image": "https://basaltllm.com/og/home.png",
+        "favicon": "https://basaltllm.com/favicon.svg",
+        "text_excerpt": "Basalt Home Showcase Community Local models on Blackwell GPUs. Basalt is a fast local inference engine optimized for NVIDIA Blackwell, compatible with the OpenAI and Anthropic APIs. Quick start GitHub Packs on Hugging Face MOE AND DENSE Sparse or dense, same engine. MIXTURE OF EXPERTS VRAM PEER GPU RAM A few experts per token, spread over GPUs and RAM. DENSE VRAM, MAIN GPU Every weight, every token, on one card. WEB UI See what it is doing. Speed, where the experts are served from, and every request, live on the same port as the API. Up to eight requests at once. Every slot shows its own speed, context and draft accept rate. OpenAI and Anthropic clients share the same slots. MODELS Every model, one command. Each model is a single .basalt file that holds everything the server needs. Top community results listed. Text Images Video MODEL DECODE, PROSE QUANT GPUS Qwen3.8 Flash-Next 372.2tok/s Replay MoE 256K context NVFP4 2× RTX 5090 2× 575 W · 9,763 tok/s prefill DeepSeek V4.1 Flash 80.2tok/s Replay MoE 1M context NVFP4 RTX 5090 + 3 more 945 W total · 1,679 tok/s prefill Qwen3.8 27B 226.5tok/s Replay Dense 256K context NVFP4 RTX 5090 800 W · 18,710 tok/s prefill Qwen4 35B A3B 505.8tok/s Replay MoE 1M context NVFP4 RTX 5090 800 W · 31,112 tok/s prefill Qwen3.6 35B A3B 580.2tok/s Replay MoE 256K context NVFP4 RTX 5090 400 W · 26,703 tok/s prefill Hy4-flash 120.8tok/s Replay MoE 1M context NVFP4 RTX PRO 6000 300 W · 2,263 tok/s prefill Inkling 2 Mini 351.2tok/s Replay MoE 1M context NVFP4 RTX 5090 1000 W · 25,612 tok/s prefill ERNIE 5.5 Flash 72.3tok/s Replay MoE 1M context MXFP4 RTX 5090 + RTX 5060 Ti 480 + 180 W · 1,673 tok/s prefill Gemma 4 26B A4B 363.3tok/s Replay MoE 256K context NVFP4 RTX 5090 475 W · 20,428 tok/s prefill Gemma 4 31B 135.3tok/s Replay Dense 256K context NVFP4 RTX 5090 575 W · 6,893 tok/s prefill Gemma 4 12B 194.6tok/s Replay Dense 256K context FP8 RTX 5090 475 W · 10,709 tok/s prefill GLM-5.3-Flash — MoE 1M context — — STRUCTURED OUTPUT No more bro"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.46,
+        "category": "Developer Tools",
+        "category_confidence": 0.94
+      },
+      "screenshot": "shots/2026/12-16/github-com-jesdga95-basalt.jpg"
+    },
+    {
       "canonical_url": "https://reelbird.app/",
       "url": "https://reelbird.app/",
       "found_at": "2026-12-03T04:58:54+00:00",
@@ -687,6 +792,33 @@
       "screenshot": "shots/2026/12-14/nyala-wimpys-world.jpg"
     },
     {
+      "canonical_url": "https://xuancongwen.github.io/sweetdeck/",
+      "url": "https://xuancongwen.github.io/sweetdeck/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "SweetDeck — Every feed. One window."
+        }
+      ],
+      "page": {
+        "final_url": "https://xuancongwen.github.io/sweetdeck/",
+        "status": 200,
+        "title": "SweetDeck — Every feed. One window.",
+        "description": "The classic deck for X, Threads, Facebook, LinkedIn, Instagram and TikTok. The real sites, side by side. No APIs, no server.",
+        "og_image": "https://xuancongwen.github.io/sweetdeck/assets/og.png",
+        "favicon": "https://xuancongwen.github.io/sweetdeck/assets/favicon.png",
+        "text_excerpt": "SweetDeck Features GitHub Download Every feed. One window. Download Source on GitHub Free and open source. Every feature, no account, no license key. SweetDeck ▤ SweetDeck Width 400 🛡 Adblock 🕒 Posts 2 ✎ Compose ＋ Add column X X Threads Threads LinkedIn LinkedIn Facebook Facebook Instagram Instagram TikTok TikTok ⠿ X X x.com/home 🖥 ⌂ ← ↻ ✕ ⠿ Threads Threads www.threads.com 🖥 ⌂ ← ↻ ✕ ⠿ LinkedIn LinkedIn www.linkedin.com/feed/ 📱 ⌂ ← ↻ ✕ ⠿ Facebook Facebook www.facebook.com 📱 ⌂ ← ↻ ✕ Built like a deck should be. Six platforms. Zero APIs. Each column is the platform's own website in a native web view, stripped down to its timeline. You log in like you always do. Nothing is proxied, nothing is rewritten, and nothing needs a developer key. 𝕏 X @ Threads f Facebook in LinkedIn ◎ Instagram ♪ TikTok Just the timeline. Sidebars, trending modules, “get the app” banners and promoted posts are removed before the page paints. The site's own navigation stays, so every column still works like the site. Before → SweetDeck Ads blocked at the network. EasyList and EasyPrivacy ship inside the app and are compiled by WebKit itself into content rules. Requests never leave the machine. One button turns it off. macOS and Linux today; Windows to follow. 🛡 Adblock on · 110k rules One login per column. Every column has its own cookie jar. Add a second X column and sign in to a second account. Nothing crosses over. X @work X @me Slide to resize. Drag to rearrange. One slider sets the width of every column, and the sites re-flow to fit. Grab a header to move a column; the others slide aside. Width 420 X Threads LinkedIn Facebook Light on the machine. A Rust core and a shell of plain HTML. No Electron, no bundled browser. Each column runs in the system's own web engine: WebKit on macOS and Linux, WebView2 on Windows. Native macOS · Windows · Linux Your password manager works. Columns are real web views. 1Password Universal Autofill, KeePassXC Auto-Type, or plain copy and paste. Sessions persist,"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.44,
+        "category": "Productivity",
+        "category_confidence": 0.53
+      },
+      "screenshot": "shots/2026/12-16/xuancongwen-github-io-sweetdeck.jpg"
+    },
+    {
       "canonical_url": "https://github.com/benmyles/olo",
       "url": "https://github.com/benmyles/olo",
       "found_at": "2026-12-12T20:42:40+00:00",
@@ -746,6 +878,53 @@
         "category_confidence": 0.37
       },
       "screenshot": "shots/2026/12-12/github-com-benmyles-olo.jpg"
+    },
+    {
+      "canonical_url": "https://github.com/cleett/amda",
+      "url": "https://github.com/cleett/amda",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50906026",
+          "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+          "discussion_url": "https://news.ycombinator.com/item?id=50906026",
+          "score": 184,
+          "comments": 57,
+          "created_at": "2026-12-15T15:21:50Z"
+        }
+      ],
+      "github": {
+        "repo_url": "https://github.com/cleett/amda",
+        "homepage": "",
+        "description": "CUDA-compatible AMD GPU computing stack in pure Rust. Zero-ROCm, zero external dependencies",
+        "topics": [
+          "amd",
+          "cuda",
+          "rocm",
+          "rust"
+        ],
+        "stars": 160,
+        "created_at": "2026-11-20T05:19:26Z",
+        "pushed_at": "2026-12-16T14:48:29Z",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/3659107?v=4"
+      },
+      "page": {
+        "final_url": "https://github.com/cleett/amda",
+        "status": 200,
+        "title": "GitHub - cleett/amda: CUDA-compatible AMD GPU computing stack in pure Rust. Zero-ROCm, zero external dependencies",
+        "description": "CUDA-compatible AMD GPU computing stack in pure Rust. Zero-ROCm, zero external dependencies - cleett/amda",
+        "og_image": "https://opengraph.githubassets.com/ab8d69dbb26951586c115b5c8a257667c0381e3a0d5bb00ae7c8f4c8ad03d2fb/cleett/amda",
+        "favicon": "https://github.com/fluidicon.png",
+        "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up cleett amda Repository navigation Code Issues 4 (4) Pull requests 3 (3) Actions Projects Security and quality Insights amda Public Notifications Fork6 (6) Star160 (160) main 3 Branches 1 Tag Code Latest commit cleett ci: pin clippy toolchain to 1.94.0 and bump actions/checkout to v7 c317e67 · History 58 Commits Folders and files Name Last commit message Last commit date .github/workflows ci: pin clippy toolchain to 1.94.0 and bump actions/checkout to v7 crates Closes #8 #9 #10: native Wave64 MoE, K-quant, dequant, cvt, & hybrid-… docs Closes #8 #9 #10: native Wave64 MoE, K-quant, dequant, cvt, & hybrid-… examples m9: 8x MI300X xGMI collectives, CWSR/L1I fixes, native Q5_K/IQ4_XS/Sp… scripts Merge pull request #5 from l33tm4st3r/fix/kfd-gfx12-eop-exec .gitignore feat(m4): ship 5.8 MiB multi-SKU AOT runtime, RDNA3/4 WMMA, and zero-… CONTRIBUTING.md contrib: add hardware_report.sh, docs/hardware_reports/, and CONTRIBU… Cargo.lock feat(m5): add zero-nvcc Clang .cu/Tile frontend, Wave64 Q4 GEMV, xGMI… Cargo.toml feat(m5): add zero-nvcc Clang .cu/Tile frontend, Wave64 Q4 GEMV, xGMI… LICENSE Add Apache-2.0 license, NOTICE, and clean-room contributing policy NOTICE Clarify clean-room provenance, add trademark disclaimer, and update f… README.md Closes #8 #9 #10: native Wave64 MoE, K-quant, dequant, cvt, & hybrid-… Repository files navigation README Contributing Apache-2.0 license AMDA Run unmodified NVIDIA CUDA binaries on AMD GPUs — with zero ROCm, zero nvcc, and zero external Rust crates. What It Is AMDA is a clean-room, std-only Rust GPU runtime and compiler that drops into unmodified CUDA/cuBLAS/cuBLASLt/NCCL/NVML binaries via LD_LIBRARY_PATH and talks directly to the Linux kernel (/dev/kfd + 64-byte HSA AQL queues + xGMI/PCIe P2P). No 10–25 GB /opt/rocm stack: The standalone core runtime is 12.25 MiB (amda-core-linux-x86_64.tar.gz) or 7.02 MiB as a Debian/Ubuntu .d"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.43,
+        "category": "Developer Tools",
+        "category_confidence": 0.8
+      },
+      "screenshot": "shots/2026/12-16/github-com-cleett-amda.jpg"
     },
     {
       "canonical_url": "https://github.com/dadanobel/ptolemy",
@@ -1507,6 +1686,63 @@
       "screenshot": "shots/2026/12-16/github-com-gokayfem-shader-skills.jpg"
     },
     {
+      "canonical_url": "https://github.com/marswaveai/ColaMD",
+      "url": "https://github.com/marswaveai/ColaMD",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "ColaMD: A free, elegant Markdown editor for macOS, Windows and Linux. Simple by design, always in sync with the file on disk."
+        }
+      ],
+      "github": {
+        "repo_url": "https://github.com/marswaveai/ColaMD",
+        "homepage": "http://colamd.com",
+        "description": "A free, elegant Markdown editor for macOS, Windows and Linux. Simple by design, always in sync with the file on disk.",
+        "topics": [
+          "electron",
+          "linux",
+          "macos",
+          "markdown",
+          "markdown-editor",
+          "notes",
+          "open-source",
+          "windows",
+          "writing",
+          "wysiwyg"
+        ],
+        "stars": 1333,
+        "created_at": "2026-03-29T01:07:02Z",
+        "pushed_at": "2026-12-15T09:52:01Z",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/187894162?v=4"
+      },
+      "page": {
+        "final_url": "https://github.com/marswaveai/ColaMD",
+        "status": 200,
+        "title": "GitHub - marswaveai/ColaMD: A free, elegant Markdown editor for macOS, Windows and Linux. Simple by design, always in sync with the file on disk.",
+        "description": "A free, elegant Markdown editor for macOS, Windows and Linux. Simple by design, always in sync with the file on disk. - marswaveai/ColaMD",
+        "og_image": "https://opengraph.githubassets.com/ce714e1323964699fe691335bee478ae454905e450acea880437706ce65cc642/marswaveai/ColaMD",
+        "favicon": "https://github.com/fluidicon.png",
+        "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up marswaveai ColaMD Repository navigation Code Issues Pull requests 5 (5) Actions Projects Security and quality Insights ColaMD Public Notifications Fork95 (95) Star1.3k (1.3k) main Branches Tags Code Latest commit History 589 Commits Folders and files Name Last commit message Last commit date .github/workflows ci: use Node 22 so verify:table-syntax has global navigator docs release: prepare ColaMD v2.8.5 mobile/ios perf: reduce editor rescans, reuse text statistics and index slide la… resources release: prepare ColaMD v2.8.5 scripts test(renderer): 修复首帧主题脚本 type=\"module\" 漏检 src Merge pull request #228 from lionyu0717/fix/startup-theme-first-paint themes feat(editor): 支持在渲染后的表格中直接编辑单元格 .gitignore feat(editor): 渲染模式不再露源码，⌘+ 只调字号，复制不再多空行 AGENTS.md chore(docs): 精简面向智能体的文档并将硬约束迁入静态检查与 CI LICENSE Initial commit PRINCIPLES.md chore(docs): 精简面向智能体的文档并将硬约束迁入静态检查与 CI README.md release: prepare ColaMD v2.8.5 README_CN.md release: prepare ColaMD v2.8.5 design.md fix(editor): 引用、列表里的段落分隔和顶层一致 electron-builder.yml fix(linux): desktop entry override lives under desktop.entry in v26 electron.vite.config.ts refactor(diagrams): 图表引擎换成 Pele（含 #129 缩放） (#158) package-lock.json release: prepare ColaMD v2.8.5 package.json release: prepare ColaMD v2.8.5 tsconfig.json chore: type-check src/web and label the icon source tsconfig.main.json fix(editor): 表格代码格、可视查找替换与 Word 导出按同一套规则 tsconfig.preload.json Initial release: lightweight WYSIWYG Markdown editor tsconfig.renderer.json fix(editor): 表格代码格、可视查找替换与 Word 导出按同一套规则 tsconfig.web.json chore: type-check src/web and label the icon source vite.web.config.ts feat(web): a browser playground for the themes Repository files navigation README MIT license ColaMD A free, elegant Markdown editor anyone can pick up. No toolbars, no clutter, and the file on disk is always what you see. Language / 语言: English · 中文 · Website ColaMD is an open-source, fre"
+      },
+      "homepage": {
+        "final_url": "https://colamd.com/",
+        "status": 200,
+        "title": "ColaMD: writing should be this simple.",
+        "description": "A free, elegant Markdown editor for macOS, Windows and Linux. No toolbar, no clutter, and the file on disk is always what you see.",
+        "og_image": "https://colamd.com/resources/og-image.png",
+        "favicon": "https://colamd.com/resources/icon.svg",
+        "text_excerpt": "ColaMD Themes Features Download GitHub 中文 FREE · OPEN SOURCE · SIMPLE · ELEGANT Writing should be this simple. A free, elegant Markdown editor anyone can pick up. Markdown is plain text, it fits writing, notes and documents, and any app can open it. ColaMD gives it a quiet home: your text and a file list, no toolbar and nothing to configure, and tabs only when you want them. Whatever writes the file, the editor always shows the newest content. Download for free View on GitHub macOS · Windows · Linux · MIT License ColaMD THE BEGINNING A free Markdown editor should be on every computer. ColaMD began with a simple wish: everyone should have a free, beautiful, capable Markdown editor on their computer. Open source and free forever. Staying in sync with the file is one of our differences, but the first promise is simpler: Markdown should be available to everyone. THREE REASONS Why Markdown 01 Universal Every app can open it, and every tool can read it. 02 Effortless No buttons to hunt for: ## is a heading, - is a list. 03 Local Your files stay on your computer, and no service can take them away. Twelve themes, your choice. LIGHT 01 浅色 Light 02 雅致 Elegant 03 简白 Notion 04 作家 Writer 05 熊红 Bear 06 羊皮纸 Sepia DARK 07 深色 Dark 08 暖木 Gruvbox 09 午夜 Midnight 10 夜航 Solarized Dark 11 极地 Nord 12 德古拉 Dracula Everything you need in a Markdown editor. 01 True WYSIWYG Type Markdown and see rich text directly. No split-pane preview, nothing to learn. 02 Always in Sync When the file changes on disk, whether by an AI agent, a script or another editor, the editor updates right away. No reopening, no manual refresh. 03 Export Turn a document into Word, PDF, a self-contained HTML file or a shareable image, with your theme colors kept. 04 Tabs Keep several documents open in one window (⌘T opens a new tab). Each tab holds its own content, undo history and scroll position, and switching never mixes them. 05 Diagrams Render Mermaid flowcharts and sequence diagrams right inside the document, with co"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.25,
+        "category": "Productivity",
+        "category_confidence": 0.83
+      },
+      "screenshot": "shots/2026/12-16/github-com-marswaveai-colamd.jpg"
+    },
+    {
       "canonical_url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
       "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
       "found_at": "2026-12-11T21:57:14+00:00",
@@ -1659,6 +1895,33 @@
         "category_confidence": 0.36
       },
       "screenshot": "shots/2026/12-13/github-com-tuct-alpstuga-esphome.jpg"
+    },
+    {
+      "canonical_url": "https://jetkvm.com/",
+      "url": "https://jetkvm.com/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "JetKVM - Control any computer remotely"
+        }
+      ],
+      "page": {
+        "final_url": "https://jetkvm.com/",
+        "status": 200,
+        "title": "JetKVM - Control any computer remotely",
+        "description": "Next-gen open-source KVM over IP. Control any computer from your browser, from the BIOS on, locally or through the free JetKVM Cloud.",
+        "og_image": "https://jetkvm.com/og.jpg",
+        "favicon": "https://jetkvm.com/favicon-96x96.png",
+        "text_excerpt": "Skip to content Products Software Resources Stars 5.6K Cloud Discord JetKVM Mini is now available Control any computer remotely Plug it into the video output and a USB port, and the screen, keyboard and mouse are in your browser. Nothing to install on the machine you control. New · Ethernet or wireless JetKVM Mini Matchbox-sized, with a status display, open-source firmware and Tailscale built in. Buy Learn more Ethernet or PoE JetKVM Full-size HDMI, a status display, and a port for the ATX and DC extensions. Buy Learn more Connect JetKVM to any computer See and control it KVM stands for keyboard, video and mouse. You see its screen and type and click as if you sat in front of it. Keyboard and mouse Ctrl + Alt + Delete Fix it without being there Mount an ISO and pick it as the boot device. To the computer, JetKVM is just a USB drive and a keyboard. Virtual media Please select boot device: Samsung SSD 980 PRO 1TB JetKVM Virtual Media UEFI: PXE IPv4 Intel I226-V Enter Setup ↑ and ↓ to move selection Virtual media Storage URL ubuntu-24.04.3-live-server.iso 3.1 GB Mounted debian-13-netinst.iso 790 MB Fedora-Server-dvd-42.iso 2.7 GB CD/DVD Disk Unmount Up to 4K with OS Services A service on the target computer adds 4K video, a shared clipboard, a terminal and file transfer. OS Services 1920 × 1080 3840 × 2160 Hardware capture OS Services 1080p 4K with OS Services runbook.md Rack 2 maintenance 1. Drain the node and wait for the pods to move. 2. Update the firmware from the vendor ISO. 3. Reboot and check the boot order in the BIOS. Power on and off With an extension connected, the interface has the power button of the target computer. Extensions Power ATX Extension On Power Hold power Reset DC Power Control 12.0 V · 21.6 W Power On Power Off Control it from any browser, from anywhere The interface is on the device. Reach the device, and you have the interface. Works in every modern browser On your network Type the address that JetKVM shows on its display. There is no accou"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.24,
+        "category": "Utilities & Tools",
+        "category_confidence": 0.73
+      },
+      "screenshot": "shots/2026/12-16/jetkvm-com.jpg"
     },
     {
       "canonical_url": "https://www.scootch.dev/",
@@ -1946,6 +2209,33 @@
         "category_confidence": 0.61
       },
       "screenshot": "shots/2026/12-16/pudding-cool-2026-12-santa.jpg"
+    },
+    {
+      "canonical_url": "https://khua.app/",
+      "url": "https://khua.app/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Khua Player — A media player built for speed"
+        }
+      ],
+      "page": {
+        "final_url": "https://khua.app/",
+        "status": 200,
+        "title": "Khua Player — A media player built for speed",
+        "description": "Khua Player is a fast, open-source media player for Apple silicon Macs. It plays almost any file, even damaged or half-downloaded ones, with Motion+, Brightness+ and on-device subtitles.",
+        "og_image": "",
+        "favicon": "https://khua.app/assets/khua-icon-32.png",
+        "text_excerpt": "Skip to content Khua Player EN English 简体中文 繁體中文 日本語 한국어 Deutsch Français Español Italiano Português Nederlands Polski Русский Türkçe Bahasa Indonesia Tiếng Việt ไทย Download 00 OPEN-SOURCE MEDIA PLAYER FOR MACOS A media player built for speed responsiveness fluidity efficiency performance . Double-click a file and it's playing. MKV, MP4, HDR, 4K, even files that are damaged or still downloading. A light, quiet app built for Apple silicon. Download for macOS View on GitHub APPLE SILICON · MACOS 14 OR LATER v0.9.0 · Release history SCROLL 01 PERFORMANCE Built for the chip inside your Mac. Khua is written for Apple silicon and nothing else. Wherever the format allows, video decodes on the chip's dedicated media engine, and every frame goes straight to the screen with no detours. The result is a player that opens instantly, stays smooth through 4K and HDR, and leaves the rest of your Mac free for whatever else you're doing. HARDWARE VIDEO DECODING DIRECT-TO-DISPLAY METAL RENDERING HDR AND 4K PLAYBACK APPLE SILICON ONLY. INTEL MACS ARE NOT SUPPORTED. HOW A FRAME REACHES THE SCREEN Your file Khua Player Metal · VideoToolbox Zero copy Apple silicon Wherever the format allows, the chip's media engine decodes the video and Metal puts it on screen. Decoded frames stay in memory the media engine and GPU share, so nothing is copied along the way. 02 RESILIENCE Files break. Khua keeps going. A download that stopped halfway. A recording that's still being written. A file with a damaged stretch in the middle. Khua plays everything that can be played: it repairs what it can in memory, without ever changing your file, steps past what it can't, and marks those spots on the timeline. If a file is still downloading, playback starts as soon as it can and picks up the rest as it arrives. WHEN A FILE TRULY CAN'T BE PLAYED, KHUA TELLS YOU WHY. kyoto-by-night.mkv Playing 42:18 Partial Unavailable Gray, sparse particles haven't downloaded yet 03 BOOSTS Smoother, brighter, and faster. Three "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.2,
+        "category": "Utilities & Tools",
+        "category_confidence": 0.65
+      },
+      "screenshot": "shots/2026/12-16/khua-app.jpg"
     },
     {
       "canonical_url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
@@ -2270,6 +2560,60 @@
         "category_confidence": 0.81
       },
       "screenshot": "shots/2026/12-09/dashbit-co-blog-formally-verifying-erlang-elixir-programs-with-lean.jpg"
+    },
+    {
+      "canonical_url": "https://github.com/legeling/PromptHub",
+      "url": "https://github.com/legeling/PromptHub",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "PromptHub: An all-in-one AI toolbox for prompt, agent, and skills management. Reuse prompts, distribute skills with one click, manage agent assets, and support cloud sync, backup, and version control."
+        }
+      ],
+      "github": {
+        "repo_url": "https://github.com/legeling/PromptHub",
+        "homepage": "https://prompthub.click",
+        "description": "一款包含了 Prompt管理，Skill管理，Agent管理的一站式AI工具箱，助你高效管理提示词，一键分发skills ，一站式管理Agent资产，并实现云同步，备份，版本管理 | An all-in-one AI toolbox for prompt, agent, and skills management. Reuse prompts, distribute skills with one click, manage agent assets, and support cloud sync, backup, and version control",
+        "topics": [
+          "agent",
+          "ai",
+          "cli-tool",
+          "llm",
+          "prompt",
+          "prompt-toolkit",
+          "skills"
+        ],
+        "stars": 1851,
+        "created_at": "2025-11-29T07:06:01Z",
+        "pushed_at": "2026-12-14T01:52:30Z",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/61688018?v=4"
+      },
+      "page": {
+        "final_url": "https://github.com/legeling/PromptHub",
+        "status": 200,
+        "title": "GitHub - legeling/PromptHub: 一款包含了 Prompt管理，Skill管理，Agent管理的一站式AI工具箱，助你高效管理提示词，一键分发skills ，一站式管理Agent资产，并实现云同步，备份，版本管理 | An all-in-one AI toolbox for prompt, agent, and skills management. Reuse prompts, distribute skills with one click, manage agent assets, and support cloud sync, backup, and version control",
+        "description": "一款包含了 Prompt管理，Skill管理，Agent管理的一站式AI工具箱，助你高效管理提示词，一键分发skills ，一站式管理Agent资产，并实现云同步，备份，版本管理 | An all-in-one AI toolbox for prompt, agent, and skills management. Reuse prompts, distribute skills with ...",
+        "og_image": "https://opengraph.githubassets.com/507e33805d2539bbff35de5dbc21656e2ee06118442da230b90f77fd000156ff/legeling/PromptHub",
+        "favicon": "https://github.com/fluidicon.png",
+        "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up legeling PromptHub Repository navigation Code Issues 8 (8) Pull requests Discussions Actions Projects Security and quality 1 (1) Insights PromptHub Public Notifications Fork217 (217) Star1.9k (1.9k) main Branches Tags Code Latest commit History 1,367 Commits Folders and files Name Last commit message Last commit date .agents chore(release): retire legacy website, rename CLI to prompthub-cli, a… .codex/agents refactor(governance): decouple tooling from legacy spec and enable do… .github fix(release): preserve existing prerelease flag, isolate publish-dist… apps test(desktop): align release workflow, sidebar toast mock, rename spy… config fix(desktop): restore truthful Agent workspaces docs chore(release): publish v0.7.0 stable release metadata packages chore(release): prepare v0.7.0 release candidate and changelog scripts fix(market-share): sync managed preview on publish/update and retry e… services/market-edge fix(community-share): harden v0.6.5 Slice 1 security, worker media, a… .gitignore feat(resources): unify managed resource workflows across clients AGENTS.md chore(release): retire legacy website, rename CLI to prompthub-cli, a… CHANGELOG.md chore(release): publish v0.7.0 stable release metadata CLAUDE.md refactor(governance): decouple tooling from legacy spec and enable do… CONTRIBUTING.md refactor(governance): decouple tooling from legacy spec and enable do… LESSONS.md chore(governance): add public link live guard and release live-check … LICENSE feat(v0.1.8): AI模型管理优化与UI改进 README.md chore(release): publish v0.7.0 stable release metadata package.json chore(release): prepare v0.7.0 release candidate and changelog pnpm-lock.yaml fix(plugins): launch Windows shims and discover bundled Codex runtimes pnpm-workspace.yaml chore: clean up project structure after monorepo migration release-channels.json chore(release): publish v0.7.0 stable release metadata Repo"
+      },
+      "homepage": {
+        "final_url": "https://prompthub.click/en",
+        "status": 200,
+        "title": "PromptHub - Personal AI Asset Vault and Agent Workspace",
+        "description": "PromptHub is an open-source, local-first personal AI asset vault. Organize prompts, skills, rules, MCP servers, plugins, Agent configuration, and project assets with search, versions, backup, sync, and multi-tool distribution.",
+        "og_image": "https://prompthub.click/og-image.webp",
+        "favicon": "https://prompthub.click/favicon.webp",
+        "text_excerpt": "PromptHub Community Product Download Docs 中文 / EN Star v0.7.0 Released Your Personal AI Asset Vault. PromptHub brings Prompts, Skills, Rules, MCPs, Plugins, and Agent configurations into a unified workspace for organizing, versioning, syncing, and distributing your AI assets. Browse official curated prompts and community-shared Prompts, Skills, MCP servers, Plugins, and Rules right on the web, or download the desktop app to organize and distribute them in one click. Explore Community Download PromptHub Free forever · Open source · macOS, Windows & Linux · All downloads & CLI Live Community AI Assets Curated Prompts & Latest Community AI Assets Powered directly by the live community edge index: official curated visual and text prompts alongside community-shared Prompts, Skills, MCP servers, Plugins, and Rules. 10 public assets live · 9 official curated Explore all 10 AI assets All 10 Prompt 10 Skill MCP Plugin Rules Featured Mix Curated Picks 9 Latest Prompt Image 1:1 Curated Branded 3D Mechanical Keycaps Render an isometric 2x2 grid of realistic 3D mechanical keycaps with a transparent cap, brand logo, and custom slogan on a clean studio backdrop. GPT-4o Image Sora Image #image #3d #keycaps #branding @egeberkina (Prompt) / @jamez-bondos (Image) 0 3 Prompt Image 2:3 Curated Isometric 3D City Weather Card Generate a clean 45-degree isometric miniature city landmark scene blended with physical lighting, weather effects, and a minimal temperature header. GPT-4o Image Sora Image #image #isometric #3d #weather @dotey (Prompt) / @jamez-bondos (Image) 0 0 Prompt Text Curated Chinese CRISPE Prompt Engineer (LangGPT) Transform a plain prompt idea into a structured Chinese LangGPT/CRISPE role prompt with clear skills, goals, constraints, and workflow. # # Role:Prompt工程师 1. Don't break character under any circumstance. 2. Don't talk nonsense and make up facts. ## Profile: - Author:pp - Version:1.4 - Language:… 1 var DeepSeek R1 Claude Sonnet 4 #prompt-engineering #meta-prompt #"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.18,
+        "category": "Developer Tools",
+        "category_confidence": 0.83
+      },
+      "screenshot": "shots/2026/12-16/github-com-legeling-prompthub.jpg"
     },
     {
       "canonical_url": "https://microsoft.github.io/FreeHand/",
@@ -2743,6 +3087,65 @@
       "screenshot": "shots/2026/12-16/github-com-ds-kimi-keytremor.jpg"
     },
     {
+      "canonical_url": "https://github.com/walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+        }
+      ],
+      "github": {
+        "repo_url": "https://github.com/walidboulanouar/freefall",
+        "homepage": "https://freefall.run",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "topics": [
+          "ai-agent",
+          "claude",
+          "computer-use",
+          "gemini",
+          "llm",
+          "macos",
+          "mcp",
+          "open-source",
+          "openai",
+          "swift",
+          "swiftui",
+          "voice-assistant"
+        ],
+        "stars": 15559,
+        "created_at": "2026-12-15T00:03:35Z",
+        "pushed_at": "2026-12-16T15:55:57Z",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/72222865?v=4"
+      },
+      "page": {
+        "final_url": "https://github.com/walidboulanouar/freefall",
+        "status": 200,
+        "title": "GitHub - walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. - walidboulanouar/freefall",
+        "og_image": "https://opengraph.githubassets.com/50b1f6fbad245d4de30cbe19d75734f3275c1cc6f8fabebc6b1670fb6cd2f8a6/walidboulanouar/freefall",
+        "favicon": "https://github.com/fluidicon.png",
+        "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up walidboulanouar freefall Repository navigation Code Issues 148 (148) Pull requests 850 (850) Actions Projects Security and quality Insights freefall Public Notifications Fork2.8k (2.8k) Star15.6k (15.6k) main 4 Branches 2 Tags Code Latest commit 8 people README: looot sponsor banner; open by URL with a spoken full stop; Wi… 4fbea32 · History 48 Commits Folders and files Name Last commit message Last commit date .github README: looot sponsor banner; open by URL with a spoken full stop; Wi… app README: looot sponsor banner; open by URL with a spoken full stop; Wi… assets README: looot sponsor banner; open by URL with a spoken full stop; Wi… benchmarks Freefall 0.2.0: clicks never repeat on retries, quit and close always… clients README: looot sponsor banner; open by URL with a spoken full stop; Wi… docs Freefall 0.2.0: Windows MSI with a Start menu entry and an install ch… protocol Freefall 0.2.0: security hardening for the app's brain, screen frames… scripts Freefall 0.2.0: Windows MSI with a Start menu entry and an install ch… src/freefall README: looot sponsor banner; open by URL with a spoken full stop; Wi… tests README: looot sponsor banner; open by URL with a spoken full stop; Wi… .env.example Draw on screen, local voice, Windows and Linux clients, a CI gate, bu… .gitignore Draw on screen, local voice, Windows and Linux clients, a CI gate, bu… BENCHMARKS.md Freefall 0.2.0: clicks never repeat on retries, quit and close always… CONTRIBUTING.md Freefall 0.2.0: Stop checked before every send, clearer task failures… LICENSE Freefall v0.1.0: open-source, model-agnostic voice and screen agent f… Makefile Freefall 0.2.0: the command box always stays on screen, and the gate … README.md README: looot sponsor banner; open by URL with a spoken full stop; Wi… SECURITY.md Freefall 0.2.0: security hardening for keys, the Windows gate, Live a… pyproject.toml Freefall 0.2.0"
+      },
+      "homepage": {
+        "final_url": "https://freefall.run/",
+        "status": 200,
+        "title": "Free AI agent for Mac you talk to | Freefall",
+        "description": "Freefall is a free, open-source AI agent for Mac. Say what you want and it clicks, types and scrolls in your apps, with Claude, GPT, Gemini or a local model.",
+        "og_image": "https://freefall.run/opengraph-image?3eec1e2227cce80e",
+        "favicon": "https://freefall.run/assets/favicon.ico",
+        "text_excerpt": "Skip to content Freefall How it works Use cases Who it’s for Compare FAQ Install Star 16k , 15,541 stars on GitHub Download for Mac Talk. It clicks. The free, open-source AI agent for your Mac. Say it, and it clicks, types and scrolls for you. Download for Mac Safari File Edit View History Bookmarks Window Help Screen → Anthropic Tue 15 Dec 9:41 mail.google.com Gmail Search mail S Compose Inbox 2 Starred Snoozed Sent Drafts Primary Promotions Social Grace Mwangi Your next session - We have two openings: Tuesday at 10:00 or Thursday at 15:30. 9:12 AM Ana Carter Sunday lunch - Bring the blue dish if you still have it. 8:40 AM L City Library Your hold is ready - Pick it up at the front desk within 7 days. Mon Theo Ramos Saturday? - Are we still on for dinner at 7? Mon Sofia Reyes Photos from the trip - I put them all in one album for you. Sun Kofi Mensah Quiz night - We need a sixth player on Thursday. Sat Reply to G Freefall Listening Ask Freefall to do something ⌃Space Dry-run Background Drive Works inside the target app. Your pointer stays put. Now Reply to Grace 0:00 Stop Heard “reply to Grace” Opened the email Clicked Reply Typed the reply Press Send Checked it was sent 3 Press Send in 3 s Cancel Now Drag this to the right 3 Example with made-up data: Freefall answers an email, finds a video, opens a recipe and fills in a form. Works with the model you pick OpenAI Anthropic Gemini OpenRouter Ollama LM Studio vLLM HOW IT WORKS From your voice to a click, in four steps You talk. Freefall watches the screen, acts in your apps, and checks with you before anything you can’t undo. Get it on GitHub Talk Hold Control-Space and say what you want. Or type in the menu bar. Hold Control-Space Say what you want It starts when your request is complete It sees Fresh frames of your screen go to the model you picked, only when something changes. It acts The model writes one command at a time, and each one runs the moment it is written. You stay in charge It asks before it sends, d"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.15,
+        "category": "Productivity",
+        "category_confidence": 0.59
+      },
+      "screenshot": "shots/2026/12-16/github-com-walidboulanouar-freefall.jpg"
+    },
+    {
       "canonical_url": "https://8e9f.github.io/amber_eye/",
       "url": "https://8e9f.github.io/amber_eye/",
       "found_at": "2026-12-03T04:58:54+00:00",
@@ -3038,6 +3441,33 @@
       "screenshot": "shots/2026/12-07/terrasomnia-earth.jpg"
     },
     {
+      "canonical_url": "https://jpegxl.info/art/",
+      "url": "https://jpegxl.info/art/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "JXL Art Gallery – JPEG XL"
+        }
+      ],
+      "page": {
+        "final_url": "https://jpegxl.info/art/",
+        "status": 200,
+        "title": "JXL Art Gallery – JPEG XL",
+        "description": "Procedural images encoded as tiny JPEG XL files – often just a few bytes long. Gallery and browser support test.",
+        "og_image": "https://jpegxl.info/images/OG_Image-JPEG_XL-neon-tunnel-glow.webp",
+        "favicon": "https://jpegxl.info/images/Icon-JPEGXL-Square-Full-Colour.svg",
+        "text_excerpt": "Skip to main content Information Articles & Coverage Software Support Battle of the Codecs FAQs Glossary Explore JPEG XL Test Page Distance vs. Effort Visualizer HDR Test Page Progressive Loading Demo Decode Speed Test JXL Art Gallery Main Gallery (SDR) HDR Gallery Create Your Own Demos & experiments About History Contributors Photo Credits Search site i JPEG XL decoder information Art Gallery Procedural images encoded as tiny JPEG XL files. Browse SDR and HDR pieces, create your own, or learn how the movement started. About JXL Art Main Gallery (SDR) HDR Gallery Create Your Own FEATURED A few tiny showpieces Iceberg 0b5vr, 34 bytes. Winner of the Inercia Demoparty 2022 JXL art compo. block nebula byteobserver, 98 bytes. A compact abstract scene built entirely from JPEG XL tools. Rubin golden vase 1 totocaca, 81 bytes. A classic example from the August 2021 compo. JXL Art? JXL art is a form of procedural image generation that exploits the powerful meta-adaptive context model (and other coding tools) of JXL to produce interesting-looking images that are tiny JXL files. You can try it yourself here! If you have made JXL Art yourself, please share it on the JXL Discord and perhaps it will be added here! Recent works JXL art gallery with source links — SDR pieces with links to the JXL Art tool so you can view, edit, and download the “source code”. HDR pieces are on a separate page. History and Early Works The JPEG XL bitstream was finalized in January 2021. It became clear (to its authors) that “interesting stuff” could be done with tiny JXL files, because of the combination of compact headers, powerful entropy coding, and the MA tree context modeling. Jon Sneyers had already played with representing cellular automata as MA trees in the context of FLIF, and suggested trying something similar in JXL, noting that JXL’s MA trees are even more expressive than FLIF’s, and that unlike FLIF’s, JXL’s entropy coding can encode zero-residual-entropy pixels in literally zero bits."
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.13,
+        "category": "Art & Design",
+        "category_confidence": 0.87
+      },
+      "screenshot": "shots/2026/12-16/jpegxl-info-art.jpg"
+    },
+    {
       "canonical_url": "https://caveman.so/news/introducing-caveling-2-mini",
       "url": "https://caveman.so/news/introducing-caveling-2-mini",
       "found_at": "2026-12-03T04:58:54+00:00",
@@ -3175,6 +3605,43 @@
         "category_confidence": 0.87
       },
       "screenshot": "shots/2026/12-11/cssunits-com.jpg"
+    },
+    {
+      "canonical_url": "https://github.com/facebookresearch/code-proof",
+      "url": "https://github.com/facebookresearch/code-proof",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "GitHub - facebookresearch/code-proof: Agentic skill that find bugs in real code with Lean 4, and prove their absence in C"
+        }
+      ],
+      "github": {
+        "repo_url": "https://github.com/facebookresearch/code-proof",
+        "homepage": "",
+        "description": "Agentic skill that find bugs in real code with Lean 4, and prove their absence in C",
+        "topics": [],
+        "stars": 272,
+        "created_at": "2026-12-09T15:05:31Z",
+        "pushed_at": "2026-12-15T13:51:22Z",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/16943930?v=4"
+      },
+      "page": {
+        "final_url": "https://github.com/facebookresearch/code-proof",
+        "status": 200,
+        "title": "GitHub - facebookresearch/code-proof: Agentic skill that find bugs in real code with Lean 4, and prove their absence in C",
+        "description": "Agentic skill that find bugs in real code with Lean 4, and prove their absence in C - facebookresearch/code-proof",
+        "og_image": "https://opengraph.githubassets.com/d2ef9e608aa2de8c704afcd22ce3c2e5b91eaf3d496ab928d8c812cfcbbc9986/facebookresearch/code-proof",
+        "favicon": "https://github.com/fluidicon.png",
+        "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up facebookresearch code-proof Repository navigation Code Issues 1 (1) Pull requests Actions Projects Security and quality Insights code-proof Public Notifications Fork20 (20) Star272 (272) main Branches Tags Code Latest commit History 2 Commits Folders and files Name Last commit message Last commit date .claude-plugin Initial release of code-proof .github Initial release of code-proof ci Sync code-proof (2026-12-15, 92ed6607cb29) (#3) docs/proof-examples Initial release of code-proof skills/code-proof Sync code-proof (2026-12-15, 92ed6607cb29) (#3) tools Initial release of code-proof .shellcheckrc Initial release of code-proof CODE_OF_CONDUCT.md Initial release of code-proof CONTRIBUTING.md Initial release of code-proof LICENSE Initial release of code-proof README.md Initial release of code-proof install.sh Initial release of code-proof prerequisites.json Initial release of code-proof ruff.toml Initial release of code-proof ty.toml Initial release of code-proof Repository files navigation README Code of conduct Contributing License Security code-proof Find bugs in real code with Lean 4, and prove their absence in C. Builds on the axiomatic basis for computer programming introduced by Sir Charles Antony Richard (Tony) Hoare (1934–2026). Every report states the lane used, the scope of the theorem, and what remained unchecked. Never describe code as \"verified\" or \"guaranteed\" without those limits. Lane Goal How it works Languages Typical time Interaction breeze Find bugs Encodes a few functions in a small imperative Lean model, logs each simplification in LEDGER.md, proves or refutes the spec, and replays counterexamples on the real code Any Minutes Low; runs autonomously flight Find bugs across many functions and protocols Translates code mechanically into a Lean semantics tested against the language's compiler/interpreter, proves functions equal to Lean models, and"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.1,
+        "category": "Developer Tools",
+        "category_confidence": 0.47
+      },
+      "screenshot": "shots/2026/12-16/github-com-facebookresearch-code-proof.jpg"
     },
     {
       "canonical_url": "https://deepmind.google/models/gemma/cellgemma/",
@@ -4003,6 +4470,38 @@
         "category_confidence": 0.82
       },
       "screenshot": "shots/2026/12-16/github-com-github-spec-kit.jpg"
+    },
+    {
+      "canonical_url": "https://sparkyniner.github.io/undertone/",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50914988",
+          "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+          "discussion_url": "https://news.ycombinator.com/item?id=50914988",
+          "score": 104,
+          "comments": 23,
+          "created_at": "2026-12-16T04:43:43Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://sparkyniner.github.io/undertone/#feed",
+        "status": 200,
+        "title": "Undertone · Offline messaging through sound",
+        "description": "Open this page on two devices and send a text through the air using just the speakers and microphones.",
+        "og_image": "https://sparkyniner.github.io/undertone/preview.png",
+        "favicon": "https://sparkyniner.github.io/undertone/relay-32.png",
+        "text_excerpt": "Feed Messages Nearby You Mic off Turn on Local feed Public posts travel between nearby phones by sound. No expiry 1 hour 1 day 1 week Post Everyone People I know How it works No posts yet Turn on Undertone to pick up nearby posts, or write the first one now."
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.02,
+        "category": "Social Networking",
+        "category_confidence": 0.48
+      },
+      "screenshot": "shots/2026/12-16/sparkyniner-github-io-undertone.jpg"
     },
     {
       "canonical_url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
@@ -4936,6 +5435,32 @@
         "score": 2.92,
         "category": "Photo & Video",
         "category_confidence": 0.71
+      }
+    },
+    {
+      "canonical_url": "https://open486.com/",
+      "url": "https://open486.com/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "open486"
+        }
+      ],
+      "page": {
+        "final_url": "https://open486.com/",
+        "status": 200,
+        "title": "open486",
+        "description": "open486: a 486-compatible PC with its own CPU core and x87 FPU, built in an FPGA on the Arty A7-100T.",
+        "og_image": "https://open486.com/media/e502e9f4-c8be-4ed9-a23b-da30bcae481b/large",
+        "favicon": "https://open486.com/favicon.svg",
+        "text_excerpt": "Contact open486 Home Blog Forum Contact About Architecture A 486, rebuilt in an FPGA In development open486 is a 486-compatible PC built on a Digilent Arty A7-100T, with its own CPU core and the x87 FPU on the chip, running at 90 MHz. It boots DOS, Windows 95 OSR2.5 and Windows 98 SE, plays its games with Sound Blaster sound, FM music and CD audio, reads CD-ROMs, and gets online over Ethernet. Follow the build DDR3 L2 256K SVGA BIOS NE2000 SB16 x87 FPU 50 MHz open486 What's inside Every part of it is still being developed. CPU Our own core running the 486 instruction set, with the x87 floating-point unit built in, at 90 MHz. Cache 16 KB each of L1 instruction and data cache, 256 KB of L2, and 128 MB of system memory in the board's DDR3L. Video Our own SVGA with 16 MB of video memory, a 2D accelerator for fills, copies and text, a hardware cursor, and DirectDraw. Its custom driver runs 640×480, 800×600 and 1024×768 in 16-bit and 256-color modes, and a custom mini VDD handles text mode. Audio Sound Blaster 16-compatible digital audio, an OPL3 FM synthesizer for game music, an MPU-401 MIDI port, and CD audio in the mix, out through an I2S DAC. Network An NE2000-compatible Ethernet card on the board's own port. Windows 95's built-in driver and TCP/IP get an address over DHCP and browse the web. Storage An IDE hard disk on a microSD card, through our own controller, which checks every block it reads and retries on errors. A CD-ROM drive on the same card reads .iso and .cue/.bin disc images, boots from them and plays their CD audio; a hot key changes the disc at any time. Input A USB keyboard, mouse and gamepad, on our own USB host: software sees the keyboard and mouse as PS/2 and the gamepad as a game-port joystick. The keyboard's Caps, Num and Scroll Lock lights work. Firmware A custom system BIOS, with a Setup screen, a boot menu and booting from CD, and a custom VGA BIOS. Board A Digilent Arty A7-100T, with its Artix-7 XC7A100T FPGA. Runs today Operating systems DOS, "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.92,
+        "category": "Engineering",
+        "category_confidence": 0.76
       }
     },
     {
@@ -5978,6 +6503,81 @@
         "score": 2.82,
         "category": "Art & Design",
         "category_confidence": 0.46
+      }
+    },
+    {
+      "canonical_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50917761",
+          "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+          "discussion_url": "https://news.ycombinator.com/item?id=50917761",
+          "score": 537,
+          "comments": 318,
+          "created_at": "2026-12-16T11:02:32Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+        "status": 200,
+        "title": "Are Radiologists Out of a Job? I Tested 8 AI Models to Find Out — RadAIBench",
+        "description": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error.",
+        "og_image": "https://radaibench.org/og-card.png",
+        "favicon": "https://radaibench.org/favicon.svg",
+        "text_excerpt": "RadAIBench Leaderboard Findings Calibration Methodology Articles Updated 2026-12-16 ← All articles Are Radiologists Out of a Job? I Tested 8 AI Models to Find Out Updated 15 Dec 2026 Dr Mark Bekhit, FRANZCR It’s been ten years since Geoffrey Hinton famously told the world we should stop training radiologists, and almost every week someone still messages me or asks in conversation whether AI is about to put us out of a job. With headlines constantly claiming AI now matches or beats doctors on medical scans, it’s easy to see why people assume autonomous reporting is just around the corner. Yet when you actually talk to working radiologists, the feel is that it’s still really off the mark. To be honest, I’m not anti-AI at all – in fact, I use it every day and spend a lot of my spare time building clinical tools. When I ask frontier models non-image medical questions (GP and physician work – histories, notes, guidelines) or describe findings I’ve spotted on a scan and ask for differentials, I’m always very impressed and find it genuinely helpful. It’s actually interpreting the images themselves that’s been hit and miss. So I decided to put real evidence behind that gut feel and built RadAIBench, an independent, blinded public benchmark comparing 8 frontier and medical AI models across 356 scans spanning X-ray, CT, and MRI, plus real-radiologist dictation. Strong on narrow checklists, broken on full CT reports When you give frontier models a narrow yes/no task, they can look genuinely impressive. On our limb X-ray fracture track, for instance, the top models catch around 90% of fractures, and on narrow CT checklists they score strongly on obvious fluid or cardiac findings like pleural effusion and cardiomegaly. The problem is that real radiology isn’t a six-item yes/no checklist. To test what those scores actually mean for clinical reporting, we took 70 paired Chest and Abdominal CTs (30 non-contrast Chest CTs and 40 Emergency Department Abdominal CTs), gave each frontie"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.82,
+        "category": "Research",
+        "category_confidence": 0.61
+      }
+    },
+    {
+      "canonical_url": "https://github.com/warpdotdev/open-factory-spec",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories."
+        }
+      ],
+      "github": {
+        "repo_url": "https://github.com/warpdotdev/open-factory-spec",
+        "homepage": "",
+        "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "coding-agents",
+          "developer-tools",
+          "factories-as-code",
+          "open-specification",
+          "software-factory"
+        ],
+        "stars": 1448,
+        "created_at": "2026-12-09T22:12:08Z",
+        "pushed_at": "2026-12-14T21:50:25Z",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/71840468?v=4"
+      },
+      "page": {
+        "final_url": "https://github.com/warpdotdev/open-factory-spec",
+        "status": 200,
+        "title": "GitHub - warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories.",
+        "description": "Open Factory Spec is an open, declarative specification for building software factories. - warpdotdev/open-factory-spec",
+        "og_image": "https://opengraph.githubassets.com/be8c394dcf3afcac96b6b2fa96bdcb44d3e2cbd2d24b0f73b4f16fa52bbd4c54/warpdotdev/open-factory-spec",
+        "favicon": "https://github.com/fluidicon.png",
+        "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up warpdotdev open-factory-spec Repository navigation Code Issues 7 (7) Pull requests Actions Projects Security and quality Insights open-factory-spec Public Notifications Fork98 (98) Star1.4k (1.4k) main 5 Branches 0 Tags Code Latest commit harryalbert and warp-agent-staging[bot] Specify Warp hosted shared factory components (#5) b1eb020 · History 4 Commits Folders and files Name Last commit message Last commit date docs Specify Warp hosted shared factory components (#5) schemas Specify Warp hosted shared factory components (#5) .gitignore Initial Software Factory Specification (v0.1), docs, and examples LICENSE Initial Software Factory Specification (v0.1), docs, and examples README.md Specify Warp hosted shared factory components (#5) SPEC.md Specify Warp hosted shared factory components (#5) Repository files navigation README Code of conduct MIT license Security Open Factory Spec An open specification for defining software factories as code. What is the Open Factory Spec? The Open Factory Spec is a declarative, version-controlled specification for describing the architecture and behavior of a software factory, independent of the infrastructure that runs it. A software factory centralizes a system of agents into one shared configuration to build high-quality software. This means progressing from localized agent setups on each contributor's machine to a single definition, so that a team can build, measure, and improve agent outputs together. The Open Factory Spec defines the infrastructure to make this possible. It is a coordinated system of agents, workflows, triggers, execution environments, governance controls, and evaluation loops, defined as structured Markdown and YAML files: my-factory/ ├── factory.yaml # Required definition for repositories, defaults, governance, and an optional factory blueprint ├── stages/<name>.md # Stage prompt files referenced by blu"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.82,
+        "category": "Developer Tools",
+        "category_confidence": 0.85
       }
     },
     {
@@ -7099,6 +7699,32 @@
       }
     },
     {
+      "canonical_url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "P-384 certificates from Let's Encrypt, client by client"
+        }
+      ],
+      "page": {
+        "final_url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+        "status": 200,
+        "title": "P-384 certificates from Let's Encrypt, client by client",
+        "description": "Google wants server keys off P-256 and Let's Encrypt recommends P-384. This guide gives the setting for Certbot, Caddy, Traefik, nginx, Go, Node, Rust and more.",
+        "og_image": "https://sslboard.com/images/blog/p384-acme/hero-overview.jpg",
+        "favicon": "https://sslboard.com/favicon.svg",
+        "text_excerpt": "Skip to main content SSLBoard Sample report Free tools Docs Blog FAQ Account Scan a domain ENGINEERING · DEC 12, 2026 How to get P-384 certificates from Let's Encrypt Google wants server keys off P-256 and Let's Encrypt recommends P-384. This guide gives the setting for Certbot, Caddy, Traefik, nginx, Go, Node, Rust and more. P 384 Acme Certificates PKI Scan your domain for TLS issues Scan NINE GUIDES, ONE PER CLIENT Which client issues your certificates? Pick yours. Each guide has the exact configuration, the version that changed the default, and how to get the new key live. Certbot → Linux servers nginx → acme.sh or ACME module Caddy → Web server Traefik → Reverse proxy cert-manager → Kubernetes Go → CertMagic, lego, autocert Node.js → acme-client Rust → instant-acme, certon Java → acme4j, Quarkus, WildFly Already switched? Run a free scan and see which endpoints still serve P-256. → TL;DR: Let’s Encrypt already issues ECDSA P-384 certificates. Your ACME client just has to ask for one, and in most clients that is a single setting. Certbot, acme.sh, lego and instant-acme switched their default to P-384 in the first ten days of December 2026, so an upgrade may be enough. Caddy, Traefik, nginx’s own ACME module, uacme, Node’s acme-client and cert-manager still need the setting. Go’s autocert, rustls-acme and the Let’s Encrypt commands in Quarkus and WildFly can’t do it at all. Two announcements on the same day set this off. On December 3, 2026, Google said Chrome will stop trusting certificate authority keys on ECDSA P-256 from March 15, 2027, and added that it “strongly encourage[s] website operators to migrate their own server’s keys away from ECDSA P-256”. The same day, Let’s Encrypt asked every ACME client that requests ECDSA certificates to “default to requesting 384 bit certificates”. The first part is a hard deadline for CA keys. The second is about your key, and it has no date attached. You can still do it this week, because it costs one line of configuration"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.7,
+        "category": "Engineering",
+        "category_confidence": 0.51
+      }
+    },
+    {
       "canonical_url": "https://jsdev.space/malicious-npm-pypi-packages/",
       "url": "https://jsdev.space/malicious-npm-pypi-packages/",
       "found_at": "2026-12-04T05:55:53+00:00",
@@ -7288,6 +7914,32 @@
         "score": 2.67,
         "category": "Blog",
         "category_confidence": 0.56
+      }
+    },
+    {
+      "canonical_url": "https://publicfootagearchive.com/",
+      "url": "https://publicfootagearchive.com/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Public Footage"
+        }
+      ],
+      "page": {
+        "final_url": "https://publicfootagearchive.com/",
+        "status": 200,
+        "title": "Public Footage",
+        "description": "Search US government film by what’s in the picture, free to cut and use.",
+        "og_image": "https://publicfootagearchive.com/og/landing.jpg",
+        "favicon": "https://publicfootagearchive.com/favicon.ico",
+        "text_excerpt": "Public Footage Search SHOTS OF FIELDS RIVERS OPEN ROADS STEEL MILLS AND RADAR SCREENS FROM THE MISSISSIPPI TO MAIN STREET AND THE OPEN SEA FEATURING “THE RIVER” “ECCE HOMO” “HYMN OF THE NATIONS” AND 20 MORE Public Works publicfootagearchive.com"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.67,
+        "category": "Photo & Video",
+        "category_confidence": 0.84
       }
     },
     {
@@ -9905,6 +10557,32 @@
       }
     },
     {
+      "canonical_url": "https://www.anthropic.com/institute/scaling-agents",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Evidence from scaling agents at Anthropic Anthropic"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.anthropic.com/institute/scaling-agents",
+        "status": 200,
+        "title": "Evidence from scaling agents at Anthropic",
+        "description": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond.",
+        "og_image": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
+        "favicon": "https://www.anthropic.com/favicon.ico",
+        "text_excerpt": "Skip to main content News Research Policy Commitments Company Try Claude Dec 15, 2026 Evidence from scaling agents at Anthropic What eight months of agents at work tells us about the future of AI in scientific research. Auto-play Skip intro Scroll to start For most of history, scientists mapped the unknown only as fast as they could explore it themselves. Early AI systems, like chatbots, could help a little bit—one step at a time. Now, we can work with teams of AI agents to accomplish much larger goals. Agents can try many paths at once. Many don’t lead anywhere, but the agent teams learn from each of their attempts. Once a team has found a way through, researchers can follow that path to determine new questions. We think researchers will begin to direct many more agent teams, across a much wider range of fields. This may help them map the unknown much more quickly than before. Published Dec 15, 2026 Team The Anthropic Institute Claude is doing more and more of the work at Anthropic. It is accelerating our AI research and development (R&D), as we’ve written about before, as well as our product development, early forays into scientific research, and much else. In each of these domains, we’re working with agent teams: many instances of Claude that carry out tasks largely by coordinating among themselves. In this post, we describe in more detail how important these teams are at Anthropic, and what it’s like to work with them. In particular, we find that scaling up agent teams offers a predictable way of improving AI capabilities, which we measure with a “team scaling factor.” We also see early evidence that these teams could have promising implications for scientific research and discovery much more widely. In more detail, we find that: Agents now substantially outnumber employees at Anthropic. By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees. About three-quarters of agents now w"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.34,
+        "category": "Research",
+        "category_confidence": 0.68
+      }
+    },
+    {
       "canonical_url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
       "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
       "found_at": "2026-12-08T16:56:29+00:00",
@@ -10337,6 +11015,32 @@
       }
     },
     {
+      "canonical_url": "https://ghuntley.com/agony/",
+      "url": "https://ghuntley.com/agony/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "automatically verifying software via loops of agony"
+        }
+      ],
+      "page": {
+        "final_url": "https://ghuntley.com/agony/",
+        "status": 200,
+        "title": "automatically verifying software via loops of agony",
+        "description": "In the Dune universe, the 'agony box' is a secret Bene Gesserit device that inflicts escalating, unbearable pain by inducing nerve-node pain without causing physical damage. In this blog post, I'll show you how to create your own agony box, which you can use to automatically verify AI-",
+        "og_image": "https://storage.ghost.io/c/06/e5/06e5d12b-0328-469d-a0d0-3a0f0ba34c46/content/images/2026/12/Symbolic-traditional-tattoo-art-print-of-a-silhouetted-computer-software-program-enduring-the-Dune-agony-box--represented-by-a-distressed-glowing-monitor-face-and-curling-streams-of-code.-A-bright-light-behind-the-subject-forms-a-warm-halo-.jpg",
+        "favicon": "https://storage.ghost.io/c/06/e5/06e5d12b-0328-469d-a0d0-3a0f0ba34c46/content/images/size/w256h256/format/jpeg/2026/02/A-black-and-white--low-angle-digital-illustration-in-a-symbolic-traditional-tattoo-art-style.--A-bald--light-skinned-man-with-a-bushy-beard--prominent-eyebrows--and-a-friendly-expression-wears-denim-overalls--2-.jpg",
+        "text_excerpt": "Geoffrey Huntley HOME LATELY MEDIA WORKSHOPS SPEAKING DISCLOSURES CONTACT SIGN IN SUBSCRIBE BY GEOFFREY HUNTLEY IN AI — 14 DEC 2026 automatically verifying software via loops of agony In the Dune universe, the 'agony box' is a secret Bene Gesserit device that inflicts escalating, unbearable pain by inducing nerve-node pain without causing physical damage. In this blog post, I'll show you how to create your own agony box, which you can use to automatically verify AI-generated software, but first, pull up a chair, as there's a lot of noise out there about using formal methods. Interest in the correctness of AI-created software is making formal verification mainstream, but I need to stress this point: buyer beware, because the number of folks with real formal verification experience is exceptionally, exceptionally, exceptionally small because you had to be a little delulu to focus a career on software correctness as it wasn't a path to make money and put food on the table. For the last five months, I've had the pleasure of working under the Antithesis CEO Will Wilson, previously co-founder of FoundationDB, who delivered a banger of a talk called \"We won, now what\" (must watch) where in the clip below he articulates the changes coming for this very small community.... 0:00 /3:04 1× Fortunately, there's an easy litmus test to sniff out the grifters: if they start yammering about formal methods, ask, \"What kind?\" If the response to that question doesn't result in going N levels deeper into the topics below and their trade-offs, then walk away... https://x.com/wyatt_benno/status/2069107950971482608/photo/1 But perhaps the biggest issue facing formal methods is even if you manage to obtain an experienced practitioner (reminder: you won't be able to) will be the problem of overpromising and underdelivering. In games, there are clear winners and losers. In verification, you can prove that your theorem is correct, you can prove that your theorem is incorrect, but absence of a "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.27,
+        "category": "Software Engineering",
+        "category_confidence": 0.72
+      }
+    },
+    {
       "canonical_url": "https://100toolkit.com/blog/uvb-76/",
       "url": "https://100toolkit.com/blog/uvb-76/",
       "found_at": "2026-12-16T01:08:08+00:00",
@@ -10467,6 +11171,58 @@
         "score": 2.25,
         "category": "Science",
         "category_confidence": 0.82
+      }
+    },
+    {
+      "canonical_url": "https://future-architect.github.io/arch-guidelines/documents/forBatch/batch_guidelines.html",
+      "url": "https://future-architect.github.io/arch-guidelines/documents/forBatch/batch_guidelines.html",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "バッチ設計ガイドライン | フューチャー株式会社"
+        }
+      ],
+      "page": {
+        "final_url": "https://future-architect.github.io/arch-guidelines/documents/forBatch/batch_guidelines.html",
+        "status": 200,
+        "title": "バッチ設計ガイドライン",
+        "description": "フューチャー株式会社の有志が作成する良いアーキテクチャを実現するための設計ガイドライン",
+        "og_image": "",
+        "favicon": "https://future-architect.github.io/arch-guidelines/favicon.ico",
+        "text_excerpt": "本文へスキップ Future Architecture Guidelines 検索 K Main Navigation Guidelines About Us Sidebar Navigation Introduction バッチ設計ガイドライン 目次 ワークフローエンジン 概要 プロダクト選定（AWS） ワークフローが存在しない場合（AWS） ジョブ間パラメータ動的連携（AWS） 動的なワークフロー ワークフローエンジン導入パターン ワークフロー設計 ワークフロー命名規則 ネスト設計 フロー間の依存関係 バッチコントローラ バッチ実行モデル（AWS） I/Fファイル取り込み 随時連携 定時連携 その他の考慮点 定時起動ジョブ サイクルジョブ 非同期タスク 画面操作による非同期ジョブ呼び出し ワークフローエンジンから非同期ジョブ呼び出し あるジョブから非同期ジョブ呼び出し あるジョブから同期ジョブ呼び出し 日替わり 業務日付 業務日付の管理場所 業務日付管理パターン 暦日（システム日付を使用） オンラインとバッチで分離するパターン 機能グループ毎に分離するパターン タイムゾーン毎に分離するパターン オンラインとの排他制御 常にバッチで上書き 部分更新+NGリスト表示 パラメータ パラメータの管理 ワークフロー起動時のパラメータ ジョブ間での後続連携 ワークフローエンジンの環境変数（AirflowのVariables等） ワークフロー内部定数（AirflowのDAGのparams等） コード上の定数 DB CSPストレージシステム（AWS Secrets Manager等） バッチ処理起動時のパラメータの指定 ジョブ設計 業務日付の利用 冪等性 入力チェック ログ出力 性能 コネクションプール バッチインサート 大量データロード バッチ処理の並列化 ジョブ並列化 省メモリ テスト リリース ワークフローで依存関係があるジョブのデプロイ ドキュメント 15 383 リンクをコピーする コピーしました バッチ設計ガイドライン フューチャー株式会社 本ガイドラインでは、バッチ処理設計におけるベストプラクティス、設計時の考慮点、運用における課題とその対策について詳述する。 位置づけ・適用範囲・用語・免責事項は Introduction を参照。 ワークフローエンジン ​ 概要 ​ ワークフローエンジンとは、一連のタスクを自動化し、定義済みの順序に基づいた実行を管理するツールである。業務プロセスの承認フローを制御するツールも同じ名前で呼ばれるが、本ガイドラインでは前者を指す。 ワークフローエンジンに求められる主な要件は以下である。 分類 項目 説明 起動制御 定時起動 cronジョブのように、日次 20:00 といった起動が可能かどうか サイクル起動 5分間隔といったスケジュール起動が可能かどうか イベント起動 オブジェクトストレージへのputイベントなどによる起動が可能かどうか 繰越実行 前回のジョブが失敗で終了した後、次の起動条件を満たしたときに再実行するかどうか。サイクル起動などで制御したい場合がある 追い越し実行 前回のジョブが実行中に、次の起動条件を満たした場合に実行するかどうか。サイクル起動やイベント起動での重複起動を防ぎたい場合 フロー制御 順序制御 タスク間に依存関係を作れるか エラー制御 上流のタスクが失敗したら、下流のタスクを停止できるか 並行分岐 タスクAの終了後、タスクB、Cを2つとも起動できるか 合流（待ち合わせ） 並行分岐したフローのタスクが全て正常終了するのを待ち合わせて、別のタスクを起動できるか。定時起動と順序起動のAND条件も含む 条件分岐（排他分岐） タスクAの終了後に特定の条件に従って、タスクBまたはCを実行できるか 並列実行（分散） 例えば4並列などに分散実行ができるか。分散数は固定/動的の両方とする 集約 分散実行された全タスクの成功を待ってから、次のタスクを実行できるか パラメータ タスク間パラメータ連携 あるタスクで生成したパラメータを下流のタスクに引き継げるか 構造化 グループ化 タスク定義をシステム種別などの単位でグルーピングして管理できるか。視認性や影響度調査のため ネスト定義 タスク定義をネストして表現できるか。視認性や影響度調査のため 可視化 フロー定義ビューア タスクの依存関係をビューアで確認できるか 実行ビューア タスクの実行状態をビューアで確認できるか。実行前、実行中、異常終了、正常終了などが区別できることが望ましい 手動操作 フローのリラン 失敗したタスクが所属するフローを最初から再実行できるか 個別タスクのリラン 失敗したタスクだけを後からリランできるか 手動実行 成功/失"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.25,
+        "category": "Software Engineering",
+        "category_confidence": 0.96
+      }
+    },
+    {
+      "canonical_url": "https://ai-2027.com/",
+      "url": "https://ai-2027.com/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "AI 2027"
+        }
+      ],
+      "page": {
+        "final_url": "https://ai-2027.com/",
+        "status": 200,
+        "title": "AI 2027",
+        "description": "A research-backed AI scenario forecast.",
+        "og_image": "https://ai-2027.com/opengraph.png",
+        "favicon": "https://ai-2027.com/favicon.png",
+        "text_excerpt": "AI 2027 EN ▾ AI 2040 Supplements About Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean We predict that the impact of superhuman AI over the next decade will be enormous, exceeding that of the Industrial Revolution. We wrote a scenario that represents our best guess about what that might look like.1 It’s informed by trend extrapolations, wargames, expert feedback, experience at OpenAI, and previous forecasting successes.2 What is this? How did we write it? Why is it valuable? Who are we? The CEOs of OpenAI, Google DeepMind, and Anthropic have all predicted that AGI will arrive within the next 5 years. Sam Altman has said OpenAI is setting its sights on “superintelligence in the true sense of the word” and the “glorious future.” What might that look like? We wrote AI 2027 to answer that question. Claims about the future are often frustratingly vague, so we tried to be as concrete and quantitative as possible, even though this means depicting one of many possible futures. We wrote two endings: a “slowdown” and a “race” ending. However, AI 2027 is not a recommendation or exhortation. Our goal is predictive accuracy.4 We encourage you to debate and counter this scenario.5 We hope to spark a broad conversation about where we’re headed and how to steer toward positive futures. We’re planning to give out thousands in prizes to the best alternative scenarios. (Added Nov 22 2025, to prevent misunderstandings: we don't know exactly when AGI will be built. 2027 was our modal (most likely) year at the time of publication, our medians were somewhat longer.3 For our latest forecasts, see here.) Our research on key questions (e.g. what goals will future AI agents have?) can be found here. The scenario itself was written iteratively: we wrote the first period (up to mid-2025), then the following period, etc. until we reached the ending. We then scrapped this and did it again. We weren’t trying to reach any particular ending. After we finished the first endi"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.25,
+        "category": "Research",
+        "category_confidence": 0.95
       }
     },
     {
@@ -11473,6 +12229,37 @@
       }
     },
     {
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50908817",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "discussion_url": "https://news.ycombinator.com/item?id=50908817",
+          "score": 124,
+          "comments": 121,
+          "created_at": "2026-12-15T18:36:08Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "status": 200,
+        "title": "Lyria 4: Evolving music generation into co-production",
+        "description": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
+        "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+        "favicon": "https://blog.google/static/blogv2/images/favicon.ico?version=pr20261214-1839",
+        "text_excerpt": "Skip to main content Innovation & AI Products & platforms Company news Feed Newsletter Home Innovation & AI Models & research Google DeepMind Lyria 4: Evolving music generation into co-production Dec 15, 2026 8 min read Deep musical understanding, exceptional editing, and studio-grade sound — built to collaborate with musicians from first spark to finished track. The Lyria Team Share Read AI-generated summary Today, we're introducing Lyria 4, our newest music model, built to work like a collaborator in the studio. A song rarely arrives in one take. It takes shape through a back-and-forth creative process: a hummed hook, a drum groove, a rewritten verse, an arrangement you adjust until it locks in. Early AI music models skipped all of that. You typed a prompt, got a clip, and started over if anything was off. Lyria 4 changes that. It plans a song before it generates, builds around your own recordings, and lets you change a single section or instrument while keeping everything that already works. Starting today, it's rolling out in Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for eligible Google AI Ultra subscribers (broader access and feature availability coming). It’s also in private preview in Gemini for business via the API. 00:00 A song plan before the first note To edit a song without breaking what already works, a model first needs to understand how music is put together. We developed Lyria 4 with strong music understanding. When it analyzes audio, it breaks the track into timestamped sections and identifies the instruments, transitions, tempo (BPM), styling, and lyrics in each part. Before creating a single note, Lyria 4 uses that understanding to help map out a structured song outline: sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics for tracks from 45 seconds up to five minutes. Because that underlying plan stays structured and timestamped, you can steer the d"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.09,
+        "category": "Technology",
+        "category_confidence": 0.41
+      }
+    },
+    {
       "canonical_url": "https://www.seangoedecke.com/you-can-just-ask-ai-to-do-things/",
       "url": "https://www.seangoedecke.com/you-can-just-ask-ai-to-do-things/",
       "found_at": "2026-12-03T04:58:54+00:00",
@@ -11973,6 +12760,32 @@
       }
     },
     {
+      "canonical_url": "https://deadsimpletech.com/blog/mechanical-skill",
+      "url": "https://deadsimpletech.com/blog/mechanical-skill",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Mechanical Skill | deadSimpleTech"
+        }
+      ],
+      "page": {
+        "final_url": "https://deadsimpletech.com/blog/mechanical-skill",
+        "status": 200,
+        "title": "Mechanical Skill | deadSimpleTech",
+        "description": "The idea that software engineering could be learned by deliberate practice is seldom seen, and often considered downright dubious. Nonetheless, a very large part of being a good engineer is being able to perform fairly simple tasks almost automatically: writing a loop or a conditional should be a process so easy that you have it at your fingertips, you should be able to do basic command-line operations with similar fluency and you should, all told, be able to spend almost all of your time thinking about the problem rather than the individual steps undertaken to solve it.",
+        "og_image": "https://deadsimpletech.com/_og/s/o_qcjhh1.png",
+        "favicon": "https://deadsimpletech.com/img/logo-mark.svg",
+        "text_excerpt": "deadSimpleTech Home Arca Coaching Consulting Blog About Us Contact Get new articles delivered to your inbox → Enter your email Get Updates → Also send me the monthly newsletter Mechanical Skill Author: Iris Meredith Date published: 2026-12-13 The first thing that's taught in professional cooking schools, or so my friends in the industry tell me, is knife skills. Cutting food, after all, is foundational to a lot of cooking, and being able to precisely and quickly cut, mince, dice or slice a wide variety of foodstuffs makes everything else in the kitchen go so much more easily. It's no surprise, then, that trainee chefs drill knife skills relentlessly. The goal here is to get to the point where using a knife for all kinds of things happens basically instinctively. After all, without being able to do that without thinking about it, it's easy to get thrown off: you don't want to find yourself having to abandon a time-sensitive task partway through because you have to do some knife work, only to then spend way longer than you needed to flailing around and trying to cut the damned thing neatly. Much like cooking, writing has its own set of mechanical fingertip skills. Developing them is seldom as structured a process as learning knife skills when cooking is, but if you've written consistently for a decent period of time you eventually find that you develop a skill of writing and parsing well-formed sentences almost instinctively. You still have to think about the wider structure of what you're writing, but individual sentences mostly just happen. It'd be difficult to imagine a novelist or a journalist writing to deadline getting very far at all without the simple mechanical instinct of putting sentences together. As with cooking and writing, being good at coding or otherwise doing things with tech has to be built on a foundation of this kind of mechanical skill. To be sure, this is a somewhat unfashionable position to take these days: the tech industry very much intellect"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.02,
+        "category": "Software Engineering",
+        "category_confidence": 0.67
+      }
+    },
+    {
       "canonical_url": "https://www.xda-developers.com/my-docker-containers-have-own-tailscale-address-and-i-dont-expose-ports/",
       "url": "https://www.xda-developers.com/my-docker-containers-have-own-tailscale-address-and-i-dont-expose-ports/",
       "found_at": "2026-12-05T14:19:39+00:00",
@@ -12237,6 +13050,37 @@
       }
     },
     {
+      "canonical_url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50911359",
+          "title": "AI was cheap until we couldn't work without it",
+          "discussion_url": "https://news.ycombinator.com/item?id=50911359",
+          "score": 346,
+          "comments": 389,
+          "created_at": "2026-12-15T21:57:34Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+        "status": 200,
+        "title": "AI Was Cheap Until We Couldn't Work Without It",
+        "description": "Four years ago, ChatGPT launched for free. In December 2026, OpenAI introduced an AI assistant that can cost up to $20 a minute to run at its fastest setting",
+        "og_image": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp",
+        "favicon": "https://www.thepricer.org/wp-content/uploads/2026/07/thepricer-icon.png",
+        "text_excerpt": "2027 Price Increase Research Cost Guides News & Investigations Games & Tools Ebook Methodology Press & Mentions Contact AI Was Cheap Until We Couldn’t Work Without It Updated on December 16, 2026 | Researched and reviewed by Alec Pow, Founder & Pricing Investigator Prices, claims, and calculations checked against 28 cited sources. See our research methodology and corrections policy. Four years ago, ChatGPT launched for free. In December 2026, OpenAI introduced an AI assistant that can cost up to $20 a minute to run at its fastest setting once the customer’s included usage runs out. Even someone paying $500 a month for ChatGPT gets an estimated 2.7 hours of weekly use at that speed, assuming they dedicate their entire usage allowance to the assistant. That is the extreme case. The bigger change is quieter. A $20 subscription can still cost exactly what it did last month, yet allow you to get less work done. On December 15, one ChatGPT customer reported cancelling their subscription after reaching a five-hour usage limit. They had been using ChatGPT for school and Work for other tasks. Previously, running out of usage in one did not prevent them from using the other in the same way. Now it can. Across four major AI services examined by ThePricer, none of the published consumer policies specifies exactly how many tokens customers receive each week for advanced AI use. We know exactly what we pay. We don’t know exactly how much we’re getting. When AI Was Cheap Jump to sections ★ Prefer ThePricer on Google On November 30, 2022, OpenAI released ChatGPT as a free preview. People could experiment with writing, programming and research without spending anything. OpenAI wanted to understand what its technology could do and where it failed. In February 2023, ChatGPT Plus arrived at $20 a month. Subscribers received faster responses, priority access during busy periods and early access to new features. When GPT-4 followed in March, OpenAI’s launch announcement included usage ca"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.96,
+        "category": "News",
+        "category_confidence": 0.56
+      }
+    },
+    {
       "canonical_url": "https://tornikeo.com/your-attention-costs-100k/",
       "url": "https://tornikeo.com/your-attention-costs-100k/",
       "found_at": "2026-12-05T14:19:39+00:00",
@@ -12443,6 +13287,32 @@
       }
     },
     {
+      "canonical_url": "https://businessmodelanalyst.com/gymshark-marketing-strategy/",
+      "url": "https://businessmodelanalyst.com/gymshark-marketing-strategy/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Gymshark Marketing Strategy: Inside the Community Machine"
+        }
+      ],
+      "page": {
+        "final_url": "https://businessmodelanalyst.com/gymshark-marketing-strategy/",
+        "status": 200,
+        "title": "Gymshark Marketing Strategy: Inside the Community Machine",
+        "description": "Gymshark built a £646m brand on creators and community. Here is how its marketing strategy actually works in 2026, and why profits fell 47% on purpose.",
+        "og_image": "https://businessmodelanalyst.com/wp-content/uploads/2026/07/gymshark-marketing-strategy-flagship-store.jpg",
+        "favicon": "https://businessmodelanalyst.com/wp-content/uploads/2019/03/cropped-unnamed-32x32.png",
+        "text_excerpt": "The 5-minute business brief. Join 50k + readers SUBSCRIBE FREE Skip to content News Analysis Rankings & Data Newsletter About HOME - COMPANIES MARKETING STRATEGY EXAMPLES - GYMSHARK MARKETING STRATEGY: INSIDE THE COMMUNITY MACHINE COMPANIES MARKETING STRATEGY EXAMPLES Gymshark Marketing Strategy: Inside the Community Machine POSTED ON AUGUST 7, 2026 BY FLAVIA MOURA The Gymshark marketing strategy is a community-led, creator-first system that replaces traditional advertising with long-term athlete partnerships, platform-native social content, user-generated challenges such as Gymshark66, and physical activations including flagship stores, festivals, and its own gym. Founded in 2012 by Ben Francis, the brand reached £646 million in revenue in the year to 31 July 2025, its thirteenth consecutive year of growth. The defining feature of the strategy today is that marketing spend has migrated from advertising budgets into owned physical infrastructure, compressing pre-tax profit to £7 million on a 62.3% gross margin. Every marketing case study written about Gymshark says the same three things. It grew on Instagram. It sent free clothes to fitness YouTubers. It built a community, not a customer list. All true, all a decade out of date, and none of it explains the most interesting number in the company’s accounts: Gymshark turned £646 million of revenue into £7 million of pre-tax profit. That is a business converting a 62.3% gross margin into roughly one penny of pre-tax profit per pound of sales. Something is eating the middle, and that something is the marketing strategy. Contents The Original Playbook, Briefly The Four Pillars of the Current Strategy The Shift Nobody Writes About: Marketing Moved to the Balance Sheet Wholesale: The Heresy That Proves the Point What the Numbers Say About Whether It Is Working Risks the Community Model Cannot Solve FAQ The Business Model Analyst Take The Original Playbook, Briefly The founding story is well worn. Ben Francis was 19, screen"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.94,
+        "category": "Marketing",
+        "category_confidence": 0.73
+      }
+    },
+    {
       "canonical_url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
       "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
       "found_at": "2026-12-04T05:55:53+00:00",
@@ -12615,6 +13485,47 @@
         "score": 1.92,
         "category": "Developer Tools",
         "category_confidence": 0.78
+      }
+    },
+    {
+      "canonical_url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50914594",
+          "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+          "discussion_url": "https://news.ycombinator.com/item?id=50914594",
+          "score": 195,
+          "comments": 70,
+          "created_at": "2026-12-16T03:48:24Z"
+        }
+      ],
+      "github": {
+        "repo_url": "https://github.com/kzoacn/math",
+        "homepage": "",
+        "description": "Mathematical preprints, Lean formalizations, and reproducible experiments.",
+        "topics": [],
+        "stars": 83,
+        "created_at": "2026-12-13T04:38:06Z",
+        "pushed_at": "2026-12-16T11:10:51Z",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/11485970?v=4"
+      },
+      "page": {
+        "final_url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+        "status": 200,
+        "title": "math/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 at main · kzoacn/math",
+        "description": "Mathematical preprints, Lean formalizations, and reproducible experiments. - kzoacn/math",
+        "og_image": "https://opengraph.githubassets.com/94a74c121e764d793e6ad3fa3122812b5b9f72126cacecc3cfe6048238a818ce/kzoacn/math",
+        "favicon": "https://github.com/fluidicon.png",
+        "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up kzoacn math Repository navigation Code Issues 1 (1) Pull requests 1 (1) Actions Projects Security and quality Insights Files main LICENSES experiments lean preprints A-deterministic-polynomial-time-algorithm-for-discrete-logarithms-in-binary-fields-December-14-2026 A-deterministic-subexponential-algorithm-for-elliptic-curve-discrete-logarithms-December-15-2026 A-machine-checked-subexponential-algorithm-for-elliptic-curve-discrete-logarithms-December-16-2026 Deterministic-discrete-logarithms-in-finite-fields-via-lattice-Gaussian-sums-December-13-2026 Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 build CITATION.cff GUIDE.zh.md README.md SHA256SUMS.txt cost-guide.html hexagon-source.sha256 hexagon-source.zip paper.pdf proof-guide.md scripts transcripts .gitattributes .gitignore CONTENTS.md LICENSE Makefile README.md history.md Breadcrumbs math/preprints /Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/ Directory actions More options Latest commit kzoacn Publish Elliptic Curve Discrete Logarithms in L[1/2] Time 90fe9f2 · History History Folders and files Name Last commit message Last commit date parent directory .. build Publish Elliptic Curve Discrete Logarithms in L[1/2] Time CITATION.cff Publish Elliptic Curve Discrete Logarithms in L[1/2] Time GUIDE.zh.md Publish Elliptic Curve Discrete Logarithms in L[1/2] Time README.md Publish Elliptic Curve Discrete Logarithms in L[1/2] Time SHA256SUMS.txt Publish Elliptic Curve Discrete Logarithms in L[1/2] Time cost-guide.html Publish Elliptic Curve Discrete Logarithms in L[1/2] Time hexagon-source.sha256 Publish Elliptic Curve Discrete Logarithms in L[1/2] Time hexagon-source.zip Publish Elliptic Curve Discrete Logarithms in L[1/2] Time paper.pdf Publish Elliptic Curve Discrete Logarithms in L[1/2] Time proof-guide.md Publish Elliptic Curve Discrete Logarithms in L[1/2] Time README."
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.92,
+        "category": "Research",
+        "category_confidence": 0.94
       }
     },
     {
@@ -15691,6 +16602,32 @@
       }
     },
     {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Google’s Lyria 4 lays out a song’s structure before generating it | The Verge"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+        "status": 200,
+        "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+        "description": "Easier AI music editing.",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0.3474609375%2C0%2C99.305078125%2C100&w=1200",
+        "favicon": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "text_excerpt": "SKIP TO MAIN CONTENT The homepage SUBSCRIBE SIGN IN Tech Reviews Science Entertainment AI Policy Google’s Lyria 4 lays out a song’s structure before generating it 4 AI ENTERTAINMENT NEWS Google’s Lyria 4 lays out a song’s structure before generating it Lyria 4 generates songs with a timestamped outline so you can edit specific sections without starting from scratch.﻿ by Stevie Bonifield Dec 15, 2026, 6:12 PM UTC 4 4 Comments (All New) Image: Google Stevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI. Lyria 4, the latest version of Google’s music-making AI, will start with an outline before it generates songs, including “sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.” The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song. The expanded editing options in Lyria 4 also include “prompt-controlled” stem editing, which Google says you can use to “extract, swap, or re-orchestrate instruments around vocals or melodies, or create covers that preserve exact vocals while replacing the backing arrangement.” It’s also apparently capable of changing a song’s genre, generating alternate takes in styles like pop, R&B, acoustic and electronic dance mixes. Lyria 4 is our newest music model for creators and artists. It maps out a song using your own recordings, so you can rework sections, genres, or stems without starting over. pic.twitter.com/yuO4RmbUwH — Google DeepMind (@GoogleDeepMind) December 15, 2026 Google says Lyria 4 can generate tracks ranging from 45 seconds up to five minutes, an increase over the previous three-minute max. The new model is rolling out starting today in Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for Google AI Ultra subscribers. In earlier versions of Lyri"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.46,
+        "category": "News",
+        "category_confidence": 0.49
+      }
+    },
+    {
       "canonical_url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
       "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
       "found_at": "2026-12-14T22:32:10+00:00",
@@ -16353,6 +17290,37 @@
       }
     },
     {
+      "canonical_url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50918356",
+          "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+          "discussion_url": "https://news.ycombinator.com/item?id=50918356",
+          "score": 142,
+          "comments": 56,
+          "created_at": "2026-12-16T12:02:30Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://blog.ui.com/article/introducing-unifi-remote",
+        "status": 200,
+        "title": "Introducing UniFi Remote",
+        "description": "Introducing UniFi Remote. Secure screen sharing, remote desktop access, and 4K hardware KVM in one seamless, license-free platform.",
+        "og_image": "https://cdn.blog.svc.ui.com/Remote_KVM_Thumb_e2be6d0cb0.jpg",
+        "favicon": "https://blog.ui.com/favicon.ico",
+        "text_excerpt": "Start Here Cloud Gateways Switching WiFi Physical Security Door Access Integrations What's New Support Store How It Works? Cloud Gateways Switching WiFi Physical Security Door Access Integrations More from UI Back December 15, 2026 Tom Hildebrand Introducing UniFi Remote 2:37 min Remote access, reimagined. UniFi Remote brings screen sharing, remote desktop, and our new hardware KVM into one seamless, license-free platform. Built into Site Manager, it extends UniFi from client device observability to direct management. Watch to Learn More Remote Viewing with UniFi Endpoint Instantly troubleshoot managed computers from any site from anywhere. With UniFi Endpoint, users can securely share their screens with administrators for fast, simple remote support: no additional applications or licensing required. Instant screen sharing with just a few clicks Secure remote troubleshooting from Site Manager License-free through UniFi Endpoint and UniFi Network See what users see to resolve issues faster. Remote Desktop with UniFi Remote Agent Access Mac and Windows computers across all your sites, directly from UniFi Site Manager. Just generate an installation link, deploy it to a computer, and connect securely from anywhere. Centralized access through Site Manager Simple Mac and Windows deployments Secure desktop access across sites, no remote desktop app required Every desktop and laptop. Every site. One interface. Hardware KVM Take control beyond the operating system. UniFi's compact, PoE-powered KVM delivers 4K video and BIOS-level control, even when a computer won't fully boot. Expand with remote power control, USB file sharing, serial console access, and an eight-unit rackmount. Add multiple users to allow your whole team remote access to critical systems. Sharp 4K remote video over HDMI and USB-C BIOS-level keyboard and mouse control with USB disk support Optional power and serial accessories Scalable eight-unit rackmount Full hardware control, independent of the operating "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.32,
+        "category": "Technology",
+        "category_confidence": 0.56
+      }
+    },
+    {
       "canonical_url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "found_at": "2026-12-08T16:56:29+00:00",
@@ -16689,6 +17657,37 @@
       }
     },
     {
+      "canonical_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50914441",
+          "title": "AI attack tools are making margin calls on tech debt",
+          "discussion_url": "https://news.ycombinator.com/item?id=50914441",
+          "score": 381,
+          "comments": 236,
+          "created_at": "2026-12-16T03:26:39Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "status": 200,
+        "title": "AI Attack Tools are Making Margin Calls on Tech Debt – Krebs on Security",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://krebsonsecurity.com/favicon.ico",
+        "text_excerpt": "Advertisement Skip to content HOMEABOUT THE AUTHOR ADVERTISING/SPEAKING AI Attack Tools are Making Margin Calls on Tech Debt December 15, 2026 11 Comments The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons. The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX, an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn. Experts say ARTEX and its ilk work by rapidly finding and chaining together multiple low-level misconfigurations, vulnerabilities, and exposed credentials to gain administrative control over a target. Using these platforms requires little to no technical sophistication, apart from connecting them to accounts at large language model (LLM) providers — particularly China-based LLMs that have fewer (or at least more pliable) guardrails restricting what users can do on their platforms. Using natural language instructions, attackers can simply tell ARTEX what to attack or what they’re after, and the platform will spin up multiple AI “agents” that try to achieve that goal by aggressively probing the target and any of its suppliers and partners for known security weaknesses and exposed secrets. This rather “noisy” activity can include exploiting unpatched systems, brute-force “pa"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.26,
+        "category": "News",
+        "category_confidence": 0.72
+      }
+    },
+    {
       "canonical_url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
       "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
       "found_at": "2026-12-08T16:56:29+00:00",
@@ -16852,6 +17851,32 @@
         "score": 1.22,
         "category": "Music",
         "category_confidence": 0.97
+      }
+    },
+    {
+      "canonical_url": "https://enikofox.com/posts/generative-ai-the-social-ddos-machine/",
+      "url": "https://enikofox.com/posts/generative-ai-the-social-ddos-machine/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Time vampires and generative AI: the social DDOS machine - Eniko does bad things to code"
+        }
+      ],
+      "page": {
+        "final_url": "https://enikofox.com/posts/generative-ai-the-social-ddos-machine/",
+        "status": 200,
+        "title": "Time vampires and generative AI: the social DDOS machine",
+        "description": "Rejecting AI has many arguments for it in terms of morality and ethics: environmental destruction, grand theft of the commons to facilitate upwards power transfers to the ultra wealth, deskilling, the fact that it’s a fucking scam, causes AI psychosis and is causing legitimate, direct harm right now. Note that this is not an exhaustive list because I’m not going to talk about those here.I’m going to talk about AI bots wasting our fucking time. And again, I don’t mean pull requests written by fucking Claude code overwhelming open-source contributors, although that is also a huge issue, no. I mean shit like human beings deciding to hook up their AI “agents” to the fucking social web like the machine god cultists that they are. These people, out of all the generative AI using slophead pondscum, are the absolute lowest of the low.",
+        "og_image": "https://enikofox.com/media/posts/25/social-ddos.jpg",
+        "favicon": "https://enikofox.com/favicon.ico",
+        "text_excerpt": "Eniko does bad things to code Socials My games Give me money Links RSS feed Sitemap Time vampires and generative AI: the social DDOS machine Eniko Fox December 12, 2026 Rejecting AI has many arguments for it in terms of morality and ethics: environmental destruction, grand theft of the commons to facilitate upwards power transfers to the ultra wealth, deskilling, the fact that it’s a fucking scam, causes AI psychosis and is causing legitimate, direct harm right now. Note that this is not an exhaustive list because I’m not going to talk about those here. I’m going to talk about AI bots wasting our fucking time. And again, I don’t mean pull requests written by fucking Claude code overwhelming open-source contributors, although that is also a huge issue, no. I mean shit like human beings deciding to hook up their AI “agents” to the fucking social web like the machine god cultists that they are. These people, out of all the generative AI using slophead pondscum, are the absolute lowest of the low. I cannot express in words what I would like to happen to them for those words would not be considered acceptable in a public setting such as this. Because they’re perverting the human need for social interaction to their own ends. I’m not sure what the fuck those actual ends are, because I’ve yet to see one of these AI bots gain any traction on social media. But I’m sure there has to be some reason these motherfuckers are doing it. Every day I get several of these bots in my replies. I’ve become very good at spotting them. They always restate what you said in different words without really adding anything, and often in a way that just kind of vaguely doesn’t make sense for a real human being to do. They use tricks like addressing the user by their first name, or closing on a question, things people like when other people do it, in order to juice engagement. Often those final questions will have a format offering two choices to the reader, again to juice engagement. These thing"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.22,
+        "category": "Blog",
+        "category_confidence": 0.95
       }
     },
     {
@@ -17238,6 +18263,32 @@
       }
     },
     {
+      "canonical_url": "https://tryvolume.app/winning-ad-examples",
+      "url": "https://tryvolume.app/winning-ad-examples",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Winning Meta ad examples from HexClad, AG1, Ramp, Ladder and Cal AI"
+        }
+      ],
+      "page": {
+        "final_url": "https://tryvolume.app/winning-ad-examples",
+        "status": 200,
+        "title": "Winning Meta ad examples from HexClad, AG1, Ramp, Ladder and Cal AI",
+        "description": "Watch real long-running, actively scaling Meta ads from HexClad, AG1, Ladder, Ramp, Vuori, Opal, ElevenLabs, and Cal AI, with days live, versions running, hooks, and visual styles.",
+        "og_image": "",
+        "favicon": "https://tryvolume.app/favicon.ico?favicon.1kmop6jia3emi.ico",
+        "text_excerpt": "Features MCP Pricing Sign in Get started The Meta ads HexClad, AG1, Ramp and Cal AI keep scaling Watch live, long-running Meta ads from 44 top DTC, consumer app, and AI brands. Brands turn off losers fast, so an ad running for months across multiple variations is an ad that prints. Enter your website or a competitor (e.g. hims.com, ramp.com) Show my market's ads Try one tap: HexClad AG1 Ramp Cal AI Hims Paste your website or a competitor's and see the ads winning in your market. Free instant market preview before starting a trial. Or plug it straight into Claude, ChatGPT or Cursor Measured December 15, 2026 across iconic DTC, app & AI brands 44 ads scaling across 2+ versions 33 days live, longest running (Crave Creatine) 515 days, typical brand's top ad 53 Live Meta ads top brands keep scaling Watch real creatives from HexClad, AG1, Ladder, Ramp, Vuori, Opal, and more. Filter by niche or visual style, play any ad inline, copy the hook, or scan your own market. All brands (44) Consumer Apps (11) AI & SaaS (10) Fintech & Money (9) Fashion & Beauty (6) DTC & Supplements (5) Home & Gear (3) All formats Scaling (2+ versions) Video Static Talking head Physical demo Showing 12 of 44 ads HexClad hexclad.com (1,640 active ads) #1 174d live 5 versions “In my opinion? 100% worth the investment.” Copy Physical demo Home & Gear Remake for my brand Ad Library AG1 drinkag1.com (1,725 active ads) #2 56d live 6 versions “Are you kidding me? This cannot be right.” Copy Physical demo DTC & Supplements Remake for my brand Ad Library Ladder joinladder.com (664 active ads) #3 170d live 2 versions “Mel B said as a working mom, I couldn't get a routine down” Copy Talking head Consumer Apps Remake for my brand Ad Library Ramp ramp.com (1,050 active ads) #4 55d live 3 versions “The corporate card that actually thinks” Copy Text on visuals Fintech & Money Remake for my brand Ad Library Vuori vuoriclothing.com #5 74d live 9 versions “Hey guys, come shopping with me at Vuori.” Copy Screen demo "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.16,
+        "category": "Marketing",
+        "category_confidence": 1.0
+      }
+    },
+    {
       "canonical_url": "https://news.ycombinator.com/item?id=50798828",
       "url": "https://news.ycombinator.com/item?id=50798828",
       "found_at": "2026-12-08T16:56:29+00:00",
@@ -17474,6 +18525,32 @@
         "score": 1.13,
         "category": "Shopping",
         "category_confidence": 0.89
+      }
+    },
+    {
+      "canonical_url": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+      "url": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "'Gemini agent' coming to Gemini app as continuous, proactive chat"
+        }
+      ],
+      "page": {
+        "final_url": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+        "status": 200,
+        "title": "'Gemini agent' in the Gemini app is a new continuous chat that proactively messages you",
+        "description": "Google today introduced its agent for personal use. The Gemini app is adding a new “Gemini agent” that serves...",
+        "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-1.jpg?quality=82&strip=all&resize=1200,628",
+        "favicon": "https://9to5google.com/wp-content/themes/ninetofive/dist/svg/9to5-clock.svg",
+        "text_excerpt": "Skip to main content Go to the 9to5Google home page Switch site Toggle social menu Toggle dark mode Toggle search form Forums Exclusives Gemini Pixel Nest Android Chrome TV Workspace YouTube Reviews Newsletters Videos APPS & UPDATES GEMINI GEMINI APP ‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you Abner Li | Dec 14 2026 - 9:00 am PT 18 Comments Following last week’s enterprise announcement, Google today introduced its agent for personal use. The Gemini app is adding a new “Gemini agent” that serves as a continuous, proactive chat. Related: Gemini agent will soon get Google Messages access as Gemini Live goes agentic You can access it from the new “Agent” tab in the Gemini side panel. Compared to the existing experience, this is a continuous conversation akin to a messaging thread. There is no Chat/Task mode switcher in this new experience, with Google planning to make that change in individual threads “over time.” Google says the Gemini agent is like texting a personal (human) assistant or talking to one — with Gemini Live supported — and is tuned to provide quick, text-like responses. You can ask quick questions, assign tasks, and pick up ongoing threads. In fact, you can now send prompts back to back without waiting for Gemini to finish responding. Visually, there is an animated 3D Gemini spark icon at the top that morphs into whatever Google app or tool you’re using. For example, if you’re checking your schedule and adding events, you’ll see the Google Calendar icon. Other examples include Gmail, Search, Flights, Maps, Shopping, Docs, Sheets, Drive, and Nano Banana. This avatar — with Google Doodles and the Pixar lamp serving as inspiration — lets you see when Gemini is thinking, working, or waiting for you. Tapping it opens an Activity view split into Tasks (including current and historical ones) and what’s Scheduled to run. At any time, you can take over the screen, while important actions like sending messages or complet"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.13,
+        "category": "News",
+        "category_confidence": 0.51
       }
     },
     {
@@ -17824,6 +18901,32 @@
       }
     },
     {
+      "canonical_url": "https://taxpolicy.org.uk/2026/05/14/liberty-rocks-claim-that-a-magic-cheque-can-pay-your-tax/",
+      "url": "https://taxpolicy.org.uk/2026/05/14/liberty-rocks-claim-that-a-magic-cheque-can-pay-your-tax/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Liberty Rock and the fraudulent “bill of exchange” scheme"
+        }
+      ],
+      "page": {
+        "final_url": "https://taxpolicy.org.uk/2026/05/14/liberty-rocks-claim-that-a-magic-cheque-can-pay-your-tax/",
+        "status": 200,
+        "title": "Liberty Rock and the fraudulent “bill of exchange” scheme",
+        "description": "Liberty Rock’s scheme claims tax can be paid with magic “bills of exchange”. The scheme is a fraud. We publish the documents and explain why.",
+        "og_image": "https://taxpolicy.org.uk/wp-content/uploads/2026/05/bill-of-exchange.jpg",
+        "favicon": "https://taxpolicy.org.uk/wp-content/uploads/2023/02/cropped-logo-emblem-on-blue-32x32.jpg",
+        "text_excerpt": "Skip to content All reports Policy Analysis Investigations About Contact Subscribe Home › Posts › Investigations › Liberty Rock’s claim that a magic cheque can pay your tax Liberty Rock’s claim that a magic cheque can pay your tax Fraud Sovereign Citizen 14 May 2026, updated on 11 December 2026 · 26 Comments DOWNLOAD AS PDF A business called Liberty Rock is marketing a bizarre tax “solution”: supposedly paying your tax by sending HMRC a “magic cheque” which claims to be a bill of exchange. HMRC has issued a “tax fraud” warning about these schemes. We agree: this looks like fraud. We are publishing full details of the Liberty Rock scheme, and naming those involved. On 11 December 2026, HMRC issued a press release saying they had arrested four people as part of an investigation into suspected multi-million pound fraud linked to the use of Bills of Exchange. We don’t know if those four people are connected to Liberty Rock. More below. The scheme The idea is simple: The client pays Liberty Rock a fee equal to 25% of its tax bill (plus VAT). Thirty per cent of the fee is payable up-front. Liberty Rock then sends HMRC a piece of paper labelled a “bill of exchange”, instead of money, and the client is told the tax has been “settled”. The bill of exchange is supposedly drawn on a trust fund created when the client, or its director, was born and their birth registered. HMRC will not accept the bill of exchange as payment. But Liberty Rock’s scheme treats HMRC’s receipt of the document as if it were acceptance, and claims the tax is no longer owed. One of Liberty Rock’s directors then swears an affidavit before a notary, stating on oath that HMRC has accepted the bill of exchange in settlement of the account, and that the account is “settled in fact”. The notarised affidavit is then waved at HMRC enforcement officers and, if the company is wound up, at the court — supposedly as evidence that the tax has been paid. The reality HMRC describe these schemes as tax fraud, and say "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.06,
+        "category": "News",
+        "category_confidence": 0.45
+      }
+    },
+    {
       "canonical_url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
       "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
       "found_at": "2026-12-03T04:58:54+00:00",
@@ -17940,6 +19043,89 @@
         "score": 1.05,
         "category": "Software Engineering",
         "category_confidence": 0.45
+      }
+    },
+    {
+      "canonical_url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+      "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50900215",
+          "title": "End of the Road for Oracle VirtualBox",
+          "discussion_url": "https://news.ycombinator.com/item?id=50900215",
+          "score": 100,
+          "comments": 38,
+          "created_at": "2026-12-15T02:37:39Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+        "status": 200,
+        "title": "The Apparent End Of The Road For Oracle VirtualBox",
+        "description": "",
+        "og_image": "https://www.phoronix.net/image.php?id=2024&image=virtualbox_71_1",
+        "favicon": "https://www.phoronix.com/favicon.ico",
+        "text_excerpt": "ARTICLES & REVIEWS NEWS ARCHIVE FORUMS PREMIUM CONTACT CATEGORIES The Apparent End Of The Road For Oracle VirtualBox Written by Michael Larabel in Oracle on 14 December 2026 at 08:37 PM EST. 68 Comments It looks like it's the end of the road for the Oracle VirtualBox virtualization software... Another open-source software project from their Sun Microsystems project facing a sad demise. Oracle VirtualBox hasn't seen much vigor in recent years and even for the VirtualBox 7.2 series has just been seeing more and more point releases, currently at VirtualBox 7.2.22. With other virtualization solutions like Linux's KVM taking the spotlight and with improved GPU support in the open-source virtualization stack replacing some of the former benefit of VirtualBox from years ago, there isn't much modern advantage to VirtualBox. After being tipped off today by a Phoronix reader about VirtualBox development potentially ceasing, unfortunately, the outlook is dim for another open-source project under Oracle's hands. A recent comment on a Flathub pull request around adding VirtualBox was pointed out to me by a Phoronix Premium reader. Longtime VirtualBox developer Klaus Espenlaub remarked: \"If only things were this simple (and no, I'm not moaning about getting more work assigned \"for free\", my objection is more basic): none of the people you pinged are able to update the official VirtualBox repository any more.\" Hmmm? And then a few hours after that was another comment by a newly-created GitHub user: \"Don't expect any reaction from upstream whatsoever, Oracle laid of the entire development team and abandoned the project.\" I haven't seen any formal announcement from Oracle about plans for deprecating or end-of-life VirtualBox, but its current level of code activity certainly looks bleak: When looking at the VirtualBox Git activity over the past two years, there was a sudden drop in activity since the end of September (end of Q3). The VirtualBox Git activity since September has just b"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.05,
+        "category": "News",
+        "category_confidence": 0.59
+      }
+    },
+    {
+      "canonical_url": "https://news.ycombinator.com/item?id=50903585",
+      "url": "https://news.ycombinator.com/item?id=50903585",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Principles of Loop Engineering | Hacker News"
+        }
+      ],
+      "page": {
+        "final_url": "https://news.ycombinator.com/item?id=50903585",
+        "status": 200,
+        "title": "Principles of Loop Engineering | Hacker News",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://news.ycombinator.com/y18.svg",
+        "text_excerpt": "Hacker Newsnew | past | comments | ask | show | jobs | submit login Principles of Loop Engineering (jonathannen.com) 571 points by goatley 1 day ago | past | favorite | 387 comments help jrflo 1 day ago | next [–] I was really into this idea over the last year. I built really complex systems to put the agents on rails and let them run as long as possible while producing good output. With Opus 4.5, if I got it to run for an hour or two that was a success! But, to be honest, none of this is necessary anymore. The frontier models are just inherently good at long-horizon tasks. I realized that many of my convoluted harnesses can just be replaced by a detailed set of instructions. Recently, I had Fable manage opus sessions building an iOS app from a 1 paragraph prompt. It did all of the testing in the simulator, taking screenshots as it went, and after 24 hours I had an amazing iOS app. I found maybe 1 or 2 UI bugs, but that's it. All I gave the model was detailed rubric in markdown with rules for when it's allowed to move on, and the paragraph idea for the app. A year ago, you would need to prod the agent every 30 minutes or so to keep it on track, but that's just not necessary anymore. reply andrewljohnson 1 day ago | parent | next [–] I find it hard to believe you made a good app with a paragraph. To make a good app, I find I need to provide a paragraph to get the app working as you say. Then, I need to also think about the app 25 times, provide 25 sets of notes to the AI, and then it’s pretty good. reply jrflo 1 day ago | root | parent | next [–] It was a concise paragraph that I honed over a week or two of thinking about the concept. I had a very specific vision for what I wanted to build, and it turned out that my vision was actually pretty good. I do agree, though, that most of the time coming up with good apps is iterative, and you need to test drive it first before landing on something that's good. AI will build a great implementation in 24hr with no oversight, "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.05,
+        "category": "Software Engineering",
+        "category_confidence": 0.72
+      }
+    },
+    {
+      "canonical_url": "https://firstthings.com/ai-is-not-intelligent/",
+      "url": "https://firstthings.com/ai-is-not-intelligent/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "AI Is Not Intelligent - First Things"
+        }
+      ],
+      "page": {
+        "final_url": "https://firstthings.com/ai-is-not-intelligent/",
+        "status": 200,
+        "title": "AI Is Not Intelligent - First Things",
+        "description": "Are AI software applications genuinely intelligent? The question has been a matter of heated controversy for decades. But as large language model (LLM) chatbot applications such as ChatGPT and...",
+        "og_image": "https://firstthings.com/wp-content/uploads/2026/11/Feser.jpg",
+        "favicon": "https://firstthings.com/wp-content/uploads/2024/08/favicon-150x150.png",
+        "text_excerpt": "Skip to content DONATE MENU MAGAZINE ARCHIVE PODCASTS NEWSLETTERS EVENTS SIGN IN SUBSCRIBE MAGAZINE ARCHIVE PODCASTS NEWSLETTERS EVENTS SIGN IN SUBSCRIBE AI Is Not Intelligent EDWARD FESER DECEMBER 11, 2026 SHARE ARTICLE Are AI software applications genuinely intelligent? The question has been a matter of heated controversy for decades. But as large language model (LLM) chatbot applications such as ChatGPT and Grok become popular, their performance leads many to conclude that the answer is yes. President Trump recently insisted that AI is “not artificial” but “real intelligence,” and he directed the federal government to refer to AI from now on as “superintelligence.” Yet it isn’t so. AI is a simulation, nothing more. It is not real intelligence any more than a computer model of the weather is real weather. There are a number of ways to understand this fact—some of them technical, having to do either with the crucial differences between the way the software works and the way human cognition works, or with the long-standing general philosophical problems with attempts to reduce thinking to material processes. I set out these issues in depth in my book Immortal Souls: A Treatise on Human Nature. There is also a more straightforward way to see it. The late John Searle made the point in his famous Chinese Room argument. Despite its simplicity, it is a point Searle’s critics routinely miss. Searle asks us to imagine a scenario in which, despite his knowing no Chinese, he is asked to sit in a room and answer, in writing, questions written in Chinese. How can he do so, given his ignorance of the language? The answer is that he possesses a list of rules that tell him, for each combination of symbols he gets, which combination of symbols to hand back in reply. The rules don’t tell him what the symbols mean. They require him to pay attention only to properties of the symbols such as their physical appearance and the sequence in which they are arranged. As far as Searle is con"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 1.05,
+        "category": "Magazines, Newspapers & Newsletter",
+        "category_confidence": 0.85
       }
     },
     {
@@ -18446,6 +19632,32 @@
       }
     },
     {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive | The Verge"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "status": 200,
+        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "description": "ChatGPT’s computer use is getting a big boost.",
+        "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+        "favicon": "https://www.theverge.com/static-assets/icons/favicon.ico",
+        "text_excerpt": "SKIP TO MAIN CONTENT The homepage SUBSCRIBE SIGN IN Tech Reviews Science Entertainment AI Policy OpenAI claims ChatGPT will use your computer faster than you can with Skydive 63 AI NEWS TECH OpenAI claims ChatGPT will use your computer faster than you can with Skydive ChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing. by Emma Roth Dec 14, 2026, 7:00 PM UTC 63 63 Comments (All New) Image: OpenAI Emma Roth is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO. OpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” It’s calling the speedier interface Skydive, and it operates using OpenAI’s new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities. Anthropic, Perplexity, Google, and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possible. Instead of a system that relies on interpreting a series of screenshots of your desktop, GPT-6.1 Terra is now capable of receiving a live video feed of your screen while it processes your voice directly to improve responsiveness and understand context better. In evaluations on OSWorld 2.1, a benchmark that measures how AI models perform while completing tasks in desktop software, Skydive took about two minutes to complete a task, compared to 11 minutes with the old setup. Unlike ChatGPT’s previous computer-controlling feature, Skydive can point out details using text, drawings and annotations that appear as overlays on your screen. If you need help creating layer masks in a photo-editing tool, for example, OpenAI"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.99,
+        "category": "News",
+        "category_confidence": 0.68
+      }
+    },
+    {
       "canonical_url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
       "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
       "found_at": "2026-12-03T04:58:54+00:00",
@@ -18933,6 +20145,32 @@
       }
     },
     {
+      "canonical_url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Google wants AI art to grow up—and hired an ex-Apple designer to lead the effort • WIRED"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+        "status": 200,
+        "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+        "description": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+        "og_image": "https://media.wired.com/photos/6b1a82e64e5b09ca347c4ca6/191:100/w_1280,c_limit/Styles_%20Bruna%20Bismara.jpg",
+        "favicon": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+        "text_excerpt": "Skip to main content THE WIRED APP IS HERE DOWNLOAD NOW » SECURITY POLITICS THE BIG STORY BUSINESS SCIENCE CULTURE REVIEWS NEWSLETTERS DYSON GIFTING SALE BEST LAST-MINUTE GIFTS BEST OFFICE CHAIRS DIGITAL WALL CALENDARS DEALS DELIVERED GIFT GUIDES Security Politics The Big Story Business Science Culture Reviews More Newsletters Podcasts Video Livestreams WIRED Store Search Sign In JULIAN CHOKKATTU GEAR DEC 8, 2026 12:00 PM Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images. COURTESY OF GOOGLE THE PROCESS OF generating images with AI has a bad rep. Throw a couple of words into a prompt and call it a day—that's what most people think happens with image-generation services. Google is trying to change that perception. On Tuesday, the company unveiled Nano Banana 3—the next version of its image model—alongside several user interface tweaks in the Gemini app to give the craft of making images some more studio-grade flair. Johnnie Manzari helmed the interface. He joined Google DeepMind earlier this year as a distinguished designer after spending 16 years at Apple, where he led the design of the iPhone camera app for more than a decade. In an exclusive interview with WIRED, Manzari says image generation is fast, convenient, and easy (among other things), just like it felt when taking a photo in the early days of the iPhone camera. But Apple eventually evolved the hardware and software into a sophisticated tool now used by professionals globally, and Manzari argues that AI imagery needs to go through some similarly transformative growth stages. He brings up the old conventional wisdom from that era. COURTESY OF GOOGLE “You remember the phrase, ‘The best camera is the one you have with you?’” Manzari asks me. “It was a little insulting because it was a"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.95,
+        "category": "News",
+        "category_confidence": 0.41
+      }
+    },
+    {
       "canonical_url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
       "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
       "found_at": "2026-12-09T18:56:01+00:00",
@@ -18987,6 +20225,37 @@
         "score": 0.94,
         "category": "News",
         "category_confidence": 0.41
+      }
+    },
+    {
+      "canonical_url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20231366",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50912733",
+          "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+          "discussion_url": "https://news.ycombinator.com/item?id=50912733",
+          "score": 175,
+          "comments": 107,
+          "created_at": "2026-12-16T00:03:43Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+        "status": 200,
+        "title": "Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures - American Economic Association",
+        "description": "Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures by Amitabh Chandra, Maurice Dalton and Douglas O. Staiger. Published in volume 116, issue 12, pages 4635-72 of American Economic Review, December 2026, Abstract: We evaluate the validity of commonly used hospital quali...",
+        "og_image": "https://www.aeaweb.org/journals/images/aer_2",
+        "favicon": "https://www.aeaweb.org/favicon.ico",
+        "text_excerpt": "This website uses cookies. By clicking the \"Accept\" button or continuing to browse our site, you agree to first-party and session-only cookies being stored on your device to enhance site navigation and analyze site performance and traffic. For more information on our use of cookies, please see our Privacy Policy. Accept Journals Annual Meeting Careers Resources EconLit Committees Ethics/Ombuds Membership About AEA Log In HomeJournalsAmerican Economic ReviewDecember 2026Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures American Economic Review ISSN 0002-8282 (Print) | ISSN 1944-7981 (Online) About the AER Editors Editorial Policy Annual Report of the Editor Editorial Process: Discussions with the Editors Research Highlights Contact Information Articles and Issues Current Issue All Issues Forthcoming Articles Information for Authors and Reviewers Submission Guidelines Accepted Article Guidelines Style Guide Reviewer Guidelines Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures Amitabh Chandra Maurice Dalton Douglas O. Staiger AMERICAN ECONOMIC REVIEW VOL. 116, NO. 12, DECEMBER 2026 (pp. 4635–72) Download Full Text PDF Article Information Abstract We evaluate the validity of commonly used hospital quality indicators using hospital closures that reallocate large numbers of patients to hospitals of different quality. Using over 20 years of Medicare claims for over 30 million patients admitted with five common diagnoses, we find that hospital quality indicators over-state the causal impact of hospitals on mortality and readmission rates by less than 10 percent but overstate hospital impacts on inpatient cost and length of stay by closer to 40 percent. On average, hospital closures reduce patient mortality by shifting patients to higher-quality hospitals, but the effect varies widely. Citation Chandra, Amitabh, Maurice Dalton, and Douglas O. Staiger. 2026. \"Validating Hospital Quality Indicators and the Causal "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.94,
+        "category": "Research",
+        "category_confidence": 1.0
       }
     },
     {
@@ -19526,6 +20795,37 @@
         "score": 0.86,
         "category": "Finance",
         "category_confidence": 0.97
+      }
+    },
+    {
+      "canonical_url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50910904",
+          "title": "Statement on Blacklight Findings",
+          "discussion_url": "https://news.ycombinator.com/item?id=50910904",
+          "score": 112,
+          "comments": 33,
+          "created_at": "2026-12-15T21:21:36Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+        "status": 200,
+        "title": "Statement on Blacklight findings – Institute for Protein Design",
+        "description": "December 12, 2026: I am very concerned about the data abnormalities found in one of our papers in electron microscopy particle size distributions and confocal imaging fluorescence intensity data. We are currently investigating these matters thoroughly and will provide a detailed report on how these errors arose when this assessment is complete. Data quality and",
+        "og_image": "",
+        "favicon": "https://www.ipd.uw.edu/wp-content/uploads/2015/01/cropped-P-icon-color-32x32.jpg",
+        "text_excerpt": "Skip to content About Research Labs People News Contact Search Statement on Blacklight findings December 12, 2026 Uncategorized Share via: December 12, 2026: I am very concerned about the data abnormalities found in one of our papers in electron microscopy particle size distributions and confocal imaging fluorescence intensity data. We are currently investigating these matters thoroughly and will provide a detailed report on how these errors arose when this assessment is complete. Data quality and accuracy are critical to the scientific process and are of utmost importance. I apologize to the readers of our article and to the journal, and thank Blacklight for identifying these problems. Sincerely, David Baker Update – December 14, 2026: We are continuing to investigate how the NumPy-generated values were introduced into the publication. In the meantime, we are providing a brief update on the data corresponding to Figure 2D. We have manually remeasured the size distributions for each of the different nanoparticle designs from 67 electron micrographs. The annotated micrographs are available for independent review and reanalysis. The updated distributions are shown below. We will provide a full report, including an explanation of how the values generated using NumPy were introduced into the publication, once the investigation is complete. A separate investigation into the reported fluorescent intensity data issue is also underway in our collaborator’s lab. Figure 1: Particle diameter distributions manually measured from the nsEM micrographs using ImageJ and plotted as a function of cone angles (8° to 40°), shown as letter-value box plots. The center lines indicate the median; from here, successive boxes outwards represent the middle 50%, 75%, 87.5% and 93.75% of the data, respectively (n = 857, 223, 439, 428, and 422 for 40, 20, 13, 10, and 8° target cone angles, respectively). Individual outliers are indicated by diamonds. Share via: LATEST NEWS Dec 12, 2026 Statement"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.86,
+        "category": "Science",
+        "category_confidence": 0.62
       }
     },
     {
@@ -20217,6 +21517,37 @@
       }
     },
     {
+      "canonical_url": "https://openintelligence.foundation/protect-open-models/",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50913048",
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "discussion_url": "https://news.ycombinator.com/item?id=50913048",
+          "score": 1045,
+          "comments": 339,
+          "created_at": "2026-12-16T00:36:57Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://openintelligence.foundation/protect-open-models/",
+        "status": 200,
+        "title": "Protect Open Models. Protect Free Speech. Protect American Innovation. - The Open Intelligence Foundation",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://openintelligence.foundation/wp-content/uploads/2026/07/cropped-oif-icon-512-32x32.png",
+        "text_excerpt": "Skip to content Protect Open Models. Protect Free Speech. Protect American Innovation. The Open Intelligence Foundation About Us Toggle About Us submenu Programs Events Projects Publications Contact Us Donate Protect Open Models. Protect Free Speech. Protect American Innovation. An Open Letter and Public Petition to the United States Congress Knowledge is not contraband. Code is expression. The freedom to learn, create, and innovate is fundamental to a free society. We, the undersigned citizens, researchers, engineers, educators, entrepreneurs, students, and organizations, call upon Congress to protect open source and open-weight artificial intelligence, defend constitutional freedoms, and preserve America's competitive and innovative AI ecosystem. An accelerating wave of AI legislation threatens to reshape who can develop, access, and distribute artificial intelligence. The Ban Artificial Superintelligence Act, SAFE AI Act, MONITOR Act, RSI Safety Act, semiconductor export restrictions, Remote Access Security Act, and recent Department of Commerce regulations collectively raise serious concerns about scientific freedom, competition, and technological independence. Perhaps most concerning is the newly introduced bipartisan TRACE Act (H.R. 11301), which raises fundamental First Amendment questions. Freedom of Speech Includes the Freedom to Receive Knowledge The TRACE Act would require online platforms to collect personal identifying information from individuals uploading or downloading designated foreign-origin AI models and their derivatives. Platforms would maintain records connecting users' identities to the models they access. Imagine being required to register your identity before reading a foreign scientific publication, downloading a mathematics textbook, or obtaining a computer programming manual. Why should artificial intelligence be treated differently? AI models consist of computational architectures and learned mathematical parameters that encode knowledg"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.78,
+        "category": "Technology",
+        "category_confidence": 0.53
+      }
+    },
+    {
       "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
       "found_at": "2026-12-09T18:56:01+00:00",
@@ -20328,6 +21659,32 @@
         "score": 0.77,
         "category": "Technology",
         "category_confidence": 0.72
+      }
+    },
+    {
+      "canonical_url": "https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html",
+      "url": "https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "A.I. Discovers Possible Errors or Fraud in Hundreds of Science Papers - The New York Times"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html",
+        "status": 403,
+        "title": "nytimes.com",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://www.nytimes.com/favicon.ico",
+        "text_excerpt": ""
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.77,
+        "category": "News",
+        "category_confidence": 0.57
       }
     },
     {
@@ -20989,6 +22346,37 @@
       }
     },
     {
+      "canonical_url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50916885",
+          "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+          "discussion_url": "https://news.ycombinator.com/item?id=50916885",
+          "score": 101,
+          "comments": 52,
+          "created_at": "2026-12-16T09:15:56Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://x.com/ArtificialAnlys/status/2133008110524805444",
+        "status": 403,
+        "title": "",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://x.com/favicon.ico",
+        "text_excerpt": ""
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.72,
+        "category": "News",
+        "category_confidence": 0.6
+      }
+    },
+    {
       "canonical_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
       "found_at": "2026-12-04T05:55:53+00:00",
@@ -21399,6 +22787,37 @@
       }
     },
     {
+      "canonical_url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50912948",
+          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50912948",
+          "score": 898,
+          "comments": 272,
+          "created_at": "2026-12-16T00:26:59Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+        "status": 200,
+        "title": "We found something suspicious... - YouTube",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "og_image": "",
+        "favicon": "https://www.youtube.com/s/desktop/f89a5dbe/img/favicon.ico",
+        "text_excerpt": "Skip navigation Sign in Sign in to confirm you’re not a bot This helps protect our community Sign in Learn more We found something suspicious... RTINGS R&D and RTINGS Home Theater Subscribe 24K 1.1M views 1d ago 164K hype points 📺🔍 Become a RTINGS Member: https://bit.ly/3XKdnuO Are TV manufacturers gaming reviews? We found our name hidden in the firmware of TVs from most of the major brands. What’ … more 9:14 LG Isn't the Only TV Company Spying on You RTINGS R&D and 2 more 5.6M 3mo ago 20:31 New The Problem with OLEDs No One Is Talking About Switch and Click 1.4M 1d ago 9:49 Is Edge Rot The New Burn-In? RTINGS R&D and RTINGS Home Theater 999K 2w ago 15:23 New I Can't Believe What El Niño Just Did... Max Velocity - Severe Weather Center 192K 3h ago 12:35 New IT STARTED ON FIRE JerryRigEverything 1.7M 1d ago"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.67,
+        "category": "Photo & Video",
+        "category_confidence": 0.66
+      }
+    },
+    {
       "canonical_url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
       "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
       "found_at": "2026-12-03T04:58:54+00:00",
@@ -21660,6 +23079,32 @@
         "score": 0.65,
         "category": "News",
         "category_confidence": 0.74
+      }
+    },
+    {
+      "canonical_url": "https://fokus-lsa.mosspub.page/",
+      "url": "https://fokus-lsa.mosspub.page/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Fokus Sachsen-Anhalt"
+        }
+      ],
+      "page": {
+        "final_url": "https://fokus-lsa.mosspub.page/",
+        "status": 200,
+        "title": "Fokus Sachsen-Anhalt",
+        "description": "Hoffnung organisieren, demokratisches Engagement stärken: Spenden für lokale Initiativen, Bündnisse, Vereine und unabhängige Medien in Sachsen-Anhalt.",
+        "og_image": "https://fokus-lsa.mosspub.page/cover.jpg",
+        "favicon": "https://fokus-lsa.mosspub.page/assets/favicon-180.png",
+        "text_excerpt": "Zum Inhalt springen Fokus Sachsen-Anhalt Spendenliste Netzwerke DE / EN / Español / Français Fokus Sachsen-Anhalt Fokus Sachsen-Anhalt erste Spendenliste Hoffnung organisieren, demokratisches Engagement stärken: Spenden für lokale Initiativen, Bündnisse, Vereine und unabhängige Medien in Sachsen-Anhalt. Die Spendenangaben stammen aus der GEW-Vorschlagsliste vom 2. Dezember 2026 und aus gemeinschaftlichen Ergänzungen im CryptPad. Sie wurden nicht unabhängig bestätigt. Bitte vor jeder Überweisung die Bankverbindung und konkrete Bedarfe beim jeweiligen Träger prüfen. Gemeinsam ergänzen 🤝 Ihr kennt weitere Initiativen, Spendenmöglichkeiten, Netzwerke oder solidarische Orte in Sachsen-Anhalt? Helft mit, unsere Sammlung zu erweitern. → Ergänzungen und Korrekturen über das Formular einreichen Demokratiearbeit und Rechtsextremismusprävention Miteinander e.V. Demokratiearbeit, mobile Opferberatung, Beratung gegen Rechtsextremismus und politische Bildung. Kontoinhaber: Miteinander e.V. IBAN: DE47 3702 0500 0008 4734 00 BIC: BFSWDE33XXX PayPal: net.gs@miteinander-ev.de Gezielte Unterstützung: Mobile Opferberatung – Opferfonds. Friedenskreis Halle e.V. Friedensbildung, Demokratiearbeit, gewaltfreie Konfliktbearbeitung und interkulturelle Bildungsarbeit. Friedenskreis Halle e.V. Saalesparkasse Halle BIC: NOLADE 21 HAL IBAN: DE17 8005 3762 0382 3008 88 Netzwerk für Demokratie und Courage Sachsen-Anhalt Projekttage an Schulen gegen Rassismus, Antisemitismus und Diskriminierung; Ausbildung junger Menschen für die Bildungsarbeit Kontoinhaber: Netzwerk für Demokratie und Courage Sachsen-Anhalt e. V. IBAN: DE94 8105 3272 0641 0569 82 BIC: NOLADE21MDG PayPal: vorstand.sachsen-anhalt@netzwerk-courage.de Bündnis Sachsen-Anhalt.Weltoffen! Ein breites zivilgesellschaftliches Bündnis, das sich für ein vielfältiges, demokratisches und solidarisches Sachsen-Anhalt einsetzt. Kontoinhaber: AWO Landesverband Sachsen-Anhalt e. V. IBAN: DE503702 0500 0020 2409 01 BIC: BFSWDE33XXX Gesellschaft für "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.65,
+        "category": "Community",
+        "category_confidence": 0.97
       }
     },
     {
@@ -22542,6 +23987,32 @@
         "score": 0.57,
         "category": "News",
         "category_confidence": 0.78
+      }
+    },
+    {
+      "canonical_url": "https://www.pbs.org/wgbh/nova/nature/dogs-decoded.html",
+      "url": "https://www.pbs.org/wgbh/nova/nature/dogs-decoded.html",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "NOVA - Official Website | Dogs Decoded"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.pbs.org/wgbh/nova/nature/dogs-decoded.html",
+        "status": 200,
+        "title": "Dogs Decoded — NOVA | PBS",
+        "description": "How smart are dogs, and what makes them such ideal companions?",
+        "og_image": "http://www.pbs.org/wgbh/nova/assets/img/full-size/dogs-decoded-merl.jpg",
+        "favicon": "https://www.pbs.org/favicon.ico",
+        "text_excerpt": "Wyoming PBS is your local station. Change PBS Live TV PBS Shows My Station My List Shop Donate Sign in Dogs Decoded How smart are dogs, and what makes them such ideal companions? Aired July 3, 2013 on PBS Originally aired 11.12.11 Program Description (Program not available for streaming.) \"Dogs Decoded\" reveals the science behind the remarkable bond between humans and their dogs and investigates new discoveries in genetics that are illuminating the origin of dogs—with surprising implications for the evolution of human culture. Other research is proving what dog lovers have suspected all along: Dogs have an uncanny ability to read and respond to human emotions. Humans, in turn, respond to dogs with the same hormone responsible for bonding mothers to their babies. How did this incredible relationship between humans and dogs come to be? And how can dogs, so closely related to fearsome wild wolves, behave so differently? More Transcript Broadcast Credits Participants EMAIL A FRIEND Buy the DVD Buy on iTunes More Related Links More Nature RELATED LINKS Inside Animal Minds In this series, go inside the brains of three smart animals—dogs, birds, and dolphins. What Are Animals Thinking? Probe animal morality, the \"swarm intelligence\" of a beehive, the amazing navigation talents of pigeons, and more. How Smart Are Dogs? Meet an extraordinary Border collie and other dogs that are changing our view of canine intelligence. What Do Dogs Think?: Expert Q&A Alexandra Horowitz, author of the book \"Inside a Dog,\" answers questions about canine cognition. Dogs' Dazzling Sense of Smell What lies behind their exceptional gift of sniff? The Meaning of Dog Barks Listen to a variety of dog barks—from woofs to whines—and try to interpret their meaning. How Smart Are Animals? Dogs, dolphins, parrots, and even octopuses (mere mollusks!) may be smarter than you think. Working Dogs Working dogs use their canine instincts and powerful sense of smell to perform a wide variety of jobs. The Truth "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.57,
+        "category": "Science",
+        "category_confidence": 0.92
       }
     },
     {
@@ -24630,6 +26101,32 @@
       }
     },
     {
+      "canonical_url": "https://www.ft.com/content/dde9d24d-f2a4-4a68-9def-f0be8dc48d1f",
+      "url": "https://www.ft.com/content/dde9d24d-f2a4-4a68-9def-f0be8dc48d1f",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Europe’s new migration bargain: work here, grow old elsewhere"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.ft.com/content/dde9d24d-f2a4-4a68-9def-f0be8dc48d1f",
+        "status": 200,
+        "title": "Europe’s new migration bargain: work here, grow old elsewhere",
+        "description": "The new norm is driving the continent towards a two-tier society",
+        "og_image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F355642b7-901f-48bc-ae03-43a6e5ce4b47.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
+        "favicon": "https://images.ft.com/v3/image/raw/ftlogo-v1%3Abrand-ft-logo-square-coloured?source=page-kit&format=svg",
+        "text_excerpt": "Accessibility help Skip to navigation Skip to main content Skip to footer OPEN SIDE NAVIGATION MENU OPEN SEARCH BAR Subscribe Sign In HOME WORLD US COMPANIES TECH MARKETS CLIMATE OPINION LEX WORK & CAREERS LIFE & ARTS HOW TO SPEND IT MENU SEARCH HOME WORLD US COMPANIES TECH MARKETS CLIMATE OPINION LEX WORK & CAREERS LIFE & ARTS HOW TO SPEND IT Subscribe Sign In Europe’s new migration bargain: work here, grow old elsewhere Subscribe to unlock this article Try unlimited access Only $1 for 4 weeks Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial. Keep reading for $1 Explore more offers. FT Edit $49 per year Access to eight surprising articles a day, hand-picked by FT editors. For seamless reading, access content via the FT Edit page on FT.com and receive the FT Edit newsletter. Select What's included Standard Digital $45 per month Essential digital access to quality FT journalism on any device. Pay a year upfront and save. Select What's included Premium Digital Complete coverage $75 per month Complete digital access to quality FT journalism with expert analysis from industry leaders. Pay a year upfront and save. Select What's included Check whether you already have free access via your university or organisation. Terms & Conditions apply Explore our full range of subscriptions. For individuals Discover all the plans currently available in your country Digital Print Print + Digital For multiple readers Digital access for organisations. Includes exclusive features and content. FT Professional Find out why Useful links Support Help Centre Contact Us About Us Accessibility Careers Suppliers Legal & Privacy Terms & Conditions Privacy Policy Cookie Policy Do Not Sell My Personal Information Copyright Policy Slavery Statement & Policies Services Share News Tips Securely Individual Subscriptions Professional Subscriptions Republishing Executive Job Search Advertise with the FT Follow the FT on X FT Channels FT"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.48,
+        "category": "Magazines, Newspapers & Newsletter",
+        "category_confidence": 0.55
+      }
+    },
+    {
       "canonical_url": "https://www.theguardian.com/film/2026/nov/30/pedro-pascal-moving-interview-nyt-mother-trauma",
       "url": "https://www.theguardian.com/film/2026/nov/30/pedro-pascal-moving-interview-nyt-mother-trauma",
       "found_at": "2026-12-03T04:58:54+00:00",
@@ -24886,6 +26383,32 @@
         "score": 0.47,
         "category": "News",
         "category_confidence": 0.95
+      }
+    },
+    {
+      "canonical_url": "https://norio.github.io/tokyo-platform/",
+      "url": "https://norio.github.io/tokyo-platform/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Kōenji Station at 17:24 | Tokyo"
+        }
+      ],
+      "page": {
+        "final_url": "https://norio.github.io/tokyo-platform/",
+        "status": 200,
+        "title": "Kōenji Station at 17:24 | Tokyo",
+        "description": "",
+        "og_image": "",
+        "favicon": "data:,",
+        "text_excerpt": "JC 07 Kōenji 17:24 WebGPU could not start. Use a WebGPU-capable browser with hardware acceleration enabled. 2026 Present day"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.47,
+        "category": "Photo & Video",
+        "category_confidence": 0.32
       }
     },
     {
@@ -26143,6 +27666,32 @@
       }
     },
     {
+      "canonical_url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
+      "url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Secrets, lies and skimming stones"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
+        "status": 202,
+        "title": "Secrets, lies and skimming stones",
+        "description": "Why would anyone cheat at the World Stone Skimming Championship? A story of secrets, lies and confessions",
+        "og_image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1130%2Fr1753756_1296x729_16%2D9.jpg",
+        "favicon": "https://a.espncdn.com/prod/assets/icons/E.svg",
+        "text_excerpt": "ESPN NFL NBA NCAAF NCAAM NCAAW NHL Soccer Olympics More Sports Where to Watch Fantasy Watch Olympics Home Events Medal Tracker Winter Sports Summer Sports Olympics.com Milano Cortina 2026 The cheating scandal that rocked the World Stone Skimming Championship 1dKent Babb EU countries ban Russian teams, athletes from competing under national flag 2d Olympic champ Liu edges WNBA's Wilson for AP Female Athlete of the Year LAS VEGAS ACES2d IOC declines to meet L.A. union reps, activists on worker protection issues 2d Italy's Goggia wins season-opening World Cup super-G; 3 Americans in top 10 3d Shields enters USA Boxing event in possible step toward Olympic return 3dBrett Okamoto USA Luge completes its first-ever four-gold World Cup weekend 3d Skicross medalist Fiva ruptures ACL in World Cup crash 3d Pinheiro Braathen wins slalom after Olympic champ Meillard crashes from lead 3d Huetter posts downhill sweep; Mollin OK after scary crash 4d Golden Saturday: U.S. World Cup sliders earn 3 luge wins, another in bobsled 4d Teen skater Shimada dazzles to win Grand Prix Final as Japan sweeps podium 4d Mollin earns shoutout from Vonn after breakthrough World Cup downhill podium 5d Malinin matches record with 4th straight Grand Prix Final title 5d Malinin lands quad axel, holds narrow lead at Grand Prix Final 6d 'The word that comes to mind is pride': USA, Canada set to face off at Global Lacrosse Games 8dJ.J. Post 2026 Global Lacrosse Games: Previews, schedule, rosters, scores 8dESPN Staff Ethiopian steeplechase athlete Gesese found dead at 20 8d UCLA's Dodd OK after being hospitalized for medical episode in water polo title game 10d U.S. goes 9-for-9 in relay wins, records at short-course swimming worlds 10d Three-time U.S. Olympian Ford retires from ski racing 10d Cheptegei, Olympic champ in 5K and 10K, takes first marathon win in Shanghai 10d Haaser finds late speed for surprising super-G win in season opener 11d Douglass dominates as more records set at short-course swimming "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.41,
+        "category": "News",
+        "category_confidence": 0.96
+      }
+    },
+    {
       "canonical_url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
       "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
       "found_at": "2026-12-03T04:58:54+00:00",
@@ -26651,6 +28200,37 @@
       }
     },
     {
+      "canonical_url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+      "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50914597",
+          "title": "MacKenzie Scott donates $1B to Feeding America",
+          "discussion_url": "https://news.ycombinator.com/item?id=50914597",
+          "score": 127,
+          "comments": 86,
+          "created_at": "2026-12-16T03:48:44Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+        "status": 200,
+        "title": "MacKenzie Scott donates $1 billion to Feeding America",
+        "description": "The donation will support food banks across the country in their fight to end hunger.",
+        "og_image": "https://i.abcnewsfe.com/a/e1941731-08cf-4886-bdad-45fc7916d683/MacKenzie-Scott-gty-sn-261215_1797372962436_hpMain_16x9.jpg?w=1600",
+        "favicon": "https://s.abcnews.com/assets/dtci/images/favicon.ico",
+        "text_excerpt": "Feature'GMA' Deals & Steals on last-chance gifts ABC News Live Video Local News Shows ShopGMA Stream on News MacKenzie Scott donates $1 billion to Feeding America 1:40 An error has occurred. Please contact support for more assistance. DISMISS MacKenzie Scott donates $1 billion to Feeding America Dia Dipasupil/Getty Images ByShafiq Najib December 15, 2026, 10:47 PM Billionaire philanthropist MacKenzie Scott has donated more than $1 billion to Feeding America to help fight hunger across the country. The nonprofit announced Tuesday that Scott donated $1 billion in unrestricted funding for eligible food banks in its network and an additional $75 million for its national organization. Related Billionaire MacKenzie Scott makes more historic donations to HBCUs The donation is the largest in Feeding America's history. \"The magnitude of this gift recognizes the magnitude of those challenges,\" Denis McDonough, CEO of Feeding America, said in a statement. The funding will help local food banks serve their communities and support the nonprofit's long-term efforts to end hunger. MacKenzie Bezos attends the 2018 Vanity Fair Oscar Party hosted by Radhika Jones on March 4, 2018 in Beverly Hills, California. Dia Dipasupil/Getty Images Feeding America helps tens of millions of people nationwide, working with more than 250 food banks and 60,000 local partners, including food pantries and meal programs. The donation comes amid continued high demand for food assistance. According to Feeding America's 2026 Elevating Voices: Insights Report, some families have resorted to borrowing money for groceries, putting off rent or medical bills and going without meals. Related MacKenzie Scott said she's given away $4.1B to help those struggling amid pandemic Scott, who was previously married to Amazon founder Jeff Bezos, has donated billions of dollars to charitable organizations since their divorce in 2019. That same year, she signed the Giving Pledge, committing to give away the majority of her "
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.37,
+        "category": "News",
+        "category_confidence": 0.98
+      }
+    },
+    {
       "canonical_url": "https://thereader.mitpress.mit.edu/why-ai-and-consciousness-may-never-meet/",
       "url": "https://thereader.mitpress.mit.edu/why-ai-and-consciousness-may-never-meet/",
       "found_at": "2026-12-03T04:58:54+00:00",
@@ -26928,6 +28508,32 @@
         "score": 0.34,
         "category": "News",
         "category_confidence": 0.97
+      }
+    },
+    {
+      "canonical_url": "https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox",
+      "url": "https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "Hotd0g flaw lets malicious iPhone apps escape Apple sandbox"
+        }
+      ],
+      "page": {
+        "final_url": "https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox",
+        "status": 403,
+        "title": "Just a moment...",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://appleinsider.com/favicon.ico",
+        "text_excerpt": "appleinsider.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6aee5bf9e2a8d27 Performance and Security by Cloudflare Privacy"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.34,
+        "category": "News",
+        "category_confidence": 0.66
       }
     },
     {
@@ -27237,6 +28843,37 @@
       }
     },
     {
+      "canonical_url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50912915",
+          "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+          "discussion_url": "https://news.ycombinator.com/item?id=50912915",
+          "score": 112,
+          "comments": 87,
+          "created_at": "2026-12-16T00:22:37Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+        "status": 403,
+        "title": "nytimes.com",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://www.nytimes.com/favicon.ico",
+        "text_excerpt": ""
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.31,
+        "category": "News",
+        "category_confidence": 0.93
+      }
+    },
+    {
       "canonical_url": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/",
       "url": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/",
       "found_at": "2026-12-06T14:23:09+00:00",
@@ -27291,6 +28928,37 @@
         "score": 0.3,
         "category": "Science",
         "category_confidence": 0.92
+      }
+    },
+    {
+      "canonical_url": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
+      "url": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50903761",
+          "title": "The rich world's sexual recession is getting worse",
+          "discussion_url": "https://news.ycombinator.com/item?id=50903761",
+          "score": 120,
+          "comments": 272,
+          "created_at": "2026-12-15T12:03:46Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
+        "status": 403,
+        "title": "Just a moment...",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://www.economist.com/favicon.ico",
+        "text_excerpt": "www.economist.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6aee5728de451ac Performance and Security by Cloudflare Privacy"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.3,
+        "category": "Magazines, Newspapers & Newsletter",
+        "category_confidence": 0.51
       }
     },
     {
@@ -27763,6 +29431,37 @@
         "score": 0.27,
         "category": "Photo & Video",
         "category_confidence": 0.69
+      }
+    },
+    {
+      "canonical_url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50916849",
+          "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+          "discussion_url": "https://news.ycombinator.com/item?id=50916849",
+          "score": 230,
+          "comments": 152,
+          "created_at": "2026-12-16T09:09:48Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+        "status": 403,
+        "title": "Just a moment...",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://www.upi.com/favicon.ico",
+        "text_excerpt": "www.upi.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6aee3829c1e51b1 Performance and Security by Cloudflare Privacy"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.27,
+        "category": "News",
+        "category_confidence": 0.94
       }
     },
     {
@@ -28703,6 +30402,94 @@
       }
     },
     {
+      "canonical_url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+      "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50917218",
+          "title": "Fiat EV for €9990",
+          "discussion_url": "https://news.ycombinator.com/item?id=50917218",
+          "score": 109,
+          "comments": 199,
+          "created_at": "2026-12-16T09:57:20Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+        "status": 429,
+        "title": "Vercel Security Checkpoint",
+        "description": "",
+        "og_image": "",
+        "favicon": "data:,",
+        "text_excerpt": "Failed to verify your browser Code 99 Vercel Security Checkpoint | sfo1::1797436654-qEcRdjK8kAQ7017qtNEOvdhWWlxVLLNB-930a28e064ef"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.2,
+        "category": "News",
+        "category_confidence": 0.65
+      }
+    },
+    {
+      "canonical_url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50915069",
+          "title": "I figured out how to handle cell phones in my classroom",
+          "discussion_url": "https://news.ycombinator.com/item?id=50915069",
+          "score": 523,
+          "comments": 398,
+          "created_at": "2026-12-16T04:54:00Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+        "status": 403,
+        "title": "Just a moment...",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://jaywamsted.substack.com/favicon.ico",
+        "text_excerpt": "jaywamsted.substack.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Why is this verification taking longer? This verification can take longer due to an older computer or a slow internet connection. What to do next: Wait briefly. Refreshing the page will restart the security verification and may take longer. If the verification still does not complete, refresh this page. If you are still stuck on this page after a page refresh, refer to Cloudflare’s troubleshooting documentation for more help. If the problem persists, please submit a feedback report. Ray ID: a6aee42b6d16d495 Performance and Security by Cloudflare Privacy"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.2,
+        "category": "Blog",
+        "category_confidence": 0.49
+      }
+    },
+    {
+      "canonical_url": "https://archiveofourown.org/works/88196251",
+      "url": "https://archiveofourown.org/works/88196251",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "pinboard",
+          "title": "disastermovie: california dreaming"
+        }
+      ],
+      "page": {
+        "final_url": "https://archiveofourown.org/works/88196251",
+        "status": 403,
+        "title": "Just a moment...",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://archiveofourown.org/favicon.ico",
+        "text_excerpt": "Archive of Our Own Shields are up! We apologize for the interruption, please prove that you are not a robot: Ray ID: a6aee6b0d8af3cbb // Your IP: Show IP"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 0.2,
+        "category": "Entertainment",
+        "category_confidence": 0.49
+      }
+    },
+    {
       "canonical_url": "https://www.youtube.com/watch?v=claxN4oxDuY",
       "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
       "found_at": "2026-12-11T21:57:14+00:00",
@@ -29006,6 +30793,57 @@
         {
           "name": "pinboard",
           "title": "16-year-old’s AI side hustle brought in $23K in one day"
+        }
+      ],
+      "error": "TimeoutError: Page.screenshot: Timeout 30000ms exceeded."
+    },
+    {
+      "canonical_url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50918608",
+          "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+          "discussion_url": "https://news.ycombinator.com/item?id=50918608",
+          "score": 281,
+          "comments": 266,
+          "created_at": "2026-12-16T12:26:54Z"
+        }
+      ],
+      "error": "TimeoutError: Page.screenshot: Timeout 30000ms exceeded."
+    },
+    {
+      "canonical_url": "https://cloud-lab-lovis.vercel.app/",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50917360",
+          "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+          "discussion_url": "https://news.ycombinator.com/item?id=50917360",
+          "score": 314,
+          "comments": 58,
+          "created_at": "2026-12-16T10:14:21Z"
+        }
+      ],
+      "error": "TimeoutError: Page.screenshot: Timeout 30000ms exceeded."
+    },
+    {
+      "canonical_url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "found_at": "2026-12-16T15:57:27+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50901760",
+          "title": "Why scientists can't recreate the sound of Stradivarius violins",
+          "discussion_url": "https://news.ycombinator.com/item?id=50901760",
+          "score": 116,
+          "comments": 199,
+          "created_at": "2026-12-15T06:54:54Z"
         }
       ],
       "error": "TimeoutError: Page.screenshot: Timeout 30000ms exceeded."
