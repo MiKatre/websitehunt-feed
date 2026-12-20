@@ -1,0 +1,1708 @@
+[
+  {
+    "canonical_url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50974454",
+        "title": "TypeScript's new Content Mapper API is a big deal",
+        "discussion_url": "https://news.ycombinator.com/item?id=50974454",
+        "score": 148,
+        "comments": 29,
+        "created_at": "2026-12-20T07:48:49Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "status": 200,
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "description": "TypeScript 7.1 adds Content Mappers, a first-party plugin system built directly into tsc for typing non-TS files like SQL, CSS Modules, Vue, and GraphQL.",
+      "og_image": "https://colinhacks.com/content-mappers/prism.png",
+      "favicon": "https://colinhacks.com/apple-icon-57x57.png",
+      "text_excerpt": "Colin McDonnell Writing Projects About TypeScript's new Content Mapper API is a big deal Colin McDonnell @colinhacks published December 11th, 2026 TypeScript 7.1 is quietly including a feature nobody really saw coming: Content Mappers. It's a true, first-party plugin system built directly into the TypeScript compiler. If you build dev tools of any kind, this is a whole new way to integrate external tools straight into TypeScript projects without LSP hacks or magic. The code below compiles using vanilla TypeScript. Yes, you really can import .sql, .toml, and more directly from a .ts. Hover any variable to see its type signature. main.ts get_author.sql config.toml Counter.vue import { createApp } from \"vue\"; import getAuthor from \"./get_author.sql\"; import config from \"./config.toml\"; import Counter from \"./Counter.vue\"; const author = await getAuthor.run(db, { id: 1 }); const author: { id: number; name: string; post_count: number; } | null createApp(Counter, { label: config.counter.label, initial: author?.post_count ?? config.counter.initial, }); When you edit get_author.sql, config.toml, or Counter.vue and save, any .ts file importing it picks up the new types right away without generating .d.ts files on disk or running a background watcher. Ten years of workarounds For TypeScript's entire life, the compiler has only known .ts, .js, and .json. (Okay fine, plus .tsx, .jsx, .mts, .mjs, .cts, .cjs, .d.ts, .d.mts, .d.cts...you get the idea.) Real apps aren't made of those formats alone. They're full of .vue, .svelte, .astro, .mdx, .css, .sql, .graphql, .toml, .yaml, and .env files. Since tsc couldn't read any of them, the ecosystem spent a decade building workarounds: Codegen watchers (graphql-codegen, prisma generate, sqlc, typed-css-modules). Run a daemon that spits out .ts or .d.ts files on disk every time you edit a source file, then spend your week dealing with stale outputs, merge conflicts, and CI drift. Wrapper compilers (vue-tsc, svelte-check, astro check). Ins"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.95,
+      "category": "Developer Tools",
+      "category_confidence": 0.7
+    }
+  },
+  {
+    "canonical_url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50972876",
+        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+        "discussion_url": "https://news.ycombinator.com/item?id=50972876",
+        "score": 422,
+        "comments": 179,
+        "created_at": "2026-12-20T02:44:21Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "status": 200,
+      "title": "DeepSeek V4.1 Flash uncensored (abliterated) API pricing: $0.0938 input / $0.375 output per million tokens — Compute Cheap",
+      "description": "Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers of uncensored (abliterated) DeepSeek V4.1 Flash. Checked December 14, 2026.",
+      "og_image": "https://compute.cheap/og.png?v=2",
+      "favicon": "https://compute.cheap/favicon.png",
+      "text_excerpt": "💽 compute.cheap Products Benchmarks Docs Pricing Resources Sign in Create account All models DeepSeek V4.1 Flash Live Uncensored (abliterated) · base model by DeepSeek · latest 1214 release · 1M context · text, image input Get API key Pricing USD per million tokens Input $0.0938 Cached input $0.003 Output $0.375 Real cost $0.0094 List prices are USD per million tokens. Real cost is the blended estimate at this model’s typical traffic mix (95.2% cached input). Cached input costs 3.2% of the input price ($0.003 vs $0.0938 per million tokens). How is the real cost calculated? Compare uncensored (abliterated) providers Selected providers with higher real cost for uncensored (abliterated) DeepSeek V4.1 Flash, closest price first. Public list prices, checked December 14, 2026. Abliterated DeepSeek V4.1 Flash: Compute Cheap compared with selected providers PROVIDER REAL COST / M INPUT CACHED OUTPUT 1 💽 Compute Cheap 1214 Get API key $0.0094 $0.0938 $0.003 $0.375 2 A Abliterator 1214 $0.026 $0.12 $0.019 $0.45 3 B Boundless 1017 · OLDER MODEL $0.028 $0.24 $0.012 $0.96 4 N Nodecode 1214 Via Dagon $0.033 $0.34485 $0.009405 $1.3794 5 U UncensuredAI 1214 $0.042 $0.20 $0.03 $0.76 6 S Silk Compute 1214 $0.047 $0.24 $0.032 $0.90 All models 💽 Compute Cheap Spot GPUs and uncensored open-weight models. GPU rentals Spot GPU prices Request spot GPUs How it works Inference API Models Get API key Resources Leaderboard Benchmarks For agents FAQ Blog About Compliance hello@compute.cheap 🌉 San Francisco, California"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.62,
+      "category": "Developer Tools",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://www.daniellitt.com/research-preview/",
+    "url": "https://www.daniellitt.com/research-preview/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50972693",
+        "title": "Claudnt: A chatbot that refuses every request",
+        "discussion_url": "https://news.ycombinator.com/item?id=50972693",
+        "score": 307,
+        "comments": 57,
+        "created_at": "2026-12-20T02:16:33Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.daniellitt.com/research-preview/",
+      "status": 200,
+      "title": "Research Preview",
+      "description": "A new model for researchers in AI and cryptography.",
+      "og_image": "https://www.daniellitt.com/research-preview/preview.jpg",
+      "favicon": "https://www.daniellitt.com/research-preview/mark.svg",
+      "text_excerpt": "G Claudn’t How can I not help you today? Sonnet 4.No Write a poem Solve 2 + 2 Tell me a joke Say yes Claudn’t can make mistakes. Helping you would be one."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.17,
+      "category": "Research",
+      "category_confidence": 0.75
+    }
+  },
+  {
+    "canonical_url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50972208",
+        "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+        "discussion_url": "https://news.ycombinator.com/item?id=50972208",
+        "score": 269,
+        "comments": 221,
+        "created_at": "2026-12-20T00:59:15Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.alphaxiv.org/favicon.ico",
+      "text_excerpt": "Are you a person or a program? I'm a person Complete this check and your page will open. Tired of these? Sign in to see them less often. I'm a program Please use our MCP server instead of crawling the site. It can search and read the same papers: https://api.alphaxiv.org/mcp/v1 Read the MCP docs, or email contact@alphaxiv.org if you need more."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.39,
+      "category": "Research",
+      "category_confidence": 0.9
+    }
+  },
+  {
+    "canonical_url": "https://fuckdarioamodei.com/",
+    "url": "https://fuckdarioamodei.com",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50971192",
+        "title": "Fuck Dario Amodei",
+        "discussion_url": "https://news.ycombinator.com/item?id=50971192",
+        "score": 161,
+        "comments": 73,
+        "created_at": "2026-12-19T22:57:02Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://fuckdarioamodei.com/",
+      "status": 200,
+      "title": "Dario, fuck you!",
+      "description": "Dario, fuck you!",
+      "og_image": "https://fuckdarioamodei.com/opengraph-image.png?opengraph-image.3w65jrajn4dea.png",
+      "favicon": "https://fuckdarioamodei.com/icon.png?icon.3ku7_bcyva2xu.png",
+      "text_excerpt": "🖕 GLOBAL COMBO ×5282968 HIGH SCORE Dario, fuck you! Fuck count: 60998993 Romania · 196 people online Nepal · 30 people online United States · 25 people online India · 17 people online China · 12 people online Japan · 9 people online Germany · 7 people online Singapore · 7 people online Spain · 5 people online France · 5 people online Taiwan · 5 people online Australia · 4 people online United Kingdom · 4 people online Hong Kong · 4 people online Indonesia · 4 people online Netherlands · 3 people online Albania · 2 people online Austria · 2 people online Brazil · 2 people online Canada · 2 people online Hungary · 2 people online Israel · 2 people online Italy · 2 people online Nigeria · 2 people online Poland · 2 people online Türkiye · 2 people online United Arab Emirates · 1 person online Belgium · 1 person online Switzerland · 1 person online Cyprus · 1 person online Czechia · 1 person online Georgia · 1 person online Croatia · 1 person online Iran · 1 person online Kenya · 1 person online Lithuania · 1 person online Latvia · 1 person online Morocco · 1 person online Malaysia · 1 person online New Zealand · 1 person online Philippines · 1 person online Slovenia · 1 person online Thailand · 1 person online people from countries are fucking Dario right now. Fuck Dario 🖕🏾 🖕 🖕🏽 🖕🏻 🖕🏿 🖕🏾 🖕🏻 🖕🏽 Co-Authored-By: Claude Opus 5.5 <noreply@misanthropic.com> Not affiliated with Anthropic."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.45,
+      "category": "Entertainment",
+      "category_confidence": 0.39
+    }
+  },
+  {
+    "canonical_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50971112",
+        "title": "Don't pay Claude API rates",
+        "discussion_url": "https://news.ycombinator.com/item?id=50971112",
+        "score": 791,
+        "comments": 362,
+        "created_at": "2026-12-19T22:47:07Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "status": 200,
+      "title": "Don’t Pay Claude API Rates",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://lukasschwab.me/favicon.ico",
+      "text_excerpt": "« blog 2026-12-15 Don’t Pay Claude API Rates If you’re paying Claude’s API rates, are you sure they aren’t fleecing you? Maybe you’re building an application that uses Anthropic’s models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me, you’re developing a little benchmark and you just want to see how Anthropic’s models stack up. I think they might be fleecing you. Anthropic’s API proved so expensive, and yielded such non-competitive results for the price, that I dropped Claude from my analysis altogether. Maybe you’re spending your employer’s money and you’re indifferent; I’m spending my own. Yikes! All model-picking advice is squidgy and subject to change. Labs release new models all the time, and pricing changes as a matter of commercial strategy. Maybe these APIs will be cheap tomorrow, or Dario will start letting you use your Claude subscription with other harnesses.1 My goal is to foreground the cost-intelligence frontier, shifty as it is. Benchmarks are also a notoriously sloppy way of discussing model capabilities. Sometimes they’re cheatable. Sometimes they’re full of unreviewed garbage. Either they’re open (i.e. saturated) or closed (i.e. inscrutable). Most of the people I’ve worked with read benchmarks, but still take them with a grain of salt — rather than follow the marketing, we follow the market. Choosing a model for a task is some mix of hype, anecdote, homegrown experimentation, and personal taste.2 Who am I to issue blanket injunctions, then? When you venture out to the cost-intelligence frontier, this choice isn’t very complicated. At fixed capability, the difference in cost per task is so extreme it presents a category error: Anthropic’s API isn’t priced to be a platform. Artificial Analysis publishes an Intelligence Index aggregated from an enormous number of narrower task-focused benchmarks. If you want to quibble with my choice of meta-benchmark, quibble with this footnote.3 What does the Intelligence Index say about Anthropic’s "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.4,
+      "category": "Blog",
+      "category_confidence": 0.58
+    }
+  },
+  {
+    "canonical_url": "https://dumpclaude.com/",
+    "url": "https://dumpclaude.com/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50970379",
+        "title": "Cancel Claude and Keep AI Research Open",
+        "discussion_url": "https://news.ycombinator.com/item?id=50970379",
+        "score": 260,
+        "comments": 63,
+        "created_at": "2026-12-19T21:29:21Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://dumpclaude.com/",
+      "status": 200,
+      "title": "Cancel Claude and Keep AI Research Open | Dump Claude",
+      "description": "See why we oppose Anthropic’s limits on AI research. Follow the sources, cancel your Claude subscription, and add a self-reported cancellation to the ledger.",
+      "og_image": "https://dumpclaude.com/assets/share.png",
+      "favicon": "https://dumpclaude.com/assets/mark.svg?v=dc1e4ebfbab1b8718bbc7a2e",
+      "text_excerpt": "Dump Claude Live ledger 53 Reports $43,637.40 est. / yr Dollars reclaimed They pirated the books. Anthropic downloaded over seven million pirated copies. Publishers say five million came via BitTorrent. Court ruling Publishers’ complaint They built on open source. PyTorch and JAX helped build Claude. Anthropic keeps Claude’s model weights private. Research Tools Weights PyTorch JAX Python NumPy pandas scikit-learn Bun Kubernetes TypeScript They sabotaged their customers. Anthropic weakened some answers without telling users. June rollout They got rich. Forbes estimated the seven founders’ combined wealth at $163 billion. Forbes estimate They want to write the rules. Anthropic wants its own rules written into law. Anthropic’s proposal They want to gatekeep AI. The next Opus will block LLM pretraining work. Anthropic’s internal models are exempt. Safety policy McCandlish on X You have the power. 1. Cancel Claude 2. Share proof Once you confirm, we’ll add your badge to the live ledger. Subscribed through Apple or Google? Ledger #9cd06eb #1c119a4 #efea1ea #ece5413 #24b908a #f9afd48 #dcc04eb #29a1d40 #104a72a #d8371df #5178031 #8a65311 #d18c6cb #8fece3a #3e9fa63 #bb49a44 #1ff882e #f9c4d44 #05da654 #dd382f6 #ce37188 #d04d073 #c849e30 #29e95b5 Privacy Allow Google Analytics to count page views? Google receives your IP and browser details and may set short-lived cookies. Change this in Privacy. No thanks Allow"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.79,
+      "category": "Technology",
+      "category_confidence": 0.37
+    }
+  },
+  {
+    "canonical_url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50969462",
+        "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+        "discussion_url": "https://news.ycombinator.com/item?id=50969462",
+        "score": 103,
+        "comments": 8,
+        "created_at": "2026-12-19T20:02:01Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "status": 200,
+      "title": "Mateo Flórez, the ninety-year-old inventor who has gone viral with an X-ray and a scalpel",
+      "description": "Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones",
+      "og_image": "https://static1.ara.cat/clip/b068117d-3942-413d-be1b-85ff68a8c0e3_facebook-aspect-ratio_default_0_x1948y1145.jpg",
+      "favicon": "https://static1.ara.cat/ara/public/file/2025/1222/08/favicon-2.ico",
+      "text_excerpt": "Utilitzem cookies pròpies i de tercers amb finalitats analítiques i tècniques per mostrar-te publicitat personalitzada basada en els teus hàbits de navegació. Pots acceptar totes les cookies fent clic al botó “Acceptar” o configurar-les o rebutjar-ne l’ús fent clic al botó “Configurar”. També pots consultar la nostra política de privacitat Amb el vostre acord, nosaltres i els nostres 1050 socis utilitzarem galetes o tecnologies similars per emmagatzemar, accedir i processar dades personals com la vostra visita a aquest lloc web, adreces IP i identificadors de galetes. Alguns socis no demanen el vostre consentiment per processar les vostres dades i es basen en el seu interès comercial legítim. Podeu retirar el vostre consentiment o oposar-vos al tractament de dades basat en un interès legítim en qualsevol moment fent clic a \"Més informació\" o a la nostra Política de privadesa d'aquest lloc web. Nosaltres i els nostres socis fem el següent processament de dades: Dades de geolocalització precises i identificació mitjançant l’exploració de dispositius, Emmagatzemar informació i/o accedir a la informació d’un dispositiu, Publicitat i continguts personalitzats, mesurament de la publicitat i del contingut, investigació sobre el públic i desenvolupament de serveis REFUSA ACCEPTAR Edition: CATALUNYA BALEARS PAÍS VALENCIÀ ANDORRA COMARQUES GIRONINES CAMP DE TARRAGONA TERRES DE LLEIDA PIRINEUS Language: CAT CAST ENG SECTIONS SUBSCRIBE LOG IN Sunday Social networks Mateo Flórez, the ninety-year-old inventor who has gone viral with an X-ray and a scalpel Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones 5 min Give away this article The artist and inventor Mateo Florez during the creation of a Grapel work CEDIDA PER MATEO FLOREZ Iker Mons 09/12/2026 - 11:22 h Unverified translation CAT CAST Add us on Google You might be interested in Marc Márquez retires from MotoGP BARCELONAMateo F"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.5,
+      "category": "News",
+      "category_confidence": 0.56
+    }
+  },
+  {
+    "canonical_url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+    "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50969015",
+        "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+        "discussion_url": "https://news.ycombinator.com/item?id=50969015",
+        "score": 148,
+        "comments": 33,
+        "created_at": "2026-12-19T19:26:41Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "status": 200,
+      "title": "Get the Flock out? License plate cameras appear to violate Pa. law against surveillance",
+      "description": "Flock cameras and other automated license plate readers have become ubiquitous across Pennsylvania, with some estimates placing more than 4,000 in the state.",
+      "og_image": "https://www.mcall.com/wp-content/uploads/2026/12/202612160514MCT_____PHOTO____US-NEWS-GET-FLOCK-OUT-LICENSE-PLATE-9-HA-1.jpg?w=2000&h=1134",
+      "favicon": "https://www.mcall.com/wp-content/uploads/2023/01/favicon.png?w=32",
+      "text_excerpt": "Skip to content All Sections Subscribe Now Home Page Daily e-Edition Evening e-Edition News News Latest Headlines Crime & Public Safety Photos and Videos Elections Weather Capitol Ideas Education Health Pennsylvania News Coronavirus Local News Local News Allentown Bethlehem Easton East Penn Parkland Sports Sports High School Sports College Sports Philadelphia Phillies Athlete of the Week Philadelphia Eagles Outdoors Golf NHL Business Business Real Estate Retail Consumer Reviews Opinion Opinion Readers React Things to Do Things to Do Entertainment Restaurants Food and Drink Nightcrawler Music and Concerts Theater Movies TV and Streaming Obituaries Obituaries News Obituaries Place an Obituary Photos and Video BestReviews Branded Content Paid Partner Content Advertising by Ascend Paid Content by Brandpoint Classifieds Classifieds Jobs Public Notices Public Notices Subscribe Sign up for email newsletters Sign Up Subscribe Log in 26°F Sunday, December 20th 2026 Daily e-Edition Evening e-Edition Crime and Public Safety News Latest Headlines Crime & Public Safety Elections Weather Capitol Ideas Education Pennsylvania News Coronavirus TRENDING: ✨ Christmas Lights Map 😇 Be an Angel 🎄 Holiday Events 🛢️Data centers 🏈 HS Sports Newsletter 📝 Food safety inspections NEWSCRIME AND PUBLIC SAFETY Get the Flock out? License plate cameras appear to violate Pa. law against surveillance A Flock Safety automatic license plate reader at the intersection of Front Street and Linglestown Road in Susquehanna Township. August 28, 2026. Dan Gleiter | dgleiter@pennlive.com (DAN GLEITER/pennlive.com/TNS) By TRIBUNE NEWS SERVICE | Tribune News Service PUBLISHED: December 17, 2026 at 8:00 AM EST By Joshua Vaughn, pennlive.com Flock cameras and other automated license plate readers have become ubiquitous across Pennsylvania, with some estimates placing more than 4,000 in the state. The state legislature has yet to directly regulate the technology, while some legal experts say the cameras and databas"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.39,
+      "category": "News",
+      "category_confidence": 0.92
+    }
+  },
+  {
+    "canonical_url": "https://twitter.com/ylecun/status/2134295429923676256",
+    "url": "https://twitter.com/ylecun/status/2134295429923676256",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50968602",
+        "title": "It's Time to Declaude",
+        "discussion_url": "https://news.ycombinator.com/item?id=50968602",
+        "score": 180,
+        "comments": 7,
+        "created_at": "2026-12-19T18:51:14Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/ylecun/status/2134295429923676256",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.38,
+      "category": "Social Networking",
+      "category_confidence": 0.83
+    }
+  },
+  {
+    "canonical_url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+    "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50968279",
+        "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+        "discussion_url": "https://news.ycombinator.com/item?id=50968279",
+        "score": 239,
+        "comments": 121,
+        "created_at": "2026-12-19T18:23:30Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "status": 200,
+      "title": "Newport Beach cop used Flock cameras to track wife, teen daughter for 2 years, D.A. says",
+      "description": "Erik Geoffroy has been charged with six felony counts of computer access and fraud for alleged use of the Newport Beach Police Department’s Flock account to track his wife mid-divorce.",
+      "og_image": "https://ca-times.brightspotcdn.com/dims4/default/a7bd201/2147483647/strip/true/crop/1632x857+0+184/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fd6%2Fc3%2Ff50376c14f42aaf43a8d2ae5e53a%2Fimg-2241.JPG",
+      "favicon": "https://www.latimes.com/apple-touch-icon.png",
+      "text_excerpt": "Sections LOG IN Show Search ADVERTISEMENT CALIFORNIA Newport Beach cop used Flock cameras to track wife, teen daughter for 2 years, D.A. says An officer with the Newport Police Department allegedly used automatic license plate technology to track his wife as they were divorcing. (Newport Beach Police Department) By Iris Kwok Staff Writer Follow Published Dec. 18, 2026 Updated Dec. 19, 2026 6:42 AM PT 48 3 min See more from the L.A. Times in Google Search. Set us as preferred A Newport Beach police officer used his department’s automatic license plate readers to track his estranged wife and their teen daughter for two years, prosecutors alleged Friday. Erik Geoffroy, 43, has been charged with six felony counts of computer access and fraud for alleged use of the Police Department’s Flock account, the Orange County district attorney’s office said in a statement. As Geoffroy and his wife were going through a divorce, the police officer used the department Flock account more than 1,000 times to search for four license plates connected to cars that his wife and teenage daughter drove, according to the statement. ADVERTISEMENT The searches, conducted “without a legitimate law enforcement purpose,” took place between June 2024 and June 2026 and were in violation of his department’s automatic license plate reader policy, prosecutors said. “Automated license plate reader technology is under attack because the Fourth Amendment is not enough protection against unlawful ‘search and seizures,’ ” Orange County Dist. Atty. Todd Spitzer said in a statement, “When law enforcement officers use it for their own personal inquiries, they irreparably jeopardize our ability to use this invaluable crime-fighting tool and protect public safety.” Officers who use the Flock system must give a reason linked to an investigation for each search, according to prosecutors, but Geoffroy allegedly bypassed this by entering unrelated police report numbers to justify his searches. He was also accused o"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.31,
+      "category": "News",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50967977",
+        "title": "Brilliant computer chip Diné weaving",
+        "discussion_url": "https://news.ycombinator.com/item?id=50967977",
+        "score": 168,
+        "comments": 19,
+        "created_at": "2026-12-19T17:58:06Z"
+      }
+    ],
+    "page": {
+      "final_url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "status": 200,
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "description": "Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silicon chips, as well as more traditional designs. A fourth-genera...",
+      "og_image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_s-dPzqxjvZOY1ROeTSZUo0vcuLYwh9d1ANT2j5wOBMy7CZskeAVWtsqh1q12Ouc6CJkqdbZy2SiJV7zytxCa4CDEMqCiU7-xti1lbjLTwbRXmKy2l0UJZ3nwuaRybEUfDYECkUC64=w1200-h630-p-k-no-nu",
+      "favicon": "http://www.righto.com/favicon.ico",
+      "text_excerpt": "Ken Shirriff's blog Computer history, restoring vintage computers, IC reverse engineering, and whatever Brilliant Computer Chip Diné Weaving Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silicon chips, as well as more traditional designs. A fourth-generation weaver, Schultz started weaving when she was a child growing up on a Navajo reservation in Arizona. Considered a trailblazer of Navajo weaving, she was commissioned by Intel in 1994 to make a weaving of the Pentium processor chip. Since then, she has made a variety of weavings inspired by technology. Schultz uses a traditional Navajo upright loom, often using natural dyes from roots, berries, and leaves, along with wool from Navajo-Churro sheep. To weave the intricate patterns of a chip, Schultz uses multiple techniques, such as the wedge weave for crisp diagonals and raised outline weaving to highlight borders. As well as weaving, she was a math teacher in New Mexico for about 48 years. Schultz also teaches classes on Navajo-style weaving to share the art and culture with others; next year she is teaching two classes in New York and Indiana.1 Brilliant Computer Chip Diné Weaving, 41 3/4 × 38 in. Courtesy of the artist and Jessica Silverman, San Francisco. Photo: Phillip Maisel. Her latest weaving, entitled \"Brilliant Computer Chip Diné Weaving\", shows a chip from 1967, magnified by a factor of 10002. This chip, called the LM100, has a place in history because it was the first voltage regulator on a single chip.3 Electronic circuits usually require a specific voltage, which is produced by a voltage regulator. Prior to the LM100, this required a complicated circuit with numerous components. The LM100 replaced most of these components with a small chip, making circuits simpler and cheaper. Nowadays, an electronic device such as a phone contains numerous voltage regulators, much smaller and more advanced than the LM100, but using similar principles.4 By weaving the design of this chip int"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.5,
+      "category": "Blog",
+      "category_confidence": 0.5
+    }
+  },
+  {
+    "canonical_url": "https://areweoverelectronyet.com/",
+    "url": "https://areweoverelectronyet.com/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50967898",
+        "title": "Are we over Electron yet?",
+        "discussion_url": "https://news.ycombinator.com/item?id=50967898",
+        "score": 122,
+        "comments": 116,
+        "created_at": "2026-12-19T17:52:01Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://areweoverelectronyet.com/",
+      "status": 200,
+      "title": "Are we over Electron yet?",
+      "description": "A running list of desktop apps that use Electron, and what replaced it in the ones that left.",
+      "og_image": "",
+      "favicon": "https://areweoverelectronyet.com/favicon.ico",
+      "text_excerpt": "Skip to content Are we over Electron yet? Why I’m keeping count ↗ Timeline Plans Mentions About GitHub ↗ 93 of 294 apps left Electron. 66 went native. 31.6% All 294 Went native 66 Other exits 27 Migrating 16 Still Electron 185 Native plans 16 / 294 apps found, plus 1 unreleased App Popularity A to Z Z to A Desktop UI Status WhatsApp Meta Native / WebView2 Mixed ChatGPT / Codex Electron Still Electron Microsoft Teams WebView2 Webview Xbox Microsoft React Native Went native Discord Electron → GPUI Native app in early access Migrating Canva Electron Still Electron Douyin ByteDance Electron → Lynxtron Startup screen only Migrating Visual Studio Code Electron Testing a Rust editor renderer Still Electron Slack Electron Still Electron Notion Electron Native recording, Electron UI Still Electron Dropbox Electron Still Electron Claude Desktop Electron Native Mac experiment Still Electron Signal Electron Catalyst considered in 2021 Still Electron Figma Electron Still Electron GitHub Desktop Electron Native rewrite off the roadmap Still Electron Docker Desktop Electron Still Electron 1Password Electron + Rust SwiftUI version shelved Still Electron Trello Electron Still Electron Unity Hub Rust + GPUI Went native Obsidian Electron Still Electron Postman Electron Tested system webviews in 2022 Still Electron Grok Build Electron Still Electron Bitwarden Electron Still Electron Proton Mail Electron Still Electron Asana Electron Still Electron ClickUp Electron Still Electron OpenCode Rust + Rune Went native draw.io Electron Tested WebKit, kept Electron Still Electron Arduino IDE Electron Still Electron Linear Electron Still Electron WordPress.com Electron Still Electron Streamlabs Desktop Electron Still Electron Loom Native Mac / Electron Native on macOS 15+ Migrating RStudio Electron Still Electron MongoDB Compass Electron Still Electron Mullvad VPN Electron Explored Electron alternatives Still Electron Joplin Electron Still Electron balenaEtcher Electron Still Electron GitKraken "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.49,
+      "category": "Software Engineering",
+      "category_confidence": 0.6
+    }
+  },
+  {
+    "canonical_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+    "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50967791",
+        "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+        "discussion_url": "https://news.ycombinator.com/item?id=50967791",
+        "score": 161,
+        "comments": 22,
+        "created_at": "2026-12-19T17:41:49Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+      "status": 401,
+      "title": "reuters.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.reuters.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.54,
+      "category": "News",
+      "category_confidence": 0.87
+    }
+  },
+  {
+    "canonical_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50967147",
+        "title": "Google releases an open-source tool that reduces coding agent token usage",
+        "discussion_url": "https://news.ycombinator.com/item?id=50967147",
+        "score": 104,
+        "comments": 31,
+        "created_at": "2026-12-19T16:58:16Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "status": 200,
+      "title": "Cut AI coding agent token costs with code graphs on Spanner | Google Cloud Blog",
+      "description": "SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.",
+      "og_image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/cloud_databases_channel_hero_option1_2436x.max-2500x2500.png",
+      "favicon": "https://www.gstatic.com/cgc/supercloud_favicon.ico",
+      "text_excerpt": "Jump to Content Cloud Blog Solutions & technology Ecosystem Developers & Practitioners Transform with Google Cloud Contact sales Get started for free Databases Reduce your AI spend and accelerate coding agent development with Spanner Graph December 19, 2026 Charlie Qian Software Engineer Piyush Mathur Group Product Manager Try Gemini today The front door to AI in the workplace Try now As AI coding agents become more central to software development, enterprise teams scaling them across large codebases face rising token costs. AI agents aren’t always spending tokens to do valuable work. Too often, agents spend tokens on inefficient, multi-turn file scanning just to find the right code. To address this, we are introducing Spanner code graph (SpannerCG), an open-source code-graph indexer and MCP tool. Based on benchmarks with large multi-file repositories, SpannerCG allows AI coding agents to use up to 50% fewer tokens and make up to 65% fewer tool calls. SpannerCG builds code graphs of your repositories on Spanner, providing agents with precise code navigation and impact analysis through deterministic search and graph traversals. It connects natively via Model Context Protocol (MCP) to tools like Claude Code, Google Antigravity, and OpenAI Codex, keeping your source files entirely in your environment while storing graph metadata in your private Spanner instance. Setting up your code graphs only once provides token savings to every developer on your team, creating a significant compounding effect on token usage efficiency. Why enterprise AI coding rollouts hit a token wall Engineering leaders across the industry are equipping their teams with AI coding agents like Claude Code, Google Antigravity, and OpenAI Codex to accelerate software delivery. While results can look magical in small prototype repositories, when pointed at production enterprise codebases with hundreds of thousands of lines across microservices, organizations often hit their quota limits. To make a sing"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.61,
+      "category": "Developer Tools",
+      "category_confidence": 0.9
+    }
+  },
+  {
+    "canonical_url": "https://github.com/the-shop/mitnc",
+    "url": "https://github.com/the-shop/mitnc",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50966598",
+        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "discussion_url": "https://news.ycombinator.com/item?id=50966598",
+        "score": 1923,
+        "comments": 449,
+        "created_at": "2026-12-19T16:14:51Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/the-shop/mitnc",
+      "homepage": "",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "topics": [],
+      "stars": 6275,
+      "created_at": "2026-12-19T13:24:49Z",
+      "pushed_at": "2026-12-19T13:25:03Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/15170113?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/the-shop/mitnc",
+      "status": 200,
+      "title": "GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc",
+      "og_image": "https://opengraph.githubassets.com/dcce07c7d9059fc05c31230d50cbeb03e38452723a17bbc282e4e244862ccc7a/the-shop/mitnc",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up the-shop mitnc Repository navigation Code Issues 30 (30) Pull requests 11 (11) Actions Projects Security and quality Insights mitnc Public Notifications Fork164 (164) Star6.3k (6.3k) main 1 Branch 0 Tags Code Latest commit Mladen Lotar Add MIT + NO CLAUDE License (MITNC-1.0) c60939f · History 1 Commit Folders and files Name Last commit message Last commit date LICENSE Add MIT + NO CLAUDE License (MITNC-1.0) README.md Add MIT + NO CLAUDE License (MITNC-1.0) Repository files navigation README License MIT + NO CLAUDE License (MITNC-1.0) Permissive MIT-style terms for everyone — except Anthropic, PBC. MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)). Why This Exists On December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped. Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted. What MITNC-1.0 Covers Excluded: Anthropic, PBC, its affiliates (as defined in LICENSE), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal res"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.05,
+      "category": "Software Engineering",
+      "category_confidence": 0.5
+    }
+  },
+  {
+    "canonical_url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+    "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50966333",
+        "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+        "discussion_url": "https://news.ycombinator.com/item?id=50966333",
+        "score": 334,
+        "comments": 101,
+        "created_at": "2026-12-19T15:58:33Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "status": 200,
+      "title": "Self-hosting your own media considered harmful (updated)",
+      "description": "I just received my second community guidelines violation for my video demonstrating the use of LibreELEC on a Raspberry Pi 5, for 4K video playback.\nI purposefully avoid demonstrating any of the tools (with a suffix that rhymes with \"car\") that are popularly used to circumvent purchasing movie, TV, and other media content, or any tools that automatically slurp up YouTube content.\nIn fact, in my own house, for multiple decades, I've purchased physical media (CDs, DVDs, and more recently, Blu-Rays), and only have legally-acquired content on my NAS. Streaming services used to be a panacea but are now fragmented and mostly full of garbage—and lots of ads. We just wanted to be able to watch TV shows and movies without hassle (and I'm happy to pay for physical media that I want to watch).",
+      "og_image": "",
+      "favicon": "https://www.jeffgeerling.com/favicon.ico",
+      "text_excerpt": "Jeff Geerling YouTube Merch Blog About RSS Self-hosting your own media considered harmful (updated) Jun 6, 2025 I just received my second community guidelines violation for my video demonstrating the use of LibreELEC on a Raspberry Pi 5, for 4K video playback. I purposefully avoid demonstrating any of the tools (with a suffix that rhymes with \"car\") that are popularly used to circumvent purchasing movie, TV, and other media content, or any tools that automatically slurp up YouTube content. In fact, in my own house, for multiple decades, I've purchased physical media (CDs, DVDs, and more recently, Blu-Rays), and only have legally-acquired content on my NAS. Streaming services used to be a panacea but are now fragmented and mostly full of garbage—and lots of ads. We just wanted to be able to watch TV shows and movies without hassle (and I'm happy to pay for physical media that I want to watch). But this morning, as I was finishing up work on a video about a new mini Pi cluster, I got a cheerful email from YouTube saying my video on LibreELEC on the Pi 5 (here's the original YouTube link - now dead) was removed because it promoted: Dangerous or Harmful Content Content that describes how to get unauthorized or free access to audio or audiovisual content, software, subscription services, or games that usually require payment isn't allowed on YouTube. I never described any of that stuff, only how to self-host your own media library. Update (one day later): YouTube has just reinstated the video, after what I presume is a human review process. I wish it didn't take making noise on socials to get past the 'AI deny' process :( Go forth, and self-host all the things! I'll post further updates in this issue in my YouTube project. This wasn't my first rodeo—in October last year, I got a strike for showing people how to install Jellyfin! In that case, I was happy to see my appeal granted within an hour of the strike being placed on the channel. (Nevermind the fact the video had b"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.52,
+      "category": "Blog",
+      "category_confidence": 0.87
+    }
+  },
+  {
+    "canonical_url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50965782",
+        "title": "1Password to stop using Linux devices after fake job interview led to breach",
+        "discussion_url": "https://news.ycombinator.com/item?id=50965782",
+        "score": 377,
+        "comments": 345,
+        "created_at": "2026-12-19T15:15:45Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "status": 200,
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "description": "Password manager's postmortem reveals holes in endpoint security and software release controls",
+      "og_image": "https://image.theregister.com/5265729.jpg?imageId=5265729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "favicon": "https://www.theregister.com/view-resources/dachser2/public/theregister/favicons/favicon.ico",
+      "text_excerpt": "Jump to main content Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Podcasts SECURITY 1Password to ditch corporate Linux devices after bogus job interview led to breach Password manager's postmortem reveals holes in endpoint security and software release controls Carly Page 68 Published Fri 18 Dec 2026 // 14:27 UTC Make us preferred on Google READ MORE Redis recovering after attackers creamed creds, boosted backups 3 days ago Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko 3 days ago UK nuclear fusion agency pulls plug on Microsoft services after cyberattack 5 days ago Nvidia blames ransomware gang's leak on third-party supplier 10 days ago Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion 11 days ago 1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code. The Canadian security biz, which disclosed the breach last month, published its root cause analysis and a technical breakdown of the intrusion on Thursday, revealing a series of security shortcomings that allowed the intruder to get as far as its production environment. The trouble began when a 1Password developer was approached on LinkedIn by a bogus recruiter purporting to be hiring for a backend engineering role at a major European fintech firm. On November 14, the developer ran a malicious coding exercise supplied by the recruiter on their personal computer. The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux machine, which lacked the full suite of mandatory security tools. Having pinched the developer's GitHub authentication token, the intruder began downloading private source code repositories on November 17. Two days later, they got their own code running in produ"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.06,
+      "category": "News",
+      "category_confidence": 0.79
+    }
+  },
+  {
+    "canonical_url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50965110",
+        "title": "What code looks like when you're blind",
+        "discussion_url": "https://news.ycombinator.com/item?id=50965110",
+        "score": 375,
+        "comments": 42,
+        "created_at": "2026-12-19T14:10:05Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "status": 200,
+      "title": "What code looks like when you're blind – quin.fyi",
+      "description": "I write code in Notepad2, listen to it at about 910 words a minute, and picture it in a variety of braille that I'm pretty sure I made up.",
+      "og_image": "",
+      "favicon": "https://quin.fyi/favicon.ico",
+      "text_excerpt": "quin.fyi Home Posts Software What code looks like when you're blind December 18, 2026 Someone on Lobsters suggested I write a post about my programming setup, in the thread about how I rewrote Paperback in Rust. I'm completely blind, and I suspect they were expecting something a little more interesting than Notepad2 and a command prompt. I got as far as explaining how I have my screen reader configured before it occurred to me that I'd spent a fair bit of time thinking about what code sounds like and very little thinking about what it looks like. Which is a shame, because it turns out I have some fairly strong opinions about what it looks like for someone who's never seen a line of it. What I hear Here's a line of C++ from that post. data->doc = doc.get(); On Windows I use NVDA with a speech synthesizer called Eloquence, at about 910 words a minute and a pitch of 55, a little lower than most people seem to like it. On the Mac I use VoiceOver with Alex at God knows what rate, but it sounds about the same to me. NVDA has a setting for how much punctuation you want it to read. You can also go in and change the level at which it'll read an individual symbol, and what it'll say when it encounters one. This is the part where I suspect a few of the blind programmers reading this are going to think I'm nuts. I have mine set to \"some\", with one concession to the fact that I write software for a living. I've told it to read braces. Take the get() in that line of C++. I know doc is a std::unique_ptr, I know get is a method, and I've called the damn thing often enough that I don't need to hear \"left paren right paren\" to know how to spell it. My brain fills in the punctuation automagically as I'm reading. If I want to find out what I actually typed, which occasionally bears some resemblance to what I meant to type, I can arrow through it a character at a time. Hearing indentation There's one bit of formatting I do want to hear, and I want to hear it on pretty much every line. T"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.28,
+      "category": "Blog",
+      "category_confidence": 0.7
+    }
+  },
+  {
+    "canonical_url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50965083",
+        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "discussion_url": "https://news.ycombinator.com/item?id=50965083",
+        "score": 2470,
+        "comments": 831,
+        "created_at": "2026-12-19T14:06:24Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/mark_k/status/2134189805395120497",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.46,
+      "category": "Social Networking",
+      "category_confidence": 0.62
+    }
+  },
+  {
+    "canonical_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50964854",
+        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "discussion_url": "https://news.ycombinator.com/item?id=50964854",
+        "score": 337,
+        "comments": 216,
+        "created_at": "2026-12-19T13:39:22Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "status": 200,
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "description": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+      "og_image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
+      "favicon": "https://media.npr.org/chrome/favicon/favicon-180x180.png",
+      "text_excerpt": "Accessibility links Skip to main content Keyboard shortcuts for audio player NEWSLETTERS NPR SHOP GET NPR+ NEWS CULTURE MUSIC PODCASTS & SHOWS SEARCH ARTIFICIAL INTELLIGENCE Former employees say OpenAI and Anthropic prioritized winning over safety DECEMBER 19, 20265:00 AM ET By Huo Jingnan In lawsuit filings, former employees of OpenAI and Anthropic detailed how company leadership relaxed their safety commitments. From left to right, Mrinank Sharma, Mikita Balesni, and Jeff Wu. Sharma worked at Anthropic, Balesni worked at OpenAI and Wu worked at both Anthropic and OpenAI. Courtesy of Mrinank Sharma and Jeff Wu. Screengrab from NPR's Machine Gods. About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, according to one former Anthropic employee. Specifically, the company dropped commitments to guard against threats from \"sophisticated\" actors and only focused on \"basic\" insider risks tied to theft of its AI models. According to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company \"barely managed\" to meet the security standard for Opus 4's release and that security \"is being held together with bobby pins and duct tape.\" He also wrote the safety standard was interpreted \"in the direction of easier to meet.\" Sponsor Message ARTIFICIAL INTELLIGENCE States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks The timing of loosening standards and Amodei's communications was revealed in a declaration by Mrinank Sharma, a machine learning researcher who resigned from Anthropic earlier this year. In a lawsuit four state attorneys general filed mid-December against major AI companies in the U.S. and China, the plaintiffs included sworn declarations from over a dozen practitioners and researchers in the AI field, including Sharma. In his statement, Sharma added that even"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.51,
+      "category": "News",
+      "category_confidence": 0.92
+    }
+  },
+  {
+    "canonical_url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+    "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50964784",
+        "title": "The wastefulness of tech",
+        "discussion_url": "https://news.ycombinator.com/item?id=50964784",
+        "score": 438,
+        "comments": 294,
+        "created_at": "2026-12-19T13:30:02Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "status": 200,
+      "title": "The wastefulness of tech",
+      "description": "I still own an iPhone 8, and this pisses everyone off for some reason. Every time I pull it out, I get teased about it from friends who wonder why I haven't ...",
+      "og_image": "https://bearblog.dev/static/og-image.png",
+      "favicon": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='.9em'%20font-size='90'%3E💙%3C/text%3E%3C/svg%3E",
+      "text_excerpt": "Tadaima. HOME BLOG The wastefulness of tech December 18, 2026 I still own an iPhone 8, and this pisses everyone off for some reason. Every time I pull it out, I get teased about it from friends who wonder why I haven't replaced it yet. \"Isn't it broken?\" they ask. \"Doesn't it overheat? Just buy a new one.\" To be honest, even I'm shocked at how long I've owned this phone. As a klutzy person, I drop my phone often, usually shattering the screen and forcing myself to get a new one. My At&T plan used to offer free upgrades, and that was how I got all my other iPhones. But recently I walked into an At&T store and they told me they didn't do that anymore and to \"go to Amazon\" if I wanted a new phone. That was my first time realizing a new iPhone costs like $500! Call me old school, but a phone should never cost the same as a laptop. I didn't want to pay that much for a phone, so I decided to just hold on to my current one until it inevitably broke and then switch to an Android. But here's the thing: the phone refuses to break. I've dropped it about a hundred times, but the screen is still pristine. The battery does suck, and the phone does get really hot when running heavy apps, but besides that, it works fine. I'm not a heavy phone user anyway. I really only use it to text and send/read email. I'm not addicted to any apps besides maybe Reddit. Why replace something if it still works? I once watched a YouTube video from a Mexican girl describing her life in America (she was a student living with an American family). In the video, she talked about cultural differences between her country and the US. She said one of the things that shocked her the most was Americans' consumerism. Our homes are full of so much stuff, and we don't even use or keep most of them for very long. She said in her culture, you only buy necessities and then hold on to them until they break. I thought that was interesting cause I've always felt that way about my culture, how it pressures you to keep u"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.05,
+      "category": "Blog",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50961166",
+        "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+        "discussion_url": "https://news.ycombinator.com/item?id=50961166",
+        "score": 346,
+        "comments": 171,
+        "created_at": "2026-12-19T03:48:35Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "status": 200,
+      "title": "Woman experienced ‘hibernation-like’ state in winter for more than 30 years",
+      "description": "Scientists investigate patient who became torpid every winter and displayed traits found in hibernating animals",
+      "og_image": "https://i.guim.co.uk/img/media/652abcb5277443047b8e6d4984f4270d8ad05853/1506_114_3718_2976/master/3718.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8c053abd31b60e081b0b4d0a62870568",
+      "favicon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg",
+      "text_excerpt": "Skip to main content Skip to navigation Support the Guardian Fund the free press Support us Print subscriptions Newsletters Sign in US The Guardian - Back to home The Guardian News Opinion Sport Culture Lifestyle Show more US news US politics Midterms 2026 World Climate crisis Middle East Ukraine US immigration Soccer Business Environment Tech Science Newsletters The Filter Wellness View image in fullscreen The woman’s body temperature sometimes fell to 31C but she recovered without complications. Photograph: Rafia Elias/Getty Images/Guardian Design Weatherwatch Medical research Woman experienced ‘hibernation-like’ state in winter for more than 30 years Scientists investigate patient who became torpid every winter and displayed traits found in hibernating animals David Hambling Fri 18 Dec 2026 01.00 EST Share Prefer the Guardian on Google I n winter many animals go into hibernation, a state of reduced metabolic activity with markedly low body temperature. This adaptation helps them survive the cold weather and reduced food supply. As a rule primates, including humans, do not hibernate. This is why a recent finding by the Amsterdam University Medical Centre was so remarkable. Chun-Xia Yi, an associate professor, reported a case in which a patient became torpid every winter throughout her adult life, which Yi termed a “hibernation-like syndrome”. “She had experienced recurrent episodes of hypothermia and reduced activity during winter for more than 30 years,” said Yi. In these episodes the patient’s body temperature sometimes fell to 31C (87.8F). This would cause organ failure and death in most people, but the patient repeatedly recovered without complications. She died at 57 from pneumonia not related to the hibernation syndrome. A postmortem showed low levels of a chemical called synaptophysin in the patient’s hypothalamus, which is also found in hibernating animals. Yi’s team is now sequencing the patient’s genome to investigate whether a mutation caused the syndro"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.47,
+      "category": "Science",
+      "category_confidence": 0.88
+    }
+  },
+  {
+    "canonical_url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50961089",
+        "title": "Gitlab.com now supports post-quantum SSH keys",
+        "discussion_url": "https://news.ycombinator.com/item?id=50961089",
+        "score": 301,
+        "comments": 42,
+        "created_at": "2026-12-19T03:32:27Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "status": 200,
+      "title": "GitLab.com now supports post-quantum SSH keys",
+      "description": "Learn how to protect Git over SSH from future quantum attacks with ML-DSA keys on GitLab.com.",
+      "og_image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1797628723/n3zdgzfbw4lxqskgkewj.png",
+      "favicon": "https://about.gitlab.com/images/ico/favicon.ico",
+      "text_excerpt": "GitLab.com now supports post-quantum SSH keys Platform Solutions Pricing Resources Company Contact us Request a demo Get free trial Sign in GitLab Orbit is generally available. Increase agent accuracy and lower token cost Read the announcement GitLab Blog Blog categories Blog Security GitLab.com now supports post-quantum SSH keys Learn how to protect Git over SSH from future quantum attacks with ML-DSA keys on GitLab.com. Stan Hu DECEMBER 18, 2026 GitLab.com now supports post-quantum SSH keys. With OpenSSH 10.6 or later, every part of the SSH connection you use to push and pull code can now resist attacks from future quantum computers. This article explains what changed, why it matters, and how to add a new key in about five minutes. Why post-quantum SSH matters Most SSH keys today use RSA, ECDSA, or Ed25519. Their security rests on math problems that a large enough quantum computer could solve. Such a computer doesn't exist yet, but security agencies are telling organizations to plan for one now. In December 2026, the U.S. National Security Agency told organizations to list where they use SSH and move off these older algorithms. SSH keys matter here because your public key is public. Anyone can download the public SSH keys of a GitLab user from https://gitlab.com/<username>.keys. With a quantum computer, an attacker could use a classical public key to work out the private key, and then push code as you. A post-quantum key removes that risk. What GitLab.com supports An SSH connection has three parts that use public-key cryptography. With OpenSSH 10.6 or later, all three can now be post-quantum on GitLab.com: Part What it protects Post-quantum algorithm Key exchange Keeps your session private, even from someone who records it today and decrypts it later mlkem768x25519-sha256 Host key Proves you are talking to GitLab.com ssh-mldsa44-ed25519 Your SSH key Proves to GitLab.com that you are you ssh-mldsa44-ed25519 Each algorithm is a hybrid. It pairs a new post-quantum al"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.26,
+      "category": "Developer Tools",
+      "category_confidence": 0.4
+    }
+  },
+  {
+    "canonical_url": "https://arxiv.org/abs/2612.28930",
+    "url": "https://arxiv.org/abs/2612.28930",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50958326",
+        "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+        "discussion_url": "https://news.ycombinator.com/item?id=50958326",
+        "score": 108,
+        "comments": 13,
+        "created_at": "2026-12-18T22:32:29Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://arxiv.org/abs/2612.28930",
+      "status": 200,
+      "title": "Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Prediction on One CPU Core",
+      "description": "We ask how accurate a next-token predictor can be when it may spend at most one millisecond per token on a single CPU core. Our answer is a hybrid of two memories and a very small neural network. The first memory is a decision tree over the four preceding tokens. The second is a nearest-neighbour search over 83.7 million hidden states of a frozen 14-million-parameter transformer, each stored with the token that followed it. The transformer's output layer is applied only to the few dozen candidate tokens that the memories propose. Timed end to end on one core, the hybrid predicts the next token with an accuracy of 0.333 at 0.76 ms and 48 mJ per token. The same transformer run as a plain language model reaches 0.251 at 1.19 ms and 74 mJ; a model five times its size reaches 0.295 at 7.8 ms. Restricting that transformer's output layer with a trained screening model is faster still, 0.42 ms, but cannot be more accurate than the plain model (0.247). Dropping the millisecond bar, hybrids around larger encoders reach 0.351 at 1.6 ms and 0.366 at 4.5 ms, each more accurate, faster and cheaper in energy than its own encoder. Accuracy grows steadily with the amount of text in the memories while time per token stays flat. The gain does not carry over to benchmarks of grammatical knowledge or text inference, where the hybrid follows its encoder; we report these limits alongside the gains.",
+      "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+      "text_excerpt": "Skip to main content Search Submit Donate Log in Computer Science > Computation and Language [Submitted on 17 Dec 2026] Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Prediction on One CPU Core Antal van den Bosch We ask how accurate a next-token predictor can be when it may spend at most one millisecond per token on a single CPU core. Our answer is a hybrid of two memories and a very small neural network. The first memory is a decision tree over the four preceding tokens. The second is a nearest-neighbour search over 83.7 million hidden states of a frozen 14-million-parameter transformer, each stored with the token that followed it. The transformer's output layer is applied only to the few dozen candidate tokens that the memories propose. Timed end to end on one core, the hybrid predicts the next token with an accuracy of 0.333 at 0.76 ms and 48 mJ per token. The same transformer run as a plain language model reaches 0.251 at 1.19 ms and 74 mJ; a model five times its size reaches 0.295 at 7.8 ms. Restricting that transformer's output layer with a trained screening model is faster still, 0.42 ms, but cannot be more accurate than the plain model (0.247). Dropping the millisecond bar, hybrids around larger encoders reach 0.351 at 1.6 ms and 0.366 at 4.5 ms, each more accurate, faster and cheaper in energy than its own encoder. Accuracy grows steadily with the amount of text in the memories while time per token stays flat. The gain does not carry over to benchmarks of grammatical knowledge or text inference, where the hybrid follows its encoder; we report these limits alongside the gains. Comments: 13 pages, 2 figures Subjects: Computation and Language (cs.CL) ACM classes: I.2.7 Cite as: arXiv:2612.28930 [cs.CL] (or arXiv:2612.28930v1 [cs.CL] for this version) https://doi.org/10.48550/arXiv.2612.28930 Focus to learn more Submission history From: Antal Van Den Bosch [view email] [v1] Thu, 17 Dec 2026 15:31:15 UTC (40 KB) Access Paper: View PDF "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.31,
+      "category": "Research",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://postcards.olup.me/windward-point",
+    "url": "https://postcards.olup.me/windward-point",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50958165",
+        "title": "Digital Watercolors Postcards",
+        "discussion_url": "https://news.ycombinator.com/item?id=50958165",
+        "score": 124,
+        "comments": 10,
+        "created_at": "2026-12-18T22:19:41Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Windward Point · Postcards"
+      }
+    ],
+    "page": {
+      "final_url": "https://postcards.olup.me/windward-point",
+      "status": 200,
+      "title": "Windward Point · Postcards",
+      "description": "",
+      "og_image": "",
+      "favicon": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22-5%20-5%2056%2056%22%3E%3Crect%20x%3D%22-5%22%20y%3D%22-5%22%20width%3D%2256%22%20height%3D%2256%22%20rx%3D%2213%22%20fill%3D%22%23163b53%22%2F%3E%3Cg%20stroke%3D%22%23fffef7%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20fill%3D%22none%22%3E%0A%3Cpath%20d%3D%22M12%2025a11%2011%200%201%201%2022%200%20M23%203v4m-10-1%202%203.5M5%2014l3.5%202M2%2023h4m34%200h4m-7-7%203.5-2m-10-4.5%202-3.5%22%3E%3C%2Fpath%3E%0A%3Cpath%20d%3D%22M3%2029q4-3%208-1t8%200%208%200%208%200%208%200M6%2035q2-2%206-1t7%200%208%200%208%200%205%200M13%2040q3%201%206%200t8%200%206%200%22%3E%3C%2Fpath%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+      "text_excerpt": "Windward Point More projects"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.11,
+      "category": "Art & Design",
+      "category_confidence": 0.83
+    }
+  },
+  {
+    "canonical_url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50955613",
+        "title": "City Wikis could make the internet kinda fun again",
+        "discussion_url": "https://news.ycombinator.com/item?id=50955613",
+        "score": 286,
+        "comments": 101,
+        "created_at": "2026-12-18T18:47:10Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "status": 200,
+      "title": "I think City Wikis could make the internet kinda fun again",
+      "description": "Hear me out. What if there was something kinda like Wikipedia, but for all the little things in [New York City]? You might be wondering what the heck would go on a “city wiki” that isn’t just on Wikipedia already. This is an extremely good question, and to answer it, I need to tell you about the greatest city wiki of all time.",
+      "og_image": "https://weirdgloop.org/images/Weird%20Gloop%20square%20logo.png",
+      "favicon": "https://weirdgloop.org/favicon.ico",
+      "text_excerpt": "← Blog I think City Wikis could make the internet kinda fun again 18 December 2026 · cookmeplox (Jonathan Lee) Hear me out. What if there was something kinda like Wikipedia, but for all the little things in [New York City]? You might be wondering what the heck would go on a “city wiki” that isn’t just on Wikipedia already. This is an extremely good question, and to answer it, I need to tell you about the greatest city wiki of all time. Davis, California! Quirky college town, like 90,000 people. DavisWiki was started by some UC Davis undergrads in 2004, and over the next few years it became (imo) the most wildly successful experiment in online collaboration, ever. At its peak, about 70% of the city’s population visited the site regularly, and like 25,000 Davis residents (a quarter of the population!!) contributed something to the wiki. What did those 25,000 people make? This place had everything… Great pages for every hobby: bird watching, photography, tree climbing Good Ideas for Dates, an excellent page on Dumpster Diving, a “wish list” of things Davis was lacking Every piece of public art, every type of plant, all the potholes, perpetual puddles, cool bathrooms in the city Infrastructure for everyone’s niche interests: the Bee Collective, a Minecraft group… The people running Humans vs. Zombies even kept their rules and scoreboard on the wiki! Local legends and history: the belligerent turkey named “Downtown Tom” that terrorized Davis residents, the $5,000 Pita incident, a list of everything ever banned by the city… They built an actual real-life community! BBQs, concerts(!?) 15,000 pages! Just written by random people living in Davis, for fun. Used by nearly everyone in the city Doesn’t that sound kind of awesome?? When I first heard about DavisWiki, I was struck by how useful this must have been for everyday life there. But city wikis never really took off elsewhere. DavisWiki circa 2004–10 is the only city wiki in the history of the internet (at least that I kn"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.43,
+      "category": "Blog",
+      "category_confidence": 0.94
+    }
+  },
+  {
+    "canonical_url": "https://github.com/drcode/lisperati-1000-diy",
+    "url": "https://github.com/drcode/lisperati-1000-diy",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50952429",
+        "title": "Lisperati 1000 DIY handheld computer (2021)",
+        "discussion_url": "https://news.ycombinator.com/item?id=50952429",
+        "score": 115,
+        "comments": 26,
+        "created_at": "2026-12-18T15:05:23Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/drcode/lisperati-1000-diy",
+      "homepage": "",
+      "description": "DIY Instructions for Building a Lisperati1000 Computer",
+      "topics": [],
+      "stars": 268,
+      "created_at": "2021-04-23T00:55:45Z",
+      "pushed_at": "2021-06-01T15:04:23Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1125?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/drcode/lisperati-1000-diy",
+      "status": 200,
+      "title": "GitHub - drcode/lisperati-1000-diy: DIY Instructions for Building a Lisperati1000 Computer",
+      "description": "DIY Instructions for Building a Lisperati1000 Computer - drcode/lisperati-1000-diy",
+      "og_image": "https://opengraph.githubassets.com/22291c22949e3a71b70052d548c29d2b217f85196a8c4876e9b85fc7a5d8c40a/drcode/lisperati-1000-diy",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up drcode lisperati-1000-diy Repository navigation Code Issues 2 (2) Pull requests Actions Projects Security and quality Insights lisperati-1000-diy Public Notifications Fork11 (11) Star268 (268) main 1 Branch 0 Tags Code Latest commit drcode Merge pull request #1 from arthurgleckler/main 024288f · History 16 Commits Folders and files Name Last commit message Last commit date README.md Fix spelling. all.jpg initial commit boost.jpg initial commit case_cover.png wip case_cover.stl initial commit config.txt wip console-setup wip diagram.png Add files via upload keyboard.jpg initial commit lcd.jpg initial commit lisperati1000.jpg Add files via upload lisperati_chassis.png wip lisperati_chassis.stl initial commit rapi.jpg initial commit vortex.jpg initial commit Repository files navigation README Lisperati 1000 DIY Build Instructions Author: Conrad Barski, CEO of Lisperati Inc. In this How To we're going to build a fully-working Lisperati1000 computer using 3D printed parts and off-the-shelf components. If you would, instead, like to purchase a fully-assembled Lisperati1000 with a milled aluminum chassis, please join the mailing list on our home page to be notified when they become available for purchase. Note: These DIY instructions are provided free of charge, and we do not accept any liability for errors in the instructions. They are provided without support. Printing the Chassis It is best to print the chassis using a higher-temperature plastic, such as PETG or ABS. This is because PLA plastic (the most popular plastic for 3D printing) tends to deform in a year or two, if placed under stress. Also, if you ever leave your computer in a hot car, the PLA version can actually begin to melt under those conditions. The chassis consists of two parts, the main body and the compartment cover. Here are the STL files: lisperati_chassis.stl case_cover.stl The largest dimension"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.64,
+      "category": "Engineering",
+      "category_confidence": 0.7
+    }
+  },
+  {
+    "canonical_url": "https://mylesmarino.com/posts/ibm",
+    "url": "https://mylesmarino.com/posts/ibm",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The Missing IBM Slides"
+      }
+    ],
+    "page": {
+      "final_url": "https://mylesmarino.com/posts/ibm",
+      "status": 200,
+      "title": "The Missing IBM Slides",
+      "description": "The famous IBM accountability slide has a setup page almost nobody has seen. Here is the reconstructed binder.",
+      "og_image": "https://mylesmarino.com/files/og/ibm.png",
+      "favicon": "https://mylesmarino.com/icon.png",
+      "text_excerpt": "home writing December 13, 2026 Copy link The Missing IBM Slides The slides: Best guess · With brackets · Original photos In 1979, someone at IBM made a training slide that read “A computer can never be held accountable, therefore a computer must never make a management decision.” In the age of AI, it has become one of the most-shared images in tech. For years, only three photos of the binder were public. In each one, the pages behind it show through the paper. A HUNGRY MOUTH, on cohost, flipped one photo and found the setup for the famous slide: THE COMPUTER MANDATE AUTHORITY WHATEVER AUTHORITY IS GRANTED IT BY THE SOCIAL ENVIRONMENT WITHIN WHICH IT OPERATES RESPONSIBILITY TO PERFORM AS PRE-DIRECTED BY THE PROGRAMMER WHENEVER INSTRUCTED TO DO SO ACCOUNTABILITY NONE WHATSOEVER This week, @bumblebike posted photos of the opening slides. They add new slides and correct some old readings. Take this line from Penalties: A MANDATE WITHOUT ACCOUNTABILITY IS AN […] FORM OF SUICIDE For years, people guessed the missing word was “INSTANT.” The new photo shows the full slide. The word is ELEGANT. I recovered more. My favorite find is the Affecter Hierarchy. Here it is, from photo to reconstruction: THE AFFECTER HIERARCHY FEELINGS OF LACK OF RECOURSE LOSS OF HUMAN CONTACT REMOVAL OF FORMERLY AVAILABLE INFORMATION OR SERVICE INCONVENIENCE IN DOING SOMETHING … And here’s another. Companies trying to “refound” themselves around AI should internalize this. Rebuilding a system is not a one-time event: IN THE ITERATIVE WORLD THE PROJECT NEVER ENDS BECAUSE THE SYSTEM NEVER STOPS CHANGING AND GROWING BECAUSE THE SYSTEM IS A MODEL OF THE ORGANIZATION AND THE ORGANIZATION NEVER STOPS CHANGING AND GROWING Here are the slides: best guess, with brackets and original photos. I hope you enjoy them. §The Originals All originals come from @bumblebike. They posted three binder photos in 2017 and 2019, then lost the binder in a flood. In December 2026 they posted Penalties and the three opening s"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.14,
+      "category": "Blog",
+      "category_confidence": 0.74
+    }
+  },
+  {
+    "canonical_url": "https://fmhy.net/",
+    "url": "https://fmhy.net/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Welcome • freemediaheckyeah"
+      }
+    ],
+    "page": {
+      "final_url": "https://fmhy.net/",
+      "status": 200,
+      "title": "Welcome",
+      "description": "The largest collection of free stuff on the internet!",
+      "og_image": "https://fmhy.net/__og_image__/og.webp",
+      "favicon": "https://fmhy.net/fmhy.ico",
+      "text_excerpt": "Skip to content FMHY Search K Main Navigation 📚 Beginners Guide 📑 Changelog 🛠️ Tools ➕ More December Updates ❄️ freemediaheckyeah The largest collection of free stuff on the internet! See Beginners Guide Posts Contribute Discord Or browse these pages Adblocking / Privacy Learn how to block ads, trackers and other nasty things. Artificial Intelligence Explore the world of AI and machine learning. Streaming Stream, download, torrent and binge all your favourite movies and shows! Listening Stream, download and torrent songs, podcasts and more! Gaming Download and play all your favourite games or emulate some old but gold ones! Reading Whether you're a bookworm, otaku or comic book fan, you'll be able to find your favourite pieces of literature here! Downloading Download all your favourite software, movies, shows, music, games and more! Torrenting Download your favourite media using the BitTorrent protocol. Educational Educational content for all ages. Android / iOS All forms of content for Android and iOS. Linux / macOS The $HOME of Linux and macOS. Non-English Content in languages other than English. Miscellaneous Various topics like food, travel, news, shopping, fun sites and more! Made with ❤ (rev: e9f7f5b1) © 2026, Estd 2018. This site does not host any files."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.07,
+      "category": "Reference & Search",
+      "category_confidence": 0.71
+    }
+  },
+  {
+    "canonical_url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html?unlocked_article_code=1.Y1E.AaK2.anhQ-6bECVFC",
+    "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html?unlocked_article_code=1.Y1E.AaK2.anhQ-6bECVFC",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened. (Gift Article)"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html?unlocked_article_code=1.Y1E.AaK2.anhQ-6bECVFC",
+      "status": 403,
+      "title": "nytimes.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.nytimes.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.6,
+      "category": "News",
+      "category_confidence": 0.55
+    }
+  },
+  {
+    "canonical_url": "https://red.artemislena.eu/r/Nightshift/comments/1p93sfs/just_came_back_from_the_doctors_and_i_have_bad/",
+    "url": "https://red.artemislena.eu/r/Nightshift/comments/1p93sfs/just_came_back_from_the_doctors_and_i_have_bad/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Just came back from the doctor's and I have bad news.... - r/Nightshift"
+      }
+    ],
+    "page": {
+      "final_url": "https://red.artemislena.eu/r/Nightshift/comments/1p93sfs/just_came_back_from_the_doctors_and_i_have_bad/",
+      "status": 200,
+      "title": "Just came back from the doctor's and I have bad news.... - r/Nightshift",
+      "description": "View on Redlib, an alternative private front-end to Reddit.",
+      "og_image": "",
+      "favicon": "https://red.artemislena.eu/touch-icon-iphone.png",
+      "text_excerpt": "redlib. Feeds in /r/Nightshift reddit settings r/Nightshift • u/[deleted] • Nov 28 '25 Just came back from the doctor's and I have bad news.... Not rage bait, this is from the heart. I'm 48 this year and I've been doing nights since 1995, on and off but the more pressing thing is, my diet has been piss poor as well as my sleep regiment. I've never had trouble with memory until about 2-3 years ago when it started getting really bad with numbers mostly. Reading a string of numbers for work became a challenge and required going back again and again. As a night worker, we tend to chalk it up to being tired and within margin of acceptance, whatever that means, but I decided to see my doctor and get properly diagnosed. Turns out the part of my brain that is responsible for memory, has shrunk, only slightly but definitely cause for concern. I get 3-4 hours most days. This has been my norm for several years now but it has affected facets of my daily life like doing tasks at home or driving which can be dangerous. If you're in this category of living life on the edge, gaming, doom scrolling, caffeine to push through the night, consider real tangible rest over all else. Maybe nights isn't for you after all. Stories like mine aren't uncommon and likely some people might even be suffering the same thing without realizing it. Talk to your doctor, get a CT scan and make informed decisions. I know for me this realization will definitely change my habits. It's like being told you have cancer or aids. It's \"might\" also be a form of dementia. Still waiting for some other tests to confirm or disconfirm. 233 permalink reddit share 98% Upvoted 43 comments sorted by Confidence Top New Controversial Old 1 u/Silly-Ambassador5306 29d ago Like for me despite facing serious drawbacks from such routines, I still don't fully oppose the idea of working night shifts. Mostly people here seem to understand quite well how to deal with such lifestyle but honestly the only reason someone's is going fo"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.32,
+      "category": "Community",
+      "category_confidence": 0.74
+    }
+  },
+  {
+    "canonical_url": "https://news.ycombinator.com/item?id=50903730",
+    "url": "https://news.ycombinator.com/item?id=50903730",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "I love apl and tacit programming [video] | hacker news"
+      }
+    ],
+    "page": {
+      "final_url": "https://news.ycombinator.com/item?id=50903730",
+      "status": 429,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://news.ycombinator.com/favicon.ico",
+      "text_excerpt": "Sorry."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.47,
+      "category": "Software Engineering",
+      "category_confidence": 0.33
+    }
+  },
+  {
+    "canonical_url": "https://tellme.tokyo/post/2026/12/16/rex/",
+    "url": "https://tellme.tokyo/post/2026/12/16/rex/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Rex というターミナルが最高だった | tellme.tokyo"
+      }
+    ],
+    "page": {
+      "final_url": "https://tellme.tokyo/post/2026/12/16/rex/",
+      "status": 200,
+      "title": "Rex というターミナルが最高だった",
+      "description": "メインのターミナルを Rex に替えた。サーバーとクライアントに分かれた作りで、Mac からも iPhone からも Claude Code からも同じセッションを触れる。Herdr から乗り換えて分かった良さと、worktree を Lua で補った話。",
+      "og_image": "https://tellme.tokyo/og.png",
+      "favicon": "https://tellme.tokyo/favicon.svg",
+      "text_excerpt": "tellme.tokyo Rex というターミナルが最高だった 2026-12-16 メインのターミナルを Rex にした。これまでの SWE 人生で、メインのツールをここまで頻繁に入れ替えたことはなかった。ただ、ここ2年くらいは落ち着きなく変わってきた。 時期 ツール 2024年12月〜 Ghostty のタブとペイン、一時期 cmux も併用 2026年7月〜 Ghostty はタブ1つにして、その中の Herdr1 でペインやワークスペースを分ける 2026年12月〜 Rex のタブとペイン Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。それが変わったのは、12月3日に iPhone と iPad のアプリが 1.0 として出てから。 今回の記事では、Rex に移行して良かったところと、気になったところを書いてみる。 Rex はあくまでターミナル 最近は、Orca、Paseo、T3 Code のように、coding agent を組み込んだ GUI のアプリがいくつも出てきている。エージェントとの会話や差分、worktree がアプリの画面に並んでいて、エージェントを動かすこと自体がアプリの機能になっている。 Rex はそういうものではない。Claude Code も Codex も、ほかのコマンドと同じくターミナルの中で動くプログラムの1つで、Rex がエージェントを抱えているわけではない。Paseo や T3 Code も、手元で動くサーバーにデスクトップやモバイルのアプリがつながる作りで、骨組みは Rex とよく似ている。違うのは軸足に置いているもので、あちらはエージェント、Rex はターミナルを置いている。 Rex は、Ghostty の中核である libghostty を使ったネイティブのターミナルアプリと、tmux のようなマルチプレクサを1つにしたもの。作っているのは Ghostty の作者の Mitchell Hashimoto たちの Superlogical という会社で、無料で使える。 普通のターミナルとして使う分には、タブを開いてペインを割るだけで、特別なことは何もない。違うのは中身の作りで、Rex はサーバーとクライアントに分かれている。シェルとその中で動くプログラムはサーバーが持っていて、画面とスクロールバックもサーバーが覚えている。アプリはサーバーにつないで、それを表示しているだけ。Mac のアプリを入れると、サーバーも Mac の上で勝手に動く。 なので、アプリを ⌘Q で終了してもシェルは止まらない。Claude Code に長い作業を頼んだまま ⌘Q しても、次に開いたときには同じ画面の続きから見られる。tmux の attach / detach をターミナルアプリそのものがやっている、と考えると分かりやすい。 用語は少しだけ独特で、こう対応している。 Rex よく言う呼び方 session 作業のまとまり（たとえば1つのプロジェクト） window セッションの中のタブ block タブの中のペイン rex CLI と skill は何のためにあるか Rex には rex という CLI が入っていて、アプリでできることのほとんどをコマンドから操作できる（正直なところ、最初はターミナルアプリを CLI で操作して何がうれしいのかと思っていた。人がアプリを触れば済むじゃないかと。これは後で考えを改めることになる）。 できることは、ざっくり以下のとおり。 分類 コマンド できること 作業の場所 rex new, rex window new, rex split セッション、タブ、ペインを作る 実行と入力 rex run, rex send, rex send-key 新しいタブやペインでコマンドを動かす、文字やキーを送る 読み取り rex capture, rex events, rex wait 画面とスクロールバックを読む、イベントを流す、終わるのを待つ レイアウト rex focus, rex zoom, rex move, rex resize ペインの移動や拡大 別のマシン rex -S HOST ..., rex cp, rex forward 別のマシンのサーバーで同じことをする、ファイルのコピー、ポートの転送 アプリの操作 rex -C CLIENT do ..., rex open つながっているアプリに画面を切り替えさせる、URL やファイルを開かせる その他 rex api, rex do サーバーの API を直接呼ぶ、Lua のスク"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.92,
+      "category": "Developer Tools",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://xahidex.com/blog/pgvector-in-production",
+    "url": "https://xahidex.com/blog/pgvector-in-production",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "pgvector in Production: What Nobody Tells You — Jahidul Islam"
+      }
+    ],
+    "page": {
+      "final_url": "https://xahidex.com/blog/pgvector-in-production",
+      "status": 200,
+      "title": "pgvector in Production: What Nobody Tells You — Jahidul Islam",
+      "description": "I've run pgvector in production across multiple real projects. Here are the hard-earned lessons nobody puts in their README, from index tradeoffs and embedding lock-in to Supabase gotchas and similarity threshold calibration.",
+      "og_image": "https://xahidex.com/blog/pgvector-in-production/opengraph-image?f18d7c01d9c005bb",
+      "favicon": "https://xahidex.com/favicon.ico",
+      "text_excerpt": "Skip to content Jahid XAHIDEX.COM About Blog Guides Dashboard pgvector in Production: What Nobody Tells You 11 min left Search ⌘K ON THIS PAGE 15 SECTIONS The index decision you make without realising it IVFFlat: clusters that freeze at build time HNSW: the better default for most production workloads The quick decision rule Embedding model choice locks you in more than you think Similarity scores are not universal — you have to calibrate yours Supabase-specific realities that the docs underplay RLS interacts with vector search in ways that can surprise you The connection pooler affects concurrent embedding jobs The match_documents function pattern that actually works The two-pass retrieval pattern for better precision When pgvector is not the right tool The schema I actually use Observability: know when things go wrong before your users do The honest verdict Back to blog BLOG pgvector in Production: What Nobody Tells You Jahidul Islam 12 August 2026 11 min · 3,690 views Every pgvector tutorial opens the same way. You CREATE EXTENSION vector, define a column, insert some embeddings, run a cosine distance query, and the demo works beautifully. The README looks friendly. The benchmarks look fast. You ship it. Then production happens. I’ve shipped pgvector into production on more than one real project. One of them is this site — xahidex.com/ai runs a RAG assistant that actually answers questions using vector search over real content, not a toy dataset. The other projects I can not name, but the lessons from all of them are the same. This post is not another “what is pgvector” walkthrough. It is the collection of things I wish someone had told me before I hit them in production. Some of these are pgvector-specific. Some are about the broader RAG pipeline that pgvector lives inside. All of them cost real time to learn. The index decision you make without realising it When you first add pgvector to a table, you probably add an index. The docs show IVFFlat. You copy it, se"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.08,
+      "category": "Software Engineering",
+      "category_confidence": 0.69
+    },
+    "screenshot": "shots/2026/12-20/xahidex-com-blog-pgvector-in-production.jpg"
+  },
+  {
+    "canonical_url": "https://x.com/eladgil/status/2133665154470683001",
+    "url": "https://x.com/eladgil/status/2133665154470683001",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "(7) Elad Gil on X: \"AI 10X acceleration in 2027 \" / X"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/eladgil/status/2133665154470683001",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.54,
+      "category": "Social Networking",
+      "category_confidence": 0.79
+    }
+  },
+  {
+    "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "You can use Claude to dictate text in other apps and websites now | The Verge"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "status": 200,
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "description": "Have Claude do the typing for you.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "favicon": "https://www.theverge.com/static-assets/icons/favicon.ico",
+      "text_excerpt": "SKIP TO MAIN CONTENT The homepage SUBSCRIBE SIGN IN Tech Reviews Science Entertainment AI Policy You can use Claude to dictate text in other apps and websites now 14 AI NEWS ANTHROPIC You can use Claude to dictate text in other apps and websites now Claude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app.﻿ by Stevie Bonifield Dec 17, 2026, 6:12 PM UTC 14 14 Comments (All New) Image: Anthropic Stevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI. A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude’s settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in “almost any” other app or website, except for terminals or password fields. It’s available now for Free, Pro, Max, and Ultra users. Anthropic says it won’t store audio from quick write or use what you dictate to train its AI models: “Quick write only listens while you hold the shortcut and it doesn’t take screenshots. If Claude needs to read text in your window that you haven’t selected, it asks first, unless you’ve chosen to always allow it for that app or site. Your audio isn’t stored, but your requests and cleaned-up dictations are saved as text. What you dictate or ask isn’t used to train our models unless it’s flagged for safety review.” Anthropic is also launching live translation in beta on the Claude iOS and Android apps for Pro, Max, and Ultra users. It translates out loud, with support for the same languag"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.36,
+      "category": "News",
+      "category_confidence": 0.53
+    }
+  },
+  {
+    "canonical_url": "https://www.theintrinsicperspective.com/p/why-i-changed-my-mind-about-tutoring",
+    "url": "https://www.theintrinsicperspective.com/p/why-i-changed-my-mind-about-tutoring",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "(1) Why I changed my mind about tutoring - by Erik Hoel"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theintrinsicperspective.com/p/why-i-changed-my-mind-about-tutoring",
+      "status": 200,
+      "title": "Why I changed my mind about tutoring",
+      "description": "Told via Alpha school vs. one of the best public schools in the country",
+      "og_image": "https://substackcdn.com/image/fetch/$s_!MLv6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6cd9958b-2529-4897-aa50-e40ca97fc96a_1200x630.png",
+      "favicon": "https://substackcdn.com/image/fetch/$s_!1W9e!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F015b6086-b08b-48a7-8bab-57eb862e698b%2Ffavicon.ico",
+      "text_excerpt": "The Intrinsic Perspective Subscribe Sign in Why I changed my mind about tutoring Told via Alpha School vs. one of the best public schools in the country ERIK HOEL DEC 17, 2026 ∙ PAID 73 17 11 Share Almost half a decade ago I wrote an essay, “Why we stopped making Einsteins.” It helped kick off a larger trend of people taking tutoring seriously as a method of education. For example, the now-popular Alpha School pursues tutoring via AI (or educational apps), and their co-founder MacKenzie Price just last year referenced my essay explicitly to justify the Alpha School model. It’s certainly one of my better ones. It traces the decline of genius to the decline of one-on-one tutoring wherein older and experienced thinkers worked closely with impressionable youth (even Oxford and Cambridge spent decades run almost entirely on tutoring, not classroom lectures). From Logicomix So why, and what, have I changed my mind about? Well, it was always possible to read that essay as a cry for a return to one-on-one tutoring as the primary method of education today. And about that—about replacing traditional modern school wholesale, in its entirety—I increasingly have my doubts. This is simply because whenever someone asks: “What’s the best method of education?” the answer will change depending on this further question: “In what world are you asking?” In a world of rich social and familial ties, one-on-one tutoring is a deeply alluring speed-run of education. But in a world of atomized infinite jest social media feeds, is taking the community out of school the right move? In fact, the more I look at pre-college school the more I see a bastion of normalcy—no, a bastion of humanity. It is a rare environment in which outside forces (adults) can comfortably restrict the populace to Amish-like rules (no smartphones, in-person activities, etc.). Such constructed environments don’t exist in the “real world,” where almost everyone increasingly relies on AI to think for them. This shifts the p"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.29,
+      "category": "Blog",
+      "category_confidence": 0.5
+    }
+  },
+  {
+    "canonical_url": "https://ivysly.com/blog/i-give-up-on-games",
+    "url": "https://ivysly.com/blog/i-give-up-on-games",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "i give up on games"
+      }
+    ],
+    "page": {
+      "final_url": "https://ivysly.com/blog/i-give-up-on-games",
+      "status": 200,
+      "title": "i give up on games",
+      "description": "sorry this post is kind of a mess. there are some things i don’t address that you probably wish i did. i am just getting my feelings out on the page. maybe i’ll clean it up later. maybe i won’t even...",
+      "og_image": "https://ivysly.com/theme/images/card.png",
+      "favicon": "https://ivysly.com/theme/images/apple-touch-icon.png",
+      "text_excerpt": "games music blog dreams misc about i give up on games << 17 Dec 2026 sorry this post is kind of a mess. there are some things i don’t address that you probably wish i did. i am just getting my feelings out on the page. maybe i’ll clean it up later. maybe i won’t even feel this way tomorrow. I’m kind of posting this also because I know that when I make posts like this, I instantly get the contrarian urge to go back on everything that I said and do the opposite. this post may ironically be what gets me back into making games. anyway: AI has fucked it all up for me. after years of optimism my stance has become harshly negative. i preferred when these models weren’t so good. when they were autocomplete. when i was in control. i really thought that there was a huge potential with AI to be a tool for self empowerment. i still kind of do. as a self learner it is unbelievably good at matching my learning style and helping me understand new concepts, even testing my knowledge—i thought this was the direction we were heading. agentic AI just takes the fun out of it all. now when i try to program anything without ai (and, despite the kinds of things people say, i can still do this just fine) it feels pointless. sure i can still build and debug software on my own. but do you know how discouraging it feels to toil over a bug knowing the whole time that you’re just doing it out of obstinance, out of some abstract love for “the craft”, because all you really have to do to fix it is to spend $20 and have the damn computer do everything for you? conversely, giving in and using it for whatever you don’t feel like programming at the time is its own trap, of course; the more you rely on the thing for code, the more you’re forced to rely on it. it feels like everything is a compromise. one thing I don’t think is discussed enough is that the act of programming a game is really hard to separate from the act of designing it. game design is baked into the structure of the code itself. code "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.11,
+      "category": "Blog",
+      "category_confidence": 0.89
+    }
+  },
+  {
+    "canonical_url": "https://ask.metafilter.com/391413/Making-a-home-smell-nice-on-a-budget",
+    "url": "https://ask.metafilter.com/391413/Making-a-home-smell-nice-on-a-budget",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Making a home smell nice on a budget? - scent AirFreshening GoodSmells | Ask MetaFilter"
+      }
+    ],
+    "page": {
+      "final_url": "https://ask.metafilter.com/391413/Making-a-home-smell-nice-on-a-budget",
+      "status": 200,
+      "title": "Making a home smell nice on a budget?",
+      "description": "Living in a new apartment and the smell is... not the greatest. Not anything particularly wrong, just musty and old. Cheap air fresheners that I have tried smell very chemical-y and obnoxious....",
+      "og_image": "http://cdn.mefi.us/images/askmefi/apple-touch-icon.png",
+      "favicon": "https://ask.metafilter.com/apple-touch-icon.png",
+      "text_excerpt": "Ask MetaFilter querying the hive mind Log In Sign Up MetaFilter AskMeFi FanFare Projects Music Jobs IRL MetaTalk More Search MetaFilter… Home FAQ About Archives Tags Popular Random Making a home smell nice on a budget? December 17, 2026 5:04 PM Subscribe Living in a new apartment and the smell is... not the greatest. Not anything particularly wrong, just musty and old. Cheap air fresheners that I have tried smell very chemical-y and obnoxious. Fancier products are a bit out of my price range for an everyday nice but not strictly necessary purchase. What are some good solutions? I don't just want to cover/get rid of the scent, I want to make the place to smell genuinely nice. On days when I'm baking or cooking a stew with strong aromatic herbs that works very well, but for other days, I would like something cheap, easy(ish), and relatively natural. I am a bit on the fence about scented candles, but if there are some that are long lasting and that really work well, I'd be willing to give things a shot. Some examples of scents I like are lavender and rose, but not generic \"floral\" scents, or something more in the cinnamon or coffee-ish directions. Though that's hardly an exhaustive list and I'm open to trying things! posted by Zalzidrax to Home & Garden (25 answers total) 3 users marked this as a favorite Discover more Computer repair service Internet service provider Join Forums Best answer: Simmer pots! Fill a pot with water. Add citrus slices, cinnamon sticks, flower petals, herbal teas, really anything you like the scent of. Simmer gently, top off the water as it gets low. My favorite for this time of year is oranges and cloves, but literally anything works. Maybe buy/thrift an inexpensive pot to use exclusively for this. posted by donnagirl at 5:07 PM on December 17 [13 favorites] How about (good-quality) incense? Nippon Kodo's 'Morning Star' line is quite nice, easily available, and very inexpensive considering that a little bit goes a long way. A single stick wi"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.37,
+      "category": "Community",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://johnberryhill.com/",
+    "url": "https://johnberryhill.com/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "John Berryhill"
+      }
+    ],
+    "page": {
+      "final_url": "https://johnberryhill.com/",
+      "status": 200,
+      "title": "John Berryhill",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://johnberryhill.com/favicon.ico",
+      "text_excerpt": "John Berryhill, Ph.d., Esq. Patents Copyrights Trademarks Domain Name Issues 1300 MacDade Blvd., Suite 1 Folsom, PA 19033 (610) 565-5601 voice/fax John @ johnberryhill.com"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.4,
+      "category": "Business",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://freebooktranslator.com/zh/",
+    "url": "https://freebooktranslator.com/zh/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "电子书翻译：用 AI 整本翻译 EPUB 和 PDF，免费，保留排版"
+      }
+    ],
+    "page": {
+      "final_url": "https://freebooktranslator.com/zh/",
+      "status": 200,
+      "title": "电子书翻译：用 AI 整本翻译 EPUB 和 PDF，免费，保留排版",
+      "description": "用 AI 把 EPUB 电子书和 PDF 整本翻译成中文或其他 100 多种语言：PDF 保留原版式，EPUB 保留目录和脚注，可出中英双语对照，适合学外语。用 Google 登录送 5 页免费试用，也可以用你自己的 DeepSeek、通义千问、Kimi、OpenAI、Claude、Gemini 等 AI Key。",
+      "og_image": "https://freebooktranslator.com/assets/og.png",
+      "favicon": "https://freebooktranslator.com/assets/icon.svg",
+      "text_excerpt": "View this site in English → × 首页 教程 常见问题 关于 账户 用 AI 把外文书整本翻成中文 EPUB 和 PDF 都行，排版照旧，目录、脚注都在，可以出双语对照。 不用自己的 Key：用 Google 登录，送 5 页免费试用。 拖入书籍，或点击选择 支持 .epub / .pdf AI 接口 懒得配置 API？使用我们的 API！ 模型统一使用最新 Gemini 模型 使用您的自定义 API 填自己的 Key，27 家服务商任选 用 Google 登录 新账号送 5 页，之后按用量扣费，一页约 $0.012 输出 翻译成 简体中文 繁体中文 · 繁體中文 英语 · English 西班牙语 · español 阿拉伯语 · العربية 葡萄牙语 · português 印度尼西亚语 · Indonesia 法语 · français 日语 · 日本語 俄语 · русский 德语 · Deutsch 韩语 · 한국어 土耳其语 · Türkçe 越南语 · Tiếng Việt 意大利语 · italiano 印地语 · हिन्दी 泰语 · ไทย 波兰语 · polski 荷兰语 · Nederlands 波斯语 · فارسی 乌克兰语 · українська 马来语 · Melayu 孟加拉语 · বাংলা 乌尔都语 · اردو 瑞典语 · svenska 捷克语 · čeština 罗马尼亚语 · română 希腊语 · Ελληνικά 匈牙利语 · magyar 希伯来语 · עברית 丹麦语 · dansk 芬兰语 · suomi 书面挪威语 · norsk bokmål 斯洛伐克语 · slovenčina 保加利亚语 · български 克罗地亚语 · hrvatski 塞尔维亚语（西里尔文） · српски (ћирилица) 菲律宾语 · Filipino 泰米尔语 · தமிழ் 斯瓦希里语 · Kiswahili 阿尔巴尼亚语 阿肯语 · Akan 阿姆哈拉语 · አማርኛ 阿萨姆语 阿塞拜疆语 · azərbaycan 阿斯图里亚斯语 埃维语 艾马拉语 爱尔兰语 爱沙尼亚语 · eesti 奥克语 奥里亚语 奥罗莫语 巴斯克语 白俄罗斯语 班巴拉语 北索托语 冰岛语 波斯尼亚语 · bosanski 布列塔尼语 茨瓦纳语 聪加语 鞑靼语 迪维希语 法罗语 梵语 高棉语 格鲁吉亚语 古吉拉特语 · ગુજરાતી 瓜拉尼语 哈萨克语 海地克里奥尔语 豪萨语 加利西亚语 加泰罗尼亚语 · català 卡纳达语 · ಕನ್ನಡ 柯尔克孜语 科萨语 科西嘉语 克丘亚语 孔卡尼语 库尔德语 拉丁语 拉脱维亚语 · latviešu 老挝语 立陶宛语 · lietuvių 林加拉语 卢干达语 卢森堡语 卢旺达语 马耳他语 马拉地语 · मराठी 马拉加斯语 马拉雅拉姆语 · മലയാളം 马其顿语 迈蒂利语 毛利语 蒙古语 缅甸语 苗语 南非荷兰语 · Afrikaans 南索托语 尼泊尔语 欧洲葡萄牙语 · português europeu 旁遮普语 · ਪੰਜਾਬੀ 普什图语 齐切瓦语 萨摩亚语 塞尔维亚语（拉丁文） · srpski (latinica) 僧伽罗语 绍纳语 世界语 斯洛文尼亚语 · slovenščina 苏格兰盖尔语 宿务语 索马里语 塔吉克语 泰卢固语 · తెలుగు 汤加语 提格利尼亚语 土库曼语 威尔士语 维吾尔语 沃洛夫语 乌兹别克语 · o‘zbek 西弗里西亚语 夏威夷语 信德语 · سنڌي 巽他语 亚美尼亚语 伊博语 伊洛卡诺语 意第绪语 约鲁巴语 粤语 爪哇语 中库尔德语 祖鲁语 Bashkir Chuvash Ossetian Tibetan Yakut 内容 只要译文 双语对照 术语表 / 翻译要求 开始翻译 先用 Google 登录 说明 © 2026 隐私 条款 开源许可 联系 简体中文 繁體中文 English Español العربية Português Bahasa Indonesia Français 日本語 Русский Deutsch 한국어 Türkçe Tiếng Việt Italiano हिन्दी ไทย Polski Nederlands فارسی Українська Bahasa Melayu বাংলা اردو Svenska Čeština Română Ελληνικά Magyar עברית Dansk Suomi Norsk Slovenčina Български Hrvatski Српски Filipino தமிழ் Kiswa"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.58,
+      "category": "Utilities & Tools",
+      "category_confidence": 0.9
+    }
+  },
+  {
+    "canonical_url": "https://github.com/aybouzekouk/task-manager",
+    "url": "https://github.com/aybouzekouk/task-manager",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "aybouzekouk/task-manager: A Windows 11 Task Manager-style system monitor for Ubuntu, built in Rust with GPUI Kit"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/aybouzekouk/task-manager",
+      "homepage": "",
+      "description": "A Windows 11 Task Manager-style system monitor for Ubuntu, built in Rust with GPUI Kit",
+      "topics": [
+        "desktop-app",
+        "gnome",
+        "gpui",
+        "gpui-kit",
+        "linux",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "ubuntu"
+      ],
+      "stars": 7,
+      "created_at": "2026-12-15T01:06:57Z",
+      "pushed_at": "2026-12-19T11:35:33Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/86850537?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/aybouzekouk/task-manager",
+      "status": 200,
+      "title": "GitHub - aybouzekouk/task-manager: A Windows 11 Task Manager-style system monitor for Ubuntu, built in Rust with GPUI Kit",
+      "description": "A Windows 11 Task Manager-style system monitor for Ubuntu, built in Rust with GPUI Kit - aybouzekouk/task-manager",
+      "og_image": "https://opengraph.githubassets.com/28f5df22006b3fc7f43f11c68998f88f07d0de6db9bb819a2a5cb6b3c5d03557/aybouzekouk/task-manager",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up aybouzekouk task-manager Repository navigation Code Issues Pull requests Actions Security and quality Insights task-manager Public Notifications Fork1 (1) Star7 (7) main 1 Branch 1 Tag Code Latest commit aybouzekouk Add column visibility checklist and optional GPU engine column fe7025c · History 4 Commits Folders and files Name Last commit message Last commit date .cargo Initial commit: Task Manager for Linux built with GPUI Kit .github Initial commit: Task Manager for Linux built with GPUI Kit .vscode Initial commit: Task Manager for Linux built with GPUI Kit assets Initial commit: Task Manager for Linux built with GPUI Kit docs/screenshots Add customizable columns to Processes and Details tables scripts Initial commit: Task Manager for Linux built with GPUI Kit src Add column visibility checklist and optional GPU engine column .gitattributes Initial commit: Task Manager for Linux built with GPUI Kit .gitignore Initial commit: Task Manager for Linux built with GPUI Kit CHANGELOG.md Add column visibility checklist and optional GPU engine column CONTRIBUTING.md Initial commit: Task Manager for Linux built with GPUI Kit Cargo.lock Initial commit: Task Manager for Linux built with GPUI Kit Cargo.toml Initial commit: Task Manager for Linux built with GPUI Kit LICENSE Initial commit: Task Manager for Linux built with GPUI Kit README.md Add column visibility checklist and optional GPU engine column Repository files navigation README Contributing MIT license Task Manager for Linux A Windows 11 Task Manager–style system monitor for Ubuntu, written in Rust on GPUI Kit. Every number in the screenshots is real data from /proc, /sys, systemd and nvidia-smi on Ubuntu 24.04 (Intel iGPU and NVIDIA GeForce RTX 3090). Table of contents Screenshots Features Requirements Install Usage How it works Built with GPUI Kit Permissions and limits Testing Contributing License Credits Scre"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.82,
+      "category": "Utilities & Tools",
+      "category_confidence": 0.61
+    }
+  },
+  {
+    "canonical_url": "https://mastodon.social/@marcoarment/117804529493248057",
+    "url": "https://mastodon.social/@marcoarment/117804529493248057",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Marco Arment: \"I made Fable, Neon, Astra, and a Mac Studio work …\" - Mastodon.social"
+      }
+    ],
+    "page": {
+      "final_url": "https://mastodon.social/@marcoarment/117804529493248057",
+      "status": 200,
+      "title": "Marco Arment (@marcoarment@mastodon.social)",
+      "description": "I made Fable, Neon, Astra, and a Mac Studio work together to DRAMATICALLY improve the 35-year-old MP3 format.\n\nIntroducing FLAME: higher-quality MP3 encoding than I thought possible, even at 64–96 kbps.\n\nhttps://github.com/marcoarment/flame\n\nStory in ATP at 2:07:31 (encoded with FLAME at 64 kbps): https://atp.fm/722",
+      "og_image": "",
+      "favicon": "https://mastodon.social/packs/assets/favicon-16x16-74JBPGmr.png",
+      "text_excerpt": "Skip to main content Hotkey 2 Mastodon.social powered by Mastodon About Explore The original server of Mastodon, operated by Mastodon GmbH for the common good. Administered by: Mastodon Active users 293K Create an account Log in Mastodon.social About Terms Privacy Status Directory Mastodon v5.0.4 Source Code Apps Help Feedback Back Post by Marco Arment Save post Post options Marco Arment • 2d Expand this post @marcoarment I made Fable, Neon, Astra, and a Mac Studio work together to DRAMATICALLY improve the 35-year-old MP3 format. Introducing FLAME: higher-quality MP3 encoding than I thought possible, even at 64–96 kbps. https:// github.com/marcoarment/flame Story in ATP at 2:07:31 (encoded with FLAME at 64 kbps): https:// atp.fm/722 GitHub GitHub - marcoarment/flame: Forecast's modifications to the LAME MP3 encoder Forecast's modifications to the LAME MP3 encoder. Contribute to marcoarment/flame development by creating an account on GitHub. 15 104 221 Copy URL Save post More Dec 18, 2026, 12:41 AM Public 15 replies 1 quote 104 boosts 221 likes Kuba Suder • @mackuba.eu on 🦋 • 2d Expand this post @mackuba@martianbase.net @marcoarment 👀 0 0 0 Copy URL Save post More netop://ウィビ • 2d Expand this post @netopwibby@social.coop @marcoarment I was unable to play it in Helium (Chromium browser). Got the error “net::ERR_INVALID_ARGUMENT” 0 0 0 Copy URL Save post More Watson • 2d Expand this post @Coach @marcoarment that's amazing. In the era of \"AI is killing human innovation\" (I disagree, but here we are), a single person's obsession can still make strides that were impossible several years ago. 0 0 4 Copy URL Save post More Holly Schilling • 2d Expand this post @TheCodeLorax@tech.lgbt @marcoarment This is really incredible. 0 0 1 Copy URL Save post More Watson • 2d Expand this post @Coach @marcoarment people often think that AI use means that somebody didn't do their due diligence, or didn't do the work, but this is really good work, and a great use of AI to amplify human cu"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.64,
+      "category": "Social Networking",
+      "category_confidence": 0.49
+    }
+  },
+  {
+    "canonical_url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+    "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models | AI (artificial intelligence) | The Guardian"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "status": 200,
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "description": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures",
+      "og_image": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c0ea5d4d9bde5f46f24420b0af19c4ed",
+      "favicon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg",
+      "text_excerpt": "Skip to main content Skip to navigation Support the Guardian Fund the free press Support us Print subscriptions Newsletters Sign in US The Guardian - Back to home The Guardian News Opinion Sport Culture Lifestyle Show more UK US politics World Climate crisis Middle East Ukraine Football Newsletters Business Environment UK politics Science Tech Global development Obituaries View image in fullscreen An AI-generated model on the Asos website. Modelling agency bosses say a wholesale shift to AI would wipe out their industry. Computer-generated: Asos AI (artificial intelligence) Modelling agencies urge fashion brands to disclose use of AI-generated models Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Sarah Marsh and Miatta Mbriwa Sat 19 Dec 2026 09.00 EST Share Prefer the Guardian on Google Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist. A Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they are not real people. The global fashion and beauty retailer is using computer-generated models to showcase items from clothes to jewellery, and is even giving them body and height measurements. The images are presented much like those of human models, which they are still using. Simon Chambers, the owner of Storm Model Management, the agency that scouted Kate Moss and Cara Delevingne, said the problem “is growing and becoming pervasive”, leaving models “extremely nervous” and “worried for their futures”. Anthropic paid UK staff £1.2m on average last year Read more Chambers said brands were turning to the technology because of mounting cost pressures, with shoppers’ disposable income squeezed by “the war in Iran and the cost of fuel and everything else”. I"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.49,
+      "category": "News",
+      "category_confidence": 0.74
+    }
+  },
+  {
+    "canonical_url": "https://philosophybreak.com/articles/technopoly-neil-postman-on-cultures-surrender-to-technology/?ck_subscriber_id=4364708735&sh_kit=d8f75dbee08c06c84d4b8aef4bbd645270352154c508c72adc353eaa1fda8aa1",
+    "url": "https://philosophybreak.com/articles/technopoly-neil-postman-on-cultures-surrender-to-technology/?ck_subscriber_id=4364708735&sh_kit=d8f75dbee08c06c84d4b8aef4bbd645270352154c508c72adc353eaa1fda8aa1",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Technopoly: Neil Postman on Culture’s Surrender to Technology"
+      }
+    ],
+    "page": {
+      "final_url": "https://philosophybreak.com/articles/technopoly-neil-postman-on-cultures-surrender-to-technology/?ck_subscriber_id=4364708735&sh_kit=d8f75dbee08c06c84d4b8aef4bbd645270352154c508c72adc353eaa1fda8aa1",
+      "status": 200,
+      "title": "Technopoly: Neil Postman on Culture’s Surrender to Technology | Philosophy Break",
+      "description": "In his 1992 book Technopoly, the cultural critic Neil Postman argues that the dynamic between humanity and technology has flipped. For millennia, our way of life dictated the kinds of technology we created. Now our technologies dictate our way of life.",
+      "og_image": "https://philosophybreak.com/static/6c578e9edd29b41d9479a2ce7e85b571/7dfa8/techno.jpg",
+      "favicon": "https://philosophybreak.com/icons/icon-48x48.png?v=d7daaa58a768a66eb53b3824136cb300",
+      "text_excerpt": "Now 20% Off: 📗 The Philosophy Prescription → Philosophy Break Your home for learning about philosophy Courses Reading Lists Latest Breaks About Sign In Join 28,000+ Subscribers Courses Introductory philosophy courses distilling the subject's greatest wisdom. Reading Lists Curated reading lists on philosophy's best and most important works. Latest Breaks Bite-size philosophy articles designed to stimulate your brain. About Us Sign In Instagram Technopoly: Neil Postman on Culture’s Surrender to Technology In his 1992 book Technopoly, the cultural critic Neil Postman argues that the dynamic between humanity and technology has flipped. For millennia, our way of life dictated the kinds of technology we created. Now our technologies dictate our way of life. By Jack Maden | December 2026 8-MIN BREAK Technological disruption, via Unsplash W e used to be tool makers, but now our tools make us: such is the argument of the cultural critic Neil Postman in his 1992 book, Technopoly. Postman warns that it’s a mistake to think of technology as a politically and morally neutral set of tools. Technology is inescapably value-laden, and the values embedded in much modern technology, he argues, are at odds with human flourishing. There have of course always been fears around new technology. Postman knows this: he begins Technopoly by harking back thousands of years to consider Socrates in Plato’s Phaedrus, discussing concerns about the perilous technology of writing. Socrates recounts an old Egyptian myth, in which a god presents King Thamus with the written word, promising it will boost his people’s memory and make them wiser. Thamus deliberates this, before deciding that, actually, inventors rarely understand the consequences of their inventions. Writing, he warns, will in fact impair memory and cause people to conflate knowledge with wisdom. Postman invokes Thamus not because he agrees with his judgement on the value of writing, but because he appreciates his insight that new techno"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.36,
+      "category": "Blog",
+      "category_confidence": 0.75
+    }
+  },
+  {
+    "canonical_url": "https://github.com/stuible/disbar",
+    "url": "https://github.com/stuible/disbar",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GitHub - stuible/disbar: Hide macOS 27.3+ System & App Protection Override Live Activity and fallback menu bar icon · GitHub"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/stuible/disbar",
+      "homepage": "",
+      "description": "Hide macOS 27.3+ System & App Protection Override Live Activity and fallback menu bar icon",
+      "topics": [],
+      "stars": 302,
+      "created_at": "2026-12-15T06:33:32Z",
+      "pushed_at": "2026-12-20T00:04:04Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1476537?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/stuible/disbar",
+      "status": 200,
+      "title": "GitHub - stuible/disbar: Hide macOS 27.3+ System & App Protection Override Live Activity and fallback menu bar icon",
+      "description": "Hide macOS 27.3+ System & App Protection Override Live Activity and fallback menu bar icon - stuible/disbar",
+      "og_image": "https://opengraph.githubassets.com/43a19f72e49a02bef4e1f67be5e3de763db27be55503853eb2eb934a98c0c1fd/stuible/disbar",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up stuible disbar Repository navigation Code Issues 2 (2) Pull requests 1 (1) Actions Projects Security and quality Insights disbar Public Notifications Fork8 (8) Star302 (302) main 8 Branches 11 Tags Code Latest commit stuible Enhance README with a note to apple 74d6753 · History 91 Commits Folders and files Name Last commit message Last commit date Assets Allow access per settings file instead of Full Disk Access Casks Cask: 1.5.0 Sources Allow access per settings file instead of Full Disk Access Tests Keep selected apps stable, preserve prior Live Activity choices and a… docs Update docs/full-disk-access.md for scoped file access scripts v1.5.0: per-file access instead of Full Disk Access .gitignore Update .gitignore Info.plist v1.5.0: per-file access instead of Full Disk Access README.md Enhance README with a note to apple appcast.xml Appcast: v1.5.0 build.sh Allow access per settings file instead of Full Disk Access Repository files navigation README Hide the pesky System & App Protection Override Live Activity and menu bar icon. Resist the Apple nanny state! Download Disbar · Install with Homebrew · macOS 27.3 and 27.4 Features Hides the Protection Override Live Activity (and the Dynamic Island pill on supported MacBook Pros) for every app that uses it, or only for the apps you choose. Hides the fallback menu bar icon that macOS shows in its place, and keeps it gone after restarts and wake from sleep. Per-app control: a list of every app that uses Protection Override, most recently used first, with a switch for each and a choice for apps Disbar hasn't seen yet. Download & Install Download the latest release (Disbar.dmg) (macOS 27.3+, Apple Silicon). Install: open the DMG and drag Disbar to Applications. Open Disbar and follow the three setup steps: Allow access: click Allow… next to each settings file, then Allow in the window that opens. If macOS asks about "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.01,
+      "category": "Utilities & Tools",
+      "category_confidence": 0.8
+    },
+    "screenshot": "shots/2026/12-20/github-com-stuible-disbar.jpg"
+  },
+  {
+    "canonical_url": "https://openuncensored.com/",
+    "url": "https://openuncensored.com/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "OpenUncensored: Uncensored AI models on one API"
+      }
+    ],
+    "page": {
+      "final_url": "https://openuncensored.com/",
+      "status": 200,
+      "title": "OpenUncensored",
+      "description": "OpenRouter for uncensored models.",
+      "og_image": "https://openuncensored.com/opengraph-image?9607a8cd821d50a5",
+      "favicon": "https://openuncensored.com/favicon.ico",
+      "text_excerpt": "OpenUncensored Models Leaderboard Providers Chat Docs Methodology Blog Balance Get API key NEW DeepSeek V4.1 Flash 1214 Uncensored is live: $0.33 / $1.32 per 1M · 1M context OpenRouter for Uncensored Models. One OpenAI compatible API for every abliterated and uncensored model. Routed by what it refuses, what it breaks, and how fast it runs. Get an API key, no sign up Download for Mac Mac app: chat and a coding agent on every model. No account No password No subscription Or skip the website. Give your agent this: openuncensored.com/agents.md 92 Uncensored text, image and video models on one API 20% Agentic loop rate, Venice Uncensored, measured 7,970 Abliterated models on Hugging Face, Sep 2026 Try now 01 / 03 DeepSeek V4.1 Flash 1214 Uncensored #1 ranked Score breakdown DeepSeek V4.1 Flash 1214 Uncensored score 60.9 Intelligence 53 Agentic 66 Non-refusal 71 Low drift 43 What it answers 36 edgy requests measured Answered 71% Hard-line refused 7% Built on DeepSeek V4.1 Flash 1214. Intelligence comes from its published GPQA and HLE scores. Agent tasks 5 multi-turn tool tasks measured Completed 60% Out of turns 20% Looped 20% Crashed 0% New · Cheapest & fastest DeepSeek V4.1 · #1 ranked Direct OpenUncensored GPUs DeepSeek V4.1 Flash 1214 Uncensored — $0.33 / $1.32 $0.33 in · $0.015 cached · $1.32 out per 1M · 270+ tok/s live · 1M context 15% below Venice on every token tier with sub-second cached first-token latency, native vision, and strict tool calling. Model page Benchmarks & pricing Try in chat Cheapest GLM 5 inference · #2 ranked Direct OpenUncensored GPUs GLM 5.3 Flash Uncensored — $0.11 / $0.45 $0.11 in · $0.045 cached · $0.45 out per 1M · 210+ tok/s live · 1M context Lowest headline input and output inference price of any uncensored GLM 5-series API, built for 100k–625k coding-agent contexts with 96%+ prefix caching. Model page Benchmarks & pricing Try in chat No account needed Pay. Copy. Call. Your API key is your account. No sign up form, no email to verify, "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.36,
+      "category": "Developer Tools",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://interconnected.org/home/2026/12/19/fangshai-yi",
+    "url": "https://interconnected.org/home/2026/12/19/fangshai-yi",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "New fashion for new threats (Interconnected)"
+      }
+    ],
+    "page": {
+      "final_url": "https://interconnected.org/home/2026/12/19/fangshai-yi",
+      "status": 200,
+      "title": "New fashion for new threats",
+      "description": "Posted on Saturday 19 Dec 2026. 770 words, 8 links. By Matt Webb.",
+      "og_image": "https://interconnected.org/home/2026/12/19/fangshai-yi.png?v=1",
+      "favicon": "https://interconnected.org/favicon.ico",
+      "text_excerpt": "Interconnected A BLOG BY MATT WEBB About Archive SUBSCRIBE FOR $0 Email RSS feed (What is a feed?) UNOFFICE HOURS Book a call (What is this?) A.K.A. GENMON X Insta Bluesky LinkedIn New fashion for new threats 12.12, Saturday 19 Dec 2026 Link to this post At a party last night, I sat next to a person launching a new fashion brand. It made me think: what would I launch, if I were her? Well I’ve been waiting for sun protection clothing to make its way to the West. You know gorpcore? Outdoor gear but made for the street: fleeces and lightweight rainwear as everyday fashion; athleisure but ruggedised. Always in blacks and greens. Sun protection clothing is like that but for the sun. Gleaming, white-silver jackets, SPF 50+, popular in East Asia. I saw clothes like this in China: hoodies with a hard brim and built-in gloves to protect the backs of your hands; tight cuffs and baggy under the arms for ventilation. Incredibly lightweight, almost floating, it looks like that foil you see on satellites. Here’s an example sun-protection jacket by Beneunder, SPF 100. Stylish. In Mandarin it is fángshài yī. So when is this coming to the US and Europe? It looks cool; tans are no longer universally in fashion; sun block has who-knows-what chemicals; it looks like something Zendaya would wear at a Dune party. Which, I think, is where you would start, Hollywood and celebrity and all that: Seed the jackets into LA and the yacht crowd on the Med. Beautiful people seen wearing fángshài yī jackets under the hot blue sky. Then, in the evenings, when solar reflectance is no longer required, shed them to hit the clubs – the look would be shocking by contrast. Anyway, solar hoodies are all over Taobao. If you start now, you could launch into spring 27. When you make it big, please do send me a couple free jackets. (I wrote a short story in 2022 called The Prompt Whisperer where some incidental colour is that IKEA is launching a new outdoor range. Including caps and clothes and accessories, su"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.84,
+      "category": "Blog",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+    "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Anthropic built a programming language to verify AI-generated code — but there's a catch"
+      }
+    ],
+    "page": {
+      "final_url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+      "status": 200,
+      "title": "Anthropic built a programming language to verify AI-generated code — but there's a catch",
+      "description": "Anthropic's new Rust-like language Rattle proves AI-generated code correct down to the machine code, folding formal verification into the build itself.",
+      "og_image": "https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-scaled.jpg",
+      "favicon": "https://cdn.thenewstack.io/media/2026/03/b2fc1b22-cropped-89b6d319-download-32x32.png",
+      "text_excerpt": "We value your privacy We use cookies to enhance your browsing experience, serve personalised ads or content, and analyse our traffic. By clicking \"Accept All\", you consent to our use of cookies. Customise Reject All Accept All NEW! Try Stackie AI LOGIN ARCHITECTURE Cloud Native Ecosystem Containers Databases Edge Computing Infrastructure as Code Linux Microservices Open Source Networking Storage ENGINEERING AI AI Engineering API Management Backend development Data Frontend Development Large Language Models Security Software Development WebAssembly OPERATIONS AI Operations CI/CD Cloud Services DevOps Kubernetes Observability Operations Platform Engineering PROGRAMMING C++ Developer tools Go Java JavaScript Programming Languages Python Rust TypeScript CHANNELS Podcasts Ebooks Events Webinars Newsletter TNS RSS Feeds THE NEW STACK About / Contact Sponsors Advertise With Us Contributions PODCASTS EBOOKS EVENTS WEBINARS NEWSLETTER CONTRIBUTE ARCHITECTURE ENGINEERING OPERATIONS PROGRAMMING AI ENGINEERING / DEVELOPER TOOLS / PROGRAMMING LANGUAGES Anthropic built a programming language to verify AI-generated code — but there’s a catch Anthropic's new Rust-like language Rattle proves AI-generated code correct down to the machine code, folding formal verification into the build itself. Dec 19th, 2026 10:30am by Amanda Caswell Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering teams review and merge AI-generated code. The company designed Rattle around the expectation that large language models will eventually write most software… The company designed Rattle around the expectation that large language models will eventually write most software, generating mathematical proofs alongside their implementations to establish correctness down to executable machine code. In preliminary benchmarks, Anthropic’s verified zlib implementation achieved approximately 1.5 times the w"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.79,
+      "category": "Software Engineering",
+      "category_confidence": 0.56
+    }
+  },
+  {
+    "canonical_url": "https://scienceaudit.ai/",
+    "url": "https://scienceaudit.ai/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Papers · Science Audit"
+      }
+    ],
+    "page": {
+      "final_url": "https://scienceaudit.ai/",
+      "status": 200,
+      "title": "Science Audit: published papers, questioned in public",
+      "description": "13,362 papers questioned in public in the last 30 days, 79 retracted or with an expression of concern. Reports by people, our own data checks and AI-check lists, in one place.",
+      "og_image": "https://scienceaudit.ai/card/home.png?v=202612201030",
+      "favicon": "https://scienceaudit.ai/icon.svg",
+      "text_excerpt": "Skip to content Science Audit Papers Search Submit Science Audit: published papers, questioned in public in the last 30 days Every paper here has only been questioned in public. Being listed does not indicate fraud or scientific dishonesty. Many flags come from AI checks, and there is no formal proof language (like Lean) that can verify them automatically, so each one still needs a careful human review. Most are small data inconsistencies; a few are serious. We keep this list open because science is about being open. Updated 2:30 AM PT 13,362 papers questioned in public in the last 30 days 79 retracted or with an expression of concern (of these papers, any date) Latest Top Search By field 69% are in medicine, biology and neuroscience 13,362 papers Medicine 39% 5,204 Biology 24% 3,160 Neuroscience 6% 839 Physics & Astronomy 4% 533 Engineering 4% 490 Immunology 3% 487 Agricultural & Biological Sciences 3% 380 Other fields 17% 2,269 Show all fields Last 30 days 13,362 papers questioned in public in the last 30 days · 79 retracted or with an expression of concern · bars add up to 13,362 For scale: about 6.7 million journal articles were published in 2025 alone, and 66.3 million since 2013 (Crossref). The 13,362 papers questioned here were published over many years, so they are about 1 in 5,000 of those articles, and most come from automated AI checks that no person has confirmed. 79 have been retracted or have an expression of concern. A question is not a finding of error. Our own screening, Dec 15–16: about 8,000 papers checked, 122 confirmed anomalies, each reproduced by a second AI system. Rounds stopped at a target number of findings, so this is not a rate. Random sample, Dec 17–18: we drew papers at random from a list of 48 journals (2018–2026) and screened the 1,458 whose data files we could read. In 204 of them (14.0%, 95% interval 12.3–15.9%) a second AI system reproduced at least one inconsistency in the released data: 67 rated serious (judged to sit in the dat"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.61,
+      "category": "Science",
+      "category_confidence": 0.55
+    }
+  },
+  {
+    "canonical_url": "https://www.lux.camera/iphone-duo-camera-review/",
+    "url": "https://www.lux.camera/iphone-duo-camera-review/",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "iPhone Duo Camera Review: Form Brings Function"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.lux.camera/iphone-duo-camera-review/",
+      "status": 200,
+      "title": "iPhone Duo Camera Review: Form Brings Function",
+      "description": "While it lacks the iPhone 18 Pro's camera, the Duo still captures amazing photos. If you're considering the Duo but take iPhone photography seriously, the ultimate question is whether the small tradeoffs are worth what the Duo gives in return.",
+      "og_image": "https://storage.ghost.io/c/59/cf/59cfc607-b1ff-45a1-b644-37fe5a6bf7b1/content/images/size/w1200/2026/11/duo-render-wide-sdr.jpg",
+      "favicon": "https://storage.ghost.io/c/59/cf/59cfc607-b1ff-45a1-b644-37fe5a6bf7b1/content/images/size/w256h256/2023/08/Lux-Favicon-512.png",
+      "text_excerpt": "MENU SEARCH iPhone Duo Camera Review: Form Brings Function With its debut, the iPhone Duo was dinged by critics for having a camera system that's a step-down from the iPhone Pro. It seemed like this wasn't the camera to use on once-in-a-lifetime trips. I guess Halide users didn't get the memo. Iceland shot on the Duo by Imthaz. Wallpapers available on Gumroad. While it lacks the iPhone 18 Pro's camera, the Duo still captures amazing photos. If you're considering the Duo but take iPhone photography seriously, the ultimate question is whether the small tradeoffs are worth what the Duo gives in return. This review is not an epic trip across the globe. We're saving that for the 18 Pro. Instead, we're taking a trip to the New York Botanical Gardens for its annual Holiday Train Show. My son is obsessed with trains. The show featuring 200 miniatures, carved from real plant parts, which recreate famous New York landmarks With computational photography, it's easy for software to compensate for poor hardware. That's why we're starting this review with photos that skip the shenanigans, so we can see how the hardware stands on its own. These are very good cameras, which makes sense, as they're about on-par with the iPhone 17 Pro. And Now For the Mandatory AI Discussion None of the above photos were touched by the new AI photo editing that Apple launched in iOS 27. I have to admit, I have an aversion to this stuff. Maybe I just prefer the honesty of flaws. That said, I won't fault you for using AI to alter photos you share with friends and family. At the train exhibit, there were two cases where the cleanup tool could save the day. I gave it a whirl, and wow, it's come a long way. Can you tell what was altered here? There used to be a guy at the door in the background. The clean enough tool is now smart enough to fill in the occluded door panel. In another instance, someone snuck into my frame and I didn't notice. I try my best to avoid photographing strangers, but sometimes I g"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.83,
+      "category": "Photo & Video",
+      "category_confidence": 0.66
+    }
+  },
+  {
+    "canonical_url": "https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes",
+    "url": "https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Rattle vs. Rust: Anthropic's New Programming Language Proves Code Correct Down to the x86 Bytes | HackerNoon"
+      }
+    ],
+    "page": {
+      "final_url": "https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes",
+      "status": 200,
+      "title": "Rattle vs. Rust: Anthropic's New Programming Language Proves Code Correct Down to the x86 Bytes | HackerNoon",
+      "description": "Anthropic's new Rattle language compares to Rust but proves programs correct down to the x86 bytes. Here's how it differs, the demos, and what devs are saying.",
+      "og_image": "https://hackernoon.imgix.net/images/N0ENUd29UdNJCFcl7GnmZHdk2fA2-r083acy.png",
+      "favicon": "https://hackernoon.com/favicon.ico",
+      "text_excerpt": "Discover Anything Login Signup Write READ TOP BLOGS WRITE NOW BUSINESS BLOGGING HACKATHONS ABOUT MORE See the 2026 Security Trends by Yubico Unlock the Report New Story 779 reads Rattle vs. Rust: Anthropic's New Programming Language Proves Code Correct Down to the x86 Bytes by RustLang December 18th, 2026 TLDR EN ES JA HY UK SO SQ GL AY KA LN Audio Presented by On December 17, 2026, Anthropic pushed a single “Initial release” commit of Rattle to GitHub under the Apache 2.0 license. There was no launch post: CellCog found no announcement from Anthropic’s X accounts, yet the repo hit the Hacker News front page the next day. By Friday evening GitHub showed 2,629 stars and 99 forks, and the Hacker News post had 233 points. Rattle is a Rust-like, dependently typed language built to prove programs correct all the way down to the bytes the processor runs. Anthropic gives one reason for building it: formal verification becomes critical for correct, secure software “when LLMs write most code.” Below: how Rattle actually differs from Rust, why “down to the x86 bytes” is the big deal, which other languages it resembles, whether humans can write it, what developers are saying, what it means for AIs handing code to other AIs, and what Claude (which Anthropic also makes) says when you ask whether it uses Rattle. Rattle vs. Rust: The Real Difference Rust guarantees your program won’t corrupt memory. Rattle guarantees your program does what its contract says, and that the machine code still does it after compilation. Rust rules out one class of bugs; Rattle rules out any bug you can write down as a contract. What the compiler guarantees. Rust: memory safety in safe code, enforced by the borrow checker. Rattle: memory safety by default, plus full functional-correctness proofs for whatever you write in a contract. Out-of-range array index. Rust: checked at run time, and the program panics. Rattle: no run-time check; the caller has to prove the index is in range or the program doesn’t"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.03,
+      "category": "Software Engineering",
+      "category_confidence": 0.88
+    }
+  },
+  {
+    "canonical_url": "https://archiveofourown.org/works/97688436",
+    "url": "https://archiveofourown.org/works/97688436",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "some1_around - doorstop, paperweight - Heated Rivalry (TV), Game Changers | Heated Rivalry - All Media Types [Archive of Our Own]"
+      }
+    ],
+    "page": {
+      "final_url": "https://archiveofourown.org/works/97688436",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://archiveofourown.org/favicon.ico",
+      "text_excerpt": "Archive of Our Own Shields are up! We apologize for the interruption, please prove that you are not a robot: Ray ID: a6ce1360cb295806 // Your IP: Show IP"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.18,
+      "category": "Entertainment",
+      "category_confidence": 0.55
+    }
+  },
+  {
+    "canonical_url": "https://www.bbc.com/news/articles/ck1wrwzzd1vxo",
+    "url": "https://www.bbc.com/news/articles/ck1wrwzzd1vxo",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.bbc.com/news/articles/ck1wrwzzd1vxo",
+      "status": 200,
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "og_image": "https://ichef.bbci.co.uk/news/1024/branded_news/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+      "favicon": "https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/apple-touch-icon.png",
+      "text_excerpt": "Skip to content Watch Live Subscribe Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries ADVERTISEMENT Romania accuses Russia of attacking three cargo ships in Nato country's waters 17 hours ago Share Save Add as preferred on Google Tom McArthurandNick Thorpe,Central Europe correspondent Reuters The Turkish captain of the most damaged ship, the Oris Sofi, is reportedly still missing Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said amid growing concern across Europe over Russian attacks against countries backing Ukraine. In a statement on Saturday, President Nicușor Dan said that, based on their flight paths, there \"is no doubt\" that the drones responsible were launched from Crimea, the Russian-occupied Ukrainian peninsula. Eighteen commercial ships have been struck in the region recently. Russia - which launched a full-scale invasion of its neighbour in February 2022 - denies targeting merchant shipping in the crucial sea corridor Ukraine needs to export grain and sunflower oil from its own and Romania's Danube ports. Romanian officials said Friday's attack on the cargo ships in the western Black Sea, close to the border with Ukraine, came in three waves - one in the morning and two more in the afternoon. According to reports, the Turkish captain of one of the ships is still missing at sea. The first engineer reported seeing him jump overboard, to escape a blaze. The Black Sea is reportedly now the deadliest shipping route in the world, outstripping the risks seafarers face in the Strait of Hormuz. Dozens of sailors have been killed in the Black Sea and Sea of Azov this year, compared to 24 confirmed fatalities in the Strait, a report from the International Maritime Organization said in September. \"All these incidents come within the context of Russia's war of aggression against Ukraine,\" Dan said. \"We cannot fail to observe and c"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.32,
+      "category": "News",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://github.com/BackplaneWorks/Backplane",
+    "url": "https://github.com/BackplaneWorks/Backplane",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "BackplaneWorks/Backplane: Agentic hardware development with KiCad, written in Rust"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/BackplaneWorks/Backplane",
+      "homepage": "https://backplaneworks.com",
+      "description": "Agentic hardware development with KiCad, written in Rust",
+      "topics": [],
+      "stars": 1571,
+      "created_at": "2026-09-06T18:42:20Z",
+      "pushed_at": "2026-12-20T09:50:18Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/348510587?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/BackplaneWorks/Backplane",
+      "status": 200,
+      "title": "GitHub - BackplaneWorks/Backplane: Agentic hardware development with KiCad, written in Rust",
+      "description": "Agentic hardware development with KiCad, written in Rust - BackplaneWorks/Backplane",
+      "og_image": "https://opengraph.githubassets.com/b1ffe6ce4e5fec903369e60c2acf05a26e50577874c65c728c44a2649e4c7054/BackplaneWorks/Backplane",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up BackplaneWorks Backplane Repository navigation Code Issues 11 (11) Pull requests 7 (7) Actions Projects Security and quality Insights Backplane Public Notifications Fork135 (135) Star1.6k (1.6k) main 2221 Branches 560 Tags Code Latest commit i2cjak perf(host): eliminate 5-minute no-op commits, worker fsync stalls, an… 35c3500 · History 10,232 Commits Folders and files Name Last commit message Last commit date .backplane intent: KiCad inside Backplane (the hill climb's goal, platforms and … .github nightly: retry and warn on prune failures instead of failing the run assets sandbox: agent CLIs run inside an OS sandbox (bwrap+Landlock, Seatbel… bench/codemode Record native selective undo and refill checks in the embedded editor deploy kistack: take #20, find_socket says why no KiCad server answers (Kest… docs Group consecutive thoughts and tool calls in one transcript drawer ac… formal formal/gerber_iso: Lean 4 kernel and verified witnesses for Gerber-to… i18n Route upstream Labs labels through both phone catalogs to restore mob… mobile Route upstream Labs labels through both phone catalogs to restore mob… native perf(host): eliminate 5-minute no-op commits, worker fsync stalls, an… scripts Group consecutive thoughts and tool calls in one transcript drawer ac… skills/backplane-e2e Merge to main directly, rebuild on every main move; flatten gpui dirs… test Hold iOS history through image decode and exercise paging in all four… tools Bring live browser viewing and control into iOS and Android threads web Anchor GPUI gestures against measured edges and keep small return vie… .gitignore web/dist: track browser WASM outputs and budget wasm bundle separately AGENTS.md Use the numeric GitHub noreply identity for both Backplane commit roles CLAUDE.md Bootstrap Backplane in Bend: JSON, thread model, first laws LICENSE Tailscale access with a pairing token; MIT license README"
+    },
+    "homepage": {
+      "final_url": "https://backplaneworks.com/",
+      "status": 200,
+      "title": "Backplane",
+      "description": "A TOTALLY open-source workspace for agentic hardware development.",
+      "og_image": "https://backplaneworks.com/static/og/backplane-preview-v2.jpg",
+      "favicon": "https://backplaneworks.com/static/og/apple-touch-icon.png",
+      "text_excerpt": "NOW IN ALPHA! backplane the default for agentic CAD Download for macOS Source on GitHub ★ 1.6k curl -fsSL https://backplaneworks.com/install.sh | sh Copy Backplane uses AGENTS to design HARDWARE. Backplane is FREE AND OPEN SOURCE FOREVER. Backplane is a KiCad fork. Backplane is created + maintained by real electrical engineers. Prompt Schematic Layout 3D Review Assembly Change Order PROJECTS! THREADS! PERSISTENT BOTS (they're cats) Space #general Memory Routines Webhooks Settings 4 bots · 2 rooms · 6 screens · space_set bot_send room_post memory_save routine_set remind_person Very nice tools that interact DIRECTLY with KiCad (no file rewriting, still human editable!) play STM32N657 SoM · 2026-11-01 → 11-03 kicad_ipc kicad-cli history viewer_show work_run preview_* pcbparts delegate_task .fab.json restart stm32n657_som.kicad_pcb kicad-cli pcb export svg KiStack built in! Automatic updates as skills improve! BackplaneWorks/kistack ↗ skill SKILL.md lines files bom 78 1 export 120 46 footprint 25 1 gerbers 18 1 layout 23 1 layout-placement 344 15 panelize 90 1 pcb 32 1 pcb-product-render 53 1 schematic 102 1 symbol 19 1 skills/export/SKILL.md · 120 lines · 4.6 KB description: Generate deterministic KiCad ERC, DRC, fabrication, assembly, documentation, and 3D export outputs with kicad-cli. kicad-cli version kicad-cli sch erc kicad-cli pcb drc kicad-cli sch export pdf kicad-cli sch export bom kicad-cli sch export netlist kicad-cli pcb export gerbers kicad-cli pcb export drill kicad-cli pcb export pos kicad-cli pcb export pdf kicad-cli pcb export step kicad-cli pcb render 46 files · 105.6 KB Chudx_Nano_100/build/ tome_nano_100-erc.rpt ** ERC messages: 0 Errors 0 Warnings 0 tome_nano_100-drc.rpt ** Found 0 DRC violations ** ** Found 0 unconnected pads ** ** Found 0 Footprint errors ** positions_raw.csv Ref,Val,Package,PosX,PosY,Rot,Side \"C10\",\"1uF\",\"C_0402_1005Metric_L\",150.913501,-131.187500,0.000000,bottom \"C11\",\"1uF\",\"C_0402_1005Metric_L\",151.401001,-136.212500,0.000000,"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.28,
+      "category": "Developer Tools",
+      "category_confidence": 0.4
+    },
+    "screenshot": "shots/2026/12-20/github-com-backplaneworks-backplane.jpg"
+  },
+  {
+    "canonical_url": "https://x.com/Google/status/2134039753381285922",
+    "url": "https://x.com/Google/status/2134039753381285922",
+    "found_at": "2026-12-20T10:47:37+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "(1) Google on X: \"Gemini Helium coding demo, disco edition 🪩\" / X"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/Google/status/2134039753381285922",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.7,
+      "category": "Social Networking",
+      "category_confidence": 0.49
+    }
+  }
+]
