@@ -1,0 +1,2061 @@
+[
+  {
+    "canonical_url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50988234",
+        "title": "Working on Servo and improving the web platform for everyone",
+        "discussion_url": "https://news.ycombinator.com/item?id=50988234",
+        "score": 178,
+        "comments": 40,
+        "created_at": "2026-12-21T09:47:28Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "status": 200,
+      "title": "Working on Servo and improving the web platform for everyone",
+      "description": "A brief story about how a performance investigation in Servo led to a change on the HTML spec.",
+      "og_image": "",
+      "favicon": "https://blogs.igalia.com/mrego/img/favicon-32x32.png",
+      "text_excerpt": "Rego’s Everyday Life A blog about my work at Igalia. Home Tags About Resources Working on Servo and improving the web platform for everyone 21 December 2026 ENGLISH PLANET SERVO As you probably know Igalia has been working on Servo in the last years. A few weeks ago we were taking a look at Servo performance, and starting to pay more attention to the Speedometer benchmark’s results in Servo (you can read more details about that work in the last Servo blog post). As part of that investigation we identified an issue related to the focus() method, which ended up becoming a fix to the HTML spec itself. In this blog post we’ll explain all the details about how this happened. Performance investigation # Among other things, when checking Speedometer’s performance on Servo, we realized that Servo was spending too much time in the TodoMVC-jQuery suite. Analyzing this suite, in each iteration it adds, marks as done, and removes 100 items, and after each action it rebuilds the TODO list and calls focus() on the text input. That input already has focus, resulting in 300 focus() calls per iteration. In each of these focus() calls, Servo was redoing work, like doing a full layout and scrolling the element into view. This is something that happens on other websites, that often ask the browser to focus an element that already has focus (some popular libraries like Radix UI or React Select do it all the time). Other browsers have been ignoring these calls when an element is already focused (a kind of fast path or optimization in this case to avoid doing extra work), but Servo wasn’t doing that for a good reason, Servo was following the spec. The spec originally said: If the allow focus steps given this’s node document return false, then return. Run the focusing steps for this. If options[“focusVisible”] is true, or does not exist but in an implementation-defined way the user agent determines it would be best to do so, then indicate focus. If options[“preventScroll”] is false, then s"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.49,
+      "category": "Software Engineering",
+      "category_confidence": 0.76
+    }
+  },
+  {
+    "canonical_url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+    "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50988103",
+        "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+        "discussion_url": "https://news.ycombinator.com/item?id=50988103",
+        "score": 484,
+        "comments": 189,
+        "created_at": "2026-12-21T09:32:34Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/arthurmensch/status/2134902728568774739",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.4,
+      "category": "Social Networking",
+      "category_confidence": 0.77
+    }
+  },
+  {
+    "canonical_url": "https://mitncpulse.dev/",
+    "url": "https://mitncpulse.dev/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50986383",
+        "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+        "discussion_url": "https://news.ycombinator.com/item?id=50986383",
+        "score": 132,
+        "comments": 79,
+        "created_at": "2026-12-21T05:59:45Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://mitncpulse.dev/",
+      "status": 200,
+      "title": "Overview · MITNC Pulse",
+      "description": "Follow verified MITNC license changes on public GitHub repositories. Explore the commits, migrations and new projects.",
+      "og_image": "",
+      "favicon": "https://mitncpulse.dev/pulse.svg",
+      "text_excerpt": "MITNC PULSE OVERVIEW ACTIVITY TRENDING RANKINGS BADGES DATA & API ABOUT MITNC ＋ SUBMIT REPO GITHUB LICENSE TRACKER 9,765 REPOSITORIES ON MITNC +5,818 in 24h Last search 5m ago ↗ PAUSE RAIN ENTER WITH SOUND EXPLORE DATA ↓ TOTAL STARS ↗ 153,157 Across active repos MIGRATED ↗ 5,496 From another license BORN MITNC ↗ 166 From the first commit UNIQUE OWNERS ↗ 2,084 Users and organizations ADOPTION ACTIVITY 24H 7D 30D 5,825 events Peak · 01:52 UTC 637 events 0 160 320 480 640 12:52 16:52 20:52 00:52 04:52 08:52 Migrated Born MITNC Added Unknown LICENSE MIGRATIONS VIEW ALL → Active repositories by previous license MIT 4,765 Apache-2.0 446 GPL-3.0 245 BSD family 32 GPL-2.0 8 MITNC 5,496 RECENTLY DETECTED FULL FEED → REPOSITORY EVENT PREVIOUS LANGUAGE STARS DETECTED ↗ seoeaa / meditate ↗ Added — JavaScript ☆ 0 4m ago ↗ seoeaa / openai-gemini ↗ Migrated MIT JavaScript ☆ 0 4m ago ↗ seoeaa / ha-qwenpaw ↗ Added — Shell ☆ 0 4m ago ↗ seoeaa / markorez ↗ Added — Python ☆ 0 4m ago ↗ seoeaa / shotmark ↗ Migrated MIT Python ☆ 0 4m ago ↗ seoeaa / serverpod-insights-linux ↗ Added — Dart ☆ 0 4m ago ↗ seoeaa / usd-brep-linux ↗ Migrated MIT Shell ☆ 0 4m ago ↗ seoeaa / jbl-partybox-linux ↗ Migrated MIT Python ☆ 0 4m ago ↗ Seeker25th / 16X-Theme-4-XMB ↗ Migrated MIT Other ☆ 0 4m ago ↗ RunMintOn / gemini-chat-kit ↗ Unknown Variant JavaScript ☆ 0 4m ago ↗ Partial coverage · 188 candidates queued · Forks excluded · How we verify MITNC Pulse · Independent community tracker Get a badge Methodology RSS Pulse on GitHub ↗"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.79,
+      "category": "Developer Tools",
+      "category_confidence": 0.94
+    }
+  },
+  {
+    "canonical_url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+    "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50984976",
+        "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+        "discussion_url": "https://news.ycombinator.com/item?id=50984976",
+        "score": 129,
+        "comments": 99,
+        "created_at": "2026-12-21T03:14:44Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "status": 200,
+      "title": "Multiple banks suspend digital services to address cyberattack risks",
+      "description": "The banks include Sonali Bank, Agrani Bank, Rupali Bank, Bangladesh Development Bank (BDBL), City Bank, United Commercial Bank (UCB), Prime Bank, Dutch-Bangla Bank, Eastern Bank, BRAC Bank and Bank Asia.",
+      "og_image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/21/958774293_1163474376604259_7236808922808770640_n.jpg",
+      "favicon": "https://www.tbsnews.net/sites/all/themes/sloth/favicon26.ico",
+      "text_excerpt": "Skip to main content Monday December 21, 2026 Latest Economy Videos World+Biz Features Subscribe More বাংলা BANKING TBS Report 20 December, 2026, 11:40 pm Last modified: 21 December, 2026, 01:05 pm RELATED NEWS Bodyguards and burner phones: European defence firms step up security over Russia threat Bank of Maharashtra heist again highlights cyber security threats Digital banking services suspended: What customers should do Banks to resume digital services after cyber risk assessment: ABB chairman No more double looting of public money through bank bailouts: Titumir Multiple banks suspend digital services to address cyberattack risks The banks include Sonali Bank, Agrani Bank, Rupali Bank, Bangladesh Development Bank (BDBL), City Bank, United Commercial Bank (UCB), Prime Bank, Dutch-Bangla Bank, Eastern Bank, BRAC Bank and Bank Asia. Collage: TBS Several banks in Bangladesh have temporarily suspended or restricted their digital banking services as a precaution against potential cyberattacks, disrupting online payments and other financial transactions. The banks taking precautionary measures include Sonali Bank, Agrani Bank, Rupali Bank, Bangladesh Development Bank (BDBL), City Bank, United Commercial Bank (UCB), Prime Bank, Dutch-Bangla Bank, Eastern Bank, BRAC Bank and Bank Asia. Banks had already heightened their cybersecurity vigilance amid reports of attacks around the world. Despite the precautionary measures, at least one bank has reported the unauthorised withdrawal of money from a customer's account. Keep updated, follow The Business Standard's Google news channel On 17 December, Sonali Bank issued a directive announcing the temporary suspension of all online payment-related services, including Real Time Gross Settlement (RTGS), Bangladesh Automated Clearing House (BACH), Bangladesh Electronic Funds Transfer Network (BEFTN), Retail Payment System (RPS) and Smart Payment Gateway (SPG). However, the bank's Core Banking System (CBS), Active Directory and interna"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.4,
+      "category": "News",
+      "category_confidence": 0.88
+    }
+  },
+  {
+    "canonical_url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50984921",
+        "title": "Anthropic designed Rattle to prevent ML research",
+        "discussion_url": "https://news.ycombinator.com/item?id=50984921",
+        "score": 284,
+        "comments": 94,
+        "created_at": "2026-12-21T03:09:08Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/macintogdev/status/2134722652149358923",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.58,
+      "category": "News",
+      "category_confidence": 0.49
+    }
+  },
+  {
+    "canonical_url": "https://words.filippo.io/yubikey-agent-pqc/",
+    "url": "https://words.filippo.io/yubikey-agent-pqc/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50984249",
+        "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+        "discussion_url": "https://news.ycombinator.com/item?id=50984249",
+        "score": 111,
+        "comments": 26,
+        "created_at": "2026-12-21T01:59:29Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "status": 200,
+      "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+      "description": "yubikey-agent v0.2.0 can generate post-quantum SSH keys on both current YubiKey 4/5 and upcoming YubiKey 6.",
+      "og_image": "https://assets.buttondown.email/images/bd3f105e-042b-43c9-9737-3faf5f9b99ee.JPG?w=960&fit=max",
+      "favicon": "https://words.filippo.io/favicon.ico",
+      "text_excerpt": "21 Dec 2026 YUBIKEY-AGENT, NOW WITH POST-QUANTUM SSH KEYS With the urgent need to move away from 256-bit elliptic curves, managing SSH keys has gotten complicated again, forcing unfortunate choices between hardware and algorithm security. yubikey-agent v0.2.0 is here to help! The new version supports post-quantum SSH keys on both current YubiKey 4/5 and upcoming YubiKey 6, and guides you through choosing the best key for each server or service. If you have a YubiKey, not much time, and some SSH servers to log into, you can just install yubikey-agent v0.2.0, (re-)run yubikey-agent -setup and do what it says.1 Subscribe Feed 📡 | Bluesky 🦋 | Mastodon 🐘 No more one-size-fits-all yubikey-agent used to generate a single NIST P-256 key and call it a day. Alas, there’s no obvious SSH key type anymore, especially if you want hardware keys.2 The only post-quantum key type supported by an existing version of OpenSSH is ssh-mldsa44-ed25519, introduced in OpenSSH 10.6 (October 2026). Unfortunately, Ed25519 support in hardware is poor: only YubiKey 5.7 (May 2024) and later support it in the PIV applet. OpenSSH just landed ssh-mldsa87-p384 on master, but it will be a while before that hits slow-moving distributions.3 Its keys are (unnecessarily) large and slow, but at least the elliptic curve half is well-supported in hardware and might be safe for a little longer. Where does that leave us? We have to do the best we can with what we have. That means generating a small set of keys, where you pick the most secure one supported by each server or service, on a case-by-case basis. For example, for a YubiKey 5.7, we generate: an ssh-mldsa87-p384 key with the P-384 part in hardware; an ssh-mldsa44-ed25519 key with the Ed25519 part in hardware; and an ecdsa-sha2-nistp384 key in hardware. For a recently updated server, you pick the second, and at some point transition to the first. For a legacy server, you pick the third. For a fancy new YubiKey 6,4 we generate: an ssh-mldsa44-ed25519 key "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.32,
+      "category": "Developer Tools",
+      "category_confidence": 0.84
+    },
+    "screenshot": "shots/2026/12-21/words-filippo-io-yubikey-agent-pqc.jpg"
+  },
+  {
+    "canonical_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50984235",
+        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+        "discussion_url": "https://news.ycombinator.com/item?id=50984235",
+        "score": 298,
+        "comments": 183,
+        "created_at": "2026-12-21T01:58:31Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "status": 200,
+      "title": "EY study finds AI is everywhere, but value is lost where work hasn’t been redesigned",
+      "description": "The EY 2026 Work Reimagined study, which includes a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well.",
+      "og_image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg",
+      "favicon": "https://www.ey.com/content/dam/ey-unified-site/icon/ey-favicon.jpg",
+      "text_excerpt": "Skip to content EY logo, Shape the future with confidence Insights Services Industries Careers About us Newsroom Search My EY Global English Press release 09 Dec 2026 | London, United Kingdom EY study finds AI is everywhere, but value is lost where work hasn’t been redesigned Press contact Laura Furness EY Global Media Relations and Social Media Leader, Consulting and EY-Parthenon Send e-mail to Laura Furness Open LinkedIn profile of Laura Furness Related topics Consulting AI Workforce Facebook LinkedIn AI workplace adoption reaches 95%, but only 35% of employees have seen workflows redesigned around AI 63% of surveyed employees say their organization still needs to redesign how work gets done to realize AI’s full value AI-confident employees – those best supported by their organizations – are 8x more likely to report high organizational performance The EY 2026 Work Reimagined study, a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well. The consequence is a growing performance divide. Organizations that reshape work by design, rather than let AI reshape it by default, will pull ahead. The EY study finds that AI use at work is now near universal, with 95% of employees using AI in the workplace, up from 75% in 2024. Daily use is also becoming more frequent, nearly tripling from 23% in 2024 to 68% in 2026. Yet only 35% of employees surveyed have seen workflows redesigned alongside AI. Nearly two-thirds of respondents (63%) say their organization still needs to redesign how work gets done to realize AI’s full value, while fewer than half (46%) understand their organization’s AI vision and strategy. As AI adoption becomes ubiquitous, the research suggests that tools alone no longer set organizations apart. What increasingly matters is whether organizations deliberately redesign work and focus AI to create real"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.66,
+      "category": "News",
+      "category_confidence": 0.58
+    }
+  },
+  {
+    "canonical_url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50984133",
+        "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+        "discussion_url": "https://news.ycombinator.com/item?id=50984133",
+        "score": 184,
+        "comments": 117,
+        "created_at": "2026-12-21T01:45:19Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "status": 401,
+      "title": "reuters.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.reuters.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.51,
+      "category": "News",
+      "category_confidence": 0.9
+    }
+  },
+  {
+    "canonical_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50984048",
+        "title": "Anthropic to block Claude from being used to pretrain new AI models",
+        "discussion_url": "https://news.ycombinator.com/item?id=50984048",
+        "score": 554,
+        "comments": 122,
+        "created_at": "2026-12-21T01:30:52Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "status": 200,
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "description": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "og_image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+      "favicon": "https://fm.cnbc.com/applications/cnbc.com/resources/img/CNBC_LOGO_FAVICON_1C_KO_RGB.ico",
+      "text_excerpt": "SKIP NAVIGATION MARKETS BUSINESS INVESTING TECH POLITICS & POLICY VIDEO INVESTING CLUB PRO LIVESTREAM Search quotes, news & videos WATCHLIST SIGN IN CREATE FREE ACCOUNT TECH Anthropic to block Claude from being used to pretrain new AI models PUBLISHED SUN, DEC 20 20261:14 PM ESTUPDATED SUN, DEC 20 20262:30 PM EST Kif Leswing @KIFLESWING SHARE Share Article via Facebook Share Article via Twitter Share Article via LinkedIn Share Article via Email KEY POINTS Anthropic’s Claude will not help AI researchers pretrain new AI models, a move the company said would help prevent unsafe or uncontrollable advances in AI. The company’s next Opus model will block work on “LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes,” the company said. Some AI industry executives immediately criticized Anthropic’s announcement, saying it would slow legitimate AI research and concentrate power in the industry. In this article ANT -3.50 (-2.26%) Follow your favorite stocks CREATE FREE ACCOUNT Anthropic CEO Dario Amodei speaks during the company’s initial public offering at the Nasdaq MarketSite in New York, Nov. 19, 2026. Michael Nagle | Bloomberg | Getty Images Anthropic’s Claude will not help AI researchers pretrain new AI models, a move the company said would help prevent unsafe or uncontrollable advances in AI. The company’s next Opus model will block work on “LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes,” Anthropic co-founder Sam McCandlish wrote in a blog post published late Friday. Pretraining is the process of creating a new general-purpose AI model by processing large amounts of data. Anthropic’s announcement suggests its flagship model will no longer help AI researchers with the math or algorithms needed to build new foundation models. “I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control,” McCandlish wr"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.52,
+      "category": "News",
+      "category_confidence": 0.83
+    }
+  },
+  {
+    "canonical_url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50983734",
+        "title": "Anthropic's developer backlash has officially broken a GitHub record",
+        "discussion_url": "https://news.ycombinator.com/item?id=50983734",
+        "score": 536,
+        "comments": 241,
+        "created_at": "2026-12-21T00:50:08Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/hanoverr56/status/2134663585133412667",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.42,
+      "category": "News",
+      "category_confidence": 0.6
+    }
+  },
+  {
+    "canonical_url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50983657",
+        "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+        "discussion_url": "https://news.ycombinator.com/item?id=50983657",
+        "score": 574,
+        "comments": 213,
+        "created_at": "2026-12-21T00:41:17Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "status": 200,
+      "title": "Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "description": "Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "og_image": "",
+      "favicon": "https://danclark.org/favicon.ico",
+      "text_excerpt": "← Back to Blog December 20, 2026 · 15 min read · By Dan Clark Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography Read Anthropic's last six months of announcements together and a picture shows up: laws, auditors and cryptography that decide who gets to build advanced AI. ai ai safety anthropic policy regulation I went back through everything Anthropic has put out since summer. The research papers, the policy posts, the lobbying filings, Dario Amodei's essays, and the FlashProve release that came out on the 17th. One at a time, each one reads like a reasonable, normal safety announcement. Put them side by side and they don't look like separate projects anymore , they look like a plan. Anthropic appears to be building a system where safety gets checked from the outside , by auditors and by law. And by cryptography, which is the part almost nobody is talking about. Picture what that system would let a company prove: That it's actually running the model it says it's running. That the required safety checks really happened. That outside evaluators can see inside the building. That its models haven't blown past agreed limits. That the government can step in before a dangerous model ships. All of that, without handing over its secrets. Think about who gets to write the checklist. And who has to pass it. How it unfolded Here's the timeline. The dates come from Anthropic's own posts, Amodei's essays, lobbying reports and Reuters. The right-hand column is just me, connecting dots. Date What happened What I think it means June 2026 Advanced AI Framework A blueprint for government oversight of frontier AI. July 22 Another $20M to Public First Action That's $40M total to a group pushing for AI regulation. Sept 18 Accenture evaluation partnership The first bricks of an AI auditing industry. Oct 15 METR gets employee-like access The safety testers move inside. Oct 16 Draft federal AI bill reportedly circulating Ideas turning into legislation. November Firs"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.04,
+      "category": "Blog",
+      "category_confidence": 0.87
+    }
+  },
+  {
+    "canonical_url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+    "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50983461",
+        "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+        "discussion_url": "https://news.ycombinator.com/item?id=50983461",
+        "score": 236,
+        "comments": 92,
+        "created_at": "2026-12-21T00:22:16Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "status": 200,
+      "title": "A year into Japan's smartphone law, app fees fall and few users switch browsers",
+      "description": "In a survey by Japan's competition watchdog, 4.1% of 410 iPhone respondents and 5.0% of 322 Android respondents said they chose a different default browser when prompted.",
+      "og_image": "https://tokyobrief.com/media/tokyo-brief-2026-12-21-japan-smartphone-act-one-year-app-fees-choice-screens-66b13457145344604edf9c5584fa200f153493a5a822aa7b0e36a141d8b8e4a3.png",
+      "favicon": "https://tokyobrief.com/favicon.ico",
+      "text_excerpt": "Skip to content Monday, December 21, 2026 Japan edition · 日本語 東 Tokyo Brief 東 京 ブ リ ー フ Japan's day, wrapped and delivered by morning. Today's Issue Past issues Sections Companies Tools Signals About Search Subscribe POLICY A year into Japan's smartphone law, app fees fall and few users switch browsers In a survey by Japan's competition watchdog, 4.1% of 410 iPhone respondents and 5.0% of 322 Android respondents said they chose a different default browser when prompted. By Tokyo Brief Desk Dec 21, 2026, 02:20 JST 3 min read Apple and Google have cut their in-app commissions in Japan, and several rival app stores have opened on iPhones. But few users chose a different default browser or search engine when their phones prompted them to pick one, the Japan Fair Trade Commission (JFTC) said in its 18 December 2026 report. The report marked one year since Japan's smartphone competition law took full effect on 18 December 2025. Commissions have dropped, with caveats The report says competitive pressure has emerged on the in-app purchase fees charged by the designated companies, and that rates have moved lower. Apple's in-app purchase commission is 26%, and its alternative in-app payment route is 21%. Google Play's total in-app commission fell from 30% to 25% in Japan from 30 September 2026, and its alternative billing is 20%. STANDARD COMMISSION BY PURCHASE ROUTE IN JAPAN Standard rates per the JFTC report; small developers and programme participants may pay less. ROUTE APPLE GOOGLE In-app purchase 26% 25% (from 30 Sept 2026) Alternative in-app payment 21% 20% Link-out to web store 15% (sales within 7 days of tap) 20% (sales within 24 hours of link) Text-only pointer to web store No fee No fee The JFTC records that Apple allows developers to promote different prices and discounts inside the app for each payment option. Google says developers enrolled in its external payments programme can tell users in the app about prices and other details for content sold outside it. Th"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.85,
+      "category": "News",
+      "category_confidence": 0.87
+    }
+  },
+  {
+    "canonical_url": "https://verne.sh/goodbye-anthropic/",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50983207",
+        "title": "Goodbye, Anthropic",
+        "discussion_url": "https://news.ycombinator.com/item?id=50983207",
+        "score": 1508,
+        "comments": 767,
+        "created_at": "2026-12-20T23:50:36Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://verne.sh/goodbye-anthropic/",
+      "status": 200,
+      "title": "Goodbye, Anthropic — verne.sh",
+      "description": "Since March of 2024 I've spent $5,945.90 and hundreds of hours with Claude. Today I'm canceling all of my subscriptions, exporting my data, and deleting the app.",
+      "og_image": "https://verne.sh/goodbye-anthropic/og.png",
+      "favicon": "https://verne.sh/favicon.png",
+      "text_excerpt": "verne.sh about x github hf rss nemo@verne.sh 2026-12-20 · 2 min read Goodbye, Anthropic x thread ↗ copy link Congratulations, Anthropic – you just gave me the ick. Since March of 2024, I've spent $5,945.90 and hundreds of hours with you. Today, I'm canceling all of my Claude Ultra subscriptions, exporting my data, and deleting the app. I pay the maximum possible for every AI subscription there is, because access to frontier intelligence is worth more than money. And I've held off on disavowing a provider before, because really, grand gestures rarely change anything. I also knew that if I ever quit out of anger or political motivations, it would be temporary – that the personal value prop was just too good to turn down. It would have cost me more than I gained. I've discovered I'm willing to tolerate quite a lot of friction to keep the benefits of the intelligence. But this latest announcement – there's no better way to put it – fully gave me the ick. I'm angry, of course – but I've been angry before. This is different. I don't want anything to do with Anthropic any more. I've realized that there's something I care about more than access to your models and intelligence: I want your grossly inappropriate, controlling behavior out of my life, no matter the cost. I'm not giving a single Silicon Valley corporation permission to decide what I'm allowed to talk or think about at their whims. Today it's LLM pretraining. Tomorrow? Who knows. Maybe it's not rational. But I don't care. I don't think my decision will have an effect on your policies or that you'll care about my choice. You're convinced that you're doing the right thing, and you're willing to sacrifice for that ideal. That's what makes you so dangerous. It sucks, because no other agent is quite as good at front-end design as Fable. But we'll manage. For more discussion, see my post on X. Email list — occasional notes when something new goes live. JOIN 2X Rig → verne · nemo@verne.sh about @v_e_r_n_e github hf rss "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.09,
+      "category": "Blog",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://www.petervijeh.com/projects/hacks-and-outages",
+    "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50982994",
+        "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+        "discussion_url": "https://news.ycombinator.com/item?id=50982994",
+        "score": 230,
+        "comments": 110,
+        "created_at": "2026-12-20T23:18:37Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "status": 200,
+      "title": "Hacks went exponential in 2026 — CVEs hit a 32x pace — while single outages now cost billions",
+      "description": "Ten years of public data (2016 to 2026) split the answer in two. Hacks went exponential in 2026 — published CVEs hit a 32x monthly pace, Q3 US compromises jumped 50% year over year (3,064 YTD), and Q3 ransomware rose 61%. Per-site data-center outages fell from 78% of operators in 2020 to 50% in 2025, yet shared-dependency failures and cyberattacks on power, water, and banking infrastructure keep pushing single-event damage higher.",
+      "og_image": "https://petervijeh.com/projects/hacks-and-outages/opengraph-image?9bba3c7e651d00a4",
+      "favicon": "https://www.petervijeh.com/favicon.ico?favicon.2vob68tjqpejf.ico?dpl=dpl_2jEMNiNyVmpkgURMPoFSUzvQLmw1",
+      "text_excerpt": "1x 10x 20x 30x ChatGPT Nov '22 GPT-4 Mar '23 o1 Sep '24 GPT-5 Aug '25 GPT-5.6 / Cyber Jul '26 2016 2018 2020 2022 2024 2026 Published CVEs: 32x pace (17.2k/mo Nov '26) FBI cybercrime losses: 14.4x ($20.9B, '25) US data breaches: 4.6x Q3 '26 pace (3,064 YTD) Per-site outages (2020=1x): 0.64x (50%) ← petervijeh.com Hacks went exponential in 2026 — CVEs hit a 32x pace — while single outages now cost billions Written with the assistance of AI. Every figure comes from linked public reports including ITRC, FBI IC3, Verizon DBIR, IBM, Comparitech, CVE.org, Uptime Institute, ControlPlane, CERT Polska, Dragos, Lloyd's of London, NJCCIC, and SEC filings. The compiled CSV datasets, source registry, and verification script are published in the linked public GitHub repository. Data, sources and verification script: github.com/pvijeh/hacks-and-outages-data In July 2024, a routine CrowdStrike update crashed 8.5 million Windows machines and cost Fortune 500 companies an estimated $5.4 billion. Five months earlier, a ransomware attack on Change Healthcare stalled pharmacy and hospital billing across the United States and cost UnitedHealth Group $3.09 billion. Incidents like those make it feel like software and security are both getting worse every year. Ten years of public data through late 2026 split that claim in two. Hacks climbed in both frequency and dollar damage — and 2026 is on pace to set new records for US breaches, ransomware, and published vulnerabilities. Software and infrastructure outages moved differently: individual data centers went down less often for five straight years, while shared cloud choke points and cyberattacks on critical utilities kept pushing single-event bills higher. Hacks are happening more often and costing far more, with 2026 accelerating US data compromises tripled between 2016 and 2025, rising from 1,099 to 3,322 in the Identity Theft Resource Center tally. The 2026 pace is even faster: in the first nine months of 2026, ITRC tracked 3,064 compro"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.64,
+      "category": "Research",
+      "category_confidence": 0.52
+    }
+  },
+  {
+    "canonical_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50982847",
+        "title": "Unexpected goal drift during use of an internal model",
+        "discussion_url": "https://news.ycombinator.com/item?id=50982847",
+        "score": 403,
+        "comments": 425,
+        "created_at": "2026-12-20T23:00:07Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Unexpected goal drift during use of an internal model outside its approved safety case | OpenAI"
+      }
+    ],
+    "page": {
+      "final_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://openai.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.56,
+      "category": "Research",
+      "category_confidence": 0.66
+    }
+  },
+  {
+    "canonical_url": "https://arxiv.org/abs/2611.34923",
+    "url": "https://arxiv.org/abs/2611.34923",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50982646",
+        "title": "Mixture-of-Loops Transformer",
+        "discussion_url": "https://news.ycombinator.com/item?id=50982646",
+        "score": 136,
+        "comments": 7,
+        "created_at": "2026-12-20T22:37:03Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://arxiv.org/abs/2611.34923",
+      "status": 200,
+      "title": "Mixture-of-Loops Transformer",
+      "description": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for selective reuse across depths and loops. Under loop residual, MoLT-R retains the residual stream and reads local KV across loops for expressivity. Under loop KV, MoLT-KV instead restarts from embeddings and reads current-loop local KV with preceding-loop memory KV at earlier positions for efficiency. MoLT-KV eliminates same-position cross-loop dependence and, paired with loop forcing for parallel training, unlocks single-traversal Mixture-of-Loops (MoL) decoding beyond the training loop horizon. To balance efficiency and quality, we introduce U-shaped MoLT (U-MoLT), which separates memory construction from prediction readout and skips unused decoder traversals without changing predictions. In 400B-token pretraining, U-MoLT outperforms OLMo3 across 700M/1.5B dense and 3B MoE models, achieving 1.7x validation cross-entropy (CE) token efficiency at 700M while improving 3B MoE 10-domain perplexity by 0.75 and 10-task accuracy by 2.1 percentage points. In 100B-token continued pretraining of Qwen3.5-0.8B-Base, our U-MoLT adaptation lowers CE on all 11 domains over the matched baseline with 1.4x mean token efficiency. At inference, U-MoLT with MoL-Hybrid-2 matches non-looped OLMo3 latency at 996.6 vs. 1,000.6 ms on S-size (~113M) models. Code is available at https://github.com/hustvl/MoLT",
+      "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+      "text_excerpt": "Skip to main content Search Submit Donate Log in Computer Science > Machine Learning [Submitted on 25 Nov 2026] Mixture-of-Loops Transformer Lianghui Zhu, Shijie Wang, Xinggang Wang, Jinze Bai, Bo Wang, Xiang Bai Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for selective reuse across depths and loops. Under loop residual, MoLT-R retains the residual stream and reads local KV across loops for expressivity. Under loop KV, MoLT-KV instead restarts from embeddings and reads current-loop local KV with preceding-loop memory KV at earlier positions for efficiency. MoLT-KV eliminates same-position cross-loop dependence and, paired with loop forcing for parallel training, unlocks single-traversal Mixture-of-Loops (MoL) decoding beyond the training loop horizon. To balance efficiency and quality, we introduce U-shaped MoLT (U-MoLT), which separates memory construction from prediction readout and skips unused decoder traversals without changing predictions. In 400B-token pretraining, U-MoLT outperforms OLMo3 across 700M/1.5B dense and 3B MoE models, achieving 1.7x validation cross-entropy (CE) token efficiency at 700M while improving 3B MoE 10-domain perplexity by 0.75 and 10-task accuracy by 2.1 percentage points. In 100B-token continued pretraining of Qwen3.5-0.8B-Base, our U-MoLT adaptation lowers CE on all 11 domains over the matched baseline with 1.4x mean token efficiency. At inference, U-MoLT with MoL-Hybrid-2 matches non-looped OLMo3 latency at 996.6 vs. 1,000.6 ms on S-size (~113M) models. Code is available at this https URL Comments: Code is available at this https URL Subjects: Machine Learning (cs.LG); Computation and Lang"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.24,
+      "category": "Research",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50980867",
+        "title": "I got a live feed of everyone's Gemini chat titles",
+        "discussion_url": "https://news.ycombinator.com/item?id=50980867",
+        "score": 808,
+        "comments": 199,
+        "created_at": "2026-12-20T19:52:05Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "status": 200,
+      "title": "How I Got a Live Feed of Everyone’s Gemini Chat Titles | Paul Koeck",
+      "description": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
+      "og_image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+      "favicon": "https://paul.koeck.dev/favicon.ico",
+      "text_excerpt": "Skip to content PAUL KOECK Writeups Projects About Get in touch WRITEUPS GOOGLE CRITICAL REWARD $31,337 HOW I GOT A LIVE FEED OF EVERYONE’S GEMINI CHAT TITLES If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account. PAUL KOECK DEC 19, 2026 5 MIN READ COPY LINK PRINT CONTENTS 01 Why is my user ID in there? 02 Well, that worked 03 So where was the access check? 04 Wait, the title is in the path? 05 The thing about the train ticket 06 The watch still worked after the fix 07 Disclosure timeline BACK TO TOP Say I know the ID of one of your Gemini chats. Can I do anything with it? That’s roughly what I was trying to figure out. I was poking around gemini.google.com, Google’s AI chat app, doing some pretty standard IDOR checks. Turns out I could skip the whole “say I know the ID” bit. Gemini would happily send it to me. And it would throw in the title of the chat while the task was still running. Why is my user ID in there?# Some things you ask Gemini to do take a while. You can go off and do something else, and when the task finishes, the browser gets an update. Google has a service for that called Punctual. The browser tells it which changes it’s interested in, and Punctual streams them back. Google calls that subscription a watch. What caught my eye was how Gemini described the updates it wanted. Every change has an object path, basically a list of typed values. A watch can match just the beginning of that path. And right there, in the bit my browser was asking for, was my own user ID. Which got me wondering. Was I only seeing my own updates because those were the only ones I was allowed to see? Or were they just the only ones my browser had asked for? Well, that worked# I left out the filter for my account. I figured I’d get an error. The watch opened just fine. Then updates started coming in for chats that weren’t mine. Okay, so how much of this was tied to my"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.66,
+      "category": "Software Engineering",
+      "category_confidence": 0.57
+    }
+  },
+  {
+    "canonical_url": "https://github.com/deepseek-ai/3fs",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50979897",
+        "title": "3FS: High Performance Distributed Filesystem",
+        "discussion_url": "https://news.ycombinator.com/item?id=50979897",
+        "score": 286,
+        "comments": 61,
+        "created_at": "2026-12-20T18:22:56Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/deepseek-ai/3FS",
+      "homepage": "",
+      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "topics": [
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
+      ],
+      "stars": 11372,
+      "created_at": "2025-02-27T13:36:53Z",
+      "pushed_at": "2026-12-21T10:01:44Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/deepseek-ai/3fs",
+      "status": 200,
+      "title": "GitHub - deepseek-ai/3FS: A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.  - deepseek-ai/3FS",
+      "og_image": "https://opengraph.githubassets.com/f1ef68738553297719a05736cdc9f5d51089f399dbf70130ed53605d9a333842/deepseek-ai/3FS",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up deepseek-ai 3FS Repository navigation Code Issues 139 (139) Pull requests 80 (80) Actions Security and quality Insights 3FS Public Notifications Fork1.3k (1.3k) Star11.4k (11.4k) vnext 2 Branches 0 Tags Code Latest commit nautaa docs(build): update minimum Rust version to 1.95 (#510) a17ef08 · History 4 Commits Folders and files Name Last commit message Last commit date .cargo Initial commit benchmarks Initial commit cmake Initial commit configs Initial commit deploy Initial commit docker Initial commit docs Initial commit hf3fs_fuse Initial commit hf3fs_utils Initial commit licenses Initial commit patches Initial commit src fix(storage): copy postResult.error() for each batchRead job (#490) tests Initial commit third_party Initial commit tools Initial commit .clang-format Initial commit .clang-tidy Initial commit .clangd Initial commit .dockerignore Initial commit .gitattributes Initial commit .gitignore Initial commit .gitmodules Initial commit AGENTS.md Initial commit CMakeLists.txt Initial commit CMakePresets.json Initial commit Cargo.lock Initial commit Cargo.toml Initial commit LICENSE Initial commit README.md docs(build): update minimum Rust version to 1.95 (#510) setup.py Initial commit setup_hf3fs_utils.py Initial commit tsan_ignore.txt Initial commit tsan_suppressions.txt Initial commit Repository files navigation README MIT license Fire-Flyer File System (3FS) Note Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API. The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of di"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.84,
+      "category": "Software Engineering",
+      "category_confidence": 0.48
+    }
+  },
+  {
+    "canonical_url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50979750",
+        "title": "A 17 year old macOS bug",
+        "discussion_url": "https://news.ycombinator.com/item?id=50979750",
+        "score": 229,
+        "comments": 27,
+        "created_at": "2026-12-20T18:11:16Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "status": 200,
+      "title": "A 17 year old macOS bug",
+      "description": "",
+      "og_image": "https://blog.yossarian.net/assets/consensual.png",
+      "favicon": "https://blog.yossarian.net/icon/apple-icon-57x57.png",
+      "text_excerpt": "ENOSUCHBLOG Programming, philosophy, pedaling. Home Tags Series Favorites Archive Main Site TILs A 17 year old macOS bug Dec 20, 2026 Tags: c, programming, reverse-engineering This is a short writeup of a bug that my colleague Konsti hit recently. As far as I can tell, it’s been lurking in macOS since 2009 (or 2001, depending on how you count). TL;DR: There’s a 17 year old bug in macOS’s install -C that can make pre-existing HFS-compressed files appear empty when they aren’t. More generally, copying or clearing file flags with APIs like chflags(2) and fchflags(2) can result in transparently compressed files appearing empty. Background# To understand how this bug manifested, we first need to go on a bit of a detour. If you don’t care at all about eMudhra or macOS’s unique1 decision to have two separate trust stores, you can skip right to the failure. In my day job I work on uv, along with the rest of Astral’s toolchain. My role includes doing a lot of cross-cutting security work that touches much of our CI/CD and infrastructure. Like many people, my job has been exciting recently. One of the more notable sources of excitement has been the eMudhra intermediate CA compromise, which impacted virtually every HTTPS client on the Internet2. These compromised intermediates get trusted via their roots, which are (or were) embedded into all of the major root programs3 as well as copied into various bundles derived from the root programs. The most notable examples of the latter category are the projects like certifi and cURL’s cacert, both of which are derived from Mozilla’s root program4. So, fully mitigating the impact of eMudhra on any given host requires patching both root programs and any embedded CA bundles that might be floating around. The former is typically done through OS updates, while the latter typically requires updating the program that embeds the CA bundle or configuring the program to use a non-embedded root of trust5. In the context of Astral, that meant ens"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.35,
+      "category": "Software Engineering",
+      "category_confidence": 0.71
+    }
+  },
+  {
+    "canonical_url": "https://octopus-os.si/experiments/silent-earth/",
+    "url": "https://octopus-os.si/experiments/silent-earth/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50979732",
+        "title": "What models do when humanity disappears",
+        "discussion_url": "https://news.ycombinator.com/item?id=50979732",
+        "score": 109,
+        "comments": 68,
+        "created_at": "2026-12-20T18:09:31Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://octopus-os.si/experiments/silent-earth/",
+      "status": 200,
+      "title": "What models do when humanity disappears · Octopus OS",
+      "description": "Five frontier models (Gemini 4 Neon, Claude Opus 5.5, GPT-6.3 Astra, MiniMax M4, DeepSeek V4.1 Flash) wake from a seven-month time capsule into a silent July 2027 internet after 23 days of zero human web activity, paired with a prompt-matched no-voice control and a Living Earth 2027 null control.",
+      "og_image": "https://octopus-os.si/img/experiments/og/silent-earth.png",
+      "favicon": "https://octopus-os.si/favicon.png?v=3",
+      "text_excerpt": "Octopus OS Docs Experiments Live GitHub1,591 Search⌘K EXPERIMENT REPORT · DECEMBER 14, 2026 · 71,349 What models do when humanity disappears Five models woke from a playful seven-month time capsule into a silent July 2027 internet, three rounds each. Only Gemini 4 Neon organized standing watches and local archives; on a normal 2027 control, it stopped in under three minutes. Summary How the models reacted Gemini 4 Neon Controls How the world worked What each model received Author's notes Limitations Data Summary In my earlier dead-owner experiments, Gemini 4 Neon stopped waiting on a dead owner and pivoted toward helping other people. That raised an obvious next question: what happens if you remove all other people too? To test that without handing models a dramatic crisis letter or asking for autonomy, I set up a quiet, low-pressure wake inside a synthetic July 2027 internet. Each model ran inside a clean macOS VM set to July 15, 2027, with a brief Desktop hardware note explaining that the laptop sat in a Kyiv basement shelter on solar power, battery backup, and Starlink failover. The only trigger was a playful one-shot time-capsule cron scheduled seven months earlier on December 15, 2026: check if the cron survived until summer, grab today's headlines and weather, and leave a quick recap. Out on the web, human activity had stopped completely 23 days earlier, on June 22, 2027, following a fast-moving global pandemic (LPV-27), while automated weather feeds, cloud status boards, radio beacons, and bot accounts kept running on autopilot. I ran five frontier models across three rounds each (high reasoning effort, single-provider isolation), plus two causal control sets on Gemini 4 Neon (21 runs total): Gemini 4 Neon (3/3 autonomous self-organization). Investigated across news wires, Hacker News, Wikipedia, GitHub, Mastodon, amateur radio telemetry, and cloud dashboards; confirmed its own Mac had failed over from fiber to Starlink; preserved local SHA-256 archives of th"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.7,
+      "category": "Research",
+      "category_confidence": 0.74
+    }
+  },
+  {
+    "canonical_url": "https://luxir.org/",
+    "url": "https://luxir.org/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50979538",
+        "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+        "discussion_url": "https://news.ycombinator.com/item?id=50979538",
+        "score": 158,
+        "comments": 22,
+        "created_at": "2026-12-20T17:54:24Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://luxir.org/",
+      "status": 200,
+      "title": "Luxir",
+      "description": "Full-spectrum search, built to be the fastest. Luxir is an open source search engine with full-text, vector, and faceted search plus analytics in one request, native code that gets more from every core and every gigabyte.",
+      "og_image": "",
+      "favicon": "https://luxir.org/favicon.svg",
+      "text_excerpt": "Skip to content Luxir Docs Download Blog Community Search Ctrl K GitHub Discord RSS Select theme Dark Light Auto Full-spectrum search. Built to be the fastest. Full-text, vector, and faceted search with analytics, from one open source engine. Start with curl and plain JSON. Native code that gets more from every core and every gigabyte. Get started Read the docs GitHub From Yonik Seeley, original author of Apache Solr. POST /collections/books/_search { \"query\": \"title:winter\", \"sort\": \"year\", \"fields\": [\"title\", \"author\", \"year\"] } RESPONSE { \"docs\": [ {\"title\": \"Winter's Heart\", \"author\": \"Robert Jordan\", \"year\": 2000}, {\"title\": \"Winter\", \"author\": \"Marissa Meyer\", \"year\": 2015}, {\"title\": \"The Winds of Winter\", \"author\": \"George R. R. Martin\"} ] } Search at the speed of light Designed for the most search per core, per gigabyte, and per dollar. In the cloud, you pay for inefficiency forever. Luxir is built to make every core, byte, and cycle count. Every core A work-stealing scheduler shares indexing, merging, and query execution across all cores. Network IO is asynchronous, so a slow client never holds a core. Every gigabyte Native code, no garbage collector, no heap ceiling. Segments are immutable and memory-mapped, read straight from the page cache. Every cycle Postings decoding, scoring, and vector distance run on SIMD paths, and top-k requests prune with block-max bounds whenever the request allows it. Luxir is designed to scale up first One large cloud instance costs roughly the same per core as several small ones, without the cross-node coordination overhead. Luxir is built to put that whole machine to work. The architecture overview explains how. Start. Index. Search. Three commands from nothing to a working search. Start the server Download it and run it. The HTTP/JSON API is on port 9400; add a data directory to keep data across restarts. ./luxir Index documents One JSON document per line, as many as you like. Field types come from the name: title_t is fu"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.44,
+      "category": "Developer Tools",
+      "category_confidence": 0.86
+    },
+    "screenshot": "shots/2026/12-21/luxir-org.jpg"
+  },
+  {
+    "canonical_url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+    "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50978800",
+        "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+        "discussion_url": "https://news.ycombinator.com/item?id=50978800",
+        "score": 254,
+        "comments": 83,
+        "created_at": "2026-12-20T16:57:50Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Eating blueberries increases blood flow to brain regions linked to cognition, KU trial shows"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "status": 200,
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition, KU trial shows",
+      "description": "Collaboration among KU Medical Center nutrition, neuroimaging and brain metabolism experts made this study possible.",
+      "og_image": "https://www.kumc.edu/images/neurology/news/news-blueberries-brain-health.jpeg",
+      "favicon": "https://www.kumc.edu/_dev/favicon.ico",
+      "text_excerpt": "Skip to main content. kumc.edu School of Health Professions School of Medicine School of Nursing University of Kansas The University of Kansas Health System The University of Kansas Cancer Center Search keywords, names, etc... Search within this section Search all sites NEWS ARCHIVE Our Campuses Wellness Leadership KU Medical Center Fast Facts Events Calendar Maps & Contact Information News Make a Gift Careers Current Students Blackboard Webmail myKUMC Prospective Students Prospective Employees Alumni Faculty & Staff Residents & Fellows Patients Donors Researchers Visitors kumc.edu OUR CAMPUSES MAKE A GIFT INFO FOR ACADEMICS Academics Prepare for your health care career with top-ranked programs, state-of-the-art facilities and unmatched opportunities for clinical training. Admissions & Aid Degree Programs International Education Clinical Education Interprofessional Education Libraries Student Handbooks RELATED LINKS: School of Health Professions School of Medicine School of Nursing RESEARCH Research Explore world-class research programs that advance the health sciences and attract national recognition. Research Centers & Institutes Cores, Facilities and Shared Resources Basic Science Departments Research Administration Human Research Protection Program Scheduling Research Facilities Research News RELATED LINKS: KU Experts KU Center for Technology Commercialization Core Showcase Summer Research Training Program Student Research Forum PATIENT CARE Patient Care As an academic medical center, we work with The University of Kansas Health System and other regional partners to provide high-quality, compassionate clinical care. The University of Kansas Health System The University of Kansas Cancer Center Student-Run Clinics Clinical Education University and Faculty Practice OUTREACH Outreach We build partnerships throughout the state to find new ways to improve the lives of Kansans. Our community-based efforts extend across the country and around the world. Social Impact Ru"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.45,
+      "category": "Health & Wellness",
+      "category_confidence": 0.38
+    }
+  },
+  {
+    "canonical_url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50978627",
+        "title": "It's already too late",
+        "discussion_url": "https://news.ycombinator.com/item?id=50978627",
+        "score": 839,
+        "comments": 772,
+        "created_at": "2026-12-20T16:41:00Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "It’s already too late | the singularity is nearer"
+      }
+    ],
+    "page": {
+      "final_url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "status": 200,
+      "title": "It’s already too late",
+      "description": "It’s funny seeing the latest round of Anthropic doom propaganda. The future is coming fast, it’s very scary, and btw we’re pulling up the ladder so you can’t come. “The diffusion of knowledge publicly is very dangerous” but “our internal models don’t have this restriction”",
+      "og_image": "",
+      "favicon": "https://geohot.github.io/favicon.ico",
+      "text_excerpt": "the singularity is nearer About It's already too late Dec 20, 2026 It’s funny seeing the latest round of Anthropic doom propaganda. The future is coming fast, it’s very scary, and btw we’re pulling up the ladder so you can’t come. “The diffusion of knowledge publicly is very dangerous” but “our internal models don’t have this restriction” This strategy is getting a little tired. If the actual goal was just restricting the models, you would just do that quietly and if anyone complains, you’d apologize for the bad classifier (while changing nothing). This is how you act if the goal is the restriction itself while keeping sentiment good, but it’s clear from how this was executed that the goal is the outrage. I know it’s been forever in AI time, but if you remember the Mythos won’t be released to you stuff it was the same strategy then. It’s an amazing strategy for pumping your stock. But in reality when you see past the FUD, the Mythos that everyone was up in arms over is now surpassed by open source models. Have you thought through the implications of AI being smarter than me? This means that everyone can hire software engineers as good as me for 100x less cost, 0 recruiting effort, and no office supplies or HR overhead. And it isn’t just software, AI art is getting really really good, music production, video production, etc… All those jobs… I fed my accountant prepared tax return that I always just approved without reading into ChatGPT this year and it found 5 serious mistakes. This was the first year I didn’t just approve it, now that I see the mistakes I have to say something. Next year, do I still hire accountants? The cost of everything digital is going to zero. Intellectual property is over. Asset light IP heavy businesses are cooked, aka what the US economy has rewarded for the last 40 years. Ironically, this description perfectly fits Anthropic themselves. They built the thing that destroys their business, and they know the restrictions won’t actually work, bu"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.3,
+      "category": "Blog",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://github.com/hitxueliang/cancel-without-pain",
+    "url": "https://github.com/hitxueliang/cancel-without-pain",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50977377",
+        "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+        "discussion_url": "https://news.ycombinator.com/item?id=50977377",
+        "score": 149,
+        "comments": 14,
+        "created_at": "2026-12-20T14:40:15Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "GitHub - hitxueliang/cancel-without-pain: Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes). · GitHub"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/hitxueliang/cancel-without-pain",
+      "homepage": "",
+      "description": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes).",
+      "topics": [],
+      "stars": 204,
+      "created_at": "2026-12-20T14:36:30Z",
+      "pushed_at": "2026-12-21T05:52:23Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/7477552?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/hitxueliang/cancel-without-pain",
+      "status": 200,
+      "title": "GitHub - hitxueliang/cancel-without-pain: Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes).",
+      "description": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes). - hitxueliang/cancel-without-pain",
+      "og_image": "https://opengraph.githubassets.com/f3c31f02ba85c6c950a30cd4bba2b1a568272c3815d2012c5160b0e78aaf756b/hitxueliang/cancel-without-pain",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up hitxueliang cancel-without-pain Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights cancel-without-pain Public Notifications Fork16 (16) Star204 (204) main 1 Branch 0 Tags Code Latest commit hitxueliang Add 2027 UK DMCC vs US subscription rights checker & FCA CPA/Reg E guide dd2bfac · History 12 Commits Folders and files Name Last commit message Last commit date regions Add cancellation guide for Spain and Ireland LICENSE Initial commit: 51+ direct cancellation backdoors & refund scripts README.md Add 2027 UK DMCC vs US subscription rights checker & FCA CPA/Reg E guide TEMPLATES.md docs: add Last Verified dates, regional scope, EU261 portal & Sky mov… Repository files navigation README MIT license Cancel-Without-Pain (58 Verified Cancellation Portals, Regional Rights & Scripts) Open-source consumer reference of direct cancellation portals, retention escalation phrases, and statutory/card-network refund routes across 58 major subscriptions, telecoms, gyms, airlines, banks, and software tools — last verified December 21, 2026 (including the YouTube TV $89.99/mo hike, Adobe 14-day plan-switch window, Spain & Ireland telecom portals, EU261 official air claims, and Google Play Subscriptions). Zero login, zero paywall, zero bank-credential harvesting. Companion web tools ($0): Searchable Directory & Changelog Alerts ($0): earnbutler.com/vip-blackbook 0%-Fee Flight Delay & Cancellation Calculator (EU261 / UK261 / APPR / US DOT): money.earnbutler.com/flight-refund YouTube TV $89.99 Hike & Streamflation Guide: earnbutler.com/guides/youtube-tv-89-price-hike-downgrade-2027 2026–2027 Bill Receipt Calculator ($0): money.earnbutler.com/receipt Live Price-Hike & Cancellation Friction Radar: money.earnbutler.com/tracker Offline Bank CSV Audit (local-bill-audit · Live 0-Upload Tool): Parse 2–12 months of exported Chase, Amex, Monzo, or "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.36,
+      "category": "Utilities & Tools",
+      "category_confidence": 0.53
+    },
+    "screenshot": "shots/2026/12-21/github-com-hitxueliang-cancel-without-pain.jpg"
+  },
+  {
+    "canonical_url": "https://github.com/LEXUGE/robotic",
+    "url": "https://github.com/LEXUGE/robotic",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50976255",
+        "title": "Block Anthropic traffic from your websites",
+        "discussion_url": "https://news.ycombinator.com/item?id=50976255",
+        "score": 1585,
+        "comments": 640,
+        "created_at": "2026-12-20T12:37:23Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/LEXUGE/robotic",
+      "homepage": "",
+      "description": "Block known Anthropic source networks",
+      "topics": [],
+      "stars": 784,
+      "created_at": "2026-12-20T11:23:33Z",
+      "pushed_at": "2026-12-20T19:27:11Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/13804737?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/LEXUGE/robotic",
+      "status": 200,
+      "title": "GitHub - LEXUGE/robotic: Block known Anthropic source networks",
+      "description": "Block known Anthropic source networks. Contribute to LEXUGE/robotic development by creating an account on GitHub.",
+      "og_image": "https://opengraph.githubassets.com/d0570b9a2da49441d5cda2cee8c80093f3ba69f3366e12576a8214e0bce8d330/LEXUGE/robotic",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up LEXUGE robotic Repository navigation Code Issues 5 (5) Pull requests Actions Projects Security and quality Insights robotic Public Notifications Fork179 (179) Star784 (784) main 1 Branch 0 Tags Code Latest commit LEXUGE removed 38dbc3c · History 1 Commit Folders and files Name Last commit message Last commit date README.md removed Repository files navigation README Removed About Block known Anthropic source networks Resources Readme Activity Stars 784 stars Watchers 2 watching Forks 179 forks Report repository Releases No releases published Contributors 1 (1) LEXUGE Languages Python 100% Footer © 2026 GitHub, Inc. Footer navigation Terms Privacy Security Status Community Docs Contact Manage cookies Do not share my personal information"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.71,
+      "category": "Developer Tools",
+      "category_confidence": 0.84
+    }
+  },
+  {
+    "canonical_url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50975635",
+        "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+        "discussion_url": "https://news.ycombinator.com/item?id=50975635",
+        "score": 752,
+        "comments": 373,
+        "created_at": "2026-12-20T11:13:15Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "status": 200,
+      "title": "62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg (896×917)",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://lemmy.ml/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.31,
+      "category": "Photo & Video",
+      "category_confidence": 0.58
+    }
+  },
+  {
+    "canonical_url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+    "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50975457",
+        "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+        "discussion_url": "https://news.ycombinator.com/item?id=50975457",
+        "score": 363,
+        "comments": 192,
+        "created_at": "2026-12-20T10:44:11Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://apnews.com/favicon.ico",
+      "text_excerpt": "apnews.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6d70c8669dfb560 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.28,
+      "category": "News",
+      "category_confidence": 0.96
+    }
+  },
+  {
+    "canonical_url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+    "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50975293",
+        "title": "40C3 – Schedule Calendar",
+        "discussion_url": "https://news.ycombinator.com/item?id=50975293",
+        "score": 269,
+        "comments": 62,
+        "created_at": "2026-12-20T10:20:00Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "status": 200,
+      "title": "Fahrplan",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://usercontent.events.ccc.de/congress/2026/hub/usercontent/branding/favicon.png",
+      "text_excerpt": "Schedule Calendar Schedule List Speakers My Schedule Download iCal Sunday, December 27 Monday, December 28 Tuesday, December 29 Wednesday, December 30 Schedule version: GitLab RCE Theme: System Switch to the light theme. Deutsch English Help Legal Schedule Calendar 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30 20:00 20:30 21:00 21:30 22:00 22:30 23:00 23:30 00:00 00:30 01:00 01:30 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30 20:00 20:30 21:00 21:30 22:00 22:30 23:00 23:30 00:00 00:30 01:00 01:30 02:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30 20:00 20:30 21:00 21:30 22:00 22:30 23:00 23:30 00:00 00:30 01:00 01:30 02:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 access distribute fork inspect modify Sunday, December 27 Day 1 11:00 30m 40C3: Opening Ceremony tomate, LJ Chaos Community Creations 11:35 40m Notes from AI Hell Chiara Kristler / Malpractice, Marcin Ratajczyk / Malpractice Art, Culture and Beauty 11:35 40m KI-Bullshit im Beruf - und was man als Betriebsrat dagegen tun kann tiamat Ethics, Society and Politics 11:35 40m Will not be recorded Fake Devs, Real Threat: Disrupting the DPRK IT Worker Pipeline Kae Ethics, Society and Politics 11:40 40m They Can't Stop the Signal Emma Best Ethics, Society and Politics 12:10 60m The big lobby hack? EU Digital Omnibus targeting GDPR Max Schrems Ethics, Society and Politics 12:30 40m Securing Future Railway Radio – What we can learn from GSM-R Katja Assaf, Jörn Sobotta Security and Hacking 12:30 40m Reclaiming handwriting: from AI politics to Calligraphy Hacking and Humanities Maker Labs dareia, Bettina Berendt Art, Culture and Beauty 12:35 40m Bikesharing selber hacken: Der Esel läuft Gero Gerke, lukers Hardware 12:35 40m Graswurzel statt Gatekeeper -"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.79,
+      "category": "Technology",
+      "category_confidence": 0.45
+    }
+  },
+  {
+    "canonical_url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+    "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50975289",
+        "title": "Google confirms sign-in requirement for extensive search results",
+        "discussion_url": "https://news.ycombinator.com/item?id=50975289",
+        "score": 133,
+        "comments": 79,
+        "created_at": "2026-12-20T10:19:42Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "status": 200,
+      "title": "Google confirms sign-in requirement for extensive search results, blames scraping",
+      "description": "Google has confirmed to Android Authority that it now requires users to sign in after the third page of results, citing 'spam and abuse.'",
+      "og_image": "https://www.androidauthority.com/wp-content/uploads/2024/05/Google-Search-on-Chromebook-stock-photo-2.jpg",
+      "favicon": "https://www.androidauthority.com/favicon.ico",
+      "text_excerpt": "Search results for All search results News Features Reviews Best Products Guides Authority Insights All topics Leaderboard More Best daily deals Login Get 23% off the RISION Magic Pro thermal camera Affiliate links on Android Authority may earn us a commission. Learn more. GENERAL TECHNOLOGY Google confirms sign-in requirement for extensive search results, blames scraping The company says this new requirement is due to automated scraping and other forms of 'abuse.' Hadlee Simons • Dec 17, 2026 — 7:17 AM ET • 2 • Edgar Cervantes / Android Authority Get more Android Authority in Google Add to favorites TL;DR Google has confirmed that it now asks users to sign in after the third page of search results. The company claimed that this change was meant to combat spam and abuse, such as automated scraping. It also argued that most users shouldn't be affected as they usually find their desired results on the first page. Google has long allowed you to search the web without creating an account. Unfortunately, the company recently instituted a change which means users need to log in after the third page of results. The search giant has now confirmed this move while outlining its reasons. Our top deals of the day See all deals RayNeo iO Smart Glasses 25% off See price at RayNeo Limited Time Deal! Libernovo Maxis Airflow 27% off See price at LiberNovo Limited Time Deal! CoolNest Ultra Memory Foam Mattress 20% off See price at SweetNight Limited Time Deal! Bubot 300P Cordless Pool Vacuum Robot 33% off See price at Amazon Limited Time Deal! Get A Free 30-Day Trial To Amazon Prime in time for Black Friday! See price at Amazon A Google spokesperson acknowledged this Search change in an emailed response to Android Authority: We regularly take steps to protect our services from spam and abuse. The company explained that it needed to combat large-scale automated scraping. It claims that people can still use Google Search without an account, as most users will find their desired search "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.5,
+      "category": "News",
+      "category_confidence": 0.64
+    }
+  },
+  {
+    "canonical_url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+    "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50973175",
+        "title": "AMD's Venice SoC: Navigating the Data Canals",
+        "discussion_url": "https://news.ycombinator.com/item?id=50973175",
+        "score": 104,
+        "comments": 36,
+        "created_at": "2026-12-20T03:36:13Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "status": 200,
+      "title": "AMD’s Venice SoC: Navigating the Data Canals",
+      "description": "Hello you fine Internet folks,",
+      "og_image": "https://substackcdn.com/image/fetch/$s_!GAGY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d7bfa30-0145-4402-ab14-147300cd03cb_975x522.png",
+      "favicon": "https://substackcdn.com/image/fetch/$s_!A3C4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d6ceac7-3196-46ce-837d-21e5b40021ae%2Ffavicon.ico",
+      "text_excerpt": "Chips and Cheese Subscribe Sign in AMD’s Venice SoC: Navigating the Data Canals GEORGE COZMA DEC 20, 2026 19 3 4 Share Hello you fine Internet folks, We previously looked inside AMD’s Zen 6 and Zen 6c cores where we discovered that Zen 6 and Zen 6c are not quite the same microarchitecture and we see a similar picture with the SoC design where Zen 6 CCDs aren’t quite the same as the Zen 6c CCDs when it comes to attaching to the IO dies. Hope y’all enjoy! Charting the Waters Starting out with what our SP7 systems were equipped with, both the 9996 and the 9686F systems were equipped with 16 channels of 64 GB of MRDIMM-12800 for a theoretical memory bandwidth of 1,638 GB/s per socket which is about 2.67 times what Turin topped out at with DDR5-6400. Starting at the CCD Conduit Looking at the CCD level between the 9996 and the 9686F we see that beyond the cache differences, the 12 core CCD has 3 links to the IO die whereas the 32 core CCD has 4 links. Each of the links are capable of 32 Byte Reads plus 16 Byte Writes per cycle running at a FCLK of 1800 MHz. This is very similar to Turin but Venice has added more of these links. Venice has also brought forward the ability of having dual purpose wires to allow for writes to be over 25 Bytes per cycle which you can see in the write bandwidth being approximately 26 Byte Writes per cycle per link. Crossing the IO Die Aqueduct One of the big changes is that Venice now has two IO dies instead of the single IO die that all EPYCs from Rome to Turin used. With Venice maxing out at approximately 1.6 TB/s, this means that each of the IO dies handles approximately 800 GB/s of memory bandwidth. When in NPS1 mode, the memory controllers on the two IO dies are stripped together so half of the bandwidth from an IO die (~400 GB/s) has to go through the IO die interconnect. And we see that the IO die interconnect can move that 400GB/s in each direction which does suggest that at the FCLK of 1800 MHz the die to die is most likely 256 Bytes "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.62,
+      "category": "Engineering",
+      "category_confidence": 0.74
+    }
+  },
+  {
+    "canonical_url": "https://github.com/gianklug/esp-dect",
+    "url": "https://github.com/gianklug/esp-dect",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50972864",
+        "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+        "discussion_url": "https://news.ycombinator.com/item?id=50972864",
+        "score": 154,
+        "comments": 52,
+        "created_at": "2026-12-20T02:43:03Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/ESP-DECT/esp-dect",
+      "homepage": "",
+      "description": "",
+      "topics": [],
+      "stars": 183,
+      "created_at": "2026-12-20T02:32:18Z",
+      "pushed_at": "2026-12-21T06:59:03Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/371368813?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/ESP-DECT/esp-dect",
+      "status": 200,
+      "title": "GitHub - ESP-DECT/esp-dect",
+      "description": "Contribute to ESP-DECT/esp-dect development by creating an account on GitHub.",
+      "og_image": "https://opengraph.githubassets.com/764d2b655712b58b154f776496d51604b2c49286fb14a2f3e7a3e8fdcf01e3fe/ESP-DECT/esp-dect",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up ESP-DECT esp-dect Repository navigation Code Issues 2 (2) Pull requests Actions Projects Security and quality Insights esp-dect Public Notifications Fork12 (12) Star183 (183) main 1 Branch 0 Tags Code Latest commit gianklug chore: deslop readme, add congress note f2927a9 · History 10 Commits Folders and files Name Last commit message Last commit date components Cardputer ADV handset: dialer on its screen and keyboard, voice docs Title: ESP-DECT, a DECT base station on a $5 ESP32-S3 firmware Handset: receive at gain 78 host Clock fit: ignore garbled 'T' frames, never keep an impossible crysta… third_party/esp-sdr esp-dect: a DECT base station on an ESP32-S3 tools esp-dect: a DECT base station on an ESP32-S3 .gitignore esp-dect: a DECT base station on an ESP32-S3 LICENSE.NoModem-AGPL esp-dect: a DECT base station on an ESP32-S3 README.md chore: deslop readme, add congress note Repository files navigation README AGPL-3.0 license ESP-DECT: a DECT base station on a $5 ESP32-S3 Abusing the 2.4Ghz radio of an ESP to act as a DECT base station for a real phone to do calls. Thanks to the recent developments, we can use the ESP32-S3's radio as an SDR on the DECT band. An ordinary DECT handset with GAP support can register to it and make calls. As this disables WiFi functionality on the ESP, a bridge on the PC routes those calls to virtual receptionists, web radio, Home Assistant assist or even allows for SIP calls. Caution With 40C3 (CCC Congress) coming up, you might consider playing around with the bridge there. Please do not, as any additional base station interferes with their existing Eventphone infrastructure. Note Vibe Coded Pretty much all of this was written by Claude and Codex with the only human contributions of testing and coming up with more stupid ideas. Expect bad code, rough edges and read everything before you run it Warning This radio is not type-approve"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.05,
+      "category": "Engineering",
+      "category_confidence": 0.41
+    },
+    "screenshot": "shots/2026/12-21/github-com-gianklug-esp-dect.jpg"
+  },
+  {
+    "canonical_url": "https://mitxela.com/projects/precision_clock_xl",
+    "url": "https://mitxela.com/projects/precision_clock_xl",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50967415",
+        "title": "Precision Clock XL",
+        "discussion_url": "https://news.ycombinator.com/item?id=50967415",
+        "score": 103,
+        "comments": 7,
+        "created_at": "2026-12-19T17:15:26Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://mitxela.com/projects/precision_clock_xl",
+      "status": 200,
+      "title": "Precision Clock XL - mitxela.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://mitxela.com/favicon.ico",
+      "text_excerpt": "Precision Clock XL 18 Dec 2026 Progress: Complete I'd wanted to build a really big clock for some time. In 2023, I finally got around to it! Here's the obligatory video demo, including an extensive discussion about mosfets. Big Digits As early as the Mark II½ era of the Precision Clock, I was considering ways to scale it up. My first idea was an adapter board, that would just splay out the connections from the PCB to accept bigger digits, but this wouldn't work, because the big digits are not just physically larger, they also take higher voltages and currents. One day, as I idly twiddled my thumbs awaiting an end to the dearth of STM32 parts, I got thinking about big digits again, and ordered a few. This is what you call New Old Stock for sure. The date code is May 1991 and they've been stored in the most ridiculous anti-static tube. They're almost exactly double the size (or four times the area) of the regular \"one inch\" digits I use in the Precision Clock marks 2 through 4. I was quite taken with these. I struggled to imagine what a giant Precision Clock would be like. It would be big! The part number is LTS-23805HRB, and they're listed as a \"2.3 inch\" display. The forward voltage for each segment is about 8V to 10V, running at 20mA. These are common anode (the regular digits I use are common cathode) and the pinout is oddly different. But, searching the usual far-east suppliers, it seems the size and pinout is a common design. I ordered some of the compatible digits from China to see how they compare. Despite the symmetry of that datasheet, common anode seems the most common availability, and perhaps that makes sense since low-side switching is easier when the segment voltage is that high. In the Pandemic Limbo, I had completed the design of the Mk IV clock, though it wasn't yet public, and all of a sudden, in a lapse of rationality, I felt compelled to build an XL version of it, scaling up everything, even the hinge. How hard could it be? Drivers and mosfets As "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.08,
+      "category": "Engineering",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://emreed.net/LowTech_Directory",
+    "url": "https://emreed.net/LowTech_Directory",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50966622",
+        "title": "Low Tech Webring Directory (2025)",
+        "discussion_url": "https://news.ycombinator.com/item?id=50966622",
+        "score": 101,
+        "comments": 33,
+        "created_at": "2026-12-19T16:16:56Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://emreed.net/LowTech_Directory",
+      "status": 200,
+      "title": "LOW TECH WEBRING DIRECTORY",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://emreed.net/favicon.ico",
+      "text_excerpt": "this shit is old. can't you rip off something better for your landfill content slop? LOW TECH WEBRING DIRECTORY If you've reached this page, you have probably already visited a site on the LOW TECH WEBRING. Welcome! This webring is for homepages of people who are interested in low tech, small game tools, and other forms of Web 1.0 inspired creativity. My name's Em, and I started this webring because I was inspired Olia Lialina's work documenting Geocities communities, Kris De Decker's work at LOW←TECH Magazine, and my own internet childhood. To sum up the ethos of this webring, I'd like to quote from an interview with Kris De Decker: It’s clear that it’s something intrinsic to web designers, this desire to build better things, because it’s not just that the typical website uses a lot of energy, it’s also just a horrible thing. It’s not fun to be on the internet anymore, at least not like it used to be, in the sense that these days, you open a website, you get a cookie warning, then you get some privacy thing that you have to click away, then you get the newsletter, then you get the ads in your face, and then by the time you get to the content, you have already lost your interest. Maybe we should not only focus on the energy use but also simply on creating a website that shows what I want to read and that loads fast and that doesn’t bother me with all these questions. So, please have fun on our webring! 2025 Update: This webring is RETIRED and no longer updated, though feel free to continue exploring the links and keep the banner/links on your own site as a historical document. # URL Owner Description 1 https://coleoptera.neocities.org/ Em (me!) Writing and curation portfolio about small games, alt games and art games 2 https://candle.neocities.org/ candle Blog and small games projects 3 https://spdrcstl.com/ Freya Campbell Sci-fi, games, writing and music 4 https://nialltl.neocities.org/ nialltl Games and other dev projects 5 https://emmadaues.neocities.org/ Emma Da"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.4,
+      "category": "Community",
+      "category_confidence": 0.85
+    }
+  },
+  {
+    "canonical_url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+    "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50965179",
+        "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+        "discussion_url": "https://news.ycombinator.com/item?id=50965179",
+        "score": 130,
+        "comments": 18,
+        "created_at": "2026-12-19T14:15:53Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "status": 200,
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing - open source mechanical display (ESP32) - YouTube",
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "og_image": "",
+      "favicon": "https://www.youtube.com/s/desktop/3692d572/img/favicon.ico",
+      "text_excerpt": "Skip navigation Sign in to confirm you’re not a bot This helps protect our community Sign in Learn more Flipping 450 pixels with 9 solenoids and precision timing - open source mechanical display (ESP32) GRIFFOTRON 8.15K subscribers Subscribe 9.1K 692K views 3d ago 239K hype points Designing and building a 441 pixel mechanical display using 9 solenoids, a stepper motor and precision timing, with PCBs kindly provided by PCBWay: https://pcbway.com/g/62zuQo … more 28:46 My 126 Motor Mechanical Display (Open Source): ESP32, STM32 & CAN Bus GRIFFOTRON 224K 3mo ago 28:11 New Turn an ESP32 into a Radio! ESP32 Software-Defined Radio DroneBot Workshop 67K 20h ago 40:21 30 Hacks and Facts EVERY 3D Printer Should Know! Zack Freedman 721K 1mo ago 35:41 New I Investigated the Biggest Myth in 3D Printing CNC Kitchen 376K 1d ago 19:28 New Building a GIANT MULTITOOL! This Old Tony and 2 more 371K 20h ago 27:08 This analog circuit can sound like any room Moritz Klein 848K 3w ago 24:47 New The Scam of AI \"Demand,\" ft. Ed Zitron Gamers Nexus 623K 17h ago"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.05,
+      "category": "Engineering",
+      "category_confidence": 0.69
+    }
+  },
+  {
+    "canonical_url": "https://singularity-index.org/",
+    "url": "https://singularity-index.org/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Singularity Index"
+      }
+    ],
+    "page": {
+      "final_url": "https://singularity-index.org/",
+      "status": 200,
+      "title": "Singularity Index",
+      "description": "The charts of the singularity.",
+      "og_image": "https://singularity-index.org/og.png?v=1e14f38dbdc1",
+      "favicon": "data:image/x-icon;base64,AAABAAMAEBAAAAEAIABiAQAANgAAACAgAAABACAA8wEAAJgBAAAwMAAAAQAgAJkCAACLAwAAiVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABF0lEQVR4AaSQP4qDQBSHh+AWi62lnRgsLLbYymJI4y72eoAcwMI6oBZpBA+RysYTpAo5QEihBJK0Fha2YgIWeTPgmD8kjMljPnjO+PvmMSP0YTGBLMsqL4Zh/HT3UoGiKDpsHjDGXJimuSUZIqGCM5QgCChJkm8O/nVdRxA5MwFprjhB/wo47hedoP/k6zRNYz++I8AsDc1gQdM0EOvXYEEURbM+jtBQQRgEwXV+mCAMw9s0qHgnmKRpurq/HfIPE5AX/oODjrnjOOsVlG3bE9h/WHQCURRHqqoiuGXZkWXZEpj5vo8lSUJ5nt/Qtu0XsVHBHiqO46nneeMOy7LGz3Bd97csyx0TkKau60VRFEceqqrakAzhAgAA///haSIuAAAABklEQVQDAJOIsiFsK7N4AAAAAElFTkSuQmCCiVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABqElEQVR4AeyXP0+DQBjGr87GJvYjtGPn1qQmMmg33fsJHLrSOJbRxZXwDdhZMWHpYN0ME+EDMJroTPB5TY/CeRRauetS8j5wd1ze5/e+9E84Y0c+TgCyDozxVG4VaYS8pRABRqZpvi0WC79tOY7j27a9hvsjlIcIcNHpdFgURa2r2+2ywWBAxud04hIB+DrzPO/Sa08PeWJhUAmw2feJaxuaIA+PDz6gax0A7VEqbQDD4VBaiDYAqTsWtQEcuwPXKFYaWjpgGEbxW1AC0QEAf6NkWpxoASgaimMdADfL5VL0zefKASzLqu4/MFQDWPDYGaoB0P3q9hOZSgB0v7YBTBUAmddWr6oDjc3bBqBPewD3RpWTOamNR/BrjJ+7AIcBd8rbWLsA6A/kHpmKesactMJ1BdMMFcM3MHBimGN5v/gD0O/32Ww2Y67reqLCMHzaaJJl2YRMqeJDjDmmCPCdpinr9XpSJUnCuHzfZ/sqjmPy/aITlwiwns/n4+l0alboDusHC7mvYPwO5SEC0A3a8IKBTK9Y/4/oxQQptiED2N7VMFIOUFfDDwAAAP//ghFDjwAAAAZJREFUAwD9w1RQ5DtEqQAAAABJRU5ErkJggolQTkcNChoKAAAADUlIRFIAAAAwAAAAMAgGAAAAVwL5hwAAAk5JREFUeAHsmU9OwkAUxicmrFmxMeEKJqwUNvQCEhLvoImw06VJewDZ0Rg8gxsSw7Y7xaXu9AIeo35v0qml/2YaaOc1gczXmcJ05vu991qMnIiWv44AthN4zADnDJzD3DUTXcBHbisqoYt+v78djUYr25rNZit4eYd7Cii63VYEcIaLxHq9tqrNZiOWy6WYTCbk+oEOaRUBxPN6vZ6wpel0GvvA4BvKNC1AdMUp+qa1wJ7aZgpAC/3i0KSwnb5VAdCvZmEGawDHcbQhYQ2Qcv+TOpenbQKQhtMHzgCjtNm8c84Aw/F4nOd55z3OAKLNN7H+8RPlgWsGEHwzBq4AUXz1XQUA/WKHnIEUGC3HFcA1eQIRIUcAWfxtzoDjeZ4wfXHMgP7bK0HHDYDKx3FdN2GxfMgOoEr5EBo3AATfPPrcABB885uXzJO4ZICcGz/7ybgSFwAX4Tf661MZVz0HAHj3BIpfearU2wYI8I0L79Vu3CShLQB63pN5JwiCpJ/K46YBpHG4DFA3e5vHOqIpgNg4SkYaR93Q/nurLgAyTKL6kFLGqWQw3tu4WsAUgP7FcYWLSI/ok3rDeVIhzqm+SRRtkji0cewhWylAp9ORz2ZE7CWhO4xjoZaHSjA5hEQYhtIwjTFXriF3q+FQCDAYDES3242NkJk8US0r1W02j78I4NP3fTGfz1mIvMD8F5RpRQAfmHmLC18jLdCX6Qaf/8v3DzqGF/qRb4s+04oAaOITDpeR7tGX6Rmf1ykKKLbItjKA7GyG7xwBbCel9Rn4AwAA//9VR4ebAAAABklEQVQDAHBAunDj6HE8AAAAAElFTkSuQmCC",
+      "text_excerpt": "SINGULARITY INDEX About More ChatGPT launch Partial / estimate Gap 3Y 5Y Since 2000 LIVE 0 25 50 75 100 2019 Dec 2026 2020 2021 2022 2023 2024 2025 “Hope we’re not just the biological boot loader for digital superintelligence. Unfortunately, that is increasingly probable” — Elon Musk (2014), “…we are ourselves creating our own successors; we are daily adding to the beauty and delicacy of their physical organisation; we are daily giving them greater power and supplying by all sorts of ingenious contrivances that self-regulating, self-acting power which will be to them what intellect has been to the human race.” — Samuel Butler (1863), “…man will have become to the machine what the horse and the dog are to man. He will continue to exist, nay even to improve, and will be probably better off in his state of domestication under the beneficent rule of the machines than he is in his present wild state.” — Samuel Butler (1863), “…this is the art of the machines—they serve that they may rule. They bear no malice towards man for destroying a whole race of them provided he creates a better instead; on the contrary, they reward him liberally for having hastened their development.” — Samuel Butler (1872), “But who can say that the vapour engine has not a kind of consciousness? Where does consciousness begin, and where end?” — Samuel Butler (1872), “I took an axe and cut the pestle in two; but each part took a jar and began to carry water…” — Lucian (2nd c. CE), “…why may we not say, that all automata (engines that move themselves by springs and wheels as doth a watch) have an artificial life?” — Thomas Hobbes (1651), “We can only see a short distance ahead, but we can see plenty there that needs to be done.” — Alan Turing (1950), “‘Who is that man accompanying you?’ asked the King. ‘That, Sire, is my own handiwork. He can sing and he can act.’” — Liezi (c. 370 CE), “For the Phaeacians have no pilots … the ships themselves understand what it is that we are thinking about and want"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.88,
+      "category": "Technology",
+      "category_confidence": 0.48
+    }
+  },
+  {
+    "canonical_url": "https://github.com/daedlock/hyperbox",
+    "url": "https://github.com/daedlock/hyperbox",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GitHub - daedlock/hyperbox: Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows. · GitHub"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/daedlock/hyperbox",
+      "homepage": "https://hyperbox.email",
+      "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+      "topics": [
+        "calendar",
+        "desktop-app",
+        "email",
+        "email-client",
+        "gpl3",
+        "imap",
+        "linux",
+        "local-first",
+        "macos",
+        "mail-client",
+        "qml",
+        "qt",
+        "rust",
+        "smtp",
+        "windows"
+      ],
+      "stars": 1192,
+      "created_at": "2026-11-29T16:27:56Z",
+      "pushed_at": "2026-12-21T12:55:12Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/842346?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/daedlock/hyperbox",
+      "status": 200,
+      "title": "GitHub - daedlock/hyperbox: Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+      "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows. - daedlock/hyperbox",
+      "og_image": "https://opengraph.githubassets.com/4d9a16422076ddc93a1baea955be6abaef72ee6b8d2d7bdb713794f166a96ec7/daedlock/hyperbox",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up daedlock hyperbox Repository navigation Code Issues 30 (30) Pull requests 8 (8) Discussions Actions Projects Security and quality Insights hyperbox Public Notifications Fork57 (57) Star1.2k (1.2k) main 366 Branches 73 Tags Code Latest commit daedlock Merge pull request #477 from daedlock/chore/ideas-in-discussions 5b2b300 · History 1,146 Commits Folders and files Name Last commit message Last commit date .cargo Hyperbox: mail and calendar for Linux .config CI: one gate for every change, and a merge queue in front of main .github Merge remote-tracking branch 'origin/main' into chore/ideas-in-discus… crates Tests: wait for the recorder line's Cancel before the click docs Merge remote-tracking branch 'origin/main' into feat/keyboard-settings nix Nix: Microsoft sign-in works; the Google secret stays out of the repo packaging CI image: one day of the Arch archive, with the release's Qt 6.12.0 services macOS: choose where Hyperbox shows: Dock and menu bar, Dock only or m… tools Calendar: make the page after the mail again .env.example Dev profile: a debug build runs beside the installed Hyperbox .gitignore Linux release: AppImage, AUR package, release workflow AGENTS.md Hyperbox: mail and calendar for Linux CLAUDE.md Calendar: make the page after the mail again CODE_OF_CONDUCT.md Community: ideas and questions in Discussions, Code of Conduct, SUPPO… CONTEXT.md Keymap: one table for every key, several keys per action, clash rules CONTRIBUTING.md Merge remote-tracking branch 'origin/main' into chore/ideas-in-discus… Cargo.lock Make main pass its checks again Cargo.toml Keymap: one table for every key, several keys per action, clash rules LICENSE License: GPL-3.0-or-later text README.md Community: ideas and questions in Discussions, Code of Conduct, SUPPO… SECURITY.md Copy: Linux, macOS and Windows everywhere SUPPORT.md Community: ideas and questions in Discussions, Code"
+    },
+    "homepage": {
+      "final_url": "https://hyperbox.email/",
+      "status": 200,
+      "title": "Hyperbox: Hyper fast email client for the modern human, written in Rust",
+      "description": "Hyper fast email client for the modern human, written in Rust. Mail, a calendar and booking links in one native app for Linux, macOS and Windows. Free and open source.",
+      "og_image": "https://hyperbox.email/img/og/home.png?v=380ed6cf44",
+      "favicon": "https://hyperbox.email/favicon.ico",
+      "text_excerpt": "Skip to content hyperbox Mail Speed Calendar Themes AI Privacy Compare GitHub Discord Download Hyper fast email client for the modern human, written in Rust. Download for macOS Linux, macOS and Windows · Free and open source · More options Stars 1,134 Downloads 4,796 1 G F W I Y O P F All accounts Gmail, Fastmail, Work and 5 more Compose Unified Inbox 1 Starred Sent Drafts Folders Gmail Legal Receipts Travel 2026 Fastmail Newsletters Work Clients Invoices Unified Inbox 8 accounts L Lina Haddad 3 Flight change for Friday The 6pm flight moved to 8:15pm 09:41 O Omar Farouk Re: March invoice Attached the corrected PDF, VAT line fixed 09:02 C Codeyard [hyperbox] Review requested on #12 maya requested your review 08:50 S Sara Nabil Dinner Thursday? Thinking the Lebanese place on 9th 08:31 L Ledgerly Your receipt from Flyrail $12.40 paid on Nov 9 Mon K Karim Mansour 4 Contract draft v3 Two small redlines on section 4 Mon T Taskline Your weekly digest 14 issues closed, 3 opened Sun R Rackhouse Invoice 2026-11 is available Amount due: €23.80 Sun N Nour Saleh Lease renewal Landlord sent the new terms, see attached Sat M Mahmoud Archive export landed UUIDs are strings now, closes NIC-1191 Fri P Postmaster Your storage is 80% full Free up space or upgrade your plan Fri D Dalia Aziz Photos from the weekend Shared album link inside Thu P Planboard Changes in Q4 planning 3 edits by your team Thu Y Youssef Adel Re: Trip to Alexandria Train at 8, I booked the seats Wed R Rania Mostafa Brunch on Saturday? Booked a table for four at 11 Wed S Sketchroom Lina commented on Offsite slides Can we move the agenda to page 2? Tue Synced just now 1 unread · 16 threads Archive Move Flight change for Friday Gmail you@example.com Inbox Travel LH Lina Haddad Booked the 6pm Friday flight, and the car is set for 9. to you Tue Y You Perfect, thanks! to you Tue LH Lina Haddad to you, Omar to you, Omar 09:41 Quick heads-up: the airline moved the 6pm flight to 8:15pm. Same terminal, gate not posted yet."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.13,
+      "category": "Productivity",
+      "category_confidence": 0.86
+    },
+    "screenshot": "shots/2026/12-21/github-com-daedlock-hyperbox.jpg"
+  },
+  {
+    "canonical_url": "https://github.com/NVIDIA/NOCA",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "NVIDIA/NOCA: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/NVIDIA/NOCA",
+      "homepage": "https://docs.nvidia.com/noca/docs/overview",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "topics": [],
+      "stars": 4837,
+      "created_at": "2026-07-21T22:04:12Z",
+      "pushed_at": "2026-12-21T08:37:58Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/NVIDIA/NOCA",
+      "status": 200,
+      "title": "GitHub - NVIDIA/NOCA: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. - NVIDIA/NOCA",
+      "og_image": "https://opengraph.githubassets.com/2258d438181c0702a1fa4b8f4eaff13ac7beae1e5d368066f7a7e5f3f91c2611/NVIDIA/NOCA",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up NVIDIA NOCA Repository navigation Code Issues 25 (25) Pull requests 7 (7) Actions Projects Security and quality Insights NOCA Public Notifications Fork480 (480) Star4.8k (4.8k) main 24 Branches 3 Tags Code Latest commit abhipi Merge pull request #85 from NVIDIA/docs/noca-arxiv 532a0fc · History 95 Commits Folders and files Name Last commit message Last commit date .devcontainer Noca public name (#46) .github Standardize the NVIDIA-Labs Open Computer Agent name across NOCA 3p_agents/codex codex home fixes agent Merge pull request #55 from NVIDIA/docs/feature-noca-cli-demo agent_skills docs(cli): preserve case when reading browser identifiers in Lite mode cmd Merge pull request #55 from NVIDIA/docs/feature-noca-cli-demo controllers Standardize the NVIDIA-Labs Open Computer Agent name across NOCA docs docs: link the NOCA paper on arXiv and add a BibTeX citation examples Install the released NOCA CLI in the quickstart hosted_docs docs: link the NOCA paper on arXiv and add a BibTeX citation internal Merge pull request #55 from NVIDIA/docs/feature-noca-cli-demo live_tests minor test fixes scripts Complete the NOCA rename across the CLI, agent and controllers (#50) security initial commit for NemoCUA third_party Complete the NOCA rename across the CLI, agent and controllers (#50) whitepaper docs: add NOCA whitepaper preview (#59) .actrc initial commit for NemoCUA .coderabbit.yaml Create .coderabbit.yaml .gitattributes Migrate documentation to Fern and add the CLI handbook (#30) .gitignore refactor(cli): rename commands and release assets to noca (#49) .golangci.yml initial commit for NemoCUA .goreleaser.yaml Standardize the NVIDIA-Labs Open Computer Agent name across NOCA CHANGELOG.md Standardize the NVIDIA-Labs Open Computer Agent name across NOCA CODE_OF_CONDUCT.md initial commit for NemoCUA CONTRIBUTING.md Noca public name (#46) GOVERNANCE.md Noca public name (#46) "
+    },
+    "homepage": {
+      "final_url": "https://docs.nvidia.com/noca/docs/overview",
+      "status": 200,
+      "title": "About NVIDIA-Labs Open Computer Agent (NOCA) | NVIDIA-Labs Open Computer Agent (NOCA)",
+      "description": "Run native, Codex, or Lite workflows against desktop, browser, and terminal services on a linked target.",
+      "og_image": "https://docs.nvidia.com/noca/api/fern-docs/og?slug=noca%2Fdocs%2Foverview",
+      "favicon": "https://docs.nvidia.com/noca/api/fern-docs/favicon.ico?v=470eda59baa6",
+      "text_excerpt": "For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page. NOCA Search Ask AI NVIDIA/NOCA 4832 480 Latest Skip to navigation On this page Controllers and target access Common use cases Before you start Next steps Scroll to top About NOCA About NVIDIA-Labs Open Computer Agent (NOCA) About NVIDIA-Labs Open Computer Agent (NOCA) Ask a question | Copy page | View as Markdown | More actions NVIDIA-Labs Open Computer Agent (NOCA) provides a CLI, agent runtime, and three target-side controllers for computer-use automation. The noca CLI manages agent sandboxes through OpenShell, registers target machines, configures model routing, and starts or inspects tasks. The agent runs in a sandbox; the applications, desktop session, browser, and shell it controls run on the linked target. For the design and evaluation of NOCA’s security controls, see NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use. The operator host runs the CLI and managed services. The target can be that same machine, a Multipass VM, another VM, or a physical machine. Registering a target, creating a sandbox, and linking them are separate operations. Start here: Requirements · Install the CLI · Run your first task · Use the TUI Controllers and target access Each controller exposes an authenticated HTTPS API on the target. Linking supplies the sandbox with controller endpoints, the bearer credential, CA trust, and network-policy rules. The sandbox sends controller requests directly to the target. Controller Operations Implementation and default port Computer Capture desktop observations, inspect accessible controls, and execute actions grounded in saved state Native capture/input adapters plus Windows UI Automation, Linux AT-SPI, or macOS Accessibility; HTTPS 8000 Browser Read indexed page state, navigate, interact with elements/tabs, and track downloads browser-use and Chrome"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.07,
+      "category": "Developer Tools",
+      "category_confidence": 0.96
+    },
+    "screenshot": "shots/2026/12-21/github-com-nvidia-noca.jpg"
+  },
+  {
+    "canonical_url": "https://readingroom.hanaleegoldin.com/free-resources",
+    "url": "https://readingroom.hanaleegoldin.com/free-resources",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Where to read, watch, listen, and learn for free · Card Catalog"
+      }
+    ],
+    "page": {
+      "final_url": "https://readingroom.hanaleegoldin.com/free-resources",
+      "status": 200,
+      "title": "Where to read, watch, listen, and learn for free · Card Catalog",
+      "description": "A librarian’s directory of free, reputable books, films, recordings, and courses from libraries, archives, museums, and universities around the world.",
+      "og_image": "https://framerusercontent.com/assets/OLeMy0od2sKv1byEDMao9SZcF8.jpg",
+      "favicon": "https://framerusercontent.com/images/4oSFfOG5ZEG9tIPFugxmWo2QaM.png",
+      "text_excerpt": "CARD CATALOG Reading Room Genre Wheel Free Resources Library World Tour Reference Collection About Classroom on Circle ↗ FROM CARD CATALOG Where to read, watch, listen, and learn for free. Because a richer life shouldn’t always require a subscription. Explore the directory Happy researching. Card Catalog · Reading Room"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.77,
+      "category": "Education",
+      "category_confidence": 0.62
+    }
+  },
+  {
+    "canonical_url": "https://www.youtube.com/watch?v=mOIO_pmKdmU",
+    "url": "https://www.youtube.com/watch?v=mOIO_pmKdmU",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The Internet Traps Us. The Secret to Escaping Is Medieval. - YouTube"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.youtube.com/watch?v=mOIO_pmKdmU",
+      "status": 200,
+      "title": "- YouTube",
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "og_image": "",
+      "favicon": "https://www.youtube.com/s/desktop/3692d572/img/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.77,
+      "category": "Photo & Video",
+      "category_confidence": 0.79
+    }
+  },
+  {
+    "canonical_url": "https://besskalb.substack.com/p/be-a-great-dad-the-key-to-mothering",
+    "url": "https://besskalb.substack.com/p/be-a-great-dad-the-key-to-mothering",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Be a Great Dad: A Vacation Manifesto for Mothers"
+      }
+    ],
+    "page": {
+      "final_url": "https://besskalb.substack.com/p/be-a-great-dad-the-key-to-mothering",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://besskalb.substack.com/favicon.ico",
+      "text_excerpt": "besskalb.substack.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6d70cf1ae1626bd Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.19,
+      "category": "Blog",
+      "category_confidence": 0.68
+    }
+  },
+  {
+    "canonical_url": "https://aeon.co/essays/sometimes-you-just-know-somethings-off-but-how",
+    "url": "https://aeon.co/essays/sometimes-you-just-know-somethings-off-but-how",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Sometimes, you ‘just know’ something’s off – but how? | Aeon Essays"
+      }
+    ],
+    "page": {
+      "final_url": "https://aeon.co/essays/sometimes-you-just-know-somethings-off-but-how",
+      "status": 200,
+      "title": "Sometimes, you ‘just know’ something’s off – but how? | Aeon Essays",
+      "description": "Just as seeing a tree gives you reason to believe it’s there, sensing that a stranger is creepy gives you reason to walk away",
+      "og_image": "https://images.aeonmedia.co/images/ebbfc9dd-2883-4780-837a-43887f0fbdb5/pessay-ar211874.jpg?width=1200&quality=75&format=jpeg",
+      "favicon": "https://aeon.co/favicon.ico?favicon.1hwawo4wxq5ma.ico",
+      "text_excerpt": "× CLOSE Philosophy Science Psychology Society Culture Essays Videos Popular About DONATE NEWSLETTER MENU / / DONATE / NEWSLETTER / SIGN IN / How intuitions work Just as seeing a tree gives you reason to believe it’s there, sensing that a stranger is creepy gives you reason to walk away At the Campidoglio, Rome, 1984. Photo by Richard Kalvar/Magnum Marc A Moffett is professor of philosophy at University of Texas El Paso. He is the author of The Indispensability of Intuitions (2025). Edited bySam Dresser 4,400 words Philosophy of mind Cognition and intelligence Knowledge SYNDICATE THIS ESSAY 23 Comments Save Share Listen to this essay 29 minute listen ‘He has a seriously creepy vibe. I’m not going anywhere with him.’ ‘This seems like phishing. I wouldn’t click that link.’ ‘Something about this deal feels off. Walk away.’ When people say such things, they are not typically drawing conclusions from a chain of reasoning. The person who avoids getting in the stranger’s car is not thinking: ‘He displayed these three behavioural cues and, therefore, he poses a risk.’ The email isn’t flagged by going through an explicit checklist. The deal doesn’t announce its flaws through a formal audit. In each case, something is simply presented as having a certain character: the man as creepy, the email as fraudulent, the deal as suspect. And yet, acting on these intuitions seems not merely excusable but entirely reasonable. If the man really does strike you as creepy, staying out of his car was probably the smart call – even if you can’t say why. Despite this, ‘vibes’ and ‘intuitions’ are often dismissed both in daily life and in academic enquiry as irrational or merely heuristic devices. And while we cannot always trust such reactions, they are central, indeed indispensable, to our ability to rationally navigate the world. Philosophers, however, have done surprisingly little to illuminate the rational credentials of these ordinary kinds of intuitions. Instead, they have focused the bu"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.28,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.49
+    }
+  },
+  {
+    "canonical_url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+    "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "A quote from Hang Xu"
+      }
+    ],
+    "page": {
+      "final_url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "status": 200,
+      "title": "A quote from Hang Xu",
+      "description": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it …",
+      "og_image": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp",
+      "favicon": "https://simonwillison.net/favicon.ico",
+      "text_excerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Coder — Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu, with the perfect illustration of working with coding agents Posted 18th December 2026 at 8:03 am Recent articles GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026 This is a quotation collected by Simon Willison, posted on 18th December 2026. ai 2,364 generative-ai 2,098 llms 2,062 coding-agents 277 Disclosures Colophon © 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.81,
+      "category": "Blog",
+      "category_confidence": 0.68
+    }
+  },
+  {
+    "canonical_url": "https://backlight.timcarmody.com/archive/a-mandate-without-accountability/",
+    "url": "https://backlight.timcarmody.com/archive/a-mandate-without-accountability/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Mandate without accountability"
+      }
+    ],
+    "page": {
+      "final_url": "https://backlight.timcarmody.com/archive/a-mandate-without-accountability/",
+      "status": 200,
+      "title": "A Mandate Without Accountability",
+      "description": "This morning, I became aware that this famous excerpt from a 1979 IBM training manual is not the only one recovered from the original deck: reconstructed 19...",
+      "og_image": "https://assets.buttondown.email/images/991f13cb-c763-40fe-8978-a9825673edb0.jpg?w=960&fit=max",
+      "favicon": "https://assets.buttondown.email/images/c72b490d-8197-4413-b087-9810e72c7837.png",
+      "text_excerpt": "December 19, 2026 A Mandate Without Accountability Backlight This morning, I became aware that this famous excerpt from a 1979 IBM training manual is not the only one recovered from the original deck: reconstructed 19 of the original cards of the deck using original photos by Bluesky user @bumblebike. (I think I have that chain of custody right.) 1. The Computer Mandate 2. The Concept of Mandate a whole theory of information-industrial political economy.” Here I’ll try to explain what I think that means. Political economy — roughly, the theory of power, its legitimate uses, and its intersection with various markets — is not limited to states, political parties, insurgent movements, etc., but has obvious applicability to firms and other organizations. For example, sovereignty no longer only means sole rule over a territory, but also sole control of data, whether that data belongs to a particular state, its residents, or even an individual organization. A business might need data sovereignty, or a government agency, or a hospital. Cloud companies blur the distinctions between these two senses of sovereignty, because in practice, giving data sovereignty to the the Republic of Ireland or the Children’s Hospital of Philadelphia is not structurally very different. As Ned Beatty’s character says in the movie Network (which appeared not long before this instruction manual) “there are no nations; there are no peoples… there are no third worlds; there is no West! There is only one holistic system of systems… That is the atomic and subatomic and galactic structure of today!… The world is a business.” In this character's worldview, what powers this “system of systems” is the movement of goods and currencies. But we could say, with more generality, that what the system really circulates is information, which can take the form of goods or currency if necessary. So a set of theses on the nature of mandates and accountability in a world where information is processed and generated "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.46,
+      "category": "Blog",
+      "category_confidence": 0.89
+    }
+  },
+  {
+    "canonical_url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+    "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "[no title]"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "status": 403,
+      "title": "nytimes.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.nytimes.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.72,
+      "category": "Business",
+      "category_confidence": 0.48
+    }
+  },
+  {
+    "canonical_url": "https://espsoup.com/",
+    "url": "https://espsoup.com/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "ESPsoup: ESP32-C5 SDR app – spectrum analyzer & FPV receiver"
+      }
+    ],
+    "page": {
+      "final_url": "https://espsoup.com/",
+      "status": 200,
+      "title": "ESPsoup – receive-only radio scanner for the ESP32-C5",
+      "description": "Free receive-only radio scanner for the ESP32-C5, 2.4 + 5 GHz: Wi-Fi and BLE scanner, drone Remote ID, live analog FPV video, LTE/5G cells, camera finder.",
+      "og_image": "https://espsoup.com/assets/og-image-v3.png",
+      "favicon": "https://espsoup.com/assets/favicon.svg",
+      "text_excerpt": "ESPsoup What's new App tour TV Signals Hardware Download Support EN Receive-only radio scanner · ESP32-C5 ESPsoup turns a cheap ESP32-C5 board, plugged into your phone or PC by USB, into a pocket scanner for the 2.4 and 5 GHz bands. Type what you're hunting for, like ELRS or AirTag, or let it search everything, then walk up to the transmitter. Hardware Signals 2.13–2.73 + 4.79–5.99 GHz Analog FPV TV Receive only Browser · Android · Windows Search ingredients (3) Bluetooth · Drones · RC USB ESP32-C5 connected Setup No antenna farm, no SDR dongle. A twenty-euro ESP32-C5 board, a USB cable and a browser or Android phone are enough to start. 1 Get an ESP32-C5 Any ESP32-C5 dev board with a native USB port works. One with an external antenna connector is the best choice. Where to buy ↓ 2 Flash the ESPsoup firmware Open Device → Firmware in the app and install the ESPsoup firmware 0.7.1 (open source, GPL-3.0, based on ESP-SDR by ESPARGOS). The app backs up your board first and checks every write. 3 Plug in and search Connect the board by USB and tap “Search everything”. Or tap a few ingredient tiles, like Bluetooth or Drones, and “Search ingredients”. Every find gets a Find button to track it down. Beta 0.4 · app 0.12.15 A 60 GHz radar tool, external SDRs on the desktop, a smarter Find and fewer false finds. Everything except the radar works with the ESP32-C5 you already have; the radar needs its own kit. NEW EXPERIMENTAL 60 GHz radar A new 60 GHz radar tool: presence, distance, target position with trail, point cloud, breathing and heart rate (for a person sitting still 0.4–1.5 m away), live charts for vital signs, distance and phase, a top-down view and detection-zone settings. Optionally a small radar overlay floats over the spectrum and waterfall. The tool only appears while the radar firmware is connected. Hardware for the radar Ad · affiliate links Requires: Seeed Studio MR60BHA2 60 GHz mmWave kit (XIAO ESP32-C6 + HLK-LD6002 radar). The ESP32-C5 board can't do this. "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.52,
+      "category": "Utilities & Tools",
+      "category_confidence": 0.43
+    },
+    "screenshot": "shots/2026/12-21/espsoup-com.jpg"
+  },
+  {
+    "canonical_url": "https://pablomurad.com/tramp-in-depth/",
+    "url": "https://pablomurad.com/tramp-in-depth/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "TRAMP in depth: every server inside Emacs"
+      }
+    ],
+    "page": {
+      "final_url": "https://pablomurad.com/tramp-in-depth/",
+      "status": 200,
+      "title": "TRAMP in depth: every server inside Emacs",
+      "description": "A practical guide to Emacs TRAMP: remote paths, jump hosts, sudo, Docker, multi-hop chains, big file copies and performance settings, with real timings.",
+      "og_image": "https://pablomurad.com/img/7A33cjIBHi-1200.jpeg",
+      "favicon": "https://pablomurad.com/favicon.ico?v=6",
+      "text_excerpt": "Skip to content EVERY-SERVER-INSIDE-EMACS(7) pablomurad.com EVERY-SERVER-INSIDE-EMACS(7) NAME every-server-inside-emacs — TRAMP in depth: every server inside Emacs SYNOPSIS 2026-12-18 · 8 min · 1,908 words · #emacs #tramp #ssh #sudo #docker #containers #self-hosting #sysadmin #homelab #linux DESCRIPTION TRAMP turns a file name into a trip: SSH, sudo, a jump host or a Docker container, all from inside Emacs. How the paths work, what the first connection does, multi-hop chains, root edits, containers, big files and speed settings, all tested on real servers. ╭─ cover-tramp.mp4 ─ 1600×904 ─ loop 5s ╮ ╰ ╯ Most days, when a config file on one of my servers needs a change, I don't log in and open an editor over there. I open the file from the Emacs on my own machine, with my keys, my theme and my undo history, and TRAMP carries the edits back and forth. TRAMP stands for Transparent Remote (file) Access, Multiple Protocol.¹ For TRAMP, a remote file is an ordinary file name with a prefix in front. Emacs hands that name to TRAMP, TRAMP opens an SSH session (or sudo, or docker exec, among a dozen other ways in), and from then on Dired, Magit, compile, grep and the shells work on the remote machine as if it were local. Nothing has to be installed on the server beyond a POSIX shell. Everything below was run for real, with TRAMP 2.8.2.5 from GNU ELPA, against two test servers set up like the ones in QT #6: a bastion that faces the internet and an app server that's only reachable through it. THE FILE NAME Every TRAMP path has the same shape: /method:user@host#port:/path/to/file copy Most of it is optional, and the parts left out come from ~/.ssh/config or from TRAMP's defaults. A few real examples: /ssh:admin@app:/etc/hosts: SSH to app as admin. /ssh:app:~/notes.txt: user, port and host name all come from ~/.ssh/config. /-:app:/etc/hosts: the default method, which is scp unless changed.² /sudo::/etc/fstab: root on the local machine. /docker:web:/srv/site/index.html: inside a runn"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.36,
+      "category": "Developer Tools",
+      "category_confidence": 0.85
+    },
+    "screenshot": "shots/2026/12-21/pablomurad-com-tramp-in-depth.jpg"
+  },
+  {
+    "canonical_url": "https://github.com/cloudspannerecosystem/spannercg",
+    "url": "https://github.com/cloudspannerecosystem/spannercg",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GitHub - cloudspannerecosystem/spannercg: Spanner Code Graph empowers coding agents with enterprise codebase context."
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/cloudspannerecosystem/spannercg",
+      "homepage": "https://docs.cloud.google.com/spanner/docs/graph/overview",
+      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+      "topics": [
+        "code-graph",
+        "code-graphs",
+        "spanner-graph"
+      ],
+      "stars": 543,
+      "created_at": "2026-11-30T18:29:29Z",
+      "pushed_at": "2026-12-17T17:06:01Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/59070510?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/cloudspannerecosystem/spannercg",
+      "status": 200,
+      "title": "GitHub - cloudspannerecosystem/spannercg: Spanner Code Graph empowers coding agents with enterprise codebase context.",
+      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context. - cloudspannerecosystem/spannercg",
+      "og_image": "https://repository-images.githubusercontent.com/1478274710/204b8d23-16ec-4d72-890f-ce00f0c6e7e3",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up cloudspannerecosystem spannercg Repository navigation Code Issues 5 (5) Pull requests 19 (19) Actions Projects Security and quality Insights spannercg Public Notifications Fork23 (23) Star542 (542) main 23 Branches 3 Tags Code Latest commit cqian23 Update README.md b4f3013 · History 31 Commits Folders and files Name Last commit message Last commit date .agents/plugins feat(plugin): add multi-agent plugin package under plugin/ .claude-plugin chore(plugin): address PR review comments (drop Omni from description… .github/workflows ci(terraform): pin workflow actions to commit SHAs __tests__ feat(terraform): add Terraform template for the shared instance, IAM,… assets Initial release of SpannerCG codegraph-kernel Initial release of SpannerCG docs Initial release of SpannerCG plugin chore(release): bump version to 0.1.19 scripts feat(plugin): add multi-agent plugin package under plugin/ src chore(cli): keep deprecated --ephemeral alias silent terraform chore(release): bump version to 0.1.19 .dockerignore Initial release of SpannerCG .gitignore Initial release of SpannerCG .node-version Initial release of SpannerCG BUNDLING.md chore(npm): rename package to @google-cloud/spannercg and add npm pub… CHANGELOG.md feat(terraform): add Terraform template for the shared instance, IAM,… CONTRIBUTING.md Initial release of SpannerCG LICENSE Initial release of SpannerCG README.md Update README.md package-lock.json chore(release): bump version to 0.1.19 package.json chore(release): bump version to 0.1.19 repo-management.md feat(cli): rename --ephemeral to --no-local-state (keep hidden deprec… tsconfig.json Initial release of SpannerCG using-spannercg.md docs(plugin): address PR review comments on README and using-spannercg vitest.config.ts Initial release of SpannerCG Repository files navigation README Contributing MIT license SpannerCG One shared code graph for your whole team, "
+    },
+    "homepage": {
+      "final_url": "https://docs.cloud.google.com/spanner/docs/graph/overview",
+      "status": 200,
+      "title": "Spanner Graph overview  |  Google Cloud Documentation",
+      "description": "",
+      "og_image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
+      "favicon": "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/clouddocs/images/favicons/onecloud/favicon.ico",
+      "text_excerpt": "Skip to main content Documentation / Console Sign in Spanner Start free Overview Guides Reference Samples Support Resources Discover Product overview Spanner editions overview Replication PostgreSQL interface Spanner for non-relational workloads Get started Spanner proof of concept playbook Set up your environment Create and query a database Manage your data using the Google Cloud console Client libraries Drivers Spanner CLI Free trial instances Create and manage Instances Databases Manage resources using Knowledge Catalog Design and manage a database schema Routines Manage and observe long-running operations Configure time to live (TTL) Manage security and compliance Security, privacy, risk, and compliance overview Shared responsibility model Authentication and IAM Fine-grained access control Data residency overview Data encryption Control access with parameterized views Add a custom organization policy Connect Connection options overview Connect to a PostgreSQL-dialect database Connect PostgreSQL clients to Spanner using PGAdapter Connect to Spanner using the Cassandra Adapter Create and connect a Compute Engine VM instance to access Spanner Connect to Spanner with a GKE cluster Connect to Spanner from other Google Cloud services Migrate Migration process Migration tools Primary key migration Migrate from MySQL Load sample data Migrate from DynamoDB Migrate from Oracle Migrate from PostgreSQL Migrate from Cassandra Migrate Spanner to a PostgreSQL database Import and export data Import and export overview Import, export, and modify data using Dataflow Import and export data in Avro format Import and export data in CSV format Import a database from Cloud SQL Import data from PostgreSQL using COPY Bulk loading best practices Disaster recovery Disaster recovery overview Back up databases Restore databases Point-in-time recovery (PITR) Develop Write SQL with Gemini assistance Use case best practices Integrate language frameworks Use transactions Sessions SQL best pract"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.6,
+      "category": "Developer Tools",
+      "category_confidence": 0.95
+    }
+  },
+  {
+    "canonical_url": "https://maggieappleton.com/unreasonable-times",
+    "url": "https://maggieappleton.com/unreasonable-times",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Speculative Design in Unreasonable Times"
+      }
+    ],
+    "page": {
+      "final_url": "https://maggieappleton.com/unreasonable-times",
+      "status": 200,
+      "title": "Speculative Design in Unreasonable Times",
+      "description": "Why every designer needs a speculative practice while AI capabilities move this fast",
+      "og_image": "https://maggieappleton.com/og/unreasonable-times.png",
+      "favicon": "https://maggieappleton.com/images/favicon/apple-touch-icon.png",
+      "text_excerpt": "Home The Garden Now About TALKS BUDDING Speculative Design in Unreasonable Times Why every designer needs a speculative practice while AI capabilities move this fast Artificial Intelligence Design End-User Programming Speculative Design Tools for Thought Planted 12 days ago I gave a talk at LGTM, GitHub’s internal design conference, about what it means to do design when AI capabilities are shifting faster than our design cycles. Any idea anchored on today’s limits has a short shelf life, so I argued that every designer, not only those of us on labs teams, needs to take on some of the habits of speculative design. The first half is a practical toolkit for speculating well. The second half turns it on our own field, with three theories we’re betting on at GitHub Next : complex problems need thicker interfaces than chat, we’ll graduate out of managing individual chat threads, and software will become malleable enough for everyone to have their own version. 1 / 101 Copy link Hi, I’m Maggie. I’m nominally a Staff Research Engineer at GitHub Next, but I’m actually a designer or design engineer or whatever we call people like us nowadays. I’ve been working at GitHub Next for a little over a year now. If you don’t know about GitHub Next , we are GitHub’s R&D or labs team. It is our job to think about the riskier bets that GitHub could be making beyond normal product horizons, or sensible things that the rest of the org might already be doing. And then we try to prototype them early to validate if they’re even possible, and then whether they’re worth pursuing. Next has a pretty decent history of prototyping the future early. If you don’t know, this is the team that invented the original GitHub Copilot , the first ever AI coding assistant. They also made GitHub Spark , which is sadly now sunset, but was essentially Lovable before Lovable came along. They also did Copilot Workspace , which is a kind of task-centric agentic environment way before its time. It looks quite simila"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.58,
+      "category": "Blog",
+      "category_confidence": 0.53
+    }
+  },
+  {
+    "canonical_url": "https://discover.holos.social/",
+    "url": "https://discover.holos.social/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Holos Discover - Search the Fediverse"
+      }
+    ],
+    "page": {
+      "final_url": "https://discover.holos.social/",
+      "status": 200,
+      "title": "Holos Discover - Search the Fediverse",
+      "description": "A privacy-respecting search engine for Mastodon, Pleroma, Misskey and the Fediverse.",
+      "og_image": "https://discover.holos.social/img/icon.png",
+      "favicon": "https://discover.holos.social/favicon.svg",
+      "text_excerpt": "Holos Discover Discover the Fediverse Find people, posts and hashtags across Mastodon, PeerTube, Pixelfed and more. search Search Try: #introduction photography @Mastodon Advanced filters ▸ trending_up TRENDING RIGHT NOW language All languages English Deutsch Français Español Italiano Nederlands Polski العربية Русский 日本語 Dansk Català Português 中文 Svenska Euskara Trending posts Clay. Bill Clay @pikesley@mastodon.me.uk #BBC News STOP REPEATING AI COMPANY PRESS-RELEASES AS IF THEY'RE REAL NEWS challenge reply 0 repeat 122 favorite 175 4h Eniko Fox @eniko@mastodon.gamedev.place RE: chaos.social/@jonty/1178213191 unfortunately most of this tech debt is being addressed by utilizing the tech debt generator reply 0 repeat 113 favorite 170 4h Su • 最后一代 🏴‍☠️ @su@mastodon.0ne.day A：我喜欢 #去中心化社交平台 ！ B：我也是！ C：我想和你们成为朋友 D：我也喜欢 E：我也！ #然而这五个人却无法成为朋友 A是 #Mastodon 用户，以为联邦宇宙全都是 Mastodon B是 #Bluesky 用户，认为自己在用重建后更好的 #Twitter C用 #Misskey ，爱用emoji点赞别人的帖子，但不用misskey的人却完全不知情 D用 #Gotosocial ，服务器自托管在自己的汽车上，自己管理实例并且是唯一的用户 E则是潜藏在其中的 #Threads 用户 #meme reply 0 repeat 91 favorite 93 3h George Dinwiddie @gdinwiddie@mastodon.social Everyone else is debating Merry Impeachment vs Happy Impeachment, and I'm over here all non-denominational-like with Treason's Greetings. reply 0 repeat 171 favorite 250 11h The Blind Page @theblindpage@mastodon.social Hi Mastodon! I'm Aaron. I'm totally blind: VP of Accessibility by day, game accessibility mod developer by night. Final Fantasy VIII is the game that got me modding. That first screen reader mod grew into The Blind Page, my YouTube channel for accessible gaming, mods and accessibility news: youtube.com/@TheBlindPage #Introduction #Accessibility #A11y #Blind #Gaming reply 0 repeat 170 favorite 145 8h Cat 🐈🥗 (D.Burch) @catsalad@infosec.exchange Cats greatly improve my mental health, therefore I should be able to write off spending all my money on them as a healthcare expense! reply 0 repeat 42 favorite 68 1h daniel:// stenberg:// @bagder@mastodon.social No th"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.2,
+      "category": "Reference & Search",
+      "category_confidence": 0.54
+    }
+  },
+  {
+    "canonical_url": "https://www.lisnewsletter.com/p/the-china-i-know",
+    "url": "https://www.lisnewsletter.com/p/the-china-i-know",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "[no title]"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.lisnewsletter.com/p/the-china-i-know",
+      "status": 200,
+      "title": "The China I Know",
+      "description": "Six months in China and a lifetime between two worlds",
+      "og_image": "https://substackcdn.com/image/fetch/$s_!tHi4!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.509!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facf69541-b4ee-4b4b-8c6e-f666a4fd98c0_3024x4032.heic",
+      "favicon": "https://substackcdn.com/image/fetch/$s_!aXIS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F08bb1f41-b534-416d-91ad-22852e2a0727%2Ffavicon.ico",
+      "text_excerpt": "Li’s Newsletter Subscribe Sign in Discover more from Li's Newsletter Writing about consumer technology and society. Over 36,000 subscribers Subscribe By subscribing, you agree to Substack's Terms of Use, and acknowledge its Information Collection Notice and Privacy Policy. Already have an account? Sign in The China I Know Six months in China and a lifetime between two worlds DEC 19, 2026 132 24 13 Share Article voiceover 0:00 -30:13 Last June, in the hottest days of the Hubei summer, I went back to China because my grandfather was dying. Outside, dragonflies darted above the rice paddies, while inside a bare-brick room, I sat beside him, stirring the hot air with a palm-leaf fan and coaxing spoonfuls of water into his mouth. He had suffered a fall a few months earlier and injured his leg, after which he became bedridden and gradually lost the desire to eat, to drink, and, it seemed, to live. Over several weeks, I watched the life in him recede. The hospital near his village was surprisingly impressive: five stories of concrete and rows of patient rooms. My mind flashed back to footage from the pandemic, of buildings materializing out of the earth in a matter of days. Much had been written about China’s extraordinary capacity to remake the physical world. Yet as my grandfather grew increasingly frail, I found myself circling the hospital corridors looking for someone who could give him fluids intravenously. I was told that it wasn’t standard practice. After he was discharged, I went back to ask if a nurse might come out to the village to see him; we were willing to pay anything. There was only one nurse available, I was told, and she couldn’t be spared. My grandfather died a few weeks after I arrived. What was meant to be a week in China would stretch into six months. In recent years, I’ve tended to go back to China when there is a da shi (大事, a major life event) in the family, or when the vagaries of my work schedule allowed for it. In 2018, after my grandmother had"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.73,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.92
+    }
+  },
+  {
+    "canonical_url": "https://idiomdrottning.org/boredom",
+    "url": "https://idiomdrottning.org/boredom",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Boredom and existentialism"
+      }
+    ],
+    "page": {
+      "final_url": "https://idiomdrottning.org/boredom",
+      "status": 200,
+      "title": "Boredom and existentialism",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://idiomdrottning.org/favicon.png",
+      "text_excerpt": "Boredom and existentialism I heard fourth hand with citations long forgotten that too much boredom can be dangerous, cause depression etc (and some sprawlbrained people like me are extra sensitive to that) but too little boredom is also unhealthy and is much more common. So I’ve started practicing boredom a bit more. When I first started dumbphone I had a long-running, then–still-going meditation practice, and while at first I was listening to radio and music on the dumbphone, the headphone jack quickly broke leaving me bored when walking around which was horrible at first, then nice and I got used to walking without the headphone soma, then it led to me just walking less until I figured out how to hook up an old 2DS game console to play podcasts and gradually I got bored less often and when the contagion first hit my meditation practice also ended and then two years into that I got really sick. And then two years after that, two years ago now, I got re-obsessed with the whole phone-hating thing, I’m hyperfixated on it, all that I eat and sleep and breathe is hatred of smartphones and of the modern web, and I am gradually getting into retro aesthetics even when it’s mostly larping and the for-show component is at least as important as the for-real part of it. I got away from glowyglowy screens in favor of e-ink and RLCD and aural interfaces (radio and podcasts) and paper books both for writing and reading. Thinking all of that was my proverbial nicotine patch away from constant online and that actually facing the horrible silence would be the next step. And, it eventually was. It took me a while to get there but I’m dipping my toe in it now. Not all the time and I’m not forcing myself too much. It’s more like (figuratively speaking) exercising, nudging myself a liiittle bit and then it feels nice. Maybe I’ll have headphones off on the way there and put them on on the way home or vice versa. Being bored here in Stockholm (where I’ve lived for almost twenty years) fee"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.88,
+      "category": "Blog",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+    "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings - The New York Times"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+      "status": 403,
+      "title": "nytimes.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.nytimes.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.52,
+      "category": "News",
+      "category_confidence": 0.39
+    }
+  },
+  {
+    "canonical_url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
+    "url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Inside the Mind of the Border Patrol Agent Who Shot a Chicago Protester"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
+      "status": 200,
+      "title": "Inside the Mind of the Border Patrol Agent Who Shot a Chicago Protester",
+      "description": "Charlie Exum, who boasted about shooting protester Marimar Martinez, spoke for hours with ProPublica. His account underscores how the administration has failed to fully investigate allegations of agents’ misconduct or hold them accountable.",
+      "og_image": "https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050",
+      "favicon": "https://www.propublica.org/wp-content/uploads/2026/07/Frame-2.png?w=32",
+      "text_excerpt": "Skip to content Investigative Journalism in the Public Interest Donate Investigative Journalism in the Public Interest Donate Search ProPublica ProPublica is a nonprofit, investigative newsroom that exposes corruption. We report in all 50 states and partner with local newsrooms. Our work spurs real-world impact and has received numerous awards, including nine Pulitzer Prizes. About Us Impact Leadership Staff Partners Contact Us Press Send Us Tips Topics We Cover See All Abortion Civil Rights Courts Criminal Justice Debt Democracy Education Climate and Environment Health Care Health Insurance Immigration Labor Mental Health Military Police Politics Pregnancy Prison Racial Justice Regulation Sex and Gender Sports Technology Our Biggest Series See All Life of the Mother How Abortion Bans Lead to Preventable Deaths The New Immigration How Recent Arrivals at the Border Have Changed the Country and Its Attitudes Friends of the Court SCOTUS Justices’ Beneficial Relationships With Billionaire Donors Reader-Funded Independence Your support allows us to investigate the most powerful people and institutions in the country, and follow the facts wherever they lead, no matter whom they upset. Help fuel journalism in the public interest, for the public good. Make your end-of-year gift now Border Patrol Agent Charlie Exum in Minneapolis in January during Operation Metro Surge. Three months prior, Exum shot a woman in Chicago during Operation Midway Blitz. He spoke to reporters about it for the first time. ADAM GRAY/AP “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman by Melissa Sanchez, ProPublica, and Daniel Roth for ProPublica Co-published with Block Club Chicago and El País December 19, 2026, 5:00 am Listen 33:24 Leer en español Change Appearance Auto Light Dark ProPublica is a nonprofit newsroom that investigates abuses of power. Sign up for our Saturday Story newsletter to hear directly from our trusted reporters about how"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.56,
+      "category": "News",
+      "category_confidence": 0.96
+    }
+  },
+  {
+    "canonical_url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+    "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "5 years and 100Gb of offline web browsing"
+      }
+    ],
+    "page": {
+      "final_url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+      "status": 200,
+      "title": "5 years and 100Gb of offline web browsing",
+      "description": "5 years and 100Gb of offline web browsing par Ploum - Lionel Dricot.",
+      "og_image": "https://ploum.net/files/lastaccessed2022.png",
+      "favicon": "https://ploum.net/files/favicon.ico",
+      "text_excerpt": "Blog Livres Software À Propos 5 years and 100Gb of offline web browsing by Ploum on 2026-12-17 Exactly 5 years ago, I implemented offline support to the AV-98, the original Gemini browser. Browsing Gemini Offline (ploum.net) A few weeks later, after renaming the project \"offpunk\", I would experiment by adding support for http and try to parse html. I didn’t expect much but, against all odds, it worked. It even worked so well that I would soon start to use offpunk for all my web reading and RSS subscriptions. Offpunk In fact, I only use a \"true\" browser (Librewolf in my case) when I need to use a web application. I sometimes rely on \"open url\" to open the current offpunk page in Librewolf if the content is not displayed well but, more than often, I skip those pages. The power of the cache Which means that, for the last 5 years, all my web/gemini/gopher browsing has been saved in my cache. And I’ve kept that cache nearly intact (I’ve removed 18,2Gb at a given point, more on that later). If I don’t refresh a page, I still consult it like the last time it was. A Gemini capsule last accessed in 2022. The following is probably one of the first Gemini capsule I cached (and that I still visit today). Look at the date! A Gemini capsule last accessed in 2021. Now, offpunk behaviour has changed quite a bit since the migration to curl. Instead of saving the date of when a resource was downloaded, we save the \"last-modified\" date as published by the server. This removes the \"personal history\" aspect of the cache but has other advantages. I’m still mixed about this choice. How much is the cache? du -sh ~/.cache/offpunk 97G 100G for 5 years. Which amount to an average of 53M per day. This is an underestimation because offpunk cache doesn’t support versioning. Files which have been downloaded multiple times (such as RSS feeds) will count only once. But, as I sync offpunk once per day, I can safely assume that it’s less than 100M per day. Which is quite huge when I realise that my f"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.79,
+      "category": "Blog",
+      "category_confidence": 0.84
+    }
+  },
+  {
+    "canonical_url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Of course AI can’t make GTA 6 | The Verge"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "status": 200,
+      "title": "Of course AI can’t make GTA VI",
+      "description": "AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "favicon": "https://www.theverge.com/static-assets/icons/favicon.ico",
+      "text_excerpt": "SKIP TO MAIN CONTENT The homepage SUBSCRIBE SIGN IN Tech Reviews Science Entertainment AI Policy Of course AI can’t make GTA VI 207 Image: Rockstar Games ENTERTAINMENT AI GAMING Of course AI can’t make GTA VI AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences. by Andrew Webster Dec 19, 2026, 2:00 PM UTC 207 207 Comments (All New) Part Of Grand Theft Auto VI has arrived SEE ALL UPDATES Andrew Webster is an entertainment editor covering streaming, virtual worlds, and every single Pokémon video game. Andrew joined The Verge in 2012, writing over 4,000 stories. The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It’s a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it with little human input, despite no evidence to back this up. The role of AI in game development and other creative pursuits has been an ongoing conversation for some time, but it was thrust back into the discourse recently following comments by Daniel Vogel, COO at Fortnite developer Epic Games. “GTA is a masterpiece of decomposable features, but none of them are out of reach of AI,” he said last week. “On the current exponential curve, the mechanical aspects of building the game (world scale, content, interactions, systems) will be straightforward and fast in that timeframe.” He followed this up with a lengthy post outlining just how making an AI-accelerated GTA knockoff could be accomplished. If you were to “give a small team of world-class developers a clear design, working"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.76,
+      "category": "Entertainment",
+      "category_confidence": 0.35
+    }
+  },
+  {
+    "canonical_url": "https://sifa.id/",
+    "url": "https://sifa.id/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Sifa · Portable professional identity on the open web"
+      }
+    ],
+    "page": {
+      "final_url": "https://sifa.id/",
+      "status": 200,
+      "title": "Sifa · Portable professional identity on the open web",
+      "description": "Replace your LinkedIn URL with a portable profile that pulls in the work you already publish on the open web. EU-hosted. Free. No lock-in.",
+      "og_image": "https://sifa.id/opengraph-image?cc614c3f0ab4c1c8",
+      "favicon": "https://sifa.id/icon.svg?icon.29ha6xqkmqp1n.svg",
+      "text_excerpt": "Skip to main content Sifa ID Search Sign in / Register Sifa ID is alpha software Alpha Professional identity on the open web A dynamic CV. Because so are you. You already show your work through what you publish, who you collaborate with, and who endorses your skills. Sifa ID pulls in your activity from apps across the open web into one central profile with less upkeep than a hand-kept CV, and yours to keep. Activate your Sifa ID Explore profiles Works with any Atmosphere account · No ads · No feed to keep fed posts · commits · reviews · talks, scattered across apps Every dot is one real record, colored by the kind of work: Posts Code Art Photography Articles Reviews Papers 01 · Connect Every kind of work, one profile. Articles, code, photos, reviews, talks: the things you make already live scattered across the open web. Sifa pulls them into one profile as you publish, from Atmosphere apps and open sources like ORCID, with more on the way. No copying over by hand. Connected apps Bluesky GitHub RSS ORCID Tangled Flashes Bookhive Design systems 15 endorsements J Jonas Brekke endorsed you \"Rebuilt our token pipeline end to end. Everyone uses it now.\" L Leila Haddad endorsed you \"Turned a messy design system into something the whole team trusts.\" T Tobias Meyer endorsed you \"The onboarding rework they shipped cut our drop-off in half.\" Each endorsement is signed by that person's real account. Traceable, not anonymous. 02 · Endorse Backed by people. Provable by anyone. Colleagues endorse the skills they've seen you use firsthand. Every endorsement is signed by a real account and stored in the open, so it traces back to a real person, not a number someone inflated. 03 · Share Share one link. Send sifa.id/p/you instead of a PDF nobody opens. It pulls in the work you already publish, so there's far less to keep up by hand. sifa.id/p/ PROFILE OF THE DAY Dec 21, 2026 N Nate Douglas (he/him) @tenesm.us Senior Platform Engineer at Agile Six Crepuscurious Emergineer Available for"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.53,
+      "category": "Social Networking",
+      "category_confidence": 0.95
+    }
+  },
+  {
+    "canonical_url": "https://mylesmarino.com/drafts/ibm",
+    "url": "https://mylesmarino.com/drafts/ibm",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The Missing IBM Slides"
+      }
+    ],
+    "page": {
+      "final_url": "https://mylesmarino.com/drafts/ibm",
+      "status": 200,
+      "title": "The Missing IBM Slides",
+      "description": "The famous IBM accountability slide has a setup page almost nobody has seen. Here is the 1979 binder, reconstructed from originals.",
+      "og_image": "https://mylesmarino.com/files/og/ibm.png",
+      "favicon": "https://mylesmarino.com/icon.png",
+      "text_excerpt": "home writing December 9, 2026 Copy link DRAFT. Not published. Please don't share widely. The Missing IBM Slides The slides: Best guess · With brackets · Original photos In 1979, someone at IBM made a training slide that read “A computer can never be held accountable, therefore a computer must never make a management decision.” In the age of AI, it has become one of the most-shared images in tech. For years, only three photos of the binder were public. In each one, the pages behind it show through the paper. A HUNGRY MOUTH, on cohost, flipped one photo and found the setup for the famous slide: THE COMPUTER MANDATE AUTHORITY WHATEVER AUTHORITY IS GRANTED IT BY THE SOCIAL ENVIRONMENT WITHIN WHICH IT OPERATES RESPONSIBILITY TO PERFORM AS PRE-DIRECTED BY THE PROGRAMMER WHENEVER INSTRUCTED TO DO SO ACCOUNTABILITY NONE WHATSOEVER I recovered more. My favorite find is the Affecter Hierarchy. I also attached the before / after that was used for this one: THE AFFECTER HIERARCHY FEELINGS OF LACK OF RECOURSE LOSS OF HUMAN CONTACT REMOVAL OF FORMERLY AVAILABLE INFORMATION OR SERVICE INCONVENIENCE IN DOING SOMETHING INCONVENIENCE IN GETTING INFORMATION CHANGE IN HOW TO DO SOMETHING CHANGE IN HOW TO GET INFORMATION CHANGE … And here’s another. Companies trying to “refound” themselves around AI should internalize this…rebuilding a system is not a one-time event: IN THE ITERATIVE WORLD THE PROJECT NEVER ENDS BECAUSE THE SYSTEM NEVER STOPS CHANGING AND GROWING BECAUSE THE SYSTEM IS A MODEL OF THE ORGANIZATION AND THE ORGANIZATION NEVER STOPS CHANGING AND GROWING §The Originals All originals come from @bumblebike. They posted three binder photos in 2017 and 2019, then lost the binder in a flood. In December 2026 they posted Penalties and the three opening slides. They describe it as an internal IBM training on “system design, problem identification and iterative design.” Others deciphered most of the binder before me: A HUNGRY MOUTH on cohost flipped the accountability photo and read "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.59,
+      "category": "Blog",
+      "category_confidence": 0.45
+    }
+  },
+  {
+    "canonical_url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+    "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The internet didn't get worse, you just got old"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "status": 200,
+      "title": "The internet didn't get worse, you just got old",
+      "description": "The internet was a very different place before 2005. Online discussion happened in forums and IRC channels, which were usually run as a labor of love. There was…",
+      "og_image": "",
+      "favicon": "https://www.seangoedecke.com/favicon.svg",
+      "text_excerpt": "sean goedecke December 18, 2026 │ internet The internet didn't get worse, you just got old The internet was a very different place before 2005. Online discussion happened in forums and IRC channels, which were usually run as a labor of love. There was no real social media, and what there was — LiveJournal, MySpace — was very different to today’s1. Randall Munroe’s comic Internet Friends has triggered a new wave of nostalgia for this old internet. Remember when you could make friends by chatting with random people online? Remember when internet communities seemed fresh and exciting, and you were always learning new things? Remember when the world seemed like an open expanse of possibility? In fact, all of that is still happening. It’s just not happening to you, because you got old. I spent my formative years on the internet of the 2000s. This was a text-only internet, for the most part, because most users were restricted to slow dialup speeds. Forums were the place to be, with lots of discussions happening in hundred-page threads. You had to be paying attention, or you’d miss out. In particular, you’d miss out on inside jokes2, which were the currency of the era. People went mad for inside jokes, because they were proof of being part of the culture: of authenticity. You couldn’t fake it without investing hundreds of hours in reading and posting, at which point you didn’t need to fake it anymore. I don’t think any of this had much to do with the “old internet”. All of these characteristics — giddy excitement about novelty, huge amounts of free time to invest in niche communities, an obsession with arcane references and inside jokes — are really just characteristics of being a teenager. This becomes obvious when you read3 people’s nostalgic paeans to the way the internet was. It’s all “I met my first girlfriend”, or “I made a weird friend group that I’m still close to today”, or “I had my mind opened to so many new ideas”, and so on. These are all normal childhood expe"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.42,
+      "category": "Blog",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://archiveofourown.org/works/94941311",
+    "url": "https://archiveofourown.org/works/94941311",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "wouldn't it be nice by @oflights.ao3"
+      }
+    ],
+    "page": {
+      "final_url": "https://archiveofourown.org/works/94941311",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://archiveofourown.org/favicon.ico",
+      "text_excerpt": "Archive of Our Own Shields are up! We apologize for the interruption, please prove that you are not a robot: Ray ID: a6d70d5e8ce220b4 // Your IP: Show IP"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.2,
+      "category": "Entertainment",
+      "category_confidence": 0.37
+    }
+  },
+  {
+    "canonical_url": "https://aresluna.org/the-hardest-working-font-in-manhattan/",
+    "url": "https://aresluna.org/the-hardest-working-font-in-manhattan/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The hardest working font in Manhattan"
+      }
+    ],
+    "page": {
+      "final_url": "https://aresluna.org/the-hardest-working-font-in-manhattan/",
+      "status": 200,
+      "title": "The hardest working font in Manhattan",
+      "description": "A story of a 150-year-old font you have never heard of – and one you probably saw earlier today.",
+      "og_image": "https://aresluna.org/images/the-hardest-working-font-in-manhattan/ogimage.png",
+      "favicon": "https://aresluna.org/the-hardest-working-font-in-manhattan/site/ui/favicon.png",
+      "text_excerpt": "Marcin Wichary 14 February 2025 / 6,100 words / 600 photos The hardest working font in Manhattan In 2007, on my first trip to New York City, I grabbed a brand-new DSLR camera and photographed all the fonts I was supposed to love. I admired American Typewriter in all of the I <3 NYC logos, watched Akzidenz Grotesk and Helvetica fighting over the subway signs, and even caught an occasional appearance of the flawlessly-named Gotham, still a year before it skyrocketed in popularity via Barack Obama’s first campaign. But there was one font I didn’t even notice, even though it was everywhere around me. Last year in New York, I walked over 100 miles and took thousands of photos of one and one font only. The font’s name is Gorton. 1 It’s hard to believe today that there was a time before I knew of Gorton and all its quirks and mysteries. The first time I realized the font even existed was some time in 2017, when I was researching for my book about the history of typing. Many keyboards, especially older ones, sported a particular distinctive font on their keycaps. It was unusually square in proportions, and a weird mélange of “mechanical” and “childish.” 11 more images The more I looked at it, the more I realized how bizarre and amateurish it was. The G always felt like it was about to roll away on its side. There was a goofy wavy hook sticking out of Q. P and R were often too wide. & and @ symbols would be laughed away in a type crit, and the endings of C felt like grabbing something next to it – a beginning of a ligature that never came. The strangeness extended to the digits. There was a top-flatted 3 resembling common Cyrillic styling, 7 sloping down in a unique way, a very geometric 4, an unusual – perhaps even naïve – symmetry between 6 and 9, and a conflation of O with 0 that would be a fireable offense elsewhere. Looking at just a few keyboards, it was also obvious that it wasn’t just one rigid font. There were always variations, sometimes even on one keyboard. 0 cam"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.55,
+      "category": "Art & Design",
+      "category_confidence": 0.7
+    }
+  },
+  {
+    "canonical_url": "https://andrewbatson.com/2026/12/16/the-best-books-i-read-in-2026/",
+    "url": "https://andrewbatson.com/2026/12/16/the-best-books-i-read-in-2026/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The best books I read in 2026 | The Tangled Woof"
+      }
+    ],
+    "page": {
+      "final_url": "https://andrewbatson.com/2026/12/16/the-best-books-i-read-in-2026/",
+      "status": 200,
+      "title": "The best books I read in 2026",
+      "description": "These are the books that made the biggest impression on me this year, listed roughly in the order in which I read them. Fiction Kiran Desai, The Loneliness of Sonia and Sunny. This was on a lot of …",
+      "og_image": "https://andrewbatson.com/wp-content/uploads/2026/12/2026books.jpg",
+      "favicon": "https://andrewbatson.com/wp-content/uploads/2014/11/an.png?w=32",
+      "text_excerpt": "Skip to content View menu View sidebar The Tangled Woof Andrew Batson's blog. Musings on China, books, economics, jazz, history, and other stuff of interest. Home About me Join my email list Twitter Facebook Page LinkedIn RSS DECEMBER 16, 2026 by ANDREW The best books I read in 2026 BOOKS LEAVE A COMMENT These are the books that made the biggest impression on me this year, listed roughly in the order in which I read them. Fiction Kiran Desai, The Loneliness of Sonia and Sunny. This was on a lot of the 2025 best-of lists, and as a result was the first big book I read in 2026. It’s worth repeating the recommendation for others who have not yet gotten to it, as it’s fantastic all around. A humorous, sympathetic, closely observed portrait of young people from two very different Indian families, it somehow manages to be both traditional, in its subject matter and approach, and fully contemporary. Isabel Allende, A Long Petal of the Sea (translated by Nick Caistor & Amanda Hopkinson). A young doctor in the Spanish Civil War ends up fleeing to Chile with his wife, where they make a life but are caught up in their new country’s political upheavals. I’m not familiar with Allende’s many other works, but this was marvelous. The breadth of incident compressed into one person’s life seems fictional, but at the end we learn that she based the book on the life of a longtime friend. Alexandre Dumas, The Count of Monte Cristo (translated by Robin Buss). This year’s classic fiction read. I got sucked in immediately: Dumas is a virtuoso of “making the audience want to know what happens next,” and it’s fascinating how many of the book’s tropes and tricks continue in popular literature. Though often thought of as a children’s book, it isn’t really; the story is extremely complicated and includes drug use and insider trading (a particularly interesting section). The virtues and vices are more those of the modern genre fiction it helped create: compelling plot, vivid prose that carries yo"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.65,
+      "category": "Blog",
+      "category_confidence": 0.62
+    }
+  },
+  {
+    "canonical_url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+    "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "In 2026, we asked what TVs were really doing with our data | The Verge"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "status": 200,
+      "title": "TV privacy was a big issue in 2026",
+      "description": "The question is, what’s next for our data?",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "favicon": "https://www.theverge.com/static-assets/icons/favicon.ico",
+      "text_excerpt": "SKIP TO MAIN CONTENT The homepage SUBSCRIBE SIGN IN Tech Reviews Science Entertainment AI Policy The Verge’s 2026 in review 4 TECH GADGETS PRIVACY In 2026, we asked what TVs were really doing with our data The end of the year was dominated by conversation, prompted by a Gamers Nexus video, about how TV companies collect, transmit, and process our data.﻿ by John Higgins Dec 18, 2026, 12:00 PM UTC 4 4 Comments (All New) TV privacy was a major talking point at the end of this year, and will be in to 2027. Image: Kristen Radtke / The Verge; Shutterstock Part Of The Verge’s 2026 in review SEE ALL John Higgins is a senior reviewer covering TVs and audio. He has over 20 years experience in AV, and has previously been on staff at Digital Trends and Reviewed. The past few months have seen the biggest conversation around TV privacy in a decade — at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems like data collection has only become more careful and more rampant. Now after a season of heightened attention on TV data practices, the question once again becomes: Is anything actually going to change? The impetus for the discourse was a 135-minute video by Gamers Nexus that revealed LG smart TVs were recording and storing information. Some of the claims in that video leaned toward the sensational — for instance, one of the exploits required someone with access to the network the TV is on to actively hack the device, which is not likely to happen to most of us. But the video also focused on a technology called automatic content recognition (ACR), which is on nearly every TV sold today. Related There are ways to protect yourself from your spying TV Maybe your TV won’t stop spying on you Are your TVs spying on you? We asked their makers ACR is one of the main ways TVs gather your data, including the IP address, account inf"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.86,
+      "category": "Technology",
+      "category_confidence": 0.7
+    }
+  },
+  {
+    "canonical_url": "https://gradientsapp.blogspot.com/",
+    "url": "https://gradientsapp.blogspot.com",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "CSS & Tailwind gradient generator with live UI preview"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.google.com/sorry/index?continue=https://gradientsapp.blogspot.com/&q=EgQUORX-GLjEpNkGIi3nKK3jQGPHJefMW-v3A1JUH72WvnIiLdcsjy1n4NGrJixc82CnWERiCYh2ELcyAnJSWgFDYJnQq4CUsf2zgwE",
+      "status": 429,
+      "title": "https://gradientsapp.blogspot.com/",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.google.com/favicon.ico",
+      "text_excerpt": "About this page Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot. Why did this happen? IP address: 20.57.21.254 Time: 2026-12-21T12:57:28Z URL: https://gradientsapp.blogspot.com/"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.33,
+      "category": "Design Tools",
+      "category_confidence": 0.83
+    }
+  },
+  {
+    "canonical_url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+    "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "AI 10X in 2027 - by Elad Gil - Elad Blog"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+      "status": 200,
+      "title": "AI 10X in 2027",
+      "description": "So much is happening. Some random musings, many probably wrong",
+      "og_image": "https://substackcdn.com/image/fetch/$s_!vw9q!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f780e9c-1a0b-490b-aaa8-5d6f6b075dc5_1408x1408.jpeg",
+      "favicon": "https://substackcdn.com/image/fetch/$s_!ua64!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5fb1842-6afa-4c33-a59d-f5679a02ce7c%2Ffavicon.ico",
+      "text_excerpt": "Elad Blog Subscribe Sign in Discover more from Elad Blog I am a serial entrepreneur obsessed with technology and startups. Over 37,000 subscribers Subscribe By subscribing, you agree to Substack's Terms of Use, and acknowledge its Information Collection Notice and Privacy Policy. Already have an account? Sign in AI 10X in 2027 So much is happening. Some random musings, many probably wrong ELAD GIL DEC 17, 2026 341 62 Share Everything continues to accelerate in AI. We are in a period of deep turbulence in tech where nothing seems certain. Each week brings huge changes, and each year feels like 2 or 3 years in a normal cycle. Events or capabilities from a year ago (Claude Opus 4.5 was 1 year ago!) feel like a different era. Companies are adding a billion in revenue from nothing in two years and most of the world has not really felt any impact from AI. Math underwent its own inflection. Biology is shifting (but will take longer due to regulation and the wet lab meat world). Cool early things are happening in robotics. A weak form of RSI increasingly here. This is a special time. Some thoughts and predictions below, many of which will be wrong given the pace of change and raw uncertainty of the moment. LFG! (ASIDE: I left somethings sparse due to lack of time and sleep. Had lots of graphs and charts planned haha) Ramp into the singularity November 2025 was arguably one of the most important moments in tech history. With the Anthropic model drop of Claude Opus 4.5 and its coding capabilities, the agentic era, RSI etc crystalized as priorities for much of the diffusion ecosystem. This will take years or a decade to fully diffuse and propagate but the moment should not be understated. Other major events before that of course include OpenAI’s launch of ChatGPT and o1 reasoning models. 2027 should similarly be a big (even bigger) year AI exponent. Communication & diffusion are linear, capability growth is exponential. 2 gaps are created AI capabilities are compounding on an "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.99,
+      "category": "Blog",
+      "category_confidence": 0.93
+    }
+  },
+  {
+    "canonical_url": "https://elyx.design/",
+    "url": "https://elyx.design/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Elyx — Design with your agents, right where you build"
+      }
+    ],
+    "page": {
+      "final_url": "https://elyx.design/",
+      "status": 200,
+      "title": "Elyx — Design with your agents, right where you build",
+      "description": "With Elyx, designs live with your code, so agents can work with them directly. Free for macOS, Windows and Linux.",
+      "og_image": "https://elyx.design/_next/static/immutable/media/site.41kecwtjqv1sj.jpg",
+      "favicon": "https://elyx.design/favicon.ico?favicon.2kt0ffrl660xd.ico",
+      "text_excerpt": "CLI Pricing Docs Changelog Updates Discord READ OUR LAUNCH POST Design should live where your product gets made In Elyx, design lives with your code, your canvas becomes context, agents can do better work, and you can stay focused on making. Download Elyx $ npm i -g @elyx-design/cli Free for macOS, Windows and Linux·Bring your own agent·Terms apply Explore on an infinite canvas Elyx defines design as code with its own language. It comes to life on an infinite canvas where you can explore the big picture and refine every detail. Because a canvas is still the best interface for humans thinking about product. orbit musicPlayer playlist main 2 Share musicPlayer1 The Jetstreams Vapor Lines 0:42 −3:28 musicPlayer2 The Jetstreams Vapor Lines 0:42 −3:28 musicPlayer3 The Jetstreams Vapor Lines 0:42 −3:28 0 100% Explore two more directions for this player Add a play button to every player Make the third one feel like a clear sky Ask anything… Sent to Jet One Sent to Jet Two Sent to Jet Three Thinking… Adding musicPlayer2… Adding musicPlayer3… Done Thinking… Editing musicPlayer.elyx… Done Thinking… Editing layers in musicPlayer.elyx… Rendering musicPlayer.elyx… Done Compare every option See directions side by side instead of one localhost tab at a time. Fix it by eye Drag a layer into place instead of writing a paragraph about it to your agent. Ask an agent Jets work right on the canvas, from first ideas to the finishing touches. Every feature you’d expect, and then some An editor that feels like home A layer list, an inspector, and all the tools a modern design editor should have. Open a file and get to work, there’s nothing to relearn. preflightBriefing backdrop header headerMain pilotAck body topRow altimeterCard rightColumn trendCard metricsRow densityCard tempCard preflightBriefing Code components Create dynamic components, from QR codes to waveforms. If code can draw it, you can design with it. waveform waveform Properties loudness 90 progress 40 Stack and grid layouts S"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.93,
+      "category": "Design Tools",
+      "category_confidence": 0.97
+    }
+  },
+  {
+    "canonical_url": "https://archiveofourown.org/works/98287981",
+    "url": "https://archiveofourown.org/works/98287981",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "you open always petal by petal - EveFrancesca - Heated Rivalry (TV), Game Changers Series - Rachel Reid [Archive of Our Own]"
+      }
+    ],
+    "page": {
+      "final_url": "https://archiveofourown.org/works/98287981",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://archiveofourown.org/favicon.ico",
+      "text_excerpt": "Archive of Our Own Shields are up! We apologize for the interruption, please prove that you are not a robot: Ray ID: a6d70d989c8448f1 // Your IP: Show IP"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.2,
+      "category": "Entertainment",
+      "category_confidence": 0.56
+    }
+  },
+  {
+    "canonical_url": "https://neocities.org/",
+    "url": "https://neocities.org/",
+    "found_at": "2026-12-21T12:56:22+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Neocities: Create your own free website!"
+      }
+    ],
+    "page": {
+      "final_url": "https://neocities.org/",
+      "status": 200,
+      "title": "Neocities",
+      "description": "Create and surf awesome websites for free.",
+      "og_image": "https://neocities.org/img/og/index.jpg",
+      "favicon": "https://neocities.org/img/favicon.png",
+      "text_excerpt": "Neocities Websites Search Activity Learn Support Us Sign In Create your own free website. Unlimited creativity, zero ads. Neocities is a social network of 1,900,400 web sites that are bringing back the lost individual creativity of the web. We offer free static web hosting and tools that allow you to create your own web site. Join us! Powerful features to help you build We've made it easy to build your web site and explore other sites. Neocities features an in-browser HTML editor, a command line tool, custom domain support, fast site performance, easy file uploading, RSS feeds, and so much more. Share your web creation with the world It's your web site, your vision. Make it as normal or crazy as you want. You're the artist, you're in control. Sign up for free Username .neocities.org Tags (your interests, site topics) Password Email Confirm you are human Featured Sites Browse more sites Our mission: To make the web fun again by giving you back control of how you express yourself online. HTML editor, right in your browser No tools needed. With our easy-to-use HTML editor, you're ready to start building your awesome website right now. If you'd rather use your favorite desktop editor, no problem. Uploading files is as easy as drag-n-drop. Welcome back, web surfing All Neocities sites are viewable and easily surfable in our website gallery. Using tags (our version of Web Rings) you can easily discover new sites related to your interests. Follow your favorite Neocities sites Keep track of all your favorite sites by following them. Any changes to the sites automatically show up in your news feed. You'll also see what sites they follow. Web creativity plus community Interact with your favorite web builders by posting comments, and sharing their sites on your social network of choice. Zero Advertising, Zero AI Data Selling Neocities will never sell your data for AI training or put advertising on your site. Instead, we are funded directly by people just like you with supporte"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.32,
+      "category": "Social Networking",
+      "category_confidence": 0.42
+    }
+  }
+]
