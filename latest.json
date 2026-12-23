@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-23T12:16:31+00:00",
+  "updated_at": "2026-12-23T14:20:18+00:00",
   "coverage_gaps": [],
   "items": [
+    {
+      "canonical_url": "https://www.strandmark.net/noquant.html",
+      "url": "https://www.strandmark.net/noquant.html",
+      "found_at": "2026-12-23T14:20:18+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "50991524",
+          "title": "Quantifier Elimination",
+          "discussion_url": "https://news.ycombinator.com/item?id=50991524",
+          "score": 101,
+          "comments": 14,
+          "created_at": "2026-12-21T14:58:50Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.strandmark.net/noquant.html",
+        "status": 200,
+        "title": "Quantifier Elimination — noquant",
+        "description": "An interactive pedagogical guide to real quantifier elimination powered by noquant in WebAssembly — from quadratic roots and triangle geometry to control theory, ReLU neural networks, games, graph coloring, and 9×9 Sudoku.",
+        "og_image": "",
+        "favicon": "https://www.strandmark.net/favicon.ico",
+        "text_excerpt": "← petter strandmark Quantifier Elimination Removing ∃ and ∀ from expressions, live in your browser ❧ Quantifier elimination means taking a mathematical formula containing the quantifiers there exists (∃) and for all (∀) and returning an equivalent expression without them. It is surprising that such an algorithm even exists. Over the integers, Gödel’s incompleteness theorem and Hilbert’s tenth problem show that no general algorithm can decide polynomial statements with ∃ and ∀. Yet over the real numbers, Alfred Tarski proved in the 1930s that every formula built from polynomials, inequalities, and real quantifiers can be reduced to an equivalent quantifier-free formula (it becomes true or false when no free variables are left). Here is the most familiar example in algebra: given a and b, is there a real number x with x² + ax + b = 0? Eliminating ∃x gives the quadratic discriminant: ∃x: x^2 + a*x + b = 0 Eliminate VS · 14 ms ⇔ a² − 4b ≥ 0 Edit the formula directly! Try changing = 0 to < 0, using ∃!x: (unique root), ∀x: with >= 0, or ∃x > 0: for positive roots. Try: Real root (∃x) Unique root (∃!x) Always ≥ 0 (∀x) Positive root (∃x > 0) Cubic positive root Nonnegative quartic As you can imagine, this is immensely useful. Leaving parameters free lets the engine find geometric bounds, global minima, game equilibria, stability regions, curve envelopes, neural-network margins, winning strategies, olympiad problems, and the solution to a 9×9 Sudoku. This page collects interactive examples from across mathematics. Every formula below is editable and can be rerun, and they all run locally in your browser on the same engine. The engine only works with quantifiers and polynomials with integer coefficients. All the fancy syntax you see below for complex numbers, limits and derivatives only exists in the parser. Derivatives · Fractals · Triangles · 3D Vision · Lying Clocks · Optimization · Economics · Analysis · Complex Analysis · Kepler’s Laws · Three-Body · ODEs & PDEs · Jacobi"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.78,
+        "category": "Education",
+        "category_confidence": 0.6
+      },
+      "screenshot": "shots/2026/12-23/www-strandmark-net-noquant-html.jpg"
+    },
     {
       "canonical_url": "https://huggingface.co/blog/diffusersjs",
       "url": "https://huggingface.co/blog/diffusersjs",
@@ -2743,6 +2775,74 @@
         "category_confidence": 0.73
       },
       "screenshot": "shots/2026/12-10/css-tricks-com-taming-typography-modern-css-reset.jpg"
+    },
+    {
+      "canonical_url": "https://github.com/xyproto/tinyhat",
+      "url": "https://github.com/xyproto/tinyhat",
+      "found_at": "2026-12-23T14:20:18+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "51016887",
+          "title": "Tiny Hat Linux – the new distro for old computers",
+          "discussion_url": "https://news.ycombinator.com/item?id=51016887",
+          "score": 110,
+          "comments": 51,
+          "created_at": "2026-12-23T01:16:36Z"
+        }
+      ],
+      "github": {
+        "repo_url": "https://github.com/xyproto/tinyhat",
+        "homepage": "https://roboticoverlords.org/tinyhat",
+        "description": "Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.",
+        "topics": [
+          "archlinux",
+          "demoscene",
+          "educational",
+          "game-development",
+          "gamedev",
+          "linux",
+          "linux-custom-image",
+          "linux-distribution",
+          "linux-distro",
+          "liveboot",
+          "raspberry-pi",
+          "raspberry-pi-3",
+          "raspberry-pi-4",
+          "raspberry-pi-5",
+          "retrogamedev",
+          "retrogaming"
+        ],
+        "stars": 338,
+        "created_at": "2026-10-06T16:55:55Z",
+        "pushed_at": "2026-12-23T13:02:06Z",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/52813?v=4"
+      },
+      "page": {
+        "final_url": "https://github.com/xyproto/tinyhat",
+        "status": 200,
+        "title": "GitHub - xyproto/tinyhat: Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.",
+        "description": "Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with &lt; 512M RAM. Fits on a 1G USB sti...",
+        "og_image": "https://opengraph.githubassets.com/0baa8cd3dcfb4d6c168bd3d2e098f961236e6b754dbda4468dd283d907a0b16e/xyproto/tinyhat",
+        "favicon": "https://github.com/fluidicon.png",
+        "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up xyproto tinyhat Repository navigation Code Issues 3 (3) Pull requests 1 (1) Actions Projects Security and quality Insights tinyhat Public Notifications Fork7 (7) Star338 (338) main 2 Branches 15 Tags Code Latest commit xyproto Update/fix the boost package d011b73 · History 1,211 Commits Folders and files Name Last commit message Last commit date .github/workflows Update CI configuration config Add support for rg351v img Update screenshots mac Update Makefile, build script and Containerfile for macOS packages Update/fix the boost package scripts Improve the build planner script vendor/shim Add support for rpi3 and rpi5 too .gitignore Add support for a FREEZE file for freezing version bumps .ignore Add an .ignore file CONTRIBUTING.md Add guidelines for contributing to Tiny Hat LICENSE Add a BSD-3 license Makefile Move the Alpine support into the tinyhat-alpine package README.md Update documentation TODO.md Organize plans build.sh Improve the build system burn.sh Add support for rpi3 and rpi5 too distro.lock Remove libpcap distro.toml Update packages version.sh Update distro scripts Repository files navigation README Contributing BSD-3-Clause license Tiny Hat This is a Linux distro based on Arch Linux, archlinux32 and Arch Linux ARM, with a few custom packages on top. Tiny Hat uses only around 100MB of RAM after booting, and can be booted from a >= 1GB USB stick. It comes with a few small games, an easy way to install and run more games and several example programs for getting into retro game development. It also uses a modern stack of libraries, with dwl / Wayland, SDL3 and GTK4. One possible use is to buy a cheap x86 machine for younger members of a family, to completely brain wash inspire them into getting into graphics programming and appreciating retro games, perhaps as a Christmas present. Please recommend Tiny Hat on DistroWatch if you find it fun. :) At lea"
+      },
+      "homepage": {
+        "final_url": "https://roboticoverlords.org/tinyhat/",
+        "status": 200,
+        "title": "Tiny Hat",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://roboticoverlords.org/favicon.ico",
+        "text_excerpt": "Tiny Hat A Linux distro for 32-bit (i486 and i686) and 64-bit x86 computers, 64-bit ARM, and Raspberry Pi 3, 4 and 5. Intended for retro gaming and retro game development (DOS, GBA, SNES, NES, TIC-80, CHIP-8, C64 and ZX Spectrum). The image is signed and fully reproducible. OVA virtual machine images are also provided. Uses around 90 MiB of RAM after booting on test hardware (87M on the 32-bit version, right over 100M on the 64-bit version). Uses just a bit more than 700M disk space, and is fully usable on a 1G memory stick. Works better than MS-DOS and FreeDOS for playing games on the old x86 retro gaming computer I created the distro for (because of hardware support). Comes with modern libraries, like SDL3, PipeWire and Raylib. Uses dwl and Wayland. Comes with the Orbiton editor and an easy way to compile and run C, Brim, DOS Assembly, GBA and LÖVE+Fennel programs. Release page: https://github.com/xyproto/tinyhat/releases There’s also an article about Tiny Hat here: Tiny Hat puts old PCs back in the game."
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 3.17,
+        "category": "Developer Tools",
+        "category_confidence": 0.62
+      },
+      "screenshot": "shots/2026/12-23/github-com-xyproto-tinyhat.jpg"
     },
     {
       "canonical_url": "https://github.com/tis24dev/proxsave",
@@ -9084,6 +9184,37 @@
       }
     },
     {
+      "canonical_url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "found_at": "2026-12-23T14:20:18+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "51019417",
+          "title": "Using GitHub from IPv6-only hosts",
+          "discussion_url": "https://news.ycombinator.com/item?id=51019417",
+          "score": 116,
+          "comments": 53,
+          "created_at": "2026-12-23T07:02:00Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+        "status": 200,
+        "title": "Bitblüten - Using GitHub from IPv6-only hosts",
+        "description": "",
+        "og_image": "",
+        "favicon": "https://bitblueten.de/favicon.png",
+        "text_excerpt": "Bitblüten Weil Laufzeit auch Leben ist. Beiträge Aktuell Hallo Welt Servermonitoring mit Home Assistant Using GitHub from IPv6-only hosts Eine VM auf Uberspace betreiben Wo kommt denn der zweite gpg-agent her? Blogroll bitstacker cvigano Fiona Jan-Eric jplitza msquare Oliver Using GitHub from IPv6-only hosts Samstag, 24. Januar 2026 ipv6netzwerkgithubnat64torwireguardenglish (or: living in the present, trapped in the past) IPv6 has been around for roughly forever™, yet in the year 2026 GitHub still behaves like the internet ends at 0.0.0.0/0. So I set up a shiny new IPv6-only host (because I enjoy modern networking), typed git clone out of pure habit… and nothing happened. No error worth mentioning, no timeout I could do anything with. HTTPS just goes nowhere. So the great searching began. Here’s what I found to deal with this time-travel issue. Update (2026-12-20): A few days ago git clone simply hung on me again. Same host, same command, worked fine the week before. Turns out free public proxies attract exactly the kind of people you’d expect, and Daniel pulled the plug on the HTTPS part: “Due to DOS attacks I have stopped providing the https proxy.” Fair enough. So I went digging again and found a few more ways: githubv6.com, more public NAT64 providers, Tor and Cloudflare WARP. Option 1: The /etc/hosts + proxy hack The first thing I stumbled upon was a proxy that speaks IPv4 to GitHub on my behalf. Daniel Winzen runs a public proxy that exposes GitHub services over IPv6 (thanks a lot for that, by the way). Because DNS is a suggestion and /etc/hosts is the law, I simply overrode GitHub’s hostnames there: 2a01:4f8:c010:d56::2 github.com 2a01:4f8:c010:d56::3 api.github.com 2a01:4f8:c010:d56::4 codeload.github.com 2a01:4f8:c010:d56::6 ghcr.io 2a01:4f8:c010:d56::7 pkg.github.com npm.pkg.github.com maven.pkg.github.com nuget.pkg.github.com rubygems.pkg.github.com 2a01:4f8:c010:d56::8 uploads.github.com 2606:50c0:8000::133 objects.githubusercontent.com www.objects.gith"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.51,
+        "category": "Developer Tools",
+        "category_confidence": 0.39
+      }
+    },
+    {
       "canonical_url": "https://arxiv.org/html/2612.02442v1",
       "url": "https://arxiv.org/html/2612.02442v1",
       "found_at": "2026-12-09T18:56:01+00:00",
@@ -9791,6 +9922,37 @@
         "score": 2.43,
         "category": "Developer Tools",
         "category_confidence": 0.77
+      }
+    },
+    {
+      "canonical_url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "found_at": "2026-12-23T14:20:18+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "51019777",
+          "title": "Microsoft's 1.4B Buildings",
+          "discussion_url": "https://news.ycombinator.com/item?id=51019777",
+          "score": 124,
+          "comments": 24,
+          "created_at": "2026-12-23T07:44:01Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+        "status": 200,
+        "title": "Microsoft's 1.4B Buildings",
+        "description": "Benchmarks & Tips for Big Data, Hadoop, AWS, Google Cloud, PostgreSQL, Spark, Python & More...",
+        "og_image": "",
+        "favicon": "https://tech.marksblogg.com/theme/images/mark.jpg",
+        "text_excerpt": "Mark Litwintschik I'm a Big Data, AI, GIS & Networking Consultant with clients in the UK, USA, Sweden, Ireland & Germany. Past clients include BAA plc, Bank of America Merrill Lynch, Blackberry, Bloomberg, British Telecom, Ford, Google, ITV, IMG, Nando's, News UK, Pizza Hut, Royal Mail, T-Mobile, Williams Formula 1, Wise & UBS. I hold both a Canadian and a British passport as well as permanent residence in Estonia. Find me on LinkedIn & X. HOME | BENCHMARKS | CATEGORIES | ATOM FEED POSTED ON TUE 24 NOVEMBER 2026 UNDER MAPPING Microsoft's 1.4B Buildings Since 2014, Microsoft has published GlobalMLBuildingFootprints, a building footprint and height database covering much of the world. It's constructed by running machine learning algorithms against satellite and other aerial imagery. The imagery has been sourced from providers such as Maxar (now rebranded as Vantor), Airbus, Vexcel (which was recently acquired for $800M) and IGN France. In an ideal world, OpenStreetMap would be the single source of truth for building footprints globally. But as of this writing, it has ~660M of the world's estimated 2.75B building footprints. Projects like Overture Maps attempt to mix OpenStreetMap and other datasets, including this one, together to create a more complete building footprint dataset. Last month's Overture release contained ~2.5B buildings, so even then, they're likely ~250M buildings short. Official government data leaves a lot to be desired. Countries like Canada leave tracking of building footprints up to local authorities, leaving 1000s of authoritative datasets being managed independently. The US has had various e911 programmes trying to build accurate maps of neighbourhoods that were built in the 70s and 80s, for ambulance navigation systems. Even these efforts have some way to go. I've used six-figure-plus commercial datasets for the US, and even then, you still need to fill in the blanks and are forever awaiting their next refresh. OpenStreetMap has around ~50K co"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.43,
+        "category": "Blog",
+        "category_confidence": 0.51
       }
     },
     {
