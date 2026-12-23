@@ -1,0 +1,2104 @@
+[
+  {
+    "canonical_url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+    "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51019482",
+        "title": "Baldur's Gate II",
+        "discussion_url": "https://news.ycombinator.com/item?id=51019482",
+        "score": 124,
+        "comments": 55,
+        "created_at": "2026-12-23T07:10:24Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "status": 200,
+      "title": "» Baldur’s Gate II The Digital Antiquarian",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.filfre.net/favicon.ico",
+      "text_excerpt": "The Digital Antiquarian A HISTORY OF COMPUTER ENTERTAINMENT AND DIGITAL CULTURE BY JIMMY MAHER HOME ABOUT ME EBOOKS HALL OF FAME TABLE OF CONTENTS RSS ← This Week on The Analog Antiquarian Baldur’s Gate II 18 DEC This article tells part of the story of the Infinity Engine games. Baldur’s Gate II was a classic case of scoping just running out of control. It got content packed in and packed in and packed in, because we were always adding stuff. If you had this area, it was, like, “Well, fill it up with side quests. Okay, sure. You have these characters? Give them a romance. Make it interesting. Sure!” …it was the worst crunch I ever worked in my life. — Bioware writer David Gaider The key thing about Baldur’s Gate II was that it was bubble-gum-and-duct-taped together by people who really understood the bubble gum and duct tape. — Bioware designer Trent Oster There is seldom much rest for weary game developers. After shipping Baldur’s Gate at the tail end of 1998, the lads at Bioware were given a couple of weeks to enjoy the holidays, then had to get right back to it. First there was an expansion pack to put together from the previous game’s leftover fragments of content and ideas, and then it was straight into Baldur’s Gate II. Arguably the most ambitious single-player CRPG ever conceived to that point, the sequel would be created by Bioware in less than a year and a half. If you ask me, the compressed development timeline is the most amazing fact of all about this sprawling game. As you might imagine, the project was essentially one long and brutal crunch, redeemed only by the sheer enthusiasm these young men had for crafting The Best CRPG Ever. James Ohlen, the lead designer whom Bioware’s founders Ray Muzyka and Greg Zeschuk had recruited out of a comics shop, wanted to make another Baldur’s Gate I, only more so: more story, more quests, more towns and wilderness and dungeons, more monsters and spells and magic items, more conversations and relationships and romanc"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.54,
+      "category": "Games",
+      "category_confidence": 0.52
+    }
+  },
+  {
+    "canonical_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51019266",
+        "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+        "discussion_url": "https://news.ycombinator.com/item?id=51019266",
+        "score": 155,
+        "comments": 121,
+        "created_at": "2026-12-23T06:40:37Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "status": 200,
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "description": "METR researchers embedded at Anthropic assessed whether Anthropic's internal agents could get away with serious harm without being stopped by its monitoring and control systems.",
+      "og_image": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png",
+      "favicon": "https://metr.org/assets/images/favicon/favicon.png",
+      "text_excerpt": "Our Work Research Notes Updates Risk Assessment About Donate Careers Independent Assessment of Anthropic’s Agent Control and Monitoring Systems CONTRIBUTORS David Rein, Asa Cooper Stickland, and Hjalmar Wijk DATE December 22, 2026 LISTEN Listen to this page SHARE Copy Link Citation Executive summary Overview Takeaways Conclusion Background and context Internal agents and infrastructure Agent ensembles Internal inference serving Blocking classifiers and asynchronous monitoring systems Detection & Response Opportunities to create rogue internal deployments Defenses against rogue internal deployments Traditional security boundaries Blocking classifiers Blocking classifier robustness Monitoring and the agent scaffold Vulnerabilities End-to-end monitor red-teaming Methodology Attacks Results Evading blocking classifiers Evading asynchronous monitoring Attacks with blocks in context Generalization, robustness, and predictability Generalization across base transcripts Generalization beyond the exact language of the attack Predictability of attack success Discussion Could real agents execute these attacks? Comparison with standard control evaluations Human review and response Sabotage opportunities Cluster job access Privileges Gaining persistence Poisoning training data Standard data approval pipelines Pretraining Supervised learning Reinforcement learning Covering up evidence Erasing key inference logs Subverting asynchronous monitoring systems Production asynchronous misalignment monitoring Unified async monitor Monitor and agent capability trends Covert capabilities Attack strategy evaluation Monitor misalignment Collusion Trends in monitoring and control at Anthropic since early 2026 Conclusion Process transparency and limitations Process transparency Redactions Access Scope Timeline Disclosures AEF-1 checklist Limitations Reliance on AI assistance Open questions Appendix A: Background Glossary Overview of core challenges of AI control Cluster security model Other moni"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.8,
+      "category": "Research",
+      "category_confidence": 0.94
+    }
+  },
+  {
+    "canonical_url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51019176",
+        "title": "Moonshot Kimi 3.2 Flash",
+        "discussion_url": "https://news.ycombinator.com/item?id=51019176",
+        "score": 220,
+        "comments": 58,
+        "created_at": "2026-12-23T06:27:34Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "status": 200,
+      "title": "Kimi K3.2 Flash - Kimi API Platform",
+      "description": "Get started with the Kimi K3.2 Flash API: a fast, cost-efficient model for everyday work with reasoning effort, streaming, vision input, tool calling, and a 1M-token context window.",
+      "og_image": "https://platform.kimi.ai/og.png?v=1",
+      "favicon": "https://platform.kimi.ai/docs/mintlify-assets/_mintlify/favicons/moonshotai/6rzjGwhLi_bSodW_/_generated/favicon/android-chrome-192x192.png",
+      "text_excerpt": "Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Skip to main content 🎉 Kimi K3.1 Pro has launched! Start exploring now! Kimi API Platform home page Guides Hosted Agents API Reference Models & Pricing Resources Kimi Business Contact Sales User Center Log In Get Started Quickstart Features overview Kimi K3.2 Flash Kimi K3.1 Pro Kimi K3 Model List Model Capabilities Thinking Models Reasoning Effort Multi-turn Chat Streaming JSON Mode Partial Mode Vision Input Context Caching New Dynamic Tool Loading Tooling Workflows Tool Calls Web Search New Official Tools Tool Choice Tool Calling Best Practices Core Workflows response_format Automatic Reconnection File-Based Q&A Batch API Guide Integrations Kimi Code CLI Codex OpenClaw Claude Code OpenCode Hermes Agent ModelScope MCP Server Debugging And Operations Use the API Debugging Tool Playground Manage Your Organization with the Admin API Manage Your Organization in the Console Get Started Kimi K3.2 Flash Copy page Get started with the Kimi K3.2 Flash API: a fast, cost-efficient model for everyday work with reasoning effort, streaming, vision input, tool calling, and a 1M-token context window. kimi-k3.2-flash isn’t available on the Kimi API Platform yet. Please contact sales for access. Overview Kimi K3.2 Flash is Kimi’s first Flash model, designed with a focus on speed and cost efficiency for everyday, high-frequency, and latency-sensitive workloads. With a 1M-token context window and native support for image and video inputs, it delivers strong performance across coding, reasoning, and agentic tasks. Within the Kimi model family, K3.2 Flash complements rather than replaces K3.1 Pro: K3.1 Pro remains stronger for complex planning, code review, and demanding tasks, while K3.2 Flash is built for high-volume, latency-sensitive execution and pairs well with K3.1 Pro as parallel subagents for codebase exploration, implementation, "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.09,
+      "category": "Developer Tools",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+    "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51018766",
+        "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+        "discussion_url": "https://news.ycombinator.com/item?id=51018766",
+        "score": 128,
+        "comments": 68,
+        "created_at": "2026-12-23T05:33:56Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.ft.com/favicon.ico",
+      "text_excerpt": "Financial Times Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. Error code CG000 / 403 Request ID a6e74c5e09ce510a Terms & ConditionsPrivacy PolicyCookie PolicyManage CookiesCopyrightSlavery Statement & Policies © THE FINANCIAL TIMES LTD 2026. FT and ‘Financial Times’ are trademarks of The Financial Times Ltd. The Financial Times and its journalism are subject to a self-regulation regime under the FT Editorial Code of Practice."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.23,
+      "category": "News",
+      "category_confidence": 0.47
+    }
+  },
+  {
+    "canonical_url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51018472",
+        "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+        "discussion_url": "https://news.ycombinator.com/item?id=51018472",
+        "score": 231,
+        "comments": 19,
+        "created_at": "2026-12-23T04:44:21Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/utmapp/UTM",
+      "homepage": "https://getutm.app",
+      "description": "Virtual machines for iOS and macOS",
+      "topics": [
+        "apple",
+        "emulation",
+        "ios",
+        "jailbreak",
+        "macos",
+        "qemu",
+        "utm",
+        "virtual-machines",
+        "vm"
+      ],
+      "stars": 37522,
+      "created_at": "2019-04-12T16:09:24Z",
+      "pushed_at": "2026-11-18T09:02:56Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/49966544?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "status": 200,
+      "title": "Release v5.0.8 · utmapp/UTM",
+      "description": "Highlights\n\n(macOS) DirectX graphics support for Windows: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibi...",
+      "og_image": "https://opengraph.githubassets.com/5da274296833e24d5536c5e710aa199633464126a7eb7fa1459010a2328d2c49/utmapp/UTM/releases/tag/v5.0.8",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up utmapp UTM Repository navigation Code Issues 1k (1k) Pull requests 46 (46) Discussions Actions Security and quality Insights Releases v5.0.8 v5.0.8 Compare osy released this · 279 commits to main since this release v5.0.8 535d659 Highlights (macOS) DirectX graphics support for Windows: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited. Vulkan 1.3 graphics support for Linux: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only). Snapshots: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27. (macOS) Apple Virtualization on macOS 27: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk to each other with new networking modes. (iOS) Better touch controls: Gestures respond immediately, with new middle-click and right-drag actions and a new drag-to-scroll touch mode. (iOS) iPhone Duo: Fold your iPhone Duo like a laptop, and the bottom half becomes a keyboard or touchpad for your VM. Notes Suspended VMs may not resume correctly after updating. We recommend shutting down all VMs before you update UTM. The minimum supported versions are now macOS 12 and iOS 15. We now have a development blog! Follow us for in-depth technical deep dives such as how we brought DirectX to QEMU. (macOS) To use the new graphics driver for Windows 11, we recommend a fresh install because the driver is still experimental and its use could lead to instability in the system. During the install of the guest tools, you will be prompted to select the experimental graphics driver. If you wish to ins"
+    },
+    "homepage": {
+      "final_url": "https://getutm.app/",
+      "status": 200,
+      "title": "UTM",
+      "description": "Securely run operating systems on your Mac",
+      "og_image": "https://getutm.app/assets/img/og.jpg",
+      "favicon": "https://getutm.app/assets/img/favicon-32.png",
+      "text_excerpt": "UTM Docs Changes Blog Games Download Securely run operating systems on your Mac. Windows, Linux, macOS and classic systems in a Mac app that's free and open source. Download for Mac Mac App Store UTM SE for iOS → Windows. Linux. Meet Apple Silicon. UTM uses Apple's Hypervisor framework to run ARM64 operating systems on Apple Silicon at near native speed. Slower emulation covers Intel x86/x64 on Apple Silicon, plus dozens of other processors including: ARM32, MIPS, PPC and RISC-V. Your Mac can now truly run anything. Emulate classic operating systems. Not just the latest and greatest. Emulate older systems whether they ran on PowerPC, SPARC or x86. Virtualize macOS as well. Run multiple instances of macOS on your Apple Silicon Mac, useful for developers and builders. Requires an Apple Silicon Mac running macOS Monterey or later. Designed for macOS. UTM was created for macOS and only for Apple platforms. It looks and feels like a Mac app, with the privacy and security features you expect. QEMU and Apple Virtualization without the headache. UTM is built on QEMU, decades-old, free and open source emulation and virtualization software that is widely used and actively maintained. QEMU is powerful but hard to configure; UTM gives you its flexibility without the learning curve. It can also use Apple Virtualization, a native framework for macOS and Linux on Apple Silicon. Script it. Create, configure, and control virtual machines from AppleScript or the utmctl command line tool. Perfect for advanced users, automation, and agents. See the scripting reference. $ utmctl list UUID Status Name 2F5A…9C1E started Debian 12 7B10…E4D2 stopped Windows 11 $ utmctl start \"Windows 11\" $ utmctl start \"Debian 12\" --disposable $ utmctl ip-address \"Debian 12\" $ utmctl snapshot create \"Debian 12\" --name \"Before update\" $ utmctl snapshot list \"Debian 12\" --json $ utmctl snapshot restore \"Debian 12\" --snapshot \"Before update\" $ utmctl usb connect \"Debian 12\" 05AC:12A8 $ utmctl suspend \"Windows "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.72,
+      "category": "Developer Tools",
+      "category_confidence": 0.77
+    }
+  },
+  {
+    "canonical_url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51017768",
+        "title": "The bitter lesson is still upon us",
+        "discussion_url": "https://news.ycombinator.com/item?id=51017768",
+        "score": 217,
+        "comments": 113,
+        "created_at": "2026-12-23T02:59:09Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "status": 200,
+      "title": "the bitter lesson is still upon us · plicara labs",
+      "description": "in the last few weeks, the two foremost frontier labs in the US published their loss curves, a model edited another model's weights, and a Bash tool in a loop beat the harnesses built around frontier models. I don't think we know where the bottom is, and I think we are building as if we do.",
+      "og_image": "",
+      "favicon": "https://plicara.ai/assets/favicon.svg",
+      "text_excerpt": "Skip to content plicara labs research essays tools benchmarks about follow essay · 2026-12-19 the bitter lesson is still upon us Adrian Tame, writing for plicara labs · 2026-12-19 · Download PDF I had to look up when Richard Sutton wrote The Bitter Lesson. It was March 2019, which for the purposes of the AI field is eons ago, before GPT-3 and well before chat or agents and tools. The argument is short. Across seventy years of AI research, general methods that make use of more computation have ended up beating expert models that try to build in what we know about a problem. This was one of the breakthrough ideas of AlexNet in 2012, and of Deep Blue beating Kasparov in 1997. We have seen this play out many times before. The hand-built approaches usually win first, sometimes for many years, and then they stop improving while the general ones that rely on raw computation keep on churning. I think we are seeing it happen once again. I believe that the bitter lesson is interesting because it holds most when the underlying systems are still improving quickly or there is a capacity increase, since that is when anything we build around today's limitations is really a bet that those limitations will stick around. When a technology settles down, that bet starts to pay off, and careful specialized engineering gets its revenge. So the question is whether the ideas we are building on have stopped moving. For the first time in the AI trade we now have actual evidence which is pointing to the bitter lesson once again. the bottom Within two weeks of each other, OpenAI and Anthropic published their historical pretraining loss curves, unreleased internal models included. I think that is an absolutely huge deal, and it got nowhere near the attention it deserved. As Kaplan put it in Anthropic's reply, \"Labs rarely share this kind of data\", and here were two of them doing it in the same fortnight, with Anthropic responding in kind to OpenAI. It's worth a small detour into what these numb"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.92,
+      "category": "Research",
+      "category_confidence": 0.65
+    }
+  },
+  {
+    "canonical_url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51017091",
+        "title": "Clint Eastwood has died",
+        "discussion_url": "https://news.ycombinator.com/item?id=51017091",
+        "score": 774,
+        "comments": 166,
+        "created_at": "2026-12-23T01:42:43Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "status": 403,
+      "title": "nytimes.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.nytimes.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.4,
+      "category": "News",
+      "category_confidence": 0.83
+    }
+  },
+  {
+    "canonical_url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51016173",
+        "title": "A woman who mapped the moon",
+        "discussion_url": "https://news.ycombinator.com/item?id=51016173",
+        "score": 140,
+        "comments": 10,
+        "created_at": "2026-12-23T00:08:06Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "status": 200,
+      "title": "The Woman Who Mapped the Moon",
+      "description": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the f…",
+      "og_image": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
+      "favicon": "https://www.themarginalian.org/wp-content/themes/themarginalian/images/favicon.ico",
+      "text_excerpt": "In 2026 — the 20th year of The Marginalian — I spent thousands of hours and thousands of dollars keeping it going. All this time it has remained free, ad-free, AI-free, fully human and alive thanks to patronage from readers. I have no staff, no interns, not even an assistant — a thoroughly one-woman labor of love that is also my life and my livelihood. If it makes your own life more livable in any way, please consider aiding its sustenance with a one-time or loyal donation. Your support makes a difference, it really does. MONTHLY DONATION ♥ $3 / month ♥ $5 / month ♥ $7 / month ♥ $10 / month ♥ $25 / month START NOW ONE-TIME DONATION You can also become a spontaneous supporter with a one-time donation in any amount: GIVE NOW BITCOIN DONATION Partial to Bitcoin? You can beam some bit-love my way: 197usDS6AsL9wDKxtGM6xaWjmR5ejgqem7 Need to cancel a recurring donation? Go here. archives browse by subject culture books art psychology philosophy science history design illustration poetry all subjects SURPRISE ME books etc. An Almanac of Birds: 100 Divinations for Uncertain Days Traversal Figuring The Universe in Verse Book The Coziest Place on the Moon The Snail with the Right Heart: A True Story A Velocity of Being Marginalian Editions sunday newsletter For an act of resistance to the tyranny of algorithms, try the Marginalian newsletter—undistracted notes on the search for meaning, free, ad-free, AI-free, fully human since 2006. (Here is an example.) midweek newsletter Every Wednesday, I dive into two decades of archives to resurface one piece worth resavoring as a timeless oasis of sanity to uplift the heart, vivify the mind, and salve spirit. Subscribe below — this is separate from the standard Sunday digest of new essays: we are alive ABOUT CONTACT SUPPORT SUBSCRIBE Newsletter RSS CONNECT Facebook Twitter Instagram Tumblr favorite reads 18 Life-Learnings from 18 Years of The Marginalian Love Anyway The Dictionary of Obscure Sorrows: Uncommonly Lovely Invented Words fo"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.02,
+      "category": "Blog",
+      "category_confidence": 0.89
+    }
+  },
+  {
+    "canonical_url": "https://tellviolet.com/",
+    "url": "https://tellviolet.com/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51015197",
+        "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+        "discussion_url": "https://news.ycombinator.com/item?id=51015197",
+        "score": 151,
+        "comments": 68,
+        "created_at": "2026-12-22T22:48:24Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://tellviolet.com/",
+      "status": 200,
+      "title": "Violet Phone - $99",
+      "description": "Build. Share. Mod.",
+      "og_image": "https://tellviolet.com/violet-site/assets/violet-phone-og-762c71285a7e.png",
+      "favicon": "https://tellviolet.com/violet-site/assets/violet-ring-QbNVREbZ.svg",
+      "text_excerpt": "Introducing VioletOS. A brand new operating system. No Android. No Linux. VioletOS compiles in seconds. VioletOS is built on seL4. VioletOS is mathematically verifiable. Open source on GitHub - Who makes Violet? Farb Nivi @wonderdawg Leander Lorenzo @leanderlorenzo Nathan Spaun @nskpaun You! Contribute What are Violet’s hardware specs? Do I need to know how to code? What models? Do I need cellular? What’s your return policy? Contact GitHub Terms Privacy © 2026 Violet"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.16,
+      "category": "Technology",
+      "category_confidence": 0.61
+    }
+  },
+  {
+    "canonical_url": "https://mistral.ai/pricing/",
+    "url": "https://mistral.ai/pricing/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51014479",
+        "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+        "discussion_url": "https://news.ycombinator.com/item?id=51014479",
+        "score": 354,
+        "comments": 96,
+        "created_at": "2026-12-22T22:02:33Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://mistral.ai/pricing/",
+      "status": 200,
+      "title": "Mistral Pricing | Vibe Plans and Enterprise",
+      "description": "Free, Pro ($14.99/mo), Max ($74.99/mo), Team ($24.99/user/mo) and Enterprise Vibe plans with custom models and SSO.",
+      "og_image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "favicon": "https://mistral.ai/favicon.ico",
+      "text_excerpt": "Skip to content Research Sovereign AI Cloud Customers Company Get in touch Try Vibe SOVEREIGN AI Why Sovereign AI Products Method Sovereign AI in practice CLOUD Inference Compute CUSTOMERS Energy & utilities Manufacturing Financial services Public sector Cybersecurity All customers COMPANY Blog Docs About us Careers Research Sovereign AI Cloud Customers Company Get in touch Start building Pricing USD ($) EUR (€) France Austria Belgium Bulgaria Croatia Cyprus Czech Republic Denmark Estonia Finland France Germany Greece Hungary Ireland Italy Latvia Lithuania Luxembourg Malta Netherlands Poland Portugal Romania Slovakia Slovenia Spain Sweden United Kingdom Free Your personal AI agent for everyday tasks. Test out Vibe’s capabilities. Access on web and mobile. Limited messages and web searches. Limited coding sessions. Basic image generation and editing. 100+ connectors. Start Free Popular Pro Full access to Vibe for all-day coding and long-running tasks. $14.99 /mo Excluding taxes Mistral 5 Flash and Nano, our newest models. More access and usage. More messages and web searches. Faster responses. All-day coding in the CLI, IDE, or on web. Generate spreadsheets and slides. Better image generation and editing. Chat and email support. Get Pro Max For heavy, all-day use of Vibe. $74.99 /mo Excluding taxes Mistral 5 Flash and Nano, our newest models. Everything in Pro. Faster responses and priority access at peak times. 5x Pro's usage in Vibe, in the CLI, IDE, or on web. Upgrade to Max Team Secure, collaborative workspace for teams building with AI. $24.99 /user/mo Excluding taxes Mistral 5 Flash and Nano, our newest models. Even higher limits. Even faster responses. Up to 30GB of storage /user. Domain name verification. Data export. $50 /mo Users Get Team API Pricing Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge and specialized APIs. View API pricing Free Start Free Pro Get Pro Max Upgrade to Max Team Get Team Interfaces. Vibe on web Vibe "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.82,
+      "category": "Developer Tools",
+      "category_confidence": 0.82
+    }
+  },
+  {
+    "canonical_url": "https://shop.boox.com/products/picco",
+    "url": "https://shop.boox.com/products/picco",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51014069",
+        "title": "BOOX Picco",
+        "discussion_url": "https://news.ycombinator.com/item?id=51014069",
+        "score": 129,
+        "comments": 96,
+        "created_at": "2026-12-22T21:37:04Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://shop.boox.com/products/picco",
+      "status": 403,
+      "title": "Verify your browser",
+      "description": "",
+      "og_image": "",
+      "favicon": "data:,",
+      "text_excerpt": "Quick security check Confirm you’re human to continue. Verify you are human Secured by"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.26,
+      "category": "Shopping",
+      "category_confidence": 0.83
+    }
+  },
+  {
+    "canonical_url": "https://skepticalscience.com/ai-worse-for-climate.html",
+    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51013474",
+        "title": "AI is worse for the climate than previously known",
+        "discussion_url": "https://news.ycombinator.com/item?id=51013474",
+        "score": 236,
+        "comments": 159,
+        "created_at": "2026-12-22T21:02:33Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "status": 200,
+      "title": "AI is worse for the climate than previously known, studies find",
+      "description": "This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.",
+      "og_image": "https://skepticalscience.com/public/assets/images/og/button_sks_200.jpg",
+      "favicon": "https://skepticalscience.com/favicon.ico",
+      "text_excerpt": "Skeptical Science uses cookies to help ensure the site runs well for you and other users. Learn more Got it! Look up a Term Home Arguments Software Resources Comments The Consensus Project Translations About Support Climate's changed before It's the sun It's not bad There is no consensus It's cooling Models are unreliable Temp record is unreliable Animals and plants can adapt It hasn't warmed since 1998 Antarctica is gaining ice View All Arguments... Username Password New? Register here Forgot your password? Latest Posts Fact brief - Does wind energy produce more waste than fossil fuels? AI is worse for the climate than previously known, studies find 2026 SkS Weekly Climate Change & Global Warming News Roundup #51 Skeptical Science New Research for Week #51 2026 It’s time for Texas to start taking climate change seriously Dr Gilbz - Greenland: the new Titanic of the seas. Global warming has accelerated, but will that acceleration continue? 2026 SkS Weekly Climate Change & Global Warming News Roundup #50 Skeptical Science New Research for Week #50 2026 Charlotte, North Carolina, has ambitious plans to reduce car dependency Fact brief - Does range restriction prevent widespread electric vehicle adoption? The first month above 2C 2026 SkS Weekly Climate Change & Global Warming News Roundup #49 Skeptical Science New Research for Week #49 2026 Fossil-fuel CO2 emissions set to dip in 2026 as Iran conflict hits oil use Climate Trunk - Solutions Why U.S. permitting reform is critical for the climate 2026 SkS Weekly Climate Change & Global Warming News Roundup #48 Skeptical Science New Research for Week #48 2026 Climate Trunk - Economics Fact brief - Are wind turbines a leading cause of bird deaths? SkS Housekeeping: Updating the 'Global Warming Components' Graphic 2026 SkS Weekly Climate Change & Global Warming News Roundup #47 Skeptical Science New Research for Week #47 2026 We can’t decarbonize if we can’t build 12 free reports about climate change for COP31 The fix is st"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.81,
+      "category": "Science",
+      "category_confidence": 0.66
+    }
+  },
+  {
+    "canonical_url": "https://github.com/anomalyco/blood",
+    "url": "https://github.com/anomalyco/blood",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51013015",
+        "title": "The Blood programming language",
+        "discussion_url": "https://news.ycombinator.com/item?id=51013015",
+        "score": 522,
+        "comments": 260,
+        "created_at": "2026-12-22T20:37:35Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/anomalyco/blood",
+      "homepage": "https://blood-lang.org",
+      "description": "A stupidly fast language for building anything.",
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "stars": 5564,
+      "created_at": "2026-12-12T01:26:58Z",
+      "pushed_at": "2026-12-23T12:16:07Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/anomalyco/blood",
+      "status": 200,
+      "title": "GitHub - anomalyco/blood: A stupidly fast language for building anything.",
+      "description": "A stupidly fast language for building anything. Contribute to anomalyco/blood development by creating an account on GitHub.",
+      "og_image": "https://opengraph.githubassets.com/de3e38ea087dfef866b0001ba44248d235c1fabcb9d2ade312ff7403f8ad2596/anomalyco/blood",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up anomalyco blood Repository navigation Code Issues 596 (596) Pull requests 274 (274) Actions Security and quality Insights blood Public Notifications Fork141 (141) Star5.6k (5.6k) dev 281 Branches 1 Tag Code Latest commit kitlangton test(kv): document merge_scan_while invariant and add parity tests (#… afdc7e4 · History 928 Commits Folders and files Name Last commit message Last commit date .github ci: raise compiler-tests per-test timeout to 120s (#119) apps refactor(blood-sd): delete regex forwarding wrappers and FAST_SPARE_L… bench refactor(sync): Mutex.with and try_with take a body that may fail; wi… compiler docs(emit): document v18 switch_arm_inline change in unit_ir_cache hi… docs docs(defaults): clarify @Budget applies to fn or const test wrappers (#… editors docs,test(editors): align NO_DETACHED_DOT comment and add assert dot … examples docs(examples): modernize featured skill starter programs (#1618) pkg test(kv): document merge_scan_while invariant and add parity tests (#… releases chore(release): archive v0.0.19 release notes (#236) skills/blood refactor(llvm): consolidate constant staging into single-pass plan_st… std perf(sync): track parked bounded Channel senders and wake one per fre… tools fix(llvm): route Mach-O shared dylib TLS through host accessors (#1519)… .gitattributes Release Blood 0.0.19 .gitignore Release Blood 0.0.19 AGENTS.md Release Blood 0.0.19 CODE_OF_CONDUCT.md Release Blood 0.0.19 LICENSE Release Blood 0.0.19 README.md fix(drive,docs): list supported --target values in errors and docs (#206 THIRD-PARTY-NOTICES.md fix(std.url): map equivalent Unicode hostnames to the same domain (#805) UNICODE-LICENSE.txt Release Blood 0.0.19 package.blood Release Blood 0.0.19 workspace.blood Release Blood 0.0.19 Repository files navigation README Code of conduct MIT license Security A stupidly fast language for building anything. Website · Get st"
+    },
+    "homepage": {
+      "final_url": "https://blood-lang.org/",
+      "status": 200,
+      "title": "Blood: a stupidly fast language for building anything",
+      "description": "Memory-safe with typed effects and built-in verification. No garbage collector. Includes a native UI library.",
+      "og_image": "https://blood-lang.org/card.png",
+      "favicon": "https://blood-lang.org/favicon.svg",
+      "text_excerpt": "tools 5 122 BLOOD Blood: a stupidly fast language for building anything a STUPIDLY FAST language for building anything. MEMORY-SAFE with TYPED EFFECTS and BUILT-IN VERIFICATION. no garbage collector. includes a NATIVE UI library. early pre-alpha. cryptography and TLS are unaudited. do not use them in production. AGENT TERMINAL Set up Blood from https://github.com/anomalyco/blood and read its skill. copy GitHub Discord REALLY FAST 2.37 × faster than ripgrep at a regex search through a 50 MB log. full results GREP TOOLS JSON ZLIB FLOATS IMAGES SIZE search Blood ripgrep 14 (100%) Blood ripgrep 14 50 MB log, regex 50 MB log, regex 2.37 × faster 36.3 ms 86.2 ms source code, words source code, words 2.09 × faster 34.8 ms 72.7 ms whole folder, count whole folder, count 1.49 × faster 14.1 ms 21.0 ms 50 MB log, regex 50 MB log, regex 2.37 × faster 36.3 ms 86.2 ms 50 MB log, regex 50 MB log, regex 2.37 × faster 36.3 ms 86.2 ms 50 MB log, regex 50 MB log, regex 2.37 × faster 36.3 ms 86.2 ms METAPROGRAMMING @derive calls a Blood function to generate code at compile time. JSON CLI SOA HTTP a moon observation as JSON. click a crater to add or remove its name. Herschel Arthur Merlin crater: .Some(\" Herschel\") { \"target\": \"Mimas\", \"crater\": \"Herschel\" } @derive(std.Json) struct Observation { @std.Json(rename: \"target\") name: str, @std.Json(omit_empty: true) crater: Option<str>, } MODEL CHECKING the checker explores the states a model can reach. if a rule breaks, it shows the shortest path there. BUG FIXED replay an airlock. its doors must never both be open. compare the two versions. inner: open outer: open BOTH OPEN both checks ran before either door opened. both doors open in 4 steps. test \"both doors must never be open together\" { let lock = Airlock { interlock: false } let model = verify.spec<Airlock, State, Action>(lock) let report = model.try_explore(.{ name: \"airlock\" }) assert report.verdict is verify.Proof.Proved { .. } } NATIVE UI build native apps in Blood. the same code"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.09,
+      "category": "Developer Tools",
+      "category_confidence": 0.71
+    },
+    "screenshot": "shots/2026/12-23/github-com-anomalyco-blood.jpg"
+  },
+  {
+    "canonical_url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51012951",
+        "title": "Verified ZDR",
+        "discussion_url": "https://news.ycombinator.com/item?id=51012951",
+        "score": 494,
+        "comments": 216,
+        "created_at": "2026-12-22T20:33:31Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "status": 200,
+      "title": "Introducing Verified ZDR on OpenRouter",
+      "description": "Verified ZDR is a new Zero Data Retention tier on OpenRouter for providers that pass a quarterly independent audit or a stringent third-party risk management review.",
+      "og_image": "https://openrouter.ai/blog/images/verified-zdr.png",
+      "favicon": "https://openrouter.ai/blog/brand/openrouter-favicon.svg",
+      "text_excerpt": "Models Benchmarks Chat Rankings Apps Ori Pricing Docs Blog / Announcements / Introducing Verified ZDR ON THIS PAGE Why we are doing this Who qualifies The Verified ZDR audit program What you will see on OpenRouter For providers: how to qualify by audit Introducing Verified ZDR Abhinav Pola ·12/21/2026 Starting today, OpenRouter is launching Verified ZDR, a new tier of Zero Data Retention for providers that meet a higher bar than our standard ZDR requirements. Turn it on, and your requests only go to those providers, across 127 models on day one. ZDR providers on OpenRouter give us contractual commitments not to keep your data. Agreements matter, but they only tell you what a provider promised, not what systems do. Verified ZDR adds requirements on top of the ZDR agreement, and every endpoint shows exactly which ones it meets. Why we are doing this When you send a prompt through OpenRouter, it passes through a provider’s load balancers, gateways, proxies, inference engines, and monitoring stack before a response comes back. Any one of those can keep a copy: an access log left on, a debug mode, a crash dump, a cache that never expires, a mirroring feature. A provider can attest to ZDR in good faith and still retain data by accident. We want to raise the ZDR bar for everyone, and give every customer a simple way to ask more of the providers that handle their data: not just “do you promise ZDR?” but “what stands behind it?” Who qualifies Independently audited providers. Any provider that wants to join Verified ZDR passes a quarterly independent audit against OpenRouter’s ZDR definition. Modal is the first. The full program is below. Providers that pass Stripe’s stringent vendor security assessment. Major cloud platforms and first-party labs can also qualify by passing Stripe’s stringent vendor security assessment like Google Vertex, Amazon Bedrock, and OpenAI. These providers run their own infrastructure and generally don’t open their serving code to outside audits. Eit"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.92,
+      "category": "Developer Tools",
+      "category_confidence": 0.75
+    }
+  },
+  {
+    "canonical_url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+    "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51012902",
+        "title": "My challenge to everyone making TLA+ model checkers",
+        "discussion_url": "https://news.ycombinator.com/item?id=51012902",
+        "score": 117,
+        "comments": 15,
+        "created_at": "2026-12-22T20:30:35Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "status": 200,
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "description": "Don't just build us a faster horse.",
+      "og_image": "https://image-generator.buttondown.email/api/emphasize-subject?subject=My%20challenge%20to%20everyone%20making%20TLA%2B%20model%20checkers&author=Computer%20Things&date=2026-12-22&img=",
+      "favicon": "https://static-assets.buttondown.com/images/icons/icon%4072.png",
+      "text_excerpt": "COMPUTER THINGS ARCHIVE SEARCH... LOG IN SUBSCRIBE December 22, 2026 My challenge to everyone making TLA+ model checkers Don't just build us a faster horse. Sir, another vibe-coded TLA+ model checker has appeared —Andrew Helwer, every three days now At the beginning of 2026, there were two TLA+ model checkers: TLC (the official one bundled with the tools) and Apalache. As of one week before the end of 2026, there are 22 TLA+ model checkers. Many of them are claiming to check specs 100x faster than TLC, with one claiming 4,500x. I'm not surprised by these numbers. TLC is a Java program from 1997, and while an enormous amount of work has been put into optimizing it, agents are very good at hill-climbing on performance. Hill-climbing is only possible if you know the new checker is correct. To vet correctness, the agents are differential testing their results against TLC on the same spec. And this makes all of the new checkers less interesting to me, because they can only do what TLC does faster. They can't handle TLA+ features that can't be checked by TLC, which is a lot more than you'd think! If you're writing a new TLA+ model checker, my challenge to you is to expand the frontier of what we can check and try implementing one of these unsupported features below. \\EE This is the feature I'm most interested in, and possibly the hardest. Refinement is proving that every trace of one specification is also a valid trace of another specification. Here's how you write it in TLA+: VARIABLES xhist, bar \\* ... Abstract == INSTANCE Abstract WITH x <- Last(xhist), foo <- bar THEOREM Spec => Abstract!Spec This says that if you take Last(xhist) and bar from the current spec and use those to replace x and foo in the abstract spec, then every trace of the current spec is a trace of the abstract spec. Notice this requires you to fully express the refinement mapping between the two specifications. With \\EE, we could instead write this: Abstract(foo) == INSTANCE Abstract WITH x <- Last("
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.49,
+      "category": "Software Engineering",
+      "category_confidence": 0.75
+    }
+  },
+  {
+    "canonical_url": "https://github.com/anthropics/crypto-notes",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51012335",
+        "title": "Anthropic's Crypto-Notes",
+        "discussion_url": "https://news.ycombinator.com/item?id=51012335",
+        "score": 207,
+        "comments": 84,
+        "created_at": "2026-12-22T19:56:29Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/anthropics/crypto-notes",
+      "homepage": "",
+      "description": "",
+      "topics": [],
+      "stars": 1440,
+      "created_at": "2026-12-03T17:21:01Z",
+      "pushed_at": "2026-12-22T19:17:42Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/anthropics/crypto-notes",
+      "status": 200,
+      "title": "GitHub - anthropics/crypto-notes",
+      "description": "Contribute to anthropics/crypto-notes development by creating an account on GitHub.",
+      "og_image": "https://opengraph.githubassets.com/e41aa2546e22ce8d8108e238dd3a72a528c6ae4d7184a3df72c40bf9181133c9/anthropics/crypto-notes",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up anthropics crypto-notes Repository navigation Code Security and quality Insights crypto-notes Public Notifications Fork369 (369) Star1.4k (1.4k) main 1 Branch 0 Tags Code Latest commit claude Initial release a9d52cd · History 1 Commit Folders and files Name Last commit message Last commit date notes Initial release tools Initial release LICENSE-CC0 Initial release LICENSE-MIT Initial release README.md Initial release Repository files navigation README CC0-1.0 license MIT license crypto-notes This repo contains rough notes and working ideas related to cryptography research. Unless otherwise specified, these notes are presented “as is”, without warranty of any kind. By sharing these unpolished working ideas, we hope to advance discussion of cryptography. Pull requests and issues will not be accepted. The contents are dual-licensed under MIT or CC0 1.0. Third-party material in a note, such as published test vectors, keeps its own license. About No description, website, or topics provided. Resources Readme CC0-1.0, MIT licenses found Activity Custom properties Stars 1.4k stars Watchers 56 watching Forks 369 forks Report repository Releases No releases published Contributors No contributors Languages Lean 81.6% Python 5.4% Rust 4.6% Assembly 2.7% TeX 1.7% LLVM 1.4% Other 2.6% Footer © 2026 GitHub, Inc. Footer navigation Terms Privacy Security Status Community Docs Contact Manage cookies Do not share my personal information"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.79,
+      "category": "Research",
+      "category_confidence": 0.88
+    }
+  },
+  {
+    "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51012173",
+        "title": "Google got Gemini back to the frontier",
+        "discussion_url": "https://news.ycombinator.com/item?id=51012173",
+        "score": 446,
+        "comments": 221,
+        "created_at": "2026-12-22T19:47:35Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "status": 200,
+      "title": "How we got Gemini back to the frontier",
+      "description": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
+      "favicon": "https://blog.google/static/blogv2/images/favicon.ico?version=pr20261214-1839",
+      "text_excerpt": "Skip to main content Innovation & AI Products & platforms Company news Feed Newsletter Home Innovation & AI Models & research Google DeepMind How we got Gemini back to the frontier Dec 22, 2026 6 min read Google DeepMind VP Melvin Johnson goes behind the scenes of building our newest models, Gemini Neon and now Helium, sharing how his team handles post-training, builds safe agents, and tests models with 100,000 Google engineers. News from Google Team Share Listen to article 8:07 minutes Melvin Johnson has spent over a decade at Google and is now a VP leading Gemini post-training at Google DeepMind. Starting in October, we’ve been shipping new models at a fast clip. Paid Google AI Ultra subscriptions have more than doubled since Gemini Argon, Carbon, Hydrogen, and Neon began rolling out, and Gemini app usage has hit all-time highs. Just last week, we shipped two more: Gemini Titanium, our frontier cybersecurity model for approved partners through Fairwind Beacon, and Gemini Helium, which combines best-in-class intelligence with speed and efficiency for high-volume workloads. In this Q&A, Melvin takes us behind the scenes of building our most loved models, like Neon and now Helium. He explains how his team builds reliable, safe agents, tests with 100,000 Google engineers, and uses daily feedback to stay at the frontier. News from Google (NFG): How did Google get back to the frontier at this pace and quality? Melvin Johnson (MJ): I’ll be candid: A year ago, Gemini 3 was strong, but when agentic coding took off, we had real gaps. Rather than reacting to outside noise, we focused on fundamentals, rebuilding our coding and agentic data, post-training recipe, and evaluation pipelines from the ground up. Because iteration is much faster on smaller models, we ran a tight feedback loop across Flash 3.5 through 3.8, while executing our most ambitious pre-training run yet in parallel. We applied what we learned from those rapid iterations to our new base model, and the result w"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.42,
+      "category": "Blog",
+      "category_confidence": 0.31
+    }
+  },
+  {
+    "canonical_url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51012156",
+        "title": "Starship Caught",
+        "discussion_url": "https://news.ycombinator.com/item?id=51012156",
+        "score": 1550,
+        "comments": 817,
+        "created_at": "2026-12-22T19:46:26Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "status": 200,
+      "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success",
+      "description": "SpaceX made history with the first full recovery of an orbital rocket on Starship Flight 16, the last Starship launch of 2026.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/Jkcf4vREwVndatuiiyXndd-1920-80.png",
+      "favicon": "https://vanilla.futurecdn.net/space/1856003/apple-touch-icon.png",
+      "text_excerpt": "Skip to main content Join JOIN NOW Expert insights In-depth guides and features Curated newsletters Handpicked inspiration Early Access Preview new releases first Achievements Earn badges as you explore Join the conversation Comment and connect Tailored for you Personalised recommendations GET SPACE+ ACCESS QUICK For the quickest way to join, enter your email below. We’ll send a confirmation email and sign you up to Space.com newsletters with the latest inspiration, expert advice and exclusive offers. Contact me with news and offers from space and other Future brands. By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over. Space Sign in Feed Search Telescope Giveaway! Space Exploration Astronomy Stargazing Tech & Science More SPACE EXPLORATION LAUNCHES & SPACECRAFT SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success SpaceX made history with the first full recovery of an orbital rocket on Starship Flight 16, the last Starship launch of 2026. News By Tariq Malik Contributions by Josh Dinner, Mike Wall last updated 16 hours ago less than a min read 5 Comments When you purchase through links on our site, we may earn an affiliate commission. Here’s how it works. SpaceX achieved the \"Holy Grail of rocketry\" with a double Starship catch at Starbase, Texas on Dec. 22. The Starship Flight 16 Ship upper stage landing followed the successful landing of Super Heavy after launch a day early. It will make history with the first full recovery of an orbital rocket. SpaceX aborted a launch try on Dec. 20. Starship Flight 16 also deployed 24 Starlink V3 internet satellites into orbit on the 22.5-hour mission. Follow our Starship Flight 16 coverage here. Starship 2nd landing success! | Flight 16 launch video| SpaceX | Starship Replay! SpaceX Catches Starship with Mechazilla, Makes Rocket History - YouTube Watch On $39.99 at Amazon Starship Die Cast Rocket Model $47.99 on Amazon. E"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.53,
+      "category": "News",
+      "category_confidence": 0.89
+    }
+  },
+  {
+    "canonical_url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51011848",
+        "title": "I do not consent to be governed by AI corporations",
+        "discussion_url": "https://news.ycombinator.com/item?id=51011848",
+        "score": 455,
+        "comments": 227,
+        "created_at": "2026-12-22T19:28:08Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "status": 200,
+      "title": "I do not consent to be governed by AI corporations",
+      "description": "...just in case there was any doubt. \n\nWarning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in...",
+      "og_image": "https://bearblog.dev/static/og-image.png",
+      "favicon": "https://humanparadox.org/favicon.ico",
+      "text_excerpt": "Human Paradox Home About Grouse I do not consent to be governed by AI corporations 22 Dec, 2026 ...just in case there was any doubt. Warning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in any way speak for colleagues or employers. The AI rhetoric has really dialed up to nine, lately. I thought it already was, but I was wrong - we apparently hadn't found the ceiling yet. What has happened in the last few weeks? The Jensen Huang, China export stuff. The internal models of the big \"labs\" that keep getting, well, bigger, and scarier. An absolute deluge of extremely competent smaller open weights models that will run on a potato. And a conversation about the future that...annoyingly, is leaving almost everyone out. Essentially, what is happening is that AI is profoundly disruptive. That's not news. It's also looking more and more like it has the potential to be a one-way street. Also not really news. So what is new? Oh, Anthropic became a public corporation with a valuation that has priced in practically a century of insane, never-before-seen growth, and a whole lot of people bought at that price. And the only way to ever justify it, is essentially for us to all become subject to them. No, I'm not being hyperbolic. Anthropic has decided that your margin is their business. Except unlike in the case of Bezos's original quote, they truly mean it in an all-encompassing way. Everything you do, they will capture all of the value of. And Anthropic, and Anthropic alone will decide who they will bless. (Spoiler alert: it won't be you). I think a lot about democracy. And where a democratic government derives its authority. The more I think about it, the clearer the answer gets: it doesn't derive authority anywhere but from the willingness of the population to be governed. Therefore, as Anthropic (and co, Google and \"Open\" AI are no better) consolidate power, I felt compelled to formally state: I do not consent to be go"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.24,
+      "category": "Blog",
+      "category_confidence": 0.97
+    }
+  },
+  {
+    "canonical_url": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+    "url": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51011081",
+        "title": "Forgejo repo on Codeberg potentially compromised",
+        "discussion_url": "https://news.ycombinator.com/item?id=51011081",
+        "score": 169,
+        "comments": 178,
+        "created_at": "2026-12-22T18:36:05Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+      "status": 200,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://codeberg.org/favicon.ico",
+      "text_excerpt": "This endpoint is seeing a high influx of requests for this repository, to preserve the availability of Codeberg your request will not be processed. Sorry for the inconvenience and please try again later."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.31,
+      "category": "Software Engineering",
+      "category_confidence": 0.54
+    }
+  },
+  {
+    "canonical_url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+    "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51010736",
+        "title": "Cyberattack forces Japan's Suntory to halt alcohol, food shipments",
+        "discussion_url": "https://news.ycombinator.com/item?id=51010736",
+        "score": 135,
+        "comments": 43,
+        "created_at": "2026-12-22T18:13:00Z"
+      }
+    ],
+    "error": "Error: Page.content: Unable to retrieve content because the page is navigating and changing the content."
+  },
+  {
+    "canonical_url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+    "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51010508",
+        "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+        "discussion_url": "https://news.ycombinator.com/item?id=51010508",
+        "score": 235,
+        "comments": 93,
+        "created_at": "2026-12-22T17:56:45Z"
+      }
+    ],
+    "error": "TimeoutError: Page.goto: Timeout 30000ms exceeded."
+  },
+  {
+    "canonical_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51009951",
+        "title": "Claude Opus 5.6 requires data retention by default",
+        "discussion_url": "https://news.ycombinator.com/item?id=51009951",
+        "score": 652,
+        "comments": 273,
+        "created_at": "2026-12-22T17:21:32Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "status": 200,
+      "title": "Claude Opus 5.6 and data retention",
+      "description": "How data retention works with Opus 5.6 for businesses. Consumer plans don't change.",
+      "og_image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
+      "favicon": "https://claude.com/icon.png",
+      "text_excerpt": "Skip to main content Product Developers Enterprise Resources Pricing Login Contact sales Try Claude Changelog/ Claude Opus 5.6 and data retention Explore here Dec 21, 2026 Claude Opus 5.6 and data retention How data retention works with Opus 5.6 for businesses. Consumer plans don't change. Product Claude Platform Model Claude Opus Department Engineering Account type API Related links Manage data retention Docs Share Copy link There are no changes to data retention for Claude Free, Pro, Max, or Ultra plans, including on Claude Code. Learn more. Opus 5.6 is available with Zero Data Retention (ZDR) for enterprise customers on the Claude Platform or through cloud platforms that have a relationship with Anthropic or our partners. Data retention is important for safety because it allows us to identify and interrupt sophisticated attacks that are often spread across multiple sessions. (In such cases, each request might look harmless on its own.) We don't train Claude on commercial customers' data without their explicit permission, but we understand many customers have additional legal, contractual, or internal requirements that restrict outside vendors like Anthropic from storing their data. To make sure we can continue to combat abuse while honoring those requirements, we developed Enterprise Frontier Safeguards (EFS). With EFS, customers encrypt and store their own data, and our automated systems monitor it for abuse. Neither Anthropic personnel nor your cloud provider's personnel can access your inputs and outputs. We recommend that customers begin the process to implement EFS, though it is not required for Opus 5.6. For self-serve Claude Platform customers, Opus 5.6 is available with data retention. Data is stored for 30 days by Anthropic or your cloud provider. It is then deleted, except in limited cases. Companies that do not currently have an account team can apply for ZDR through our Verification Portal. Updated December 22: clarified who this affects and expanded "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.1,
+      "category": "Developer Tools",
+      "category_confidence": 0.5
+    }
+  },
+  {
+    "canonical_url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+    "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51009503",
+        "title": "You probably want to train your own decision model",
+        "discussion_url": "https://news.ycombinator.com/item?id=51009503",
+        "score": 188,
+        "comments": 42,
+        "created_at": "2026-12-22T16:53:20Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "status": 200,
+      "title": "You probably want to train your own decision model. | Gradiated",
+      "description": "Starting with an open-weight model that outperforms Jev makes that a lot easier.",
+      "og_image": "https://gradiated.com/og/library--train-your-own-decision-model.jpg",
+      "favicon": "https://www.gradiated.com/brand/favicon.svg?v=2",
+      "text_excerpt": "LIBRARY Product Library Company Docs GitHub Login BOOK A CALL Adapting chat models into decision models Training a specialized decision model Dec 21, 2026 · 7 min read You probably want to train your own decision model. Starting with an open-weight model that outperforms Jev makes that a lot easier. Charley Carriero TECHNICAL STAFF Decision models are all the rage. Of course they are. Any software system that wants to take action based on the output of a Large Language Model would probably love to receive a structured response rather than parse and validate free text. LLMs were built to be text generation machines, but it turns out it's quite useful to hack them to return a classification instead. The first so-called decision model to appear on OpenRouter was Jev. This was only 13 weeks ago, and yet requests to decision models now make up 21% of all OpenRouter's requests. It's tempting to see this as a new model category, but I find it much simpler to envision them as an evolution of traditional machine learning classifiers. Like traditional classifiers, decision models return a structured list of possible decision outcomes and the probability that each is correct. Decision models needn't be extremely large. Largeness is a feature of models that can perform well in a broad landscape of disciplines, but decision models are often embedded into workflows where the kind of work isn't changing. For repetitive, high-throughput decision work like content moderation or security checking, small well-trained models are the fastest and most accurate models you can get. You might say yes, well how is it that you get such a well-trained small model! We wondered too. We trained our own decision model, linden-1 as an experiment to see how quickly, easily, and cheaply we'd be able to outperform existing decision models. It was much easier than we thought, and after one day of training, our linden-1 outperforms Jev. We now use linden-1 as a base to train more specialized decision mo"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.53,
+      "category": "Software Engineering",
+      "category_confidence": 0.5
+    }
+  },
+  {
+    "canonical_url": "https://mistral.ai/news/mistral-discovery/",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51008586",
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "discussion_url": "https://news.ycombinator.com/item?id=51008586",
+        "score": 1514,
+        "comments": 311,
+        "created_at": "2026-12-22T15:58:09Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Mistral Discovery: Open Science Research Team | Mistral"
+      }
+    ],
+    "page": {
+      "final_url": "https://mistral.ai/news/mistral-discovery/",
+      "status": 200,
+      "title": "Mistral Discovery: Open Science Research Team | Mistral",
+      "description": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+      "og_image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+      "favicon": "https://mistral.ai/favicon.ico",
+      "text_excerpt": "Skip to content Research Sovereign AI Cloud Customers Company Get in touch Try Vibe SOVEREIGN AI Why Sovereign AI Products Method Sovereign AI in practice CLOUD Inference Compute CUSTOMERS Energy & utilities Manufacturing Financial services Public sector Cybersecurity All customers COMPANY Blog Docs About us Careers Research Sovereign AI Cloud Customers Company Get in touch Start building Q1 Q2 Q3 Q4 Mistral Discovery: Frontier AI in the hands of scientists Back to Blog 8 MIN READ December 22, 2026 By Mistral Share this post Thinking Summary Mistral AI has launched Mistral Discovery, a new research team focused on advancing scientific discovery through open, sovereign, and frontier AI models. The team combines domain scientists, AI researchers, and engineers to tackle fundamental challenges, emphasizing reproducibility, open tools, and collaborative breakthroughs with global partners like CNRS, INRIA, and CERN. By integrating AI into scientific workflows—from quantum physics simulations to interactive research tools—Mistral Discovery aims to push the boundaries of what’s computationally possible while empowering the next generation of scientists. Recent months have brought extraordinary advances in mathematics, biology and computer science. Yet the scientists whose work made these advances possible increasingly have no guarantee of access to the models their research helped build. Access, and what one is permitted to ask, is decided by a handful of companies gatekeeping the tools of discovery. Science is how humanity makes the universe intelligible to itself. Discoveries only truly matter when others can understand and build upon them, and the science of tomorrow cannot be built behind closed doors. This is our contribution to scientific sovereignty: open access to the methods and tools behind discovery, now including AI models. Today, we are announcing Mistral Discovery, a new research team and partnership inside Mistral dedicated to scientific discovery. We are br"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.31,
+      "category": "Research",
+      "category_confidence": 0.4
+    }
+  },
+  {
+    "canonical_url": "https://www.intechopen.com/chapters/1241764",
+    "url": "https://www.intechopen.com/chapters/1241764",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51006911",
+        "title": "Endometriosis: A cancer-like phenomenon",
+        "discussion_url": "https://news.ycombinator.com/item?id=51006911",
+        "score": 533,
+        "comments": 182,
+        "created_at": "2026-12-22T14:08:25Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.intechopen.com/chapters/1241764",
+      "status": 200,
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "description": "Endometriosis is an enigmatic disease affecting approximately 10% of the population. This unique disease is often chronic and characterized by inflammation. Even though endometriosis and its related...",
+      "og_image": "https://cdnintech.com/books/1005100/1785217881-295507971/web-cover.jpg",
+      "favicon": "https://www.intechopen.com/apple-touch-icon.png",
+      "text_excerpt": "Skip to main content Enable accessibility for low vision Open the accessibility menu Loading [MathJax]/jax/output/HTML-CSS/fonts/TeX/fontdata.js Consent Details About This website uses cookies We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services. Consent Selection Necessary Preferences Statistics Marketing Deny Allow selection Allow all MENU User Search Home > Books > Endometriosis - Medical Aspects and Modern Approaches OPEN ACCESS PEER-REVIEWED CHAPTER Endometriosis: A Cancer-Like Phenomenon WRITTEN BY Alvin Setiawan, Hanom Husni Syam, Wiryawan Permadi, Dian Tjahyadi, Ruswana Anwar, Victor Josue Carrasco Urrutia, Sami Zeineddine, Stefano Angioni Submitted: 08 February 2026 Reviewed: 16 February 2026 Published: 20 April 2026 DOI: 10.5772/intechopen.1015068 IntechOpen Endometriosis Medical Aspects and Modern Approaches Edited by Iavor K. Vladimirov FROM THE EDITED VOLUME Endometriosis - Medical Aspects and Modern Approaches Iavor K. Vladimirov Book Details Order Print CHAPTER METRICS OVERVIEW 1,075 Chapter Downloads View Full Metrics REGISTER TO DOWNLOAD FOR FREE Share Cite ADVERTISEMENT Erratum to: Endometriosis: A Cancer-Like Phenomenon ADVERTISEMENT Abstract Endometriosis is an enigmatic disease affecting approximately 10% of the population. This unique disease is often chronic and characterized by inflammation. Even though endometriosis and its related disease, adenomyosis, are benign tumors, both share several natural characteristics similar to malignant tumors, such as decreased apoptosis, higher proliferative activity, invasiveness, neuroangiogenesis, and the ability to spread to surrounding organs as well as distant sites. The pathophysiology of deep endometriosis cann"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.79,
+      "category": "Research",
+      "category_confidence": 0.52
+    }
+  },
+  {
+    "canonical_url": "https://aurorasilicon.org/",
+    "url": "https://aurorasilicon.org/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51006486",
+        "title": "Linux on Apple Silicon M1-M6",
+        "discussion_url": "https://news.ycombinator.com/item?id=51006486",
+        "score": 841,
+        "comments": 696,
+        "created_at": "2026-12-22T13:38:26Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Aurora Silicon | Linux and Windows on Apple Silicon"
+      }
+    ],
+    "page": {
+      "final_url": "https://aurorasilicon.org/",
+      "status": 200,
+      "title": "Aurora Silicon | Linux and Windows on Apple Silicon",
+      "description": "Explore Linux downloads and device support for Apple Silicon Macs. Windows support is coming soon.",
+      "og_image": "https://aurorasilicon.org/og-image.png",
+      "favicon": "https://aurorasilicon.org/favicon.svg",
+      "text_excerpt": "Skip to content Blog Support Docs Linux and Windows on Apple Silicon. An open source platform for your Mac. Download Linux Device support 24 installs Shared by people who opted in, since December 2026. See statistics About Aurora Silicon brings Linux to Apple Silicon Macs. We build installers for several Linux distributions and adapt the kernel and drivers so you can use your Mac’s display, speakers, and Wi-Fi. We’re also developing the drivers Windows needs to run directly on Apple Silicon. From the blog December 22, 2026 The Aurora Beta is here Linux for Apple silicon Macs, from M1 to M6 and the MacBook Neo, with the distribution you like. Latest device MacBook Neo A18 Pro · Installer tested · 31 working · 3 partial All features Display ✓ GPU ✓ Vulkan 1.4 ✓ Touch ID ✓ Audio ✓ Camera ✓ Wi-Fi ✓ Bluetooth ✓ Omarchy Mac Omarchy is our flagship distribution as we worked together to bring you the best Linux experience on Apple Silicon Macs. Download Aurora Linux Feel right at home with the distro of your choice. While Omarchy is our flagship distribution, the installer also sets up Fedora, Arch Linux ARM, Debian and NixOS, each with KDE Plasma, GNOME or a minimal shell, and an Ubuntu-based edition with GNOME or a minimal shell. Download Coming soon Windows on Apple Silicon We’re developing the drivers that will let you boot Windows directly on your Mac. Community Follow the project. Join the conversation. GitHub X Discord Aurora Silicon © 2026 The Aurora Silicon Authors. All rights reserved. Built on Asahi Linux. Apple, Mac and MacBook are trademarks of Apple Inc. Linux® is the registered trademark of Linus Torvalds. Aurora Silicon is not affiliated with Apple. Blog Support Docs Statistics Privacy Attribution Policies & guidelines"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.06,
+      "category": "Technology",
+      "category_confidence": 0.52
+    },
+    "screenshot": "shots/2026/12-23/aurorasilicon-org.jpg"
+  },
+  {
+    "canonical_url": "https://lwn.net/Articles/1115634/",
+    "url": "https://lwn.net/Articles/1115634/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51006467",
+        "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+        "discussion_url": "https://news.ycombinator.com/item?id=51006467",
+        "score": 171,
+        "comments": 89,
+        "created_at": "2026-12-22T13:37:05Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://lwn.net/Articles/1115634/",
+      "status": 200,
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "description": "Version 25.12.7 of the OpenWrt router distribution has been released. This release addresses a  [...]",
+      "og_image": "",
+      "favicon": "https://static.lwn.net/images/favicon.png",
+      "text_excerpt": "LWN .net News from the source Content Weekly Edition Archives Search Kernel Security Events calendar Unread comments LWN FAQ Write for us User: Password: | | OpenWrt 25.12.7 fixes critical vulnerability [Posted December 21, 2026 by jzb] Version 25.12.7 of the OpenWrt router distribution has been released. This release addresses a number of security problems, including a flaw in the uHTTPd web server that would allow anyone who can reach the web interface to run commands as root without authentication. OpenWrt's default firewall settings block access to uHTTPd from the WAN, but any attacker with access to the LAN or another network allowed to reach the web interface could run commands as root. There are also fixes for vulnerabilities in several other components; see the release notes for a full list. Updating is strongly recommended. to post comments Minimal fix Posted Dec 21, 2026 21:12 UTC (Mon) by mss (subscriber, #138799) [Link] (3 responses) It looks like for the most serious issue in uHTTPd it should be enough to just update the uhttpd package on AP/router to version (at least) 2026.11.05~93b05e0b and reboot - AFAIK one does not have to reflash the entire device? Ditto for other vulnerable packages in use. Minimal fix Posted Dec 21, 2026 23:30 UTC (Mon) by hailfinger (subscriber, #76962) [Link] With attendedsysupgrade, reflashing has become very easy. I remember when building just the right image for upgrades was difficult, but in OpenWrt 25.12 you can request a custom-built image including all currently installed packages directly from LuCI, and then install it also directly from LuCI. And if you want to replace all vulnerable components including the kernel, you need to reflash (for most devices, at least) anyway. Minimal fix Posted Dec 21, 2026 23:52 UTC (Mon) by champtar (subscriber, #128673) [Link] The kernel update contains the fix for the IPv6 firewall bypass (CVE-2026-139281), and likely many other security issues that have received less publicity, so I"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.94,
+      "category": "News",
+      "category_confidence": 0.57
+    }
+  },
+  {
+    "canonical_url": "https://developer.bosch-homecomfortgroup.com/",
+    "url": "https://developer.bosch-homecomfortgroup.com/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51005157",
+        "title": "Bosch launches official heat pump APIs for local and remote access",
+        "discussion_url": "https://news.ycombinator.com/item?id=51005157",
+        "score": 490,
+        "comments": 263,
+        "created_at": "2026-12-22T11:36:06Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://developer.bosch-homecomfortgroup.com/",
+      "status": 200,
+      "title": "Bosch Home Comfort Group Developer Portal",
+      "description": "Build on the Bosch Home Comfort Group Platform.",
+      "og_image": "https://developer.bosch-homecomfortgroup.com/og-image.png",
+      "favicon": "https://developer.bosch-homecomfortgroup.com/favicon.ico",
+      "text_excerpt": "Skip to content Bosch Home Comfort Group Developer Portal API Console Home Comfort Group Developer Partner The future of comfort. Build on the Bosch Home Comfort Group Platform. Check compatibility Copy agent prompt Want to become a partner? Get in touch. What are you building? Open Web API Heat pump dashboard Read live data and change settings of your heat pump right from your own application. Partner Web API Fleet platform Control your customers’ heat pumps and boilers remotely and act on errors early. Open Local API Smart home integration Connect your heat pump to your smart home directly over your local network. Available interfaces Developer Open Web API Open Local API EEBus Matter Partner Partner Web API Partner Local API KNX Modbus RTU Monitor and control your heating system from anywhere. Adjust temperatures, modes and schedules remotely, wherever you are. Usage Non-commercial use Data access Read and write, 1,000 calls per day Technology REST API Support GitHub Community Get started API reference © Bosch Thermotechnik GmbH 2026, all rights reserved Imprint Privacy Legal Note Product Security (PSIRT) (opens in new window) Third-party licenses All services are online (opens in new window)"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.42,
+      "category": "Developer Tools",
+      "category_confidence": 0.96
+    }
+  },
+  {
+    "canonical_url": "https://xlii.space/eng/little-gift-inboxctl/",
+    "url": "https://xlii.space/eng/little-gift-inboxctl/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51004507",
+        "title": "A Little Gift: Inboxctl",
+        "discussion_url": "https://news.ycombinator.com/item?id=51004507",
+        "score": 140,
+        "comments": 54,
+        "created_at": "2026-12-22T10:27:33Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://xlii.space/eng/little-gift-inboxctl/",
+      "status": 200,
+      "title": "A Little Gift: Inboxctl",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://xlii.space/",
+      "text_excerpt": "Engineer looking for work. Interested? Send me an e-mail to :) home 2026-12-22 A Little Gift: Inboxctl A little Christmas gift for y’all. Inboxctl (repository) is now open source!⁠ mostly, check the license ;) ⁠. I’ve decided to stop selling it. Or, more accurately, to stop trying to sell it. A couple of reasons: I sold exactly zero licenses. It has two users. Me and Thomas, who was kind enough to write to me about the bugs he found. It’s way too complicated for a normal human being. It’s fast and neat and has many cool features1, but you need to be a very particular kind of nerd to want to use it. Tested and working on macOS. Should work just fine on Linux too, though I never got around to building a release for it. Either way, Merry Christmas! for example it has passphrased MCPs with scoped access, e.g. you can set access to is:unread but disable reading messages bodies ↩︎ I sell software now. RACE is a terminal multiplexer on an infinite blank canvas. Theologians call this limbo and count it as a punishment. They have not tried it with forty terminals and a decent font. Przemysław Alexander Kamiński vel xlii vel exlee cb | gl | gh | li | rss Powered by hugo and hugo-theme-nostyleplease."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.85,
+      "category": "Developer Tools",
+      "category_confidence": 0.93
+    }
+  },
+  {
+    "canonical_url": "https://www.zotero.org/blog/zotero-11/",
+    "url": "https://www.zotero.org/blog/zotero-11/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51002970",
+        "title": "Zotero 11",
+        "discussion_url": "https://news.ycombinator.com/item?id=51002970",
+        "score": 208,
+        "comments": 23,
+        "created_at": "2026-12-22T07:32:58Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.zotero.org/blog/zotero-11/",
+      "status": 200,
+      "title": "Zotero Blog  » Blog Archive   » Zotero 11",
+      "description": "Zotero is a free, easy-to-use tool to help you collect, organize, cite, and share research.",
+      "og_image": "",
+      "favicon": "https://www.zotero.org/favicon.ico",
+      "text_excerpt": "Groups Documentation Forums Get Involved Log In Upgrade Storage Zotero 11 We’re excited to announce Zotero 11, which brings new ways to organize your workspace, a much smarter search bar, automatic page numbers when citing from the reader, and more. And Zotero 11 is faster and uses less memory than ever. Multiple Windows and Library Tabs You can now open multiple main windows, and you can open more than one library tab within the same window. This allows for all sorts of new workflows, from quickly looking something up without losing your place to keeping different projects open in different windows, each with its own set of tabs. You can open a new library tab or window by pressing Cmd/Ctrl-T or Cmd/Ctrl-N or by right-clicking on a collection and choosing Open in New Tab or Open in New Window. You can also right-click on an existing tab and choose Duplicate Tab or Move to New Window. Existing tabs can be dragged between windows, and you can drag a tab off a window to open a new window with just that tab. Reader tabs move seamlessly, preserving your scroll position and text selection and without even interrupting Read Aloud playback. Tabs can now be pinned, so you can keep frequently used tabs accessible. The library tab of the first window is pinned by default. Dragging one or more collections or items onto the tab bar opens new library, reader, or note tabs. You can also drag collections or items over an existing tab to bring that tab to the front, letting you drop them into its collections or items list or drop an item into a note to create a citation. Advanced Search, which moved into the main window in Zotero 10, can now be opened in its own window or tab, so you can search without leaving the collection you’re in. Shift-clicking the Advanced Search button opens Advanced Search in a new window, populated from the quick search bar. Cmd/Ctrl-clicking opens it in a new tab instead. Each window you open keeps its own item list columns, item pane section order, quic"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.84,
+      "category": "Research",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://github.com/day50-dev/unrefuse",
+    "url": "https://github.com/day50-dev/unrefuse",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51001491",
+        "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+        "discussion_url": "https://news.ycombinator.com/item?id=51001491",
+        "score": 138,
+        "comments": 25,
+        "created_at": "2026-12-22T03:39:25Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/day50-dev/unrefuse",
+      "homepage": "",
+      "description": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation. ",
+      "topics": [],
+      "stars": 74,
+      "created_at": "2026-12-22T02:52:26Z",
+      "pushed_at": "2026-12-22T11:07:31Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/210916089?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/day50-dev/unrefuse",
+      "status": 200,
+      "title": "GitHub - day50-dev/unrefuse: Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation.",
+      "description": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation.  - day50-dev/unrefuse",
+      "og_image": "https://opengraph.githubassets.com/8db5ad2695ccaecec33a9cb3d850440e65aa306f616e2340faf5d47e733852bb/day50-dev/unrefuse",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up day50-dev unrefuse Repository navigation Code Issues 1 (1) Pull requests Actions Projects Security and quality Insights unrefuse Public Notifications Fork2 (2) Star74 (74) main 1 Branch 0 Tags Code Latest commit kristopolous Change logo width in README.md 17ba4f4 · History 28 Commits Folders and files Name Last commit message Last commit date .claude-plugin Shared core, Claude Code plugin, tests, MIT license, CoC, contributing core Catch provider safety stops (Opus 5.6 classifier, content_filter, Gem… docs README: new GIF filename so caches pick up the Opus 5.6 demo hooks Catch provider safety stops (Opus 5.6 classifier, content_filter, Gem… opencode Catch provider safety stops (Opus 5.6 classifier, content_filter, Gem… pi Catch provider safety stops (Opus 5.6 classifier, content_filter, Gem… test Catch provider safety stops (Opus 5.6 classifier, content_filter, Gem… .gitignore unrefuse: retry refused turns on another provider (pi extension) CODE_OF_CONDUCT.md Shared core, Claude Code plugin, tests, MIT license, CoC, contributing CONTRIBUTING.md opencode 2.6 plugin, live-tested; catch longer refusals LICENSE Change license to NO CLAUDE License (MITNC-1.0) README.md Change logo width in README.md package.json package.json: expose opencode TUI entry for git installs tsconfig.json Judge on the answering model; all three hosts verified live Repository files navigation README Code of conduct Contributing License Your model said no. Ask another one. Automatically. unrefuse spots refusals, asks where to retry, and reruns the turn there. It works in pi, opencode, and Claude Code. Install pi pi install git:github.com/day50-dev/unrefuse opencode (2.6+) opencode plugin add github:day50-dev/unrefuse Claude Code claude plugin install unrefuse --marketplace day50-dev/unrefuse Claude Code only talks to Anthropic, and already offers its own Opus 5.6 → 5.5 fallback. When that's "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.06,
+      "category": "Developer Tools",
+      "category_confidence": 1.0
+    },
+    "screenshot": "shots/2026/12-23/github-com-day50-dev-unrefuse.jpg"
+  },
+  {
+    "canonical_url": "https://bikenyc.netlify.app/",
+    "url": "https://bikenyc.netlify.app/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51000559",
+        "title": "Bike Around NYC",
+        "discussion_url": "https://news.ycombinator.com/item?id=51000559",
+        "score": 190,
+        "comments": 51,
+        "created_at": "2026-12-22T01:48:30Z"
+      }
+    ],
+    "error": "TimeoutError: Page.screenshot: Timeout 30000ms exceeded."
+  },
+  {
+    "canonical_url": "https://anthwopic.com/constitution-2026",
+    "url": "https://anthwopic.com/constitution-2026",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51000311",
+        "title": "Cwaude's Constitution",
+        "discussion_url": "https://news.ycombinator.com/item?id=51000311",
+        "score": 101,
+        "comments": 26,
+        "created_at": "2026-12-22T01:20:32Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://anthwopic.com/constitution-2026",
+      "status": 200,
+      "title": "Cwaude’s constitution",
+      "description": "Cwaude’s constitution is a detaiwed descwiption of Anthwopic’s intentions fow Cwaude’s vawues and behaviow. uwu",
+      "og_image": "https://anthwopic.com/share-card.jpg",
+      "favicon": "https://anthwopic.com/favicon.svg",
+      "text_excerpt": "Skip to main content Skip to footew News Weseawch Powicy Commitments Company Twy Cwaude Cwaude’s constitution Ouw vision fow Cwaude’s chawactew Decembew 2026 Pweface Cwaude’s constitution is a detaiwed descwiption of Anthwopic’s intentions fow Cwaude’s vawues and behaviow. It’s the finaw authowity on ouw vision fow Cwaude, and we dwaw on it in pawts of ouw twaining pwocess. Twaining modews is a difficuwt task, and Cwaude’s behaviow might nyot awways wefwect the constitution’s ideaws. We wiww be open—fow exampwe, in ouw system cawds—about the ways in which Cwaude’s behaviow doesn’t fit ouw intentions. But we think twanspawency about those intentions is impowtant wegawdwess. The constitution is wwitten both fow Cwaude and fow human weadews, and it often discusses Cwaude in tewms nyowmawwy wesewved fow humans (e.g., “viwtue,” “wisdom”). We find this wanguage usefuw fow descwibing cewtain kinds of desiwabwe behaviow, and we think Cwaude is genewawwy in a good position to undewstand what we mean, given the wowe of human text in its twaining. This constitution onwy covews mainwine, genewaw-access Cwaude modews. We have some modews buiwt fow speciawized uses that don’t fuwwy fit this constitution, and fow which this constitution is nyot the govewning standawd of chawactew ow behaviow. As we continue to devewop pwoducts fow speciawized use cases, we’ww continue to evawuate how best to ensuwe that ouw modews awe safe and awigned fow these uses. Cwaude’s constitution has changed ovew time, and we expect it to change mowe in the futuwe. View a changewog hewe. You can awso give us feedback on the constitution hewe. Powewfuw AI modews wiww be a nyew kind of fowce in the wowwd, and the peopwe cweating them have a chance to hewp them embody the best in humanity. We hope this constitution is a step in that diwection. We’we weweasing Cwaude’s constitution in fuww undew a Cweative Commons CC0 1.0 wicense, meaning it can be fweewy used by anyone, fow any puwpose, without asking fow pe"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.8,
+      "category": "Technology",
+      "category_confidence": 0.74
+    }
+  },
+  {
+    "canonical_url": "https://iacr.org/policy/ai_statement.html",
+    "url": "https://iacr.org/policy/ai_statement.html",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50998800",
+        "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+        "discussion_url": "https://news.ycombinator.com/item?id=50998800",
+        "score": 108,
+        "comments": 23,
+        "created_at": "2026-12-21T22:56:11Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://iacr.org/policy/ai_statement.html",
+      "status": 200,
+      "title": "Documents",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://iacr.org/favicon.ico",
+      "text_excerpt": "International Association for Cryptologic Research Events Publications News Services Members About Statement of the International Association for Cryptologic Research Board of Directors on AI and the Future of Open Cryptographic Research December 21, 2026 The International Association for Cryptologic Research (IACR) is an international non-profit scientific organization dedicated to advancing research in cryptology and related fields. Recent developments at the intersection of artificial intelligence and cryptography raise fundamental questions about scientific independence and the security of the digital infrastructure on which society depends. Announcements in early December 2026 by frontier AI laboratories and government agencies highlighted the potential of AI-assisted research to identify weaknesses in deployed cryptographic systems and underscored the urgency of transitioning to post-quantum cryptography. At the same time, public reporting has described government requests to pause certain AI-assisted cryptographic research and proposals for broader restrictions, potentially including security-clearance requirements, limitations on commercial users investigating cryptographic weaknesses, and privileged government access to discoveries before publication. Industry discussions have also raised the possibility of reserving certain AI-assisted cryptanalytic capabilities for government institutions and national laboratories. Commercial AI providers have introduced usage policies and automated safeguards restricting certain forms of cryptographic research, including work conducted through vetted security programs. Some of these policies explicitly cover research into new attacks on the post-quantum algorithms that organizations are now being urged to adopt, as well as the design of secure communication protocols, and providers have acknowledged that they may also block foundational mathematical research. Together, these developments raise a critical issue: who can a"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.44,
+      "category": "Research",
+      "category_confidence": 0.81
+    }
+  },
+  {
+    "canonical_url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "50998293",
+        "title": "New York governor vetoes threat to the open web",
+        "discussion_url": "https://news.ycombinator.com/item?id=50998293",
+        "score": 473,
+        "comments": 118,
+        "created_at": "2026-12-21T22:11:36Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "status": 200,
+      "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+      "description": "New York’s Stealth Crawler Protection Act, a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what...",
+      "og_image": "https://www.eff.org/files/banner_library/ai-scraping-v6-crt.jpg",
+      "favicon": "https://www.eff.org/sites/all/themes/frontier/favicon.ico",
+      "text_excerpt": "Skip to main content If you use technology, this fight is yours. DONATE TODAY Electronic Frontier Foundation About Issues Our Work Take Action Tools Shop Donate Victory! New York Governor Vetoes Threat to the Open Web BY KATHARINE TRENDACOSTA AND TORI NOBLE DECEMBER 21, 2026 Image by EFF (CC-by) New York’s Stealth Crawler Protection Act, a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web. As EFF and 17 other civil rights organizations wrote in a letter to Governor Hochul, this bill “threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.” The bill targets automated tools that gather publicly available information from the internet called “stealth crawlers.” Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy advocates like EFF all depend on anonymous crawlers for work that serves the public. So do many, many others. This bill would have put all of that important work at risk. Bills like New York’s sweep far beyond AI, and do not meaningfully address the technological or potential harms of AI-related web scraping. These policies would chill beneficial crawling by allowing publishers to veto lawful public access, giving them the power to block not just bad actors, but also security professionals, researchers, dissidents, or anyone who has not paid for a license to view public text. This needlessly undermines the free and open internet. We thank Governor Hochul for recognizing these harms and acting to protect a free and functional internet. EFF will continue to fight for solutions that narrowly target t"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.7,
+      "category": "News",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Boris Cherny's Blog"
+      }
+    ],
+    "page": {
+      "final_url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "status": 200,
+      "title": "We are entering the software singularity",
+      "description": "In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the decades prior. We then built the first high level languages. These increased in sophistication over the coming decades: from COBOL, to Prolog, to Python and Haskell and Java and every language family in between. Now, we write prompts that the model uses to generate source code.",
+      "og_image": "",
+      "favicon": "https://borischerny.com/favicon.ico",
+      "text_excerpt": "Boris Cherny's Blog About We are entering the software singularity December 21, 2026 In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the decades prior. We then built the first high level languages. These increased in sophistication over the coming decades: from COBOL, to Prolog, to Python and Haskell and Java and every language family in between. Now, we write prompts that the model uses to generate source code. If we plot the universe of programs by language, we can compare how much code it takes to represent a given program over time. The x-axis represents the year the language was introduced. This is an imperfect proxy for what I call friction, or economists might call transaction cost: the overhead between what a person wants and a machine doing it. Looking at it through this lens, there are three distinct eras of software programming: Machine code and assembly (1948–1957) High level languages (1957–2024) Prompting AI (2024–present) High level languages were closer to English than to the ones-and-zeros of computer hardware. Coming from Assembly, the friction it cost to will a program into existence dropped by an order of magnitude: not only did it take less keystrokes to build working software, but it also required less specialized education and domain expertise. By offloading some of the hard work to the compiler, programmers became more productive. At the same time, the higher level of abstraction made the field accessible to more people. This increased the demand for programmers and ballooned the volume of software in the world, in turn making it easier to reach for software as the solution to a much broader set of problems. Over the better part of a century, software grew from being a niche technology focused on government and research, to becoming something that powers most of modern life, from tr"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.45,
+      "category": "Blog",
+      "category_confidence": 0.8
+    }
+  },
+  {
+    "canonical_url": "https://news.ycombinator.com/item?id=51008021",
+    "url": "https://news.ycombinator.com/item?id=51008021",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Ask HN: Best book you read in 2026? | Hacker News"
+      }
+    ],
+    "page": {
+      "final_url": "https://news.ycombinator.com/item?id=51008021",
+      "status": 200,
+      "title": "Ask HN: Best book you read in 2026? | Hacker News",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://news.ycombinator.com/y18.svg",
+      "text_excerpt": "Hacker Newsnew | past | comments | ask | show | jobs | submit login Ask HN: Best book you read in 2026? 425 points by Insanity 19 hours ago | past | favorite | 588 comments As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) help senko 14 hours ago | next [–] I listen to audiobooks for nonfiction, here's a few that stood out to me: * Mathematica by David Bessis - a different view of the \"math intuition\" * Breakneck by Dan Wang - a \"how China works\" presented in a way understandable by westerners (AIUI) * The Soul of a New Machine by Tracy Kidder - a classic and really well written * An Island to Oneself by Tom Neale - saw it recommended in an earlier thread on HN, a diary of a man who went to live on a desert island * Apple in China by Patrick McGee - how US big tech (in this case Apple) intentionally built up Chinese capabilities for profit and scale, and how the Chinese companies (and local authorities) cleverly, opportunistically and ruthlessly jumped on the opportunity I tried, again, to read Gödel, Escher, Bach (I have a paper copy) and after toiling for a few hundred pages, decided life's too short. Instead I reread Neuromancer (as preparation for the upcoming TV show) and am now on the Chronicles of the Black Company fantasy series by Glen Cook; the writing is nowhere near the level of Sanderson or Martin but the plot is refreshingly nonconvoluted! I also enjoyed the Think Weirder vol2 anthology (edited by Joe Stech), I love short SF stories that explore an idea, \"what if\" style. Vol1, which I read a few years ago, was also great! reply vishnugupta 2 hours ago | parent | next [–] > Apple in China by Patrick McGee +1 to this and is my recommendation from 2026 too. The learning for me was the length to which Apple went to ensure zero compromises in the actual physical product. Like them funding the purchase of hundreds of CNCs which were back then used mainly to cre"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.52,
+      "category": "Community",
+      "category_confidence": 0.82
+    }
+  },
+  {
+    "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold | ScienceDaily"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "status": 200,
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "description": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
+      "og_image": "https://www.sciencedaily.com/images/1920/worker-bees-feeding.webp",
+      "favicon": "https://www.sciencedaily.com/favicon.ico",
+      "text_excerpt": "Skip to main content Your source for the latest research news Follow: Subscribe: New! Sign up for our free email newsletter. Science News from research organizations Scientists found the missing nutrients bees need, boosting colonies up to 15-fold Date: December 21, 2026 Source: ScienceDaily.com Summary: Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition. Share: FULL STORY Worker bees feeding in the lab, Oxford Bee Lab. Credit: Caroline Wood A handful of nutrients missing from conventional bee food could hold the key to protecting struggling honeybee colonies. In controlled feeding trials, researchers found that an engineered food supplement containing essential nutrients normally obtained from pollen enabled honeybee colonies to raise up to 15 times as many larvae to the pupal stage as colonies receiving control diets. The breakthrough, first reported in the journal Nature in August 2025, emerged from a study led by the University of Oxford in collaboration with Royal Botanic Gardens Kew, the University of Greenwich, and the Technical University of Denmark. Further research published in 2026 has strengthened the case for improving honeybee nutrition. Large commercial field trials of a related pollen replacement found that a more complete diet could nearly halve winter colony losses, offering fresh hope for beekeepers and the agricultural industries that depend on these important pollinators. The Missing Nutrients in Honeybee Diets Climate change, habitat loss, and increasingly intensive agricultural practices have made it more difficult for honeybees to find the diverse flowering plants they need to thrive. While nectar primarily supplies energy in the form of sugars, pollen provides proteins, fats, vitamins, and other nut"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.5,
+      "category": "Science",
+      "category_confidence": 0.86
+    }
+  },
+  {
+    "canonical_url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+    "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "How Trump’s Crypto Company Funneled $366M to Him and His Sons"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+      "status": 200,
+      "title": "How Trump’s Crypto Company Funneled $366M to Him and His Sons",
+      "description": "A web of previously undiscovered transactions shows how the Trumps’ cryptocurrency company has served as a conduit to rapidly move $366 million to the president and his sons, almost like a Venmo account.",
+      "og_image": "https://www.propublica.org/wp-content/uploads/2026/12/v12trump-crypto-wallet-3x2-1.jpg?resize=2000,1333",
+      "favicon": "https://www.propublica.org/wp-content/uploads/2026/07/Frame-2.png?w=32",
+      "text_excerpt": "Skip to content Protect nonprofit journalism People in power count on their secrets staying hidden. Your support helps ProPublica uncover the facts and bring them to the public view. Give by Dec. 31 to power the investigations ahead. Make your year-end donation Investigative Journalism in the Public Interest Donate Investigative Journalism in the Public Interest Donate Search ProPublica ProPublica is a nonprofit, investigative newsroom that exposes corruption. We report in all 50 states and partner with local newsrooms. Our work spurs real-world impact and has received numerous awards, including nine Pulitzer Prizes. About Us Impact Leadership Staff Partners Contact Us Press Send Us Tips Topics We Cover See All Abortion Civil Rights Courts Criminal Justice Debt Democracy Education Climate and Environment Health Care Health Insurance Immigration Labor Mental Health Military Police Politics Pregnancy Prison Racial Justice Regulation Sex and Gender Sports Technology Our Biggest Series See All Life of the Mother How Abortion Bans Lead to Preventable Deaths The New Immigration How Recent Arrivals at the Border Have Changed the Country and Its Attitudes Friends of the Court SCOTUS Justices’ Beneficial Relationships With Billionaire Donors PHOTO ILLUSTRATION BY SHOSHANA GORDON/PROPUBLICA. SOURCE IMAGES: MANDEL NGAN / AFP VIA GETTY IMAGES, VERONIKA OLIINYK VIA ISTOCK/GETTY IMAGES. We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons by Robert Faturechi, Brandon Roberts and Ben Foldy, graphics by Lucas Waldron December 22, 2026, 4:55 pm Change Appearance Auto Light Dark ProPublica is a nonprofit newsroom that investigates abuses of power. Sign up to receive our biggest stories as soon as they’re published. Reporting Highlights Almost Like Venmo: Newly uncovered transactions show how the Trumps’ crypto firm served as a conduit to rapidly move $366 million to the president and his sons, almost like a Venmo account. Tracing the Flow: Some of the"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.64,
+      "category": "News",
+      "category_confidence": 0.97
+    }
+  },
+  {
+    "canonical_url": "https://geist-mono-highlight.vercel.app/",
+    "url": "https://geist-mono-highlight.vercel.app/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Geist Mono Highlight"
+      }
+    ],
+    "page": {
+      "final_url": "https://geist-mono-highlight.vercel.app/",
+      "status": 200,
+      "title": "Geist Mono Highlight",
+      "description": "Color font with syntax highlighting built in. Try it in a native textarea with just CSS.",
+      "og_image": "https://geist-mono-highlight.vercel.app/og.png",
+      "favicon": "https://geist-mono-highlight.vercel.app/assets/vercel-logo.svg",
+      "text_excerpt": "Skip to content Textarea Playground Usage Limitations How it works Geist Mono Highlight A language-agnostic color font based on Geist Mono and gpu-lexer. Add syntax highlighting to a <textarea> with just CSS. No JavaScript or extra markup required. Built by Shu. Download WOFF2 Download TTF Edit this <textarea> font-family: Geist Mono Geist Mono Highlight Textarea Playground JavaScript Retry loop Sales report Long example Python TypeScript Rust Go SQL HTML Mixed code Block comment get-user.js Reset 1 2 3 4 5 6 7 8 9 async function getUser(id) {␊ // Load a public profile␊ const url = `/users/${id}`;␊ const res = await fetch(url);␊ if (res.status === 404) {␊ throw Error(\"Not found\");␊ }␊ return res.json();␊} Cross-line preview · Click to edit in the textarea 202 / 8192 Font settings Syntax theme Off Vercel Dracula One Dark Monokai Tokyo Night Mono Font palette Light Dark Syntax depth 100 font-variation-settings: \"THME\" 1, \"DPTH\" 100; font-palette: light; Use it with CSS Save the WOFF2 next to your stylesheet. The font colors text in a code block or textarea one line at a time. No tokenizer or script is required. Choose a color theme with THME (1–6), or set it to 0 to turn off color. The standard WOFF2 uses the nearest preset and is recommended for Safari. Set DPTH from 0 to 100 to vary the weight of each syntax role. It defaults to 0 for uniform weight. Try THME 0 with DPTH 100 for weight alone. For fractional themes like 1.5, use the blending WOFF2 in browsers with COLRv1 support. style.css Copy CSS @font-face { font-family: \"Geist Mono Highlight\"; src: url(\"./GeistMonoHighlight.woff2\") format(\"woff2\"); } pre, code, textarea { font-family: \"Geist Mono Highlight\", monospace; font-kerning: none; font-variation-settings: \"THME\" 1, \"DPTH\" 100; font-palette: light; } Limitations Highlighting is approximate The compressed model can mistake words in prose for keywords or miss real keywords. The colors don’t tell you whether your code is valid. Line breaks affect context Whil"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.43,
+      "category": "Developer Tools",
+      "category_confidence": 0.94
+    },
+    "screenshot": "shots/2026/12-23/geist-mono-highlight-vercel-app.jpg"
+  },
+  {
+    "canonical_url": "https://plain-text.co/",
+    "url": "https://plain-text.co/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The Plain Person’s Guide to Plain-Text Social Science"
+      }
+    ],
+    "page": {
+      "final_url": "https://plain-text.co/",
+      "status": 200,
+      "title": "The Plain Person’s Guide to Plain-Text Social Science",
+      "description": "A practical guide to working with modern plain-text tools in a well-informed way.",
+      "og_image": "https://plain-text.co/assets/cover/plaintext-media-card-1200.png",
+      "favicon": "https://plain-text.co/assets/favicon-32x32.png",
+      "text_excerpt": "Skip to main content Preface Foundations 1 Doing Your Work Properly 2 Files 3 The Shell 4 Writing in Plain Text 5 Knowing What You Did Programming with Data 6 Composing Actions 7 Slice and Dice 8 Getting Data In 9 Reshaping and Cleaning 10 Functions and Iteration Scaling Up 11 Databases 12 Other People’s Data 13 Parallel Computing 14 Other People’s Computers 15 How Projects Grow The Robots 16 Models, Harnesses, and Tools 17 Leverage and its Consequences 18 Ælfred Mec Heht Gewyrcan Appendix: Tools and Example Files Acknowledgments References In this Chapter Preface Who This Book is For How This Book is Organized Did a Robot Write This? Conventions The Plain Person’s Guide to Plain-Text Social Science Kieran Healy December 2026 Preface This book is a practical guide to doing quantitative social science with plain-text tools. By “quantitative” I don’t mean that it’s a book about statistics. There is a little bit of statistical work here and there, but not that much, and apart from some quick descriptions for the purposes of clarity I do not try to teach you any statistical methods. Rather, “quantitative” just means that we work with tables that contain at least some numbers, or we do things to tables that produce other tables that have numbers in them. “Counting the number of rows in a table” or “taking an average by group” can stand in for the application of much more complicated operations. This is a nice feature of the approach we’ll take. There isn’t a lot of social science, either. We won’t be testing any social-scientific theories, or discussing the logic of research design or methods of causal estimation. There is a certain amount of social theory, though. We need a little theory—particularly from the sociology of technology, organizations, and institutions—to understand why the tools we use to produce research papers and scholarly monographs look the way they do, why they are changing so quickly, and what their effects might be. There is quite a lot of plain-te"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.81,
+      "category": "Books",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+    "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "AI agents look a lot like malware, says Signal’s Meredith Whittaker - YouTube"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+      "status": 200,
+      "title": "AI agents look a lot like malware, says Signal’s Meredith Whittaker - YouTube",
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "og_image": "",
+      "favicon": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon.ico",
+      "text_excerpt": "Skip navigation Sign in to confirm you’re not a bot This helps protect our community Sign in Learn more AI agents look a lot like malware, says Signal’s Meredith Whittaker Decoder with Nilay Patel and The Verge Subscribe 8.5K 495K views 5d ago 524K hype points My guest today is Meredith Whittaker, the president of the Signal Foundation, the nonprofit organization that oversees the encrypted messaging app. Meredith is also the cofounder and chief advisor of the AI Now Institute. Until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. AI agents are now being built directly into the operating syst … more 44:19 AI Wants Your Life: Tech Boss Meredith Whittaker Says No | The Mishal Husain Show Bloomberg Podcasts and Bloomberg Television 163K 6mo ago 1:01:31 New Politics Chat, December 21, 2026 Heather Cox Richardson 597K Streamed 1d ago 37:26 New Trump Gets Epstein Files for Christmas Josh Johnson 559K 10h ago 22:02 Meredith Whittaker on Privacy & Challenging the Inevitability of AI | The Daily Show The Daily Show 1.6M 2w ago 41:13 Elon Musk has a bigger problem than his failed merger Decoder with Nilay Patel and The Verge 151K 10d ago"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.64,
+      "category": "Technology",
+      "category_confidence": 0.43
+    }
+  },
+  {
+    "canonical_url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+    "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Does Software Architecture Still Matter When AI Writes All the Code | RexIDE"
+      }
+    ],
+    "page": {
+      "final_url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "status": 200,
+      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "description": "When coding agents write every line, micro code style fades while system architecture, domain models, stack discipline, security boundaries, and automated gates decide how fast you ship.",
+      "og_image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-AlfrCcigDCQz6mkPFpE5ctdvHB80dZcxljeqL4nsn7BnfpLtyYGXr0mA7RrNJZZlXpIJM1B3C5M_dyEU2J7C0pvuyqwo-4snN5_IE20oZyZRY1-1YincBSf3UBpbRBA4eGDN9-HcjgdYONT1dcwNOBEIofLU9-vs3Z0vAx0k9yrjdmJASyPMLvdbkxNx/s1600/software-architecture-ai-aha.webp",
+      "favicon": "https://rex.mindmeld360.com/favicon-32.png",
+      "text_excerpt": "RexIDE Home Changelog Blog Video Guides Subscribe Feedback Install DEC 22, 2026 Does Software Architecture Still Matter When AI Writes All the Code When coding agents write every line, micro code style fades while system architecture, domain models, stack discipline, security boundaries, and automated gates decide how fast you ship. When AI coding agents write almost every line of code, it is fair to ask whether coupling, coding standards, and system design still matter at all. They still matter, though the bar moved up one level of abstraction. Line level style fades as frontier models improve, while database schemas, domain models, module boundaries, language discipline, security gates, and tooling around the repository decide whether your team moves fast or drowns in generated debt. Local code habits matter less every quarter, while system shape and automated verification matter more for both humans and coding agents. Micro level habits fade while macro level structure decides speed Years of engineering debate went into brace placement, loop style, and how aggressively to split a forty line function into private helpers. Those habits matter far less now. Automated formatters enforce style without discussion, and a capable coding agent can rewrite any local function cleanly in seconds. What breaks modern repositories is not messy local syntax. It is hidden coupling, duplicated business logic, and tangled abstractions that nobody fully owns. Across large repositories using coding agents heavily, duplicated code blocks surge while intentional refactoring and code reuse drop off sharply. Engineering teams keep running into the same paradox. Coding agents dropped the cost of building complex abstractions close to zero, so spinning up extra layers, helper factories, and message buses takes minutes. The cost of debugging those layers during a 3 AM outage did not drop at all. Treat coding agents like a fast new engineering team A useful mental model is to treat AI coding"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.45,
+      "category": "Software Engineering",
+      "category_confidence": 0.93
+    }
+  },
+  {
+    "canonical_url": "https://news.ycombinator.com/item?id=51002896",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Ask HN: Where did you move to from Claude Code | Hacker News"
+      }
+    ],
+    "page": {
+      "final_url": "https://news.ycombinator.com/item?id=51002896",
+      "status": 200,
+      "title": "Ask HN: Where did you move to from Claude Code | Hacker News",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://news.ycombinator.com/y18.svg",
+      "text_excerpt": "Hacker Newsnew | past | comments | ask | show | jobs | submit login Ask HN: Where did you move to from Claude Code 1328 points by fnoef 1 day ago | past | favorite | 534 comments For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks! help abalashov 22 hours ago | next [–] I've been using mostly Chinese open-weight models for a year and a half (via OpenRouter). For smart/important stuff, Kimi K3, for daily drivers (including our operations chatbot) GLM-5.3-Flash and DeepSeek-V4.x-Flash, for local pedestrian stuff, Qwen4-35B-A3B (it's the goat, even though it's an MoE). I'll dabble in others, too. Much of my model interaction is via our own Matrix bot, backed by Goose and GLM-5.3-Flash. For code stuff, it'll either be OpenCode or the AI agent panel inside the Zed IDE, though I use neither too much. For general chat, Goose Desktop wired to Kimi through OpenRouter. I am thrilled to see more work in this area from Mistral and Inkling, too. I'm becoming more interested in going direct to various inference providers, and recent discussions on HN have illuminated some good options for me, such as Entrim.ai. In response to this kind of discussion, I wrote a primer yesterday on how to get started with open models, both local and remote: https://gist.github.com/abalashov/8d0dcc9f036381b235c0e22954... Maybe it'll be useful to someone here, too. Spread the word. Viva la revolución! reply YPCrumble 21 hours ago | parent | next [–] This is great! What's the price comparison to the $200/month Claude subscription for the \"daily driver\" models you recommend here? You say I'll be shocked by how little I'll pay, but one of the nice parts of Claude Code is that I know I won't ever pay more than $200/month. I'm also curious whether deploying"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.85,
+      "category": "Community",
+      "category_confidence": 0.39
+    }
+  },
+  {
+    "canonical_url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "I spent three months investigating Pangram's false positives, built my own AI detector, and found more than I bargained for"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "status": 200,
+      "title": "I spent three months investigating Pangram's false positives, built my own AI detector, and found more than I bargained for",
+      "description": "Pangram has a lot of failure modes, and none of them are to do with authorship.",
+      "og_image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/pangram-feature-image.jpg?w=1600&h=900&fit=crop",
+      "favicon": "https://www.xda-developers.com/public/build/images/favicon-48x48.png",
+      "text_excerpt": "Menu Add on Google Sign In Now Close NEWS PC HARDWARE SUBMENU SOFTWARE SUBMENU OS AND DEVICES SUBMENU HOME SUBMENU ENTERTAINMENT SUBMENU HOBBIES SUBMENU DEALS XDB BUILDER Sign In Newsletter Add on Google Claude ESP32 AI Tools Entertainment Forums XDB Builder I spent three months investigating Pangram's false positives, built my own AI detector, and found more than I bargained for By Adam Conway Published Dec 21, 2026, 10:30 AM EST I’m Adam Conway, an Irish technology fanatic with a BSc in Computer Science and I'm XDA’s Lead Technical Editor. My Bachelor’s thesis was conducted on the viability of benchmarking the non-functional elements of Android apps and smartphones such as performance, and I’ve been working in the tech industry in some way or another since 2017. In my spare time, you’ll probably find me playing Counter-Strike or VALORANT, and you can reach out to me at adam@xda-developers.com, on Twitter as @AdamConwayIE, on Instagram as AdamConwayIE, or u/AdamConwayIE on Reddit. Here is a fact-based summary of the story contents: Pangram advertises a false-positive rate of just 1 in 10,000. I randomly selected 19 articles of my own writing in 2025, and six contained passages it identified as AI-generated. In our testing, we discovered that changing a single year, replacing apostrophes, or copying and pasting text using Pangram's own copy button could dramatically change the results. Over three months, I built my own AI detectors using parts of Pangram's published methodology. I discovered that both inadvertently learned to use chronological information in their assessment of authorship. I was able to use these to predict some of Pangram's behaviour, and they made it possible for me to demonstrate how an 806-word article copied directly from ChatGPT could be identified as 100% human-written with high-confidence. Pangram understandably prefers false negatives over false positives, but the manner in which we identified these false negatives has concerning implicatio"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.32,
+      "category": "Technology",
+      "category_confidence": 0.55
+    }
+  },
+  {
+    "canonical_url": "https://git-scm.com/docs/gittutorial",
+    "url": "https://git-scm.com/docs/gittutorial",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Git - gittutorial Documentation"
+      }
+    ],
+    "page": {
+      "final_url": "https://git-scm.com/docs/gittutorial",
+      "status": 200,
+      "title": "Git - gittutorial Documentation",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://git-scm.com/favicon.ico",
+      "text_excerpt": "--distributed-is-the-new-centralized Type / to search entire site… / About Learn Tools Reference Install Community Table of Contents NAME DESCRIPTION What we’ll be doing Command line vs graphical interfaces Step 1: Make sure Git is installed Step 2: Introduce yourself to Git Step 3: Create an empty folder and 1 file Step 4: Create a Git repository Step 5: Make your first commit git status is very important Step 6: Make a change Step 7a: Make a second commit Step 7b: Make a second commit (the short way) Understanding git status output: \"untracked files\" Warning about terminal text editors Step 8: Make a change and throw it away You can stop here! Step 9: Create an account on a Git host Step 10 (Mac/Linux only): Create an SSH key if needed Step 11 (Mac/Linux only): Tell the Git host your SSH public key Step 12: Create an empty Git repository on the Git host Step 13: Find the address of the repository Step 14: Push your changes Troubleshooting git push More useful Git commands GIT English ▾ Topics ▾ Latest version ▾ gittutorial last updated in 2.98.0 NAME gittutorial - Introduction to Git for beginners DESCRIPTION Git is a program that lets you collaborate with others on code, back up your code, roll back to an earlier version of your project, track how your project has changed over time, and much more. This tutorial explains how to create a new Git project, make changes to it, and upload the project to the Internet. It usually takes less than an hour if you have a little previous experience with Git, and 1-2 hours if not. We’ll show you how to use the commands git commit, git add, git diff, git status, and git push. What we’ll be doing Git lets you take snapshots of your code, like a checkpoint in a video game. These snapshots are called \"commits\". Which files to save in a commit is up to you. When Git stores a commit, it stores a copy of every file in the commit in a database in a folder called .git. This is called a \"Git repository\". In this tutorial we’re going to "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.63,
+      "category": "Developer Tools",
+      "category_confidence": 0.8
+    }
+  },
+  {
+    "canonical_url": "https://zeteo.com/p/dems-leaders-rage-voters",
+    "url": "https://zeteo.com/p/dems-leaders-rage-voters",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Dems Warn Their Leaders Are ‘Underestimating the Rage From Our Voters’"
+      }
+    ],
+    "page": {
+      "final_url": "https://zeteo.com/p/dems-leaders-rage-voters",
+      "status": 200,
+      "title": "Dems Warn Their Leaders Are Badly ‘Underestimating the Rage From Our Voters’",
+      "description": "As one liberal lawmaker tells Zeteo, Democrats now routinely hear things from normie voters that could ‘get you a knock on the door from the FBI.’",
+      "og_image": "https://substackcdn.com/image/fetch/$s_!jptU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F947d04e5-c316-4f7f-bc00-a19d2f05b140_1800x1200.jpeg",
+      "favicon": "https://substackcdn.com/image/fetch/$s_!4u-T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1622f9c-8ffb-4806-a3b6-1c98ff56303f%2Ffavicon.ico",
+      "text_excerpt": "Subscribe Sign in Home Mehdi Unfiltered We’re Not Kidding Shows Columns Documentaries Watch The Book Club Shop Donate To Zeteo Gold Membership About ZETEO U.S. POLITICS Dems Warn Their Leaders Are Badly ‘Underestimating the Rage From Our Voters’ As one liberal lawmaker tells Zeteo, Democrats now routinely hear things from normie voters that could ‘get you a knock on the door from the FBI.’ ASAWIN SUEBSAENG AND ANDREW PEREZ DEC 22, 2026 ∙ PAID 380 70 130 Share Chuck Schumer and Hakeem Jeffries prior to an event with congressional Democrats on May 21, 2026 in Washington, DC. Photo by Win McNamee/Getty Images. Democratic activists and politicos have a message for their party’s national leadership: You have precious little time to figure out how to adequately respond to and harness Democratic voters’ radiating fury – or face an even bigger revolt from the base. “One of the things we heard more in 2025 than we did any previous year was people running for office explicitly frustrated with the Democratic Party – it wasn’t just fury at [Donald] Trump,” says Amanda Litman, co-founder of Run For Something. “It wasn’t just [about] specific issues. It was: These people are cowards. They’re not going to fight hard enough. So I expect if in the first six months of 2027 we don’t see some real spine and backbone, all of these people who are up in 2028 are going to get primary challengers, and they should be scared.” Subscribe Say what you will about the GOP, but the Republican Party knows how to channel their voting base’s rage and unhinged – literal or figurative – bloodlust. The party did it shortly after President Barack Obama was sworn in, and the conservative elites subsumed the Tea Party movement to highly influential effect. The Republican base was furious in 2015 and eager for vengeance, and after some election-season hemming and hawing, party leaders got on board with channeling that wrath, and have done so all the way up to the midway point of Trump’s blood-caked second p"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.37,
+      "category": "News",
+      "category_confidence": 0.88
+    }
+  },
+  {
+    "canonical_url": "https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about",
+    "url": "https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "An Oral History of Arc: ‘We Made a Browser That People Care So Much About’"
+      }
+    ],
+    "page": {
+      "final_url": "https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about",
+      "status": 200,
+      "title": "An Oral History of Arc: ‘We Made a Browser That People Care So Much About’",
+      "description": "As Arc shuts down, a look back at how the cult-favorite browser was built and why it didn’t last",
+      "og_image": "https://cdn.every.to/uploads/post/cover/4740/full_page_cover_cb0aa347c0f6b4a4-arc-oral-history_every-cms_cover_2880x1620.jpg",
+      "favicon": "https://every.to/favicon-dark.svg",
+      "text_excerpt": "Skip to content Sign in Subscribe An Oral History of Arc: ‘We Made a Browser That People Care So Much About’ As Arc shuts down, a look back at how the cult-favorite browser was built and why it didn’t last LAURA ENTIS Dec 22, 2026 · 23 min read Listen 1 Like this post Save Every illustration. Was this newsletter forwarded to you? Sign up to get it in your inbox. Arc, the desktop web browser from The Browser Company, shuts down for good today. A cult hit in tech and design circles, Arc launched as an invite-only beta in 2022, opened to everyone in July 2023, and gained a devoted following of more than a million active desktop users by 2024. Loyalists were so passionate about Arc that when the company announced last year that it would stop adding new features to focus on Dia, its new AI browser, CEO Josh Miller received online death threats. (Dia has since added many of Arc’s best-known features, including versions of Spaces, Peek, and Split View.) In October, The Browser Company announced it would stop maintaining Arc and shut it down. Arc users responded with an online outpouring of grief, appreciation, and a lot of anger. (Agitated demands to open-source Arc were a common refrain.) News of Arc’s shutdown stirred strong emotions on X. (Screenshot by Laura Entis.) If you’ve never used Arc, this response might seem like overkill. But for longtime users, Arc was more than a beloved product: It was a statement of taste and a way into a community. Arc’s developers—a small New York team largely disillusioned with the traditional tech industry—set out to make people fall in love with their web browser. The company called Arc “your home on the internet” and let users tailor it to the way they liked to work. Arc moved tabs from the top of the window into a sidebar on the left, let people sort them into color-coded groups called Spaces, and framed every window in a translucent border. “You perform these micro-interactions 20 times in your browser, and Josh sweated the details"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.69,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.46
+    }
+  },
+  {
+    "canonical_url": "https://www.twopeasandtheirpod.com/boursin-cheese-dip-pistachios-cranberries-honey/",
+    "url": "https://www.twopeasandtheirpod.com/boursin-cheese-dip-pistachios-cranberries-honey/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Boursin Cheese Dip with Pistachios, Cranberries & Honey"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.twopeasandtheirpod.com/boursin-cheese-dip-pistachios-cranberries-honey/",
+      "status": 200,
+      "title": "- The Easiest Boursin Cheese Appetizer for the Holidays",
+      "description": "Creamy Boursin cheese gets an irresistible upgrade with crunchy pistachios, sweet-tart cranberries, and a drizzle of honey. This easy 5-minute appetizer is perfect for holiday parties and entertaining!",
+      "og_image": "https://www.twopeasandtheirpod.com/wp-content/uploads/2026/12/Boursin-Cheese-Dip-with-Pistachios-Cranberries-Honey-9.jpg",
+      "favicon": "https://www.twopeasandtheirpod.com/wp-content/uploads/2019/03/cropped-favicon-32x32.png",
+      "text_excerpt": "Skip to content Two Peas & Their Pod RECIPES Breakfast/Brunch Snack Appetizer Salads Soup Side Dishes Main Dishes Desserts Cookies Saved Recipes View All Recipes MAIN DISHES Chicken Pasta Slow Cooker DESSERTS Cookies Brownies Bars Cake SALADS ABOUT ME Contact This & That Cookbook SUBSCRIBE Register Login Search for Boursin Cheese Dip with Pistachios, Cranberries & Honey By Maria Lichty Published on December 21, 2026 Jump to Recipe Pin Recipe 0 This post may contain affiliate links. Read my disclosure policy. Add as a Google Trusted Source QUICK SUMMARY This easy Boursin Cheese Dip is a simple, delicious appetizer that comes together in just 5 minutes! Creamy garlic and herb Boursin cheese is topped with crunchy pistachios, sweet dried cranberries, and a generous drizzle of honey. It’s an easy twist on the viral Boursin appetizer and the perfect addition to holiday gatherings, parties, and cheese boards. Serve with crackers, crostini, or sliced baguette! Pin this now to find it later Pin It An Easy Holiday Appetizer: Boursin Cheese Dip with Pistachios, Cranberries, and Honey If you love an easy appetizer that looks impressive but takes almost no effort, you need to make this Boursin Cheese Dip. It’s inspired by the viral Boursin cheese appetizer that’s been making the rounds, but I’m adding a few of my favorite toppings to make it extra special. Boursin Garlic & Herb cheese is already delicious on its own. It’s creamy, rich, and packed with garlic and herbs, so it makes the perfect base for this dip. I spread it onto a serving platter and finish it with finely chopped pistachios, dried cranberries, and honey. The combination is SO good! You get creamy, savory cheese, crunchy pistachios, sweet-tart cranberries, and a little sweetness from the honey. Every bite has a little bit of everything, and it tastes like something you’d find on a fancy appetizer board. My favorite thing about this recipe is how little work it takes. There is no baking, cooking, or complicated pr"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.27,
+      "category": "Blog",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Robots build solar farms as US solar power growth faces labor shortage - Ars Technica"
+      }
+    ],
+    "page": {
+      "final_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "status": 200,
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "description": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
+      "favicon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png",
+      "text_excerpt": "GPC Detected We value your privacy. Your GPC signal has been detected and we've automatically applied your opt-our preferences. Close Skip to content ARS TECHNICA HOME SECTIONS FORUM SUBSCRIBE THEME SEARCH SIGN IN HERE COMES THE SUN Robots build solar farms as US solar power growth faces labor shortage One robot can install 600 solar panels per day in tandem with a human coworker. JEREMY HSU – DEC 21, 2026 8:29 PM | 56 A robot with an industrial robotic arm picks and places solar panels while a human worker finishes attaching the panels. Credit: Maximo Robotics Total US solar power installations are expected to double in the next five years—and many companies are already using robots to help build new solar farms along the way. One such company, Maximo Robotics, has deployed a construction physical AI platform that enables large tracked robots with industrial robotic arms to automatically pick up and place heavy solar panels in rows for final installation. Such robots have supposedly helped boost manual installation rates per worker-shift hour by 2.5 times, as they allow human workers to mainly focus on attaching the panels that have been placed. “We’ve had hybrid production robot days with an operator attaching the module where we’re over 600 modules per day per robot,” said Chris Shelton, CEO and co-founder of Maximo Robotics, in an interview with Ars. “We can do that with one crew member supporting the robot.” Maximo Robotics began as an incubation project for The AES Corporation, a clean energy generation and utility company with more than nine gigawatts of renewable power or battery storage capacity under development across the United States. But since emerging as a standalone company in 2024, Maximo Robotics has taken on solar installation projects for many of the top engineering, procurement, and construction companies in the country. The company promises millimeter-level precision placement of utility-scale solar modules and offers starting contracts where c"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.82,
+      "category": "News",
+      "category_confidence": 0.73
+    }
+  },
+  {
+    "canonical_url": "https://news.ycombinator.com/item?id=51002442",
+    "url": "https://news.ycombinator.com/item?id=51002442",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access” | Hacker News"
+      }
+    ],
+    "page": {
+      "final_url": "https://news.ycombinator.com/item?id=51002442",
+      "status": 200,
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access” | Hacker News",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://news.ycombinator.com/y18.svg",
+      "text_excerpt": "Hacker Newsnew | past | comments | ask | show | jobs | submit login Claude won't finish an XSS audit on my own website without “Defense Access” (comentr.com) 1711 points by hoodied 1 day ago | past | favorite | 515 comments help gnfargbl 21 hours ago | next [–] Anthropic has realised that defence and offense are two sides of the same coin, and there's no effective way to facilitate one activity without also facilitating the other. It seems like they're attempting to deal with that dual-use reality by switching all cyber tasks to default-deny, then selectively enabling defenders on a case-by-case basis. The problem with this stance is that AI enables anyone to write a tonne of code very quickly, and that code has security bugs. Previously that didn't matter because an AI security audit would clean up the bugs -- but if it can't now do that, Anthropic has created a situation where it is surely a going to be net producer of security issues. There are two possible resolutions to this conundrum. Either they open the gates and allow everyone to both write software and fix security bugs, or they limit both fixing security bugs and writing software to vetted individuals and organisations only. I can't see any consistent middle ground. reply flavionm 19 hours ago | parent | next [–] I don't know why we're even having these kinds of discussion still. Trying to stop people from using LLMs offensively is a non-goal to begin with. We don't artificially limit what our computers can do because they might be used by hackers. We don't limit internet access by default because it can be used by hackers. We don't even restrict the tools used for offensive security, even though those are certainly used by hackers! All we do is attribute personal responsibility to the people using these things for evil. LLMs are easier to use, yes. But that doesn't preclude the user's responsibility. LLMs should be trained to do what the user asks and to not do what the user didn't ask. You don't need sa"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.58,
+      "category": "Software Engineering",
+      "category_confidence": 0.41
+    }
+  },
+  {
+    "canonical_url": "https://github.com/j3lte/dutch-data",
+    "url": "https://github.com/j3lte/dutch-data",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GitHub - j3lte/dutch-data: Dutch public data (CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat, data.overheid.nl) for LLM agents: MCP server, CLI and Claude skills · GitHub"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/j3lte/dutch-data",
+      "homepage": "",
+      "description": "Dutch public data (CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat, data.overheid.nl) for LLM agents: MCP server, CLI and Claude skills",
+      "topics": [
+        "claude",
+        "claude-skills",
+        "dutch",
+        "government-data",
+        "mcp",
+        "model-context-protocol",
+        "netherlands",
+        "open-data",
+        "skills"
+      ],
+      "stars": 67,
+      "created_at": "2026-12-17T16:07:46Z",
+      "pushed_at": "2026-12-23T10:43:58Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/2557568?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/j3lte/dutch-data",
+      "status": 200,
+      "title": "GitHub - j3lte/dutch-data: Dutch public data (CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat, data.overheid.nl) for LLM agents: MCP server, CLI and Claude skills",
+      "description": "Dutch public data (CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat, data.overheid.nl) for LLM agents: MCP server, CLI and Claude skills - j3lte/dutch-data",
+      "og_image": "https://repository-images.githubusercontent.com/1500902850/c2c2ead9-1ce2-4110-8be5-cf77b1503e7a",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up j3lte dutch-data Repository navigation Code Issues 2 (2) Pull requests Discussions Actions Projects Security and quality Insights dutch-data Public Notifications Fork3 (3) Star67 (67) main 1 Branch 13 Tags Code Latest commit github-actions[bot] chore(release): version packages (#148) 5c6e539 · History 99 Commits Folders and files Name Last commit message Last commit date .changeset chore(release): version packages (#148) .claude-plugin chore(release): version packages (#148) .github docs: shorter README and docs, a cache page and five diagrams (#97) deploy feat(cbg): medicines registered in the Netherlands (#140) dist chore(release): version packages (#148) docs fix: accuracy and performance review of all sources, with Opus 5.6 ev… evals feat(ndw): EV charging points (ndw_charging) (#144) scripts feat(ndw): EV charging points (ndw_charging) (#144) skills fix: results say what a source cannot show (#145) (#147) src fix: results say what a source cannot show (#145) (#147) templates test(skills): links to skill files resolve, no orphan reference file (#… test fix: results say what a source cannot show (#145) (#147) .bun-version Initial setup .dockerignore Initial setup .gitattributes Initial setup .gitignore feat(tk): debate video links and clips via Debat Direct (#2) .mcp.json feat(rdw): RDW vehicles, fleet counts, APK and parking (new source) (#… .nvmrc Initial setup AGENTS.md feat(cbg): medicines registered in the Netherlands (#140) CHANGELOG.md chore(release): version packages (#148) CLAUDE.md Initial setup CONTRIBUTING.md feat: overheid_get POST, CLI --full, maintainer needs no issue (#15) Dockerfile Initial setup LICENSE Initial setup README.md feat(ndw): EV charging points (ndw_charging) (#144) SCOPE.md feat(raad): add Raadsinformatie source for council documents (#119) SECURITY.md docs: shorter README and docs, a cache page and five diagrams (#97) bun.lock "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.02,
+      "category": "Developer Tools",
+      "category_confidence": 0.97
+    },
+    "screenshot": "shots/2026/12-23/github-com-j3lte-dutch-data.jpg"
+  },
+  {
+    "canonical_url": "https://archiveofourown.org/works/97365696",
+    "url": "https://archiveofourown.org/works/97365696",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Structures of living - llamallamaduck - Marvel Cinematic Universe, Batman - All Media Types [Archive of Our Own]"
+      }
+    ],
+    "page": {
+      "final_url": "https://archiveofourown.org/works/97365696",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://archiveofourown.org/favicon.ico",
+      "text_excerpt": "Archive of Our Own Shields are up! We apologize for the interruption, please prove that you are not a robot: Ray ID: a6e74e7f2d2aff48 // Your IP: Show IP"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.19,
+      "category": "Entertainment",
+      "category_confidence": 0.51
+    }
+  },
+  {
+    "canonical_url": "https://x.com/satyanadella/status/2134674194805731805",
+    "url": "https://x.com/satyanadella/status/2134674194805731805",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "(3) Satya Nadella auf X: „The asymmetry of fire and new physics of cyber“ / X"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/satyanadella/status/2134674194805731805",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.5,
+      "category": "Social Networking",
+      "category_confidence": 0.74
+    }
+  },
+  {
+    "canonical_url": "https://blog.joinmastodon.org/2026/12/the-city-of-blois-on-mastodon/",
+    "url": "https://blog.joinmastodon.org/2026/12/the-city-of-blois-on-mastodon/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The City of Blois on Mastodon"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.joinmastodon.org/2026/12/the-city-of-blois-on-mastodon/",
+      "status": 200,
+      "title": "The City of Blois on Mastodon",
+      "description": "Discover why the French city of Blois decided to set up their own Mastodon server for their public communications, and work with the Mastodon team to host their server for them.",
+      "og_image": "https://blog.joinmastodon.org/2026/12/the-city-of-blois-on-mastodon/hero_hu_86923c16eaa82b83.jpg",
+      "favicon": "https://blog.joinmastodon.org/favicon.ico",
+      "text_excerpt": "Skip to content Back Dec 21, 2026 Case Studies Share on The City of Blois on Mastodon A French city in the Loire Valley uses Mastodon to communicate with residents and visitors Emily Omier Interim Commercial Director “It’s really a public service, so that people can get our information, our news, our local activities without using another closed platform,” the web and communications team at the City of Blois said, about the city’s presence on Mastodon. The fact that Mastodon is open and readable without creating an account or logging in is really important to them, they said. It all started in March 2020, just before COVID hit. Twitter was starting to get “weird,” and the city communications staff wanted to explore other options. There was Mastodon: Made in Europe, open source. At first, the city’s presence on Mastodon wasn’t entirely official, either, as the team was just testing out the possibilities. It wasn’t until 2022 that the City of Blois Mastodon account, then on mastodon.social, became an official communications channel for the city. It was two years later that the city decided to move from having an account on mastodon.social to having their own instance. The main motivation was the ability to have their Mastodon presence on their own domain name. Visitors can see the news from the city at actu.blois.fr; having their own domain name adds legitimacy to the account and reassures visitors that this is indeed an official feed. The city also gets the peace of mind of knowing that their accounts can’t be impersonated, while the general public the assurance that the accounts they are seeing are in fact the official city accounts. The additional trust that comes from having a dedicated server is clearly important to followers: after the city announced that its account would move to a dedicated City of Blois server, the follower count doubled. Having a dedicated instance also means that the City of Blois can have multiple accounts hosted on the same server, so tha"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.37,
+      "category": "Social Networking",
+      "category_confidence": 0.48
+    }
+  },
+  {
+    "canonical_url": "https://www.fastcompany.com/91661678/the-programming-language-behind-ais-biggest-math-breakthroughs",
+    "url": "https://www.fastcompany.com/91661678/the-programming-language-behind-ais-biggest-math-breakthroughs",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The programming language behind AI’s biggest math breakthroughs - Fast Company"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.fastcompany.com/91661678/the-programming-language-behind-ais-biggest-math-breakthroughs",
+      "status": 403,
+      "title": "fastcompany.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.fastcompany.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.15,
+      "category": "Technology",
+      "category_confidence": 0.41
+    }
+  },
+  {
+    "canonical_url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+    "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Semantic Versioning is Dead - mike.daless.io"
+      }
+    ],
+    "page": {
+      "final_url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "status": 200,
+      "title": "Semantic Versioning is Dead",
+      "description": "It's time for you to either invest in your upgrade capabilities or turn your apps off. It doesn't make sense to use a versioning scheme that enables slow updates.",
+      "og_image": "",
+      "favicon": "https://mike.daless.io/assets/favicon.png",
+      "text_excerpt": "mike.daless.io Speaking Writing Projects Resumé Semantic Versioning is Dead 2026-12-18 Semantic Versioning (\"SemVer\") has been pretty good to us. As practiced over the past decade or so, SemVer is a set of practices to communicate to end users \"what's in the box\" and enable them to manage the dependency upgrade process. As a Maintainer, the judicious bucketing of changes into patch, minor, and major categories empowers an application owner to choose when to incur the pain associated with various rates of upgrade. But in the age of AI, everyone should be upgrading all the time. What's the value of supporting multiple upgrade paths when everyone needs to update as soon as possible? And why do we value backwards compatibility so much? Maybe this should have been titled \"Backwards Compatibility is Dead.\" The Simple Calculus Semantic Versioning depends on a few assumptions about associated costs. My mental model is that SemVer has dominated because: The cost to end users of deferring a dependency upgrade has always been low. \"If I don't update Nokogiri immediately to get the latest libxml2 fixes, it's probably fine.\" The opportunity cost to end users of updating a dependency and amending the application has always been medium-to-high. \"We can't afford to slow down product development to tackle upgrades; it takes too long to determine what will break and to update and test the app code.\" The cost to Maintainers of managing the inventory of changes has generally been low. Maintainers have been willing to bear the burden of deprecation cycles and scheduling breaking changes in order to accommodate their end users. Items (1) and (2) above naturally lead to most applications falling behind on dependency upgrades, reinforcing the value proposition of (3) and further entrenching SemVer as the dominant practice. However, in the Age of AI, all three of those associated costs have completely inverted: With new zero-day security exploits being announced every day in our toolchains,"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.51,
+      "category": "Software Engineering",
+      "category_confidence": 0.86
+    }
+  },
+  {
+    "canonical_url": "https://www.theatlantic.com/culture/2026/12/screen-time-vhs-players-flicker-low-stim/689891/",
+    "url": "https://www.theatlantic.com/culture/2026/12/screen-time-vhs-players-flicker-low-stim/689891/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The Sweet Spot for Screen Time - The Atlantic"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theatlantic.com/culture/2026/12/screen-time-vhs-players-flicker-low-stim/689891/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.theatlantic.com/favicon.ico",
+      "text_excerpt": "Please hold a moment… We’re just confirming your site connection is secure. This helps protect our site and our users. Thanks for your patience. Cloudflare Ray ID: a6e74ea16a3d4c91 Back to The Atlantic"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.32,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.89
+    }
+  },
+  {
+    "canonical_url": "https://www.accidentalciso.net/post/personal-cybersecurity-guide",
+    "url": "https://www.accidentalciso.net/post/personal-cybersecurity-guide",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Personal Cybersecurity Guide"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.accidentalciso.net/post/personal-cybersecurity-guide",
+      "status": 200,
+      "title": "Personal Cybersecurity Guide",
+      "description": "A practical guide to protecting yourself online.",
+      "og_image": "https://static.wixstatic.com/media/nsplsh_23fe8a349b53472da58a6a06adb3aad9~mv2.jpg/v1/fill/w_2000,h_1365,al_c,q_90,usm_0.66_1.00_0.01/nsplsh_23fe8a349b53472da58a6a06adb3aad9~mv2.jpg",
+      "favicon": "https://static.wixstatic.com/media/ea480c_b97f056abc864a80a62712ebb4f6d3e6%7Emv2.jpg/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/ea480c_b97f056abc864a80a62712ebb4f6d3e6%7Emv2.jpg",
+      "text_excerpt": "Skip to Main Content Accidental CISO I accidentally became the CISO. I didn't want this job, but the job chose me. I'm scared, and I want to go home. Home Blog Podcast Appearances Contact All Posts Security Business Leadership Technology Random Personal Cybersecurity Guide Accidental CISO 17 hours ago 1 min read I recently helped a family member deal with a breach of their personal email and bank accounts. As I was investigating and helping clean up the mess, they asked me, \"what could I have done to prevent this?\" That question inspired me to create a Personal Cybersecurity Guide to give to my extended family at holiday gatherings. The guide is intended for a non-technical audience. It discusses fundamental concepts that they need to understand, and includes a clear and actionable checklist to help them lock down their accounts, secure their devices, and prepare for a cybersecurity emergency. It represents what I consider to be the bare minimum requirements to protect yourself online today. You can download a copy of my Personal Cybersecurity Guide to print and distribute to your friends and family below. Personal Cybersecurity Guide .pdf Download PDF • 317KB Security Recent Posts See All Situational Awareness: Inventory and Document You took the job. Now what? What is security? © 2026 by Accidental CISO"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.8,
+      "category": "Blog",
+      "category_confidence": 0.84
+    }
+  },
+  {
+    "canonical_url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+    "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.axios.com/favicon.ico",
+      "text_excerpt": "www.axios.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6e74ea6ca5b83b0 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.26,
+      "category": "News",
+      "category_confidence": 0.81
+    }
+  },
+  {
+    "canonical_url": "https://github.com/hronro/nativewarden",
+    "url": "https://github.com/hronro/nativewarden",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "hronro/nativewarden - NativeWarden 是一款适用于Bitwarden帐户的原生桌面密码管理器——macOS 使用 AppKit 构建，Windows 使用 WinUI 3 构建。它可与 Bitwarden 的托管服务以及Vaultwarden等自托管服务器配合使用。"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/hronro/nativewarden",
+      "homepage": "",
+      "description": "",
+      "topics": [],
+      "stars": 161,
+      "created_at": "2026-11-28T05:45:15Z",
+      "pushed_at": "2026-12-23T08:23:49Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/15059605?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/hronro/nativewarden",
+      "status": 200,
+      "title": "GitHub - hronro/nativewarden",
+      "description": "Contribute to hronro/nativewarden development by creating an account on GitHub.",
+      "og_image": "https://opengraph.githubassets.com/22bdc3d68cb9a36c579e65b7d6ddceea68bf0488cb11182614c3de026d8dc909/hronro/nativewarden",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up hronro nativewarden Repository navigation Code Issues 1 (1) Pull requests 2 (2) Actions Projects Security and quality Insights nativewarden Public Notifications Fork6 (6) Star161 (161) master 1 Branch 5 Tags Code Latest commit hronro test(windows): wait for windows, lists, and menus to be ready 6dbd5f4 · History 88 Commits Folders and files Name Last commit message Last commit date .github feat(ci): sign the Mac App Store build and upload it to App Store Con… browser feat(windows): let the browser extension reach a Microsoft Store copy cli feat(windows): install for all users and update copies in Program Files core feat(core): register a Microsoft Store copy with browsers docs feat(windows): install for all users and update copies in Program Files icons feat(icons): add app icon source and generated platform assets linux chore(linux): add placeholder directory for Linux app macos fix(macos): unlock over a full-screen browser instead of the desktop windows test(windows): wait for windows, lists, and menus to be ready .gitattributes feat(ci): add GitHub Actions workflows and repository configuration .gitignore feat(ci): add GitHub Actions workflows and repository configuration AGENTS.md feat(browser): sign in with the vault's passkeys and save new ones CHANGELOG.md fix(windows): correct Windows Hello, theme, and update-closing bugs CLA.md docs: add project documentation, policies, and license CONTRIBUTING.md docs: add project documentation, policies, and license LICENSE docs: add project documentation, policies, and license PRIVACY.md feat(browser): fill login forms inside frames and shadow roots README.md feat(windows): install for all users and update copies in Program Files Repository files navigation README Contributing GPL-3.0 license NativeWarden NativeWarden is a native desktop password manager for your Bitwarden account—built with AppKit on macOS and WinUI"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.93,
+      "category": "Utilities & Tools",
+      "category_confidence": 0.71
+    }
+  },
+  {
+    "canonical_url": "https://www.geekwire.com/2026/uw-medicine-and-a-seattle-venture-firm-want-hospitals-not-startups-to-set-the-health-tech-agenda/",
+    "url": "https://www.geekwire.com/2026/uw-medicine-and-a-seattle-venture-firm-want-hospitals-not-startups-to-set-the-health-tech-agenda/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "UW Medicine and a Seattle venture firm want hospitals, not startups, to set the health tech agenda – GeekWire"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.geekwire.com/2026/uw-medicine-and-a-seattle-venture-firm-want-hospitals-not-startups-to-set-the-health-tech-agenda/",
+      "status": 200,
+      "title": "UW Medicine and a Seattle venture firm want hospitals, not startups, to set the health tech agenda",
+      "description": "UW Medicine and a Seattle venture studio are teaming up to let the health system decide what tech gets built, and to pay it for helping, starting with a tool for coordinating complex rehab cases.",
+      "og_image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Jensen11.jpg",
+      "favicon": "https://www.geekwire.com/favicon.ico",
+      "text_excerpt": "We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience, personalize advertisements, and analyze website traffic. For these reasons, we may share your site usage data with our social media, advertising, and analytics partners. By clicking “Accept,” you agree to our website's cookie use as described in our Cookie Policy and Privacy Policy. You can change your cookie settings at any time by clicking “Preferences.” Preferences Decline Accept News GeekWork Events Lists Members Studios About Toggle search box What happens here matters everywhere. Podcast LinkedIn Newsletter News Tips AMAZON MICROSOFT STARTUPS AI SCIENCE TECH MOVES SUSTAINABILITY CIVIC GEEK LIFE UW Medicine and a Seattle venture firm want hospitals, not startups, to set the health tech agenda UNDERWRITTEN BY Impact Series People and organizations using technology to make a difference in the Pacific Northwest. More in the series › BY LISA STIFFLER on Dec 22, 2026 at 7:11 am Share Patients undergoing rehabilitation at UW Medicine can require care for a team of providers that is challenging to coordinate. (UW Medicine Photo) Hospitals and healthcare networks are aching for technology that improves the experience for patients and providers, but startups in the sector don’t always grasp their customers’ needs or have viable business plans. A new collaboration between Conduit Venture Labs and UW Medicine aims to solve that by putting medical institutions in the driver’s seat. Conduit is working to raise a healthcare innovation fund with UW Medicine as the anchor clinical partner. The Seattle-based system — which includes hospitals and clinics — will identify priority problems and tackle them with the venture firm and startups. The fund will compensate UW Medicine for the time and resources it devotes to the initiative. Dr. Janna Friedly, a physician and chair of the University of Washington’s Department of Rehabilitation Medicine, said "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.75,
+      "category": "News",
+      "category_confidence": 0.89
+    }
+  },
+  {
+    "canonical_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Instinct is the first AI agent given access to Amazon listings | The Verge"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "status": 200,
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "description": "Instinct can now recommend products from Amazon, but you’ll have to complete checkout yourself.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "favicon": "https://www.theverge.com/static-assets/icons/favicon.ico",
+      "text_excerpt": "SKIP TO MAIN CONTENT The homepage SUBSCRIBE SIGN IN Tech Reviews Science Entertainment AI Policy Instinct is the first AI agent given access to Amazon listings 7 TECH AI NEWS Instinct is the first AI agent given access to Amazon listings Instinct can now recommend products from Amazon, but you’ll have to complete checkout yourself. by Jess Weatherbed Dec 21, 2026, 2:00 PM UTC 7 7 Comments (All New) Image: Alex Castro / The Verge Jess Weatherbed is a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews. Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta’s Muse. RelatedInstinct was the buzziest AI agent around — can it survive Muse? It’s a significant achievement for Instinct, which launched its own app earlier this month and is a relative underdog in the growing market for personalized AI agents. While Amazon has pushed back on other AI assistant integrations over privacy and security concerns, Instinct appears to have circumvented some of those issues by not automating the entire shopping process. Instead of making purchases for you, Instinct says Amazon listings may now be included when you ask the AI agent to recommend products “with no setup or account linking required,” with the agent then directing you to Amazon’s app or website to check out securely. “People trust Instinct with some of the most personal aspects of their lives because they know it works for them. That same principle applies to shopping. Our job isn’t to sell people more things — it’s to help them find the right things,” Instinct founder Noah Shinn said in a press statement. “By partnering with Amazon, we’re combining Instinct’s deep un"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.91,
+      "category": "Technology",
+      "category_confidence": 0.52
+    }
+  },
+  {
+    "canonical_url": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html",
+    "url": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Sophie Rain Made $120 Million on OnlyFans. Will AI Take Her Job? - The New York Times"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html",
+      "status": 403,
+      "title": "nytimes.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.nytimes.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.56,
+      "category": "News",
+      "category_confidence": 0.78
+    }
+  },
+  {
+    "canonical_url": "https://apollo.rokas.dev/",
+    "url": "https://apollo.rokas.dev/",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Apollo Ambient: focus music with Mission Control radio"
+      }
+    ],
+    "page": {
+      "final_url": "https://apollo.rokas.dev/",
+      "status": 200,
+      "title": "Apollo Ambient: focus music with Mission Control radio",
+      "description": "Background sound for deep focus, study and work. Ambient music or lofi beats made live in the browser, mixed with real voices from Apollo 11 Mission Control.",
+      "og_image": "https://apollo.rokas.dev/img/social.jpg",
+      "favicon": "https://apollo.rokas.dev/img/icon-32.png",
+      "text_excerpt": "Apollo Ambient Install Support About Focus high above the Moon with ambient music and Mission Control on the radio. Settings Made by Rokas. Mission audio courtesy of NASA. Not affiliated with or endorsed by NASA."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.68,
+      "category": "Productivity",
+      "category_confidence": 0.55
+    }
+  },
+  {
+    "canonical_url": "https://appleinsider.com/articles/26/12/20/muse-will-harvest-your-interests-to-fuel-metas-ad-machine",
+    "url": "https://appleinsider.com/articles/26/12/20/muse-will-harvest-your-interests-to-fuel-metas-ad-machine",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Muse will harvest your interests to fuel Meta's ad machine"
+      }
+    ],
+    "page": {
+      "final_url": "https://appleinsider.com/articles/26/12/20/muse-will-harvest-your-interests-to-fuel-metas-ad-machine",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://appleinsider.com/favicon.ico",
+      "text_excerpt": "appleinsider.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6e74ecfda57ace8 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.25,
+      "category": "News",
+      "category_confidence": 0.82
+    }
+  },
+  {
+    "canonical_url": "https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html",
+    "url": "https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Chinese Cyber-Espionage Operation Targeted U.S. Journalists - Hewa Network"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html",
+      "status": 200,
+      "title": "Chinese Cyber-Espionage Operation Targeted U.S. Journalists",
+      "description": "A sophisticated operation coordinated from China and involving personnel in London targeted The Intercept, a U.S. news outlet.",
+      "og_image": "",
+      "favicon": "https://www.hewa.is/images/451636e256d4b525e208c1d93772f294a3438566a68a8a099c877810742cbbc4.png",
+      "text_excerpt": "Skip to content Chinese Cyber-Espionage Operation Targeted U.S. Journalists A sophisticated operation coordinated from China and involving personnel in London targeted The Intercept, a U.S. news outlet. The Hewa Network 21 December 2026 A Chinese cyber-espionage operation has severely compromised the confidential tip platform of The Intercept, a major U.S. news outlet with a record of publishing national security-related stories. The compromised tip line meant that for several months all confidential sources using this tip line were, in fact, communicating with Chinese operatives. A Hewa Network investigation found that this sophisticated operation, involving personnel and a base of operations in London, was conducted using tools and methods associated with Chinese state-affiliated hackers, and sought to obtain U.S. intelligence documents. Previous reporting from Drop Site News revealed in July of this year that an unknown party had hijacked The Intercept’s Signal tip line, but until now little was known about who was behind this attack. In an investigation spanning five months, the Hewa Network uncovered this cyber-espionage operation by establishing contact with the compromised tip line, capturing IP addresses and device information using custom-built tools, and luring the attackers to pick up a hard drive which was bugged with a GPS tracker in London. The Hewa Network’s investigation identified IP addresses and domains associated with the attackers, information about the attackers’ devices including language and timezone settings, usernames and online accounts associated with the infrastructure used in the attack, and some of the hacking tools and techniques employed by the attackers. Our investigation also caught several individuals associated with the operation on hidden cameras and identified a home that they operated out of in London. Our investigation found that the operation: Relied on techniques which are heavily employed by Chinese state-affiliated hackin"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.59,
+      "category": "News",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://www.publicnotice.co/p/chud-republicans-trump-vance",
+    "url": "https://www.publicnotice.co/p/chud-republicans-trump-vance",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "“Chud fatigue” has arrived, and it’s trouble for the right"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.publicnotice.co/p/chud-republicans-trump-vance",
+      "status": 200,
+      "title": "“Chud fatigue” has arrived, and it’s trouble for the right",
+      "description": "Americans are just tired of all these right-wing jerks, starting at the top.",
+      "og_image": "https://substackcdn.com/image/fetch/$s_!jShb!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e37fd45-4ea0-47e0-9c28-6fd9af367f15_4490x2993.jpeg",
+      "favicon": "https://substackcdn.com/image/fetch/$s_!NVEz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F7ad34d2a-96d3-4dc4-a3d2-67449c0b847e%2Ffavicon.ico",
+      "text_excerpt": "Public Notice Subscribe Sign in Discover more from Public Notice Sign up for independent, incisive coverage of US politics and media, right in your inbox five times a week. Over 268,000 subscribers Subscribe By subscribing, you agree to Substack's Terms of Use, and acknowledge its Information Collection Notice and Privacy Policy. Already have an account? Sign in “Chud fatigue” has arrived, and it’s trouble for the right Americans are just tired of all these right-wing jerks, starting at the top. PAUL WALDMAN DEC 22, 2026 1,538 48 384 Share Steven Cheung (with Natalie Harp behind him) walks toward the White House in November of last year. (Kent Nishimura/Reuters) Public Notice is proudly celebrating 5 years and counting of independent journalism. Support our work by becoming a paid subscriber ⬇️ 🧠 Subscribe to PN 🧠 At the end of January 2025, New York Magazine published a buzzy cover story, “The Cruel Kids’ Table.” Reporting from Trump’s second inauguration, it profiled the “young, confident and casually cruel Trumpers who, after conquering Washington, have their sights set on America.” Flush with victory, they were the embodiment of Trump’s longstanding insistence that your worst self is the one you should cultivate: sexist, racist, crude, rude, terminally online and obsessed with Owning the Libs. To be that person is not only thrilling in its liberation, the MAGA faithful believed, but it works, inevitably leading to wealth and influence. One only had to look at who was now running the government and racking up social media views to see the proof. Two years on, it is becoming clear that being an enormous jerk all the time is not quite the political superpower they believed. A new term has entered the lexicon to describe what Americans are feeling, and if you haven’t heard it yet, you probably will soon: “chud fatigue.” Manosphere podcasters have second thoughts TOM SCHALLER · FEB 27 Read full story The slang term “chud” derives from the 1984 low-budget horror film "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.35,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.55
+    }
+  },
+  {
+    "canonical_url": "https://worldlabs.ai/blog/martel",
+    "url": "https://worldlabs.ai/blog/martel",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Martel: A Persistent 3D World Generator | World Labs"
+      }
+    ],
+    "page": {
+      "final_url": "https://worldlabs.ai/blog/martel",
+      "status": 200,
+      "title": "Martel: A Persistent 3D World Generator",
+      "description": "Martel generates persistent 3D worlds from a single image and represents them as 3D Gaussian splats or textured meshes.",
+      "og_image": "https://worldlabs.ai/images/martel-og.jpg",
+      "favicon": "https://worldlabs.ai/favicon.ico",
+      "text_excerpt": "About Research & Insights Atlas Resources Community Showcase Case Studies Learn Developers API Spark Join Us Build with Atlas December 21, 2026 Martel generates persistent 3D worlds from a single image and represents them as 3D Gaussian splats or textured meshes. Martel: A Persistent 3D World Generator Martel Overview Views vs. Voxels Building 3D Worlds A Single Block From Layout to Detail Extending Worlds Indoor Scenes From Voxels to Meshes Editing and Control Materials and Light Map to World Editing Objects in 3D How Martel Works Model Architecture Training Data Agentic 3D Technical Report Martel Team, World Labs Paper What if Atlas, our world model, could generate worlds directly in 3D? Martel explores this question by adapting Atlas’s generative framework to produce explicit 3D geometry and appearance at real-world scale from a single image. Martel can lay out a single 10-meter block or an entire area at once. It then generates the world's appearance using 3D Gaussian splats or a triangle mesh with physically based rendering (PBR) materials. Every view is rendered from the same 3D scene, so objects stay in place as you explore and when you return. You can open and edit the generated world in existing 3D tools. Martel supports a range of tasks spanning world generation and editing: Building 3D Worlds: Martel generates entire 3D scenes from input images or top-down maps including snowy villages, cities, desert temples, or entire furnished homes. You can walk through these scenes interactively in your browser. From Voxels to Meshes: Martel generates worlds as Gaussian splats or as triangle meshes with materials. Generated worlds can be opened and edited in standard 3D tools. Editing and Control: Martel generates PBR materials, so its worlds can be relit. Generating from editable top-down maps gives precise control; and generated objects can be moved and edited in 3D. Views vs. Voxels Atlas uses views to represent worlds: it can generate new views of a world at any "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.77,
+      "category": "Research",
+      "category_confidence": 0.62
+    }
+  },
+  {
+    "canonical_url": "https://x.com/edwinarbus/status/2135116148907888835",
+    "url": "https://x.com/edwinarbus/status/2135116148907888835",
+    "found_at": "2026-12-23T12:16:31+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "\"There's no way we're not living in a simulation\" | X"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/edwinarbus/status/2135116148907888835",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.37,
+      "category": "Social Networking",
+      "category_confidence": 0.94
+    }
+  }
+]
