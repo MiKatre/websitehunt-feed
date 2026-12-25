@@ -1,0 +1,1744 @@
+[
+  {
+    "canonical_url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51046440",
+        "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+        "discussion_url": "https://news.ycombinator.com/item?id=51046440",
+        "score": 788,
+        "comments": 264,
+        "created_at": "2026-12-25T05:34:38Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/wufang40615703/status/2136311263143874671",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.43,
+      "category": "Social Networking",
+      "category_confidence": 0.36
+    }
+  },
+  {
+    "canonical_url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+    "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51046210",
+        "title": "Windows 3.1 source code from OS/2 leaked",
+        "discussion_url": "https://news.ycombinator.com/item?id=51046210",
+        "score": 108,
+        "comments": 23,
+        "created_at": "2026-12-25T04:43:34Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "status": 200,
+      "title": "IBM OS/2 v2.x Windows 3.1 source code : IBM, Microsoft : Free Download, Borrow, and Streaming : Internet Archive",
+      "description": "Raw dump of a CD containing source code for the IBM OS/2 v2.x implementation of Windows 3.1.",
+      "og_image": "https://archive.org/services/img/ibm-os2-v2.x-windows-3.1-source-code/full/pct:300/0/default.jpg",
+      "favicon": "https://archive.org/favicon.ico",
+      "text_excerpt": "Skip to main content Close banner 7 DAYS LEFT The Internet Archive needs your help, and 2026 is almost over. Can you chip in? As an independent nonprofit, the Internet Archive is fighting for universal access to quality information. We build and maintain all our own systems, but we don’t charge for access, sell user information, or run ads. Instead, we're powered by online donations averaging about $14. We'd be deeply grateful if you'd join the one in a thousand users that support us financially. We understand that not everyone can donate right now, but if you can afford to contribute this Friday, we promise it will be put to good use. Our resources are crucial for knowledge lovers everywhere—so if you find all these bits and bytes useful, please pitch in. Continue Remind Me TEXTS VIDEO AUDIO SOFTWARE IMAGES SIGN UP | LOG IN UPLOAD Sign up for free Log in ABOUT BLOG EVENTS PROJECTS HELP DONATE CONTACT JOBS VOLUNTEER IBM OS/2 v2.x Windows 3.1 source code Item Preview THERE IS NO PREVIEW AVAILABLE FOR THIS ITEM This item does not appear to have any files that can be experienced on Archive.org. Please download files in this item to interact with them on your computer. Show all files Favorite Share Flag software IBM OS/2 v2.x Windows 3.1 source code by IBM, Microsoft Publication date 1997-07-19 Topics windows 3.1, source code, windows, microsoft, computers, retro computing Language English Item Size 647.2M Raw dump of a CD containing source code for the IBM OS/2 v2.x implementation of Windows 3.1. Addeddate 2026-12-25 00:01:36 Identifier ibm-os2-v2.x-windows-3.1-source-code Scanner Internet Archive HTML5 Uploader 1.7.0 plus-circle Add Review comment Reviews 0 Views 24 Favorites DOWNLOAD OPTIONS download 1 file TORRENT download download 14 Files download 14 Original SHOW ALL IN COLLECTIONS Community Software Uploaded by cysjunk on December 25, 2026 Terms of Service (last updated 12/31/2014)"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.36,
+      "category": "Software Engineering",
+      "category_confidence": 0.59
+    }
+  },
+  {
+    "canonical_url": "https://nithinbekal.com/posts/ruby-4-1/",
+    "url": "https://nithinbekal.com/posts/ruby-4-1/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51045612",
+        "title": "What's New in Ruby 4.1",
+        "discussion_url": "https://news.ycombinator.com/item?id=51045612",
+        "score": 190,
+        "comments": 69,
+        "created_at": "2026-12-25T02:58:54Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "status": 200,
+      "title": "What's new in Ruby 4.1",
+      "description": "Nithin Bekal's blog about programming - Ruby, Rails, Vim, Elixir.",
+      "og_image": "https://s3.amazonaws.com/nithinbekal.com/og/ruby-4-1.png",
+      "favicon": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22256%22 height=%22256%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2250%22 fill=%22%234a4a4a%22></rect><path d=%22M68.57 21.56L68.57 78.44L61.39 78.44L38.61 34.61L38.61 78.44L31.43 78.44L31.43 21.56L38.61 21.56L61.46 65.59L61.46 21.56L68.57 21.56Z%22 fill=%22%23fff%22></path></svg>",
+      "text_excerpt": "Nithin Bekal Photos About What's new in Ruby 4.1 25 Dec 2026 As is the tradition, the next version of Ruby, 4.1.0, will be released today, on Christmas Day. This brings a few more stdlib methods and performance wins. (This is only a list of things I found most interesting about this release. If you’re looking for a more complete list, take a look at the release announcement.) ZJIT ZJIT was added to Ruby last year and has made rapid progress. In Ruby 4.0, YJIT was still the recommended JIT compiler, but now things are a bit more hazy. ZJIT is now production ready. It has surpassed YJIT on many benchmarks, and is only slightly behind on others. YJIT has continued to improve and is noticeably faster during warmup. Pick whichever one performs better for your workloads. Is ZJIT as Fast as YJIT Yet? Ractors Last year, Ractors seemed a long way away from being viable in production. Although I wouldn’t run a production app on ractors yet, they are significantly closer to working for Rails apps than I would have expected. Today, you can scaffold a brand new Rails app and see it rendered via ractors, although don’t expect a more complex app to work. Ractors also handle their own garbage collection now, which will help even more with performance. Bringing Rails into the Ractor-age Boot time is 3.8x faster! Gems that are used for error display (error_highlight, syntax_suggest, did_you_mean) are now loaded lazily. According to hsbt, who wrote the patch, this dropped boot time for a Ruby script on an Apple M1 Pro from 114ms to 30ms - an improvement of 3.8x! Trailing commas in method params This is something I’ve wanted for a long time. In the following example, the comma after third would have caused an error in previous Rubies, even though it was allowed when passing arguments to method calls. This change will keep diffs cleaner when adding new parameters to methods with lots of params. def foo( first, second, third, ) # ... end AbstractMethodError A couple of years ago, I wrote"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.16,
+      "category": "Blog",
+      "category_confidence": 0.59
+    }
+  },
+  {
+    "canonical_url": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51045551",
+        "title": "Zerotier Data Security Incident",
+        "discussion_url": "https://news.ycombinator.com/item?id=51045551",
+        "score": 127,
+        "comments": 54,
+        "created_at": "2026-12-25T02:49:27Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "status": 200,
+      "title": "ZeroTier System Status",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://d1jprqach4ypsh.cloudfront.net/image/b94e5377-4fd5-4a06-a618-20869c0874b1.png",
+      "text_excerpt": "ZeroTier System Status Back to System Status Important information regarding December 21, 2026 data security incident Latest update posted on Today 1:00 AM UTC Timeline Today 1:00 AM UTC Investigating On December 21, 2026, we detected unauthorized access to ZeroTier systems. We launched an immediate investigation and moved quickly to re-secure our environment. Our preliminary findings are that there was unauthorized access between December 18 and December 22, 2026. The unauthorized access included our internal network, databases and limited billing data, and potentially code repositories. As part of our mitigation and response, we have rotated all ZeroTier credentials and security keys, patched vulnerabilities, deployed new servers and increased security monitoring. Traffic that passes through ZeroTier networks is end-to-end encrypted and cannot be read by ZeroTier or any device outside your ZeroTier network. During our investigation, we determined that the threat actor could have accessed ZeroTier-hosted controller keys. Using these keys, a sophisticated adversary could modify user network configurations, including adding unauthorized devices to a user’s ZeroTier network. We cannot confirm if these keys were accessed and we have no evidence of this occurring. We are monitoring for indicators of this activity. As a precaution, we recommend our users take the following actions: Recreate ZeroTier networks. Users should create new ZeroTier networks and migrate all devices. All new networks created after this notice are built on new ZeroTier-hosted controller keys, and are unaffected by this incident. Reset your multifactor authentication (MFA). Remove your current ZeroTier MFA setup and enroll again. Be sure to delete the ZeroTier entry from your authenticator app and save any new recovery codes somewhere secure. If you haven’t been using MFA, we strongly recommend turning it on. See our MFA documentation page at docs.zerotier.com/mfa for assistance. Monitor your accou"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.53,
+      "category": "News",
+      "category_confidence": 0.64
+    }
+  },
+  {
+    "canonical_url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+    "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51043481",
+        "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+        "discussion_url": "https://news.ycombinator.com/item?id=51043481",
+        "score": 108,
+        "comments": 34,
+        "created_at": "2026-12-24T22:16:21Z"
+      }
+    ],
+    "error": "Error: Page.goto: Download is starting"
+  },
+  {
+    "canonical_url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+    "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51043296",
+        "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+        "discussion_url": "https://news.ycombinator.com/item?id=51043296",
+        "score": 315,
+        "comments": 88,
+        "created_at": "2026-12-24T21:58:46Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://rewirenewsgroup.com/favicon.ico",
+      "text_excerpt": "rewirenewsgroup.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6f7aba87bc86a42 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.25,
+      "category": "News",
+      "category_confidence": 0.96
+    }
+  },
+  {
+    "canonical_url": "https://calif.io/research/airdrop",
+    "url": "https://calif.io/research/airdrop",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51043148",
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "discussion_url": "https://news.ycombinator.com/item?id=51043148",
+        "score": 344,
+        "comments": 101,
+        "created_at": "2026-12-24T21:42:31Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://calif.io/research/airdrop",
+      "status": 200,
+      "title": "AirDrop Me If You Can",
+      "description": "A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.",
+      "og_image": "https://calif.io/og/airdrop.jpg",
+      "favicon": "https://calif.io/favicon-32x32.2236d26f.png",
+      "text_excerpt": "Home Services Research The Crew Join Us Blog Contact ← RESEARCH AirDrop Me If You Can A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials. STEFAN ESSER DECEMBER 24, 2026 apple zero-click A few days ago, Apple fixed CVE-2026-114015 which allows an attacker to man-in-the-middle TLS connections and intercept network traffic. Kudos to the researchers at Substrate, OpenAI, Anthropic, and Katherine Joan Leaver. For this bug, most people are thinking about how it can be used to read plaintext data. At Calif, we tend to think differently. We researched other attack paths and concluded that it can also be abused for 0-click attacks via AirDrop, even if the security setting is set to “Contacts Only”. Since we are a bunch of overachievers and have bugs to spare, we also developed it into a full 0-click chain for iOS 27.3. You can watch the Calif-style video demo below. Here is a brief description of the video. You see our test phone, an iPhone 18 Pro on iOS 27.3 with AirDrop set to Contacts Only. A laptop sends it a Christmas card. The laptop does not have any key that belongs to the owner of the phone. Nobody touches the phone after the settings screen. The card is a PDF, and as you can imagine, it is not a harmless one. What the recording shows is a complete 0-click chain, five links long: The TLS bug lets the laptop pass as the phone's owner. Because of that, AirDrop accepts the PDF and opens it. The PDF exploits the viewer that opened it. A second stage gets out of the sandbox of the viewer. A kernel exploit then takes over the phone. The snow that starts falling over the home screen is drawn by our code. The last three links are our own exploits for iOS 27.3 and we won't describe them here. They are in the video because a PDF that merely opens looks like a nuisance, and it isn't one. Any exploit that needs its victim to open a document gets that for free from the first two links, thus turning a 1-click attack into a 0-click at"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.96,
+      "category": "Research",
+      "category_confidence": 0.75
+    }
+  },
+  {
+    "canonical_url": "https://arjunbajaj.com/roc-is-sans-io/",
+    "url": "https://arjunbajaj.com/roc-is-sans-io/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51042528",
+        "title": "Roc is sans-io",
+        "discussion_url": "https://news.ycombinator.com/item?id=51042528",
+        "score": 151,
+        "comments": 33,
+        "created_at": "2026-12-24T20:40:16Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "status": 200,
+      "title": "Roc is sans-io",
+      "description": "The only way to perform side-effects in Roc is through a platform, a binding to a host written in another systems language.",
+      "og_image": "https://arjunbajaj.com/og/roc-is-sans-io.png",
+      "favicon": "https://arjunbajaj.com/favicon.ico",
+      "text_excerpt": "Roc is sans-io by Arjun Bajaj Roc is a new programming language that just hit v0.1. As its landing page would tell you, it is a fast, friendly, functional language. Roc was created by Richard Feldman. He is also the host of the fantastic podcast Software Unscripted, likely where I first heard about Roc many years ago. I have been following Roc from afar for a few years, but never quite tried it out. It was going through a lot of design and syntax changes, and the compiler and standard library were being rewritten. Listening to Richard talk about Roc in his podcast, I was interested in its design, focus, and choices. Once I saw Roc v0.1 released, I decided to try it out for real by going through the tutorial. sans-io (\"without IO\") is a programming model in which your core logic never performs IO itself. The logic lives in pure functions and state machines: you pass in events, like incoming bytes from the network or a timer firing, and it returns a new state and a description of what should happen next. The caller does the actual IO, which makes the core deterministic and easy to test. Another advantage of this model is that the same code works unchanged whether the IO around it is blocking, async, or simulated. Roc has a lot of interesting aspects that make it powerful: automatic tag unions elegant error handling nominal types and type modules really good performance very few ways a Roc program can actually crash[1] compiles to binaries, static/shared libraries, and Wasm The most interesting one to me, however, is that Roc itself is a pure language, and to do any side effects, you need to provide it a platform[2]. The purity is enforced by the compiler: an effectful function (one that leads to a side effect) in Roc needs to end with an !, like echo! (which would print to stdout, an IO interface)[3]. And a pure function cannot call an effectful function at all. But there are no side effects inside Roc’s standard library or language[4], so you cannot do Time.sleep_ms!"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.54,
+      "category": "Software Engineering",
+      "category_confidence": 0.79
+    }
+  },
+  {
+    "canonical_url": "https://github.com/openai/codex/issues/70477",
+    "url": "https://github.com/openai/codex/issues/70477",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51042083",
+        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "discussion_url": "https://news.ycombinator.com/item?id=51042083",
+        "score": 491,
+        "comments": 219,
+        "created_at": "2026-12-24T20:02:13Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/openai/codex",
+      "homepage": "",
+      "description": "Coding agent that runs in your terminal",
+      "topics": [],
+      "stars": 140009,
+      "created_at": "2025-04-13T05:37:54Z",
+      "pushed_at": "2026-12-25T04:44:10Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/openai/codex/issues/70477",
+      "status": 200,
+      "title": "Models generate MIDI, music notation, or compose music at all without using the \"sound\" plugin · Issue #70477 · openai/codex",
+      "description": "What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulat...",
+      "og_image": "https://opengraph.githubassets.com/488dad20e51d45efa0525a00926b0eca1ec22db7cb290662da719f069e6b138d/openai/codex/issues/70477",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up openai codex Repository navigation Code Issues 5k+ (5k+) Pull requests 157 (157) Discussions Actions Security and quality 1 (1) Insights Models generate MIDI, music notation, or compose music at all without using the \"sound\" plugin #70477 New issue Backlog Description jasonaicardi opened What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulator and version are you using (if applicable)? No response Codex doctor report What issue are you seeing? The new Sound integration has broken original music composition in ChatGPT and Codex. Models now refuse to compose music directly through MIDI, notation, or code, even when no copyrighted material is involved. Generated audio is not a substitute for editable MIDI or notation. These are fundamentally different workflows. Restore direct music composition capabilities and allow users to disable Sound without losing existing functionality. What steps can reproduce the bug? Uploaded thread: 01a2a6c3-5cde-7422-bf80-81a88f48109d What is the expected behavior? If I ask for MIDI I should get MIDI. Now it refuses, or tries to generate sound in wav and then transcribe it Additional information No response 👍 React with 👍 85 Reacted by sybxxx, Robbie Davenport, josh-tt, Umi_Yu, pOtahtO, Pierre Baille, rabfulton, Ilya, fmmix, mirmik and 75 more ❤️ React with ❤️ 24 Reacted by retrome, Robbie Davenport, tripped144, pOtahtO, Pierre Baille, Ilya, KIRILL GOLIKOV, Teragion, Magnesus, Oleg Tsvetkov and 14 more 👀 React with 👀 10 Reacted by Thomas Frase, Greg Sadetsky, DK Jn 28, lmerz1, 玳瑁, git-longcat, Paul Nahal, Hesitate_P, makotyo and hlop Activity Next jasonaicardi added bug github-project-automation added this to testfa4565663 github-project-automation moved this to Todo in testfa4565663 github-acti"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.75,
+      "category": "Developer Tools",
+      "category_confidence": 0.68
+    }
+  },
+  {
+    "canonical_url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51041924",
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "discussion_url": "https://news.ycombinator.com/item?id=51041924",
+        "score": 585,
+        "comments": 205,
+        "created_at": "2026-12-24T19:48:05Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "status": 200,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.openwall.com/favicon.ico",
+      "text_excerpt": "[an error occurred while processing this directive] Products Services Publications Resources What's new [an error occurred while processing this directive] [an error occurred while processing this directive] Please check out the Open Source Software Security Wiki, which is counterpart to this mailing list. Confused about mailing lists and their use? Read about mailing lists on Wikipedia and check out these guidelines on proper formatting of your messages."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.64,
+      "category": "Software Engineering",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+    "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51041097",
+        "title": "An Ode to Header Files (2025)",
+        "discussion_url": "https://news.ycombinator.com/item?id=51041097",
+        "score": 129,
+        "comments": 100,
+        "created_at": "2026-12-24T18:33:57Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "status": 200,
+      "title": "An Ode to Header Files",
+      "description": "C and C++ have a somewhat distinctive feature that almost no language since hasdecided to replicate, which is to put public API declarations into separatefil...",
+      "og_image": "",
+      "favicon": "https://blog.reverberate.org/favicon.ico",
+      "text_excerpt": "Josh Haberman About An Ode to Header Files January 27, 2025 C and C++ have a somewhat distinctive feature that almost no language since has decided to replicate, which is to put public API declarations into separate files called header files: // square.h: defines public API void SquareArray(int* p, size_t n); // square.c: defines implementation // Internal-only helper. static int SquareNumber(int x) { return x * x; } // Implementation of public API. void SquareArray(int* p, size_t n) { for (size_t i = 0; i < n; i++) { p[i] = SquareNumber(p[i]); } } More “modern” languages almost universally choose to collapse header and source into a single file, where public functions are marked in some special way: // Rust: functions are exported with \"pub\" fn square_number(x: i32) -> i32 { x * x } pub fn square_array(arr: &mut [i32]) { for i in arr.iter_mut() { *i = square_number(*i); } } // Java: functions are exported with \"public\" class Square { static int squareNumber(int x) { return x * x; } public static void squareArray(int[] arr) { for (int i = 0; i < arr.length; i++) { arr[i] = squareNumber(arr[i]); } } } I think this move away from header files is unfortunate. Separating public API declarations into their own files offers many benefits that cut to the heart of good software engineering practice. In this blog post I will articulate what these benefits are. My hope is that modern languages might consider adopting something like header files (a few do to some extent, which I will explain later). An Obsolete Mechanism, Repurposed You may find it strange that I would advocate for header files, given that they are effectively obsolete, at least compared to their original purpose. Header files were initially designed to solve a technical problem for the compiler, which is how to share macros and function declarations between translation units in a way that supports separate compilation. But newer languages have convincingly demonstrated that separate compilation can be achieve"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.64,
+      "category": "Software Engineering",
+      "category_confidence": 0.85
+    }
+  },
+  {
+    "canonical_url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+    "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51040683",
+        "title": "The App Store and the end of software scarcity",
+        "discussion_url": "https://news.ycombinator.com/item?id=51040683",
+        "score": 138,
+        "comments": 127,
+        "created_at": "2026-12-24T17:56:56Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "status": 200,
+      "title": "Manton Reece - The App Store and the end of software scarcity",
+      "description": "",
+      "og_image": "https://s3.amazonaws.com/micro.blog/opengraph/2026/12/24/6120306.png",
+      "favicon": "https://micro.blog/manton/favicon.png",
+      "text_excerpt": "Manton Reece About Photos Videos Archive 30 days 90 parks Reading Search Also on Micro.blog The App Store and the end of software scarcity DEC 24, 2026 Apple has spent years defending its 30% cut of App Store revenue in the EU and in courts around the world. As we’re in the holidays here, almost the new year, I’ve been thinking about how the software market is going to change in 2027. There has been a lot of discussion about whether Apple needs to reinvent the App Store for AI. That is not even the most critical change Apple needs to make. The market for commercial apps is about to implode, and that will affect both third-party developers and Apple. Let’s assume that the cost of creating most software is going to approach $0. Of course this isn’t technically true for all apps. There will still be great apps that go above and beyond a baseline of quality. Those will require a lot of work by developers. But on average, the cost of development is going to plummet, bringing app development to many more people. So what follows from that? More software will be cross-platform by default. There will be very little to no cost to maintaining two mobile platforms. There are already fewer Apple-only technologies that developers take advantage of for exclusive iOS apps. The quality of most software will be good enough. While there will be a sort of sameness to AI-designed apps, the design will on the whole be better than most apps of the past. It will take more effort to build an app whose design stands out. As more software becomes free or inexpensive, there’s less app revenue for Apple to take a percentage of. Apple can try to hold on to its 30% cut. The pie of total potential revenue is going to be much smaller. Developers will increasingly turn to subscription services as the best way to monetize. Backend infrastructure and entire ecosystems built around apps will be harder to replicate cheaply by competitors. This will shift even more revenue away from the App Store. The ir"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.6,
+      "category": "Blog",
+      "category_confidence": 0.81
+    }
+  },
+  {
+    "canonical_url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51040075",
+        "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+        "discussion_url": "https://news.ycombinator.com/item?id=51040075",
+        "score": 266,
+        "comments": 128,
+        "created_at": "2026-12-24T17:05:01Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "status": 200,
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets  | National Security Archive",
+      "description": "Washington, D.C., October 1, 2026 - The CIA continues to keep secret major substantive portions of an internal accounting of its activities in Mexico, including information on covert operations targeting student groups in the days leading up to the massacre at Tlatelolco 58 years ago this week on October 2, 1968.",
+      "og_image": "https://nsarchive.gwu.edu/sites/default/files/2026-09/cover.png",
+      "favicon": "https://nsarchive.gwu.edu/sites/default/files/logo16x16-tr.png",
+      "text_excerpt": "Skip to main content 40 YEARS OF FREEDOM OF INFORMATION ACTION Donate Join Email List Contact Search this site MAIN NAVIGATION Home Publications Postings Projects Documents FOIA DNSA Blog Русские Страницы About The CIA Station in Mexico: The Last JFK Assassination Records Secrets Film stills from the documentary El Grito of the massacre at Tlatelolco, October 2, 1968. Source: FilmotecaUNAM/Youtube Covert Operations Targeted Student Groups Before and After Tlatelolco Massacre On 58th Anniversary, Archive Calls on CIA to Declassify All Remaining Records on 1968 Student Killings Published: Oct 1, 2026 Briefing Book # 931 By Claire Dorfman and Arturo Jimenez-Bacardi For more information, contact: 202-994-7000 or nsarchiv@gwu.edu Subjects Cold War – General Human Rights and Genocide Regions Mexico and Central America Project Intelligence Mexico Winston M. Scott, Chief of the CIA’s Mexico City station from 1956 to 1969. (Source: Wikimedia Commons) President Adolfo López Mateos plays the guitar during a barbecue hosted by Senator Lyndon B. Johnson at the LBJ Ranch in Texas, October 18, 1959. (Source: The Portal to Texas History) The Mexican army detains students after the Tlatelolco massacre, October 2, 1968. (Source: Colección Manuel Gutiérrez Paredes/Archivo Histórico de la UNAM) President Gustavo Díaz Ordaz pictured with president-elect Luis Echeverría in 1970. (Source: El Universal) Washington, D.C., October 1, 2026 - The CIA continues to keep secret major substantive portions of an internal accounting of its activities in Mexico, including information on covert operations targeting student groups in the days leading up to the massacre at Tlatelolco 58 years ago this week on October 2, 1968. Long-redacted excerpts from the three-volume Mexico City station history are among the last remaining secrets from the massive trove of records that were reviewed for declassification under the JFK Assassination Records Review Act of 1992. At the same time, other CIA documents from"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.57,
+      "category": "News",
+      "category_confidence": 0.55
+    }
+  },
+  {
+    "canonical_url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51039008",
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "discussion_url": "https://news.ycombinator.com/item?id=51039008",
+        "score": 508,
+        "comments": 233,
+        "created_at": "2026-12-24T15:42:51Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "status": 200,
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "description": "This is a Mac.\nWell... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively. It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM slots, NVMe expansion, dual 25 Gbps SFP28 Ethernet1, and 128 lanes of PCIe.\nIn the video I published on my YouTube channel today, I show it and a Raspberry Pi 5 booting macOS with custom Metal drivers for a variety of discrete AMD GPUs2—as well as Metal for the Pi's own VideoCore VII GPU!",
+      "og_image": "",
+      "favicon": "https://www.jeffgeerling.com/favicon.ico",
+      "text_excerpt": "Jeff Geerling YouTube Merch Blog About RSS An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs Dec 24, 2026 This is a Mac. Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively. It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM slots, NVMe expansion, dual 25 Gbps SFP28 Ethernet1, and 128 lanes of PCIe. In the video I published on my YouTube channel today, I show it and a Raspberry Pi 5 booting macOS with custom Metal drivers for a variety of discrete AMD GPUs2—as well as Metal for the Pi's own VideoCore VII GPU! An AMD RX 580 on the Pi beats the base model M4 Mac mini in token generation on smaller LLMs like Llama 3.2 3B. And an AMD RX 6700 XT in the Thelio Astra beats an M4 Pro in Metal compute: Since posting this teaser on Level 2 Jeff, I've been working with the maintainers of Pectin and Project Malum to get Xcode and the iPhone simulator working, 126 of 128 CPU cores on the Astra, 200k IOPS on an NVMe SSD, 120 Hz dual-display support on the Pi's GPU—even Rosetta works (somewhat). It's not as smooth as Apple's own hardware, but if you like tinkering, Hackintosh 2.0 (Arm edition) is finally here: Apple's XNU kernel running bare metal on Arm systems without Apple Silicon. There are plenty of caveats: none of this is supported by Apple, you have to turn off SIP, and you won't get things like the Apple TV, Messages or Apple Music running—at least, not yet. How well does it work? Based on @maccosmo's post, you'd think it's running silky smooth in all scenarios. (Below is a preview of the longer video in his post.) Much of the macOS UI is pretty smooth. But due to the anemic Arm cores used on the Pi 5 and Thelio Astra, it's not as 'snappy' as Apple Silicon. Most apps launch slowly—the number of bounces reminds me of the early OS X days, when Steve Jobs would talk about how many bounces it took to launch Internet Explorer. Also, the Pi gets a boost with "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.59,
+      "category": "Blog",
+      "category_confidence": 0.49
+    }
+  },
+  {
+    "canonical_url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+    "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51037898",
+        "title": "Rust 1.101",
+        "discussion_url": "https://news.ycombinator.com/item?id=51037898",
+        "score": 192,
+        "comments": 39,
+        "created_at": "2026-12-24T14:10:34Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "status": 200,
+      "title": "Announcing Rust 1.101.0 | Rust Blog",
+      "description": "Empowering everyone to build reliable and efficient software.",
+      "og_image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+      "favicon": "https://blog.rust-lang.org/images/apple-touch-icon.png",
+      "text_excerpt": "Rust Blog Rust Install Learn Tools Governance Community 🖌 Announcing Rust 1.101.0 Dec. 24, 2026 · The Rust Release Team The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup, you can get 1.101.0 with: $ rustup update stable If you don't have it already, you can get rustup from the appropriate page on our website, and check out the detailed release notes for 1.101.0. If you'd like to help us out by testing future releases, you might consider updating locally to use the beta channel (rustup default beta) or the nightly channel (rustup default nightly). Please report any bugs you might come across! What's in 1.101.0 stable Configurable default compilation profiles in Cargo Rust 1.101 adds the build.profile setting to choose the default profile for most build commands, and install.profile for cargo install. We are exploring ways to make the dev profile faster to build, such as generating less debuginfo by default. If you rely on a debugger, you can set build.profile to \"debug\" in .cargo/config.toml to keep full debugger support as we evolve the dev profile in future releases. Per-function configurable optimizations Rust 1.101.0 stabilizes per-function controls on optimization strategy. This attribute currently comes in three forms: #[optimize(size)], #[optimize(speed)] and #[optimize(none)]. In their current implementation, these attributes only affect optimized builds, and have no effect if optimizations are disabled (i.e. on -C opt-level=0). Like most optimization-related attributes and controls, these are hints to the compiler, and any specific results are not guaranteed by the language. For example, a speed-optimized function may sometimes be smaller than the same function marked for size optimization. #[optimize(size)] fn make_me_small() { // This function will be optimized to minimize code size, even "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.18,
+      "category": "Software Engineering",
+      "category_confidence": 0.44
+    }
+  },
+  {
+    "canonical_url": "https://loyal.ai/puli1.5",
+    "url": "https://loyal.ai/puli1.5",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51037432",
+        "title": "Loyal Puli 1.5",
+        "discussion_url": "https://news.ycombinator.com/item?id=51037432",
+        "score": 147,
+        "comments": 42,
+        "created_at": "2026-12-24T13:33:24Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Loyal Puli 1.5 – Local AI Model in 6.9 GB"
+      }
+    ],
+    "page": {
+      "final_url": "https://loyal.ai/puli1.5",
+      "status": 200,
+      "title": "Loyal Puli 1.5",
+      "description": "Loyal Puli 1.5 is our 30B ternary model for local AI and personal assistants, in one 6.9 GB download. It is built on Muse Glimmer 1.5 30B, keeps the 131K context, thinks before it answers and calls tools.",
+      "og_image": "https://loyal.ai/puli1.5/preview-og-v2.png",
+      "favicon": "https://loyal.ai/icon.png?9a64acf8b69adc3c",
+      "text_excerpt": "Loyal Puli 1.5 Size Scores Hugging Face Loyal Puli 1.5 in 6.9 GB. OUR MODELS Loyal Puli 1.5 A 30B ternary model for local AI and personal assistants, built on Muse Glimmer 1.5 30B, in one 6.9 GB download. It keeps the 131K context, thinks before it answers and calls tools. The Loyal AI team 24 December 2026 Download on Hugging Face 6.9 GB one download tokenizer and chat template included 8.0× smaller than the same model at 16 bits 90% of the 16-bit scores average over 7 tests 8.0× smaller than the same model at 16 bits Muse Glimmer 1.5 30B at 16 bits 55.71 GB Loyal Puli 1.5 6.9 GB Download size of the text model. Same 131K context. What it is Loyal Puli 1.5 is a 30B model with almost every weight stored as one of three values: −1, 0 or +1. A normal model keeps each weight as a 16-bit number, so the same model takes 55.71 GB. Puli 1.5 takes 6.9 GB, small enough to run as a personal assistant on your own computer, so what you ask it stays on your machine. The first Puli was built on Muse Glimmer 30B. Puli 1.5 is built on Muse Glimmer 1.5 30B, the newer and stronger version of that model. It is the same size as Puli and better on every test we ran on both. TEST PULI on Muse Glimmer 30B PULI 1.5 on Muse Glimmer 1.5 30B τ²-bench 80.6 82.4 τ³-bench 62.0 66.3 Underdog Bench 78.3 87.5 Underdog Tool Bench 64.0 91.0 IFEval 84.3 88.2 MuSR 61.8 65.5 HumanEval+ 76.2 82.9 Scores τ²-bench tests whether a model can solve a customer’s problem using the company’s tools and following its rules. Puli 1.5 scores 82.4 on τ²-bench, against 91.0 for the full model. On τ³-bench, which adds banking, it scores 66.3. It calls tools almost as well as the full model: 91.0 against 92.0 on Underdog Tool Bench, our set of BFCL tasks that each need several tool calls at once. Working in a terminal Terminal-Bench 2.1 gives an agent a real terminal and a job to finish in it. On 27 randomly sampled tasks, Puli 1.5 solved 12. The first Puli, the same size, solved 1. The full Muse Glimmer 1.5 solved 14, "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.19,
+      "category": "Developer Tools",
+      "category_confidence": 0.71
+    },
+    "screenshot": "shots/2026/12-25/loyal-ai-puli1-5.jpg"
+  },
+  {
+    "canonical_url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51036911",
+        "title": "OpenAI has banned composing music in Codex",
+        "discussion_url": "https://news.ycombinator.com/item?id=51036911",
+        "score": 348,
+        "comments": 216,
+        "created_at": "2026-12-24T12:47:51Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.reddit.com/favicon.ico",
+      "text_excerpt": "You've been blocked by network security. To continue, log in to your Reddit account or use your developer token If you think you've been blocked by mistake, file a ticket below and we'll look into it. Log in File a ticket"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.3,
+      "category": "Community",
+      "category_confidence": 0.45
+    }
+  },
+  {
+    "canonical_url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+    "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51036136",
+        "title": "Sale of Meta glasses banned in the Netherlands",
+        "discussion_url": "https://news.ycombinator.com/item?id=51036136",
+        "score": 218,
+        "comments": 2,
+        "created_at": "2026-12-24T11:28:35Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Verkoop Meta-bril in Nederland verboden | Rechtspraak"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+      "status": 403,
+      "title": "Access Denied",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.rechtspraak.nl/favicon.ico",
+      "text_excerpt": "Access Denied You don't have permission to access \"http://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden\" on this server. Reference #18.af51c317.1798199879.9150ed7a https://errors.edgesuite.net/18.af51c317.1798199879.9150ed7a"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.21,
+      "category": "News",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51036098",
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "discussion_url": "https://news.ycombinator.com/item?id=51036098",
+        "score": 881,
+        "comments": 1093,
+        "created_at": "2026-12-24T11:23:22Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "status": 401,
+      "title": "reuters.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.reuters.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.48,
+      "category": "News",
+      "category_confidence": 0.94
+    }
+  },
+  {
+    "canonical_url": "https://mackgrenfell.com/berlin-wall",
+    "url": "https://mackgrenfell.com/berlin-wall",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51035998",
+        "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+        "discussion_url": "https://news.ycombinator.com/item?id=51035998",
+        "score": 279,
+        "comments": 98,
+        "created_at": "2026-12-24T11:07:04Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://mackgrenfell.com/berlin-wall",
+      "status": 200,
+      "title": "The Berlin Wall, reconstructed",
+      "description": "Walk along 5.3 km of the Berlin Wall as it was in June 1984. I rebuilt it in 3D, with the graffiti where it was. It also names the people who died there and shows where some of the pieces went.",
+      "og_image": "https://mackgrenfell.com/berlin-wall/viewer/share.jpg",
+      "favicon": "https://mackgrenfell.com/icon.png",
+      "text_excerpt": "Graffiti Where it went Photographs About Deutsch The Berlin Wall, reconstructed This is 5.3 km of the Wall’s western side as it was in June 1984. Philipp J. Bösel and Burkhard Maus photographed it that month, but their pictures are in copyright and I can’t show them. So the graffiti has the right words in the right places, but the lettering and drawings are made up. Stresemannstraße 24 June 1984 · placed to within 4 m Street Map Unrolled Sun Cloud Rain Night Drag or scroll to walk along it. Click any writing to read it. Walk Read from a photograph by Bösel & Maus 24 June 1984 · See it at the Bundesarchiv ↗"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.33,
+      "category": "History",
+      "category_confidence": 0.91
+    },
+    "screenshot": "shots/2026/12-25/mackgrenfell-com-berlin-wall.jpg"
+  },
+  {
+    "canonical_url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51035762",
+        "title": "I built a live commentator for my kids' table hockey game",
+        "discussion_url": "https://news.ycombinator.com/item?id=51035762",
+        "score": 173,
+        "comments": 26,
+        "created_at": "2026-12-24T10:33:33Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "status": 200,
+      "title": "I built a live commentator for my kids' table hockey game",
+      "description": "I hung an iPhone from a lamp to track the puck and players, keep score and do live commentary for our table hockey games.",
+      "og_image": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/images/tinyrink-cover.jpg",
+      "favicon": "https://simedw.com/favicon.ico",
+      "text_excerpt": "simedw@blog $ cat ~/writing/tinyrink-ice-hockey.md ~/writing ~/projects I built a live commentator for my kids' table hockey game 2026-12-23 / Simon Edwardsson / Follow @SimEdw TL;DR: TinyRink is an iPhone app that tracks the puck and players in a game of table hockey in real time, does live commentary and puts together a highlight reel afterwards. I cut a six-minute game down to 51 seconds. On the right you can see where the phone thinks everyone is. I added the commentary and sound effects afterwards and corrected the score (more on that later). I'm currently up in northern Sweden on our annual family skiing trip. We've never been particularly strict about when you're allowed to open Christmas presents, so a few days ago my kids got a table hockey game. Unfortunately, I injured my foot a while back and haven't been able to join the others skiing. This left me with some downtime. After playing a few games with the kids I started thinking it would be quite fun to have someone enthusiastically commentate on our games the way they do on TV. Mounting the camera Had I been at home I would probably have set up two or three cameras at different angles. Here I had my phone and a lamp which conveniently hangs quite low over the kitchen table. I didn't really have any tools available so I went to the store and bought some steel wire and made a tiny harness for my phone. simedw.com simedw.com I suspect MacGyver would have managed without the trip to the store. Getting the whole game in the picture took a few attempts. Keeping it there is a bit tricky as we tend to move the game around while playing. Tracking It seemed like a pretty simple computer vision problem. We have a large white rectangle, a black puck on a mostly white background and 12 players who are very limited in where they can go. I started off by taking a photo of the game and drawing in all the tracks the players can move along. Now I just needed to figure out how to map whatever the phone was seeing back onto "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.2,
+      "category": "Blog",
+      "category_confidence": 0.66
+    }
+  },
+  {
+    "canonical_url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+    "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51035653",
+        "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+        "discussion_url": "https://news.ycombinator.com/item?id=51035653",
+        "score": 249,
+        "comments": 106,
+        "created_at": "2026-12-24T10:20:46Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "status": 200,
+      "title": "New technology can diagnose four deadly diseases in an hour",
+      "description": "A new test developed by Notre Dame researchers can detect early markers of pancreatic cancer, glioblastoma, colorectal cancer, and Alzheimer&rsquo;s dis...",
+      "og_image": "https://conductorshare.nd.edu/assets/688182/1600x900/chia_chang_1200.jpg",
+      "favicon": "https://conductorshare.nd.edu/favicon.ico",
+      "text_excerpt": "Skip To Content Skip To Navigation Skip To Search University of Notre Dame Conductor Share Home ›News › New technology can diagnose four deadly diseases in an hour November 16, 2026 Office of Brand & Marketing A new diagnostic platform is able to screen and identify four different diseases—colorectal cancer, glioblastoma, pancreatic cancer, and Alzheimer’s disease—with little blood in an hour. The patent-pending technology was developed by a team of researchers led by Hsueh-Chia Chang at the University of Notre Dame. The diagnostic platform was tested in a blind setting using 87 plasma samples from patient blood draws who were either healthy or had one of the four diseases. The platform was found to be 90 to 99 percent accurate for detecting the presence or absence of each disease type. “We believe that if we can screen these diseases earlier, then patients may have a better chance at surviving,” said Chang, the Bayer Corporation Professor of Engineering in the Department of Chemical and Biomolecular Engineering at Notre Dame. The study was funded by the National Institutes of Health and published by Nature Biomedical Engineering, a top-tier journal in the field of bioengineering. How immunojanus particles detect disease The disease detection platform works by detecting exosomes found in the blood, which carry proteins that can provide an early indication of disease. To detect these proteins, the Chang Lab created immunojanus particles, or tiny spheres that have two, distinct halves. One half is affixed with antibodies and the other is fluorescent. To run a test, 10 microliters of blood is diluted with a saline solution and mixed with immunojanus particles for 10 to 60 minutes, allowing the immunojanus particles to fully disperse throughout the blood mixture. As the immunojanus particles disperse, the antibodies will lock onto the disease-specific proteins found on the surface of exosomes. The blood mixture is then analyzed under a microscope. While the antibodies o"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.61,
+      "category": "Science",
+      "category_confidence": 0.66
+    }
+  },
+  {
+    "canonical_url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+    "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51034426",
+        "title": "A Clinical Trial Nightmare",
+        "discussion_url": "https://news.ycombinator.com/item?id=51034426",
+        "score": 117,
+        "comments": 55,
+        "created_at": "2026-12-24T07:18:00Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.science.org/favicon.ico",
+      "text_excerpt": "www.science.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6f7abfe4a2a5b23 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.29,
+      "category": "Science",
+      "category_confidence": 0.84
+    }
+  },
+  {
+    "canonical_url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+    "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51032936",
+        "title": "The IBM mainframe: How it runs and why it survives (2023)",
+        "discussion_url": "https://news.ycombinator.com/item?id=51032936",
+        "score": 189,
+        "comments": 91,
+        "created_at": "2026-12-24T03:58:11Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "status": 200,
+      "title": "The IBM mainframe: How it runs and why it survives",
+      "description": "In this deep-dive explainer, we look at a big-business mainstay.",
+      "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2023/06/new_IBM_z16-1152x648.webp",
+      "favicon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png",
+      "text_excerpt": "GPC Detected We value your privacy. Your GPC signal has been detected and we've automatically applied your opt-our preferences. Close Skip to content ARS TECHNICA HOME SECTIONS FORUM SUBSCRIBE THEME SEARCH SIGN IN BIG IRON The IBM mainframe: How it runs and why it survives In this deep-dive explainer, we look at a big-business mainstay. ANDREW HUDSON – JUL 24, 2023 11:00 AM | 421 A Z16 Mainframe. Mainframe computers are often seen as ancient machines—practically dinosaurs. But mainframes, which are purpose-built to process enormous amounts of data, are still extremely relevant today. If they’re dinosaurs, they’re T-Rexes, and desktops and server computers are puny mammals to be trodden underfoot. It’s estimated that there are 10,000 mainframes in use today. They’re used almost exclusively by the largest companies in the world, including two-thirds of Fortune 500 companies, 45 of the world’s top 50 banks, eight of the top 10 insurers, seven of the top 10 global retailers, and eight of the top 10 telecommunications companies. And most of those mainframes come from IBM. In this explainer, we’ll look at the IBM mainframe computer—what it is, how it works, and why it’s still going strong after over 50 years. Setting the stage Mainframes descended directly from the technology of the first computers in the 1950s. Instead of being streamlined into low-cost desktop or server use, though, they evolved to handle massive data workloads, like bulk data processing and high-volume financial transactions. Vacuum tubes, magnetic core memory, magnetic drum storage, tape drives, and punched cards were the foundation of the IBM 701 in 1952, the IBM 704 in 1954, and the IBM 1401 in 1959. Primitive by today’s standards, these machines provided the functions of scientific calculations and data processing that would otherwise have to be done by hand or mechanical calculators. There was a ready market for these machines, and IBM sold them as fast as it could make them. ARS VIDEO In the earl"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.11,
+      "category": "Technology",
+      "category_confidence": 0.9
+    }
+  },
+  {
+    "canonical_url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51030842",
+        "title": "The hard problem of consciousness doesn't correlate with anything",
+        "discussion_url": "https://news.ycombinator.com/item?id=51030842",
+        "score": 279,
+        "comments": 480,
+        "created_at": "2026-12-23T23:50:16Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "status": 200,
+      "title": "The Hard Problem Of Consciousness Doesn’t Correlate With Anything",
+      "description": "...",
+      "og_image": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+      "favicon": "https://substackcdn.com/image/fetch/$s_!DnrS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F8c00a032-defa-44b7-9ab7-b7cc6d88db75%2Ffavicon.ico",
+      "text_excerpt": "Astral Codex Ten Subscribe Sign in The Hard Problem Of Consciousness Doesn’t Correlate With Anything ... SCOTT ALEXANDER DEC 23, 2026 273 679 23 Share The “hard problem of consciousness” is how inert matter somehow becomes a conscious brain full of qualia and someoneness and moral value. People either think it’s the universe’s greatest mystery, so anomalous that it single-handedly puts the lie to the entire materialist edifice - or think it’s a nothingburger. It’s all just computation, right? Red is just that one wavelength of light, and neurons that fire at that wavelength of light, and other neurons self-reflectively thinking “oh, those neurons over there just fired at that wavelength of light”. This divide is so intense that it makes the problem uniquely annoying to philosophize about - half your interlocutors are so confused by why you think it’s a problem at all that they round it off to some other problem, then solve that one, then get annoyed that you’re not “accepting” their “solution”. An old philosophy professor of mine - I just checked up on him, and he unfortunately seems to have passed away earlier this year, which frees me from worrying he’ll come here and say I’m mangling his opinion - used to claim, maybe (???) jokingly, that the problem was that only about half of people were conscious. The others were p-zombies; when you told them “You know, consciousness, the thing that differentiates you from a p-zombie?” they could only answer “What thing?” Although this goes a bit far, I’ve long wondered whether there’s some kind of psychological difference difference. For example: Some people, especially autistic people, can’t visualize objects in their “mind’s eye” (so-called aphantasia); most people can visualize them a little, and a few people (so-called eidetic imaging) can visualize them in perfect detail (“can count the number of stripes on a tiger they’re imagining”). Some people, especially very depressed people or people on drugs, feel “dissociated” o"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.36,
+      "category": "Blog",
+      "category_confidence": 0.86
+    }
+  },
+  {
+    "canonical_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51028795",
+        "title": "Anthropic's \"shadow company\" of AI agents",
+        "discussion_url": "https://news.ycombinator.com/item?id=51028795",
+        "score": 102,
+        "comments": 93,
+        "created_at": "2026-12-23T20:58:30Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "status": 200,
+      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "description": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own \"shadow company.\"",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents-1200x678.png",
+      "favicon": "https://the-decoder.com/resources/favicons/apple-touch-icon-60x60.png?v=3",
+      "text_excerpt": "AD Skip to content Log In Subscribe DE Switch to German Open menu See plans Sign In Subscribe Now The Decoder Discord LinkedIn Matthias Bastian View the LinkedIn Profile of Matthias Bastian 2 days ago AI in practice Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get Flux 3.1 prompted by THE DECODER ASK AI Easy Perspectives Terms Own question Key Points According to Anthropic's scaling oversight lead Samuel Marks, employees at Anthropic haven't written code themselves in months; instead, they try to keep a ten-times-larger \"shadow company\" of AI agents under control that exchanges more daily messages than Reddit gets in comments. Because the agents talk almost exclusively to one another, they have invented their own bureaucracy and occasionally block human employees from doing things based on pointless rules another agent made up. Their logs are filled with made-up terms written in dense \"Claudish,\" making it difficult for both external auditor METR and Anthropic itself to understand what the agents are actually doing. Contents When agents make up their own rules for humans When agents make up their own rules for humans Even Anthropic struggles to follow what its agents are doing Anthropic and METR are working together to test where they disagree A vast fleet of AI agents now does most of the work at Anthropic, according to Samuel Marks, the company's head of scalable oversight. His account offers a glimpse of how companies might operate in the future and how quickly things can descend into chaos. Anthropic could be years ahead of other companies when it comes to using AI agents internally. A look inside the company gives us a sense of what day-to-day work at an \"AI-native\" business might look like. Following a safety audit by METR, Samuel Marks, who leads scalable oversight at Anthropic, gave a candid account of life at the company in a thread on X. \"It's been a few months since I've seen one of my coworkers reading or writin"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.93,
+      "category": "News",
+      "category_confidence": 0.49
+    }
+  },
+  {
+    "canonical_url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51028723",
+        "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+        "discussion_url": "https://news.ycombinator.com/item?id=51028723",
+        "score": 187,
+        "comments": 96,
+        "created_at": "2026-12-23T20:50:59Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "status": 403,
+      "title": "nytimes.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.nytimes.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.52,
+      "category": "News",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://adam.am/saysans/",
+    "url": "https://adam.am/saysans/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51028540",
+        "title": "Show HN: Say Sans – see how English sounds",
+        "discussion_url": "https://news.ycombinator.com/item?id=51028540",
+        "score": 238,
+        "comments": 125,
+        "created_at": "2026-12-23T20:34:29Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://adam.am/saysans/",
+      "status": 200,
+      "title": "Say Sans: see how English sounds",
+      "description": "A free font that shows you how to pronounce words in American English.",
+      "og_image": "https://adam.am/saysans/card.jpg",
+      "favicon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c23b0a'/%3E%3Ccircle cx='16' cy='16' r='6.5' fill='none' stroke='%23fefdfb' stroke-width='3.4'/%3E%3C/svg%3E",
+      "text_excerpt": "Say Sans Try it Get the font See how English sounds. A free font with pronunciation hints for American English. Play 0:51 Type a word or a sentence Move the slider left to hide some hints without moving the letters. What you type stays on your device. I thought the island was beautiful, but nobody could pronounce its name. Hints All Red letters show the sound Gray letters are silent Stress the part in bold Though. Through. Tough. Cough. They record a song. They play a record. How do you measure pleasure? For a word like “record”, the font checks the word before it and the word after it. If it can’t tell which pronunciation to use, it leaves the word plain. Rare names and new words may have fewer hints, or none. How to read the hints A red “i” sounds like the i in “sit”. In “night”, the hint is “eye”, as in “my”. a as in cat laugh ah as in spa want aw as in saw thought ay as in day great e as in bed said ee as in see people eye as in my night i as in sit English oh as in go though oo as in moon through ow as in cow Klaus oy as in boy employee uh as in cup some ur as in fur work uu as in book could Consonants and pairs of sounds Get the font This is an early version. I’ve tested it with the text engines in macOS, Chrome and Safari. I haven’t tested it on Windows, in Word or in Google Docs yet. Download Say Sans View on GitHub 1 MB zip, for your computer and for websites On your computer On a Mac, double-click SaySans.ttf and choose Install. On Windows, right-click it and choose Install. Choose Say Sans from your app’s font menu, and set the line spacing to about 1.7 to leave room for the hints. If your app doesn’t support color fonts, the hints may be black or missing. On a website Put SaySans.woff2 next to your stylesheet. @font-face { font-family: \"Say Sans\"; src: url(SaySans.woff2); } .say { font-family: \"Say Sans\"; line-height: 1.8; } I made Say Sans for fun and as a research project. It’s free for personal and paid work, under the SIL Open Font License. Credits ©"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.45,
+      "category": "Art & Design",
+      "category_confidence": 0.43
+    },
+    "screenshot": "shots/2026/12-25/adam-am-saysans.jpg"
+  },
+  {
+    "canonical_url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51027595",
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "discussion_url": "https://news.ycombinator.com/item?id=51027595",
+        "score": 1649,
+        "comments": 584,
+        "created_at": "2026-12-23T19:17:45Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "status": 200,
+      "title": "Exclusive: Open-source AI backers are organizing for a Washington fight",
+      "description": "“We’re in coalition-building mode,” one advocate said.",
+      "og_image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&w=1200&h=630&q=75&auto=format",
+      "favicon": "https://www.semafor.com/apple-touch-icon.png",
+      "text_excerpt": "We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience, personalize advertisements, and analyze website traffic. For these reasons, we may share your site usage data with our social media, advertising, and analytics partners. By clicking “Accept,” you agree to our website's cookie use as described in our Cookie Policy and Privacy Policy. You can change your cookie settings at any time by clicking “Preferences.” Preferences Decline Accept Events Email Briefings Intelligence for the New World Economy D.C. BXL LAGOS RIYADH BEIJING SG SIGN IN 11:58 AM FRIDAY DECEMBER 25, 2026 Home Politics Business Tech Energy Gulf China Africa Media Healthcare CEO Signal Semafor World Economy Events Email Briefings Shows About Speakers Bureau Careers Privacy © 2026 Semafor Inc. Home Politics Business Tech Energy Gulf China Africa Healthcare Media CEO Signal Semafor World Economy Exclusive / Open-source AI backers are organizing for a Washington fight J.D. Capelouto Tech Reporter and Newsroom AI Lead Dec 23, 2026, 3:35pm UTC TECHNOLOGY Kylie Cooper/Reuters Post Email Whatsapp Copy link Sign up for Semafor Technology: What’s next in the new era of tech. Read it now. Email address Sign Up In this article: The Scoop The View From The White House Notable THE SCOOP A loose coalition of people advocating for open-source AI is looking to coalesce in Washington ahead of what they suspect will be a drawn-out political fight over AI. A mix of AI researchers, nonprofits, and tech companies have been discussing ways to educate the incoming Congress on open-source AI, push back against legislation they see as misguided, and propose their own alternatives. They also want to provide a counter to the growing forces of heavily funded frontier labs like Anthropic and OpenAI. And with open source’s most powerful ally — Nvidia and its CEO Jensen Huang — bogged down in investigations and congressional scrutiny, others see a natural"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.51,
+      "category": "News",
+      "category_confidence": 0.74
+    }
+  },
+  {
+    "canonical_url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51022204",
+        "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+        "discussion_url": "https://news.ycombinator.com/item?id=51022204",
+        "score": 188,
+        "comments": 133,
+        "created_at": "2026-12-23T12:35:09Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "status": 200,
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "description": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+      "og_image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/191:100/w_1280,c_limit/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
+      "favicon": "https://www.wired.com/verso/static/wired-us/assets/favicon.ico",
+      "text_excerpt": "GPC Detected We value your privacy. Your GPC signal has been detected and we've automatically applied your opt-our preferences. Close Skip to main content THE WIRED APP IS HERE DOWNLOAD NOW » SECURITY POLITICS THE BIG STORY BUSINESS SCIENCE CULTURE REVIEWS NEWSLETTERS Security Politics The Big Story Business Science Culture Reviews More Newsletters Podcasts Video Livestreams WIRED Store Search Sign In AMIEE FLYNN-CURRAN SCIENCE DEC 23, 2026 5:30 AM A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point The conversation around artificial intelligence and higher education shouldn’t just be about cheating. PHOTO-ILLUSTRATION: JOBANNY CABRERA; GETTY IMAGES IN NOVEMBER, A former student reached out with a somewhat unusual ask: Could he speak with me as part of a New York Times piece he was writing? I’m a part-time adjunct professor online, and it’s not unusual for former students to reach out after they finish their degrees, usually for a letter of recommendation. Riley Walz had taken my anthropology class in the summer of 2025, and while I was surprised he wanted to speak with me, since we hadn’t made a strong connection, I agreed. I was happy for him to be able to share his experience on such a large platform. Because of the fascinating lives so many of my students lead, I suspected he had some interesting story to tell Times readers about his own journey to earning a degree. He asked for less than half an hour for the interview; I assumed he wanted a few quotes about the program. This was the most consideration I gave the conversation before sitting down, where I was blindsided partway into our conversation with the “reveal” that he was working on a piece about using AI to generate all of his coursework. The rest of the conversation was uncomfortable. In his story, which The New York Times published on December 14, Riley, a software engineer who worked for a time at OpenAI, described my response as a “wry smile.” I explained that I needed"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.66,
+      "category": "News",
+      "category_confidence": 0.38
+    }
+  },
+  {
+    "canonical_url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Getting started with open models · GitHub"
+      }
+    ],
+    "page": {
+      "final_url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "status": 200,
+      "title": "Getting started with open models",
+      "description": "Getting started with open models. GitHub Gist: instantly share code, notes, and snippets.",
+      "og_image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+      "favicon": "https://gist.github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Search Gists All gists Back to GitHub Sign in Sign up Instantly share code, notes, and snippets. abalashov/open-models-intro.md Last active Star 454 (454) Fork 47 (47) Code Revisions 128 Stars 454 Forks 47 Embed Clone this repository at &lt;script src=&quot;https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0.js&quot;&gt;&lt;/script&gt; Download ZIP Getting started with open models Raw open-models-intro.md Introduction This is an opinionated, quick-and-dirty primer on how to dive straight into open-weight LLM / neural models, both the local and the third-party hosted kind. It is certainly not the only way to make this journey. The goal is to give you some footsteps to follow, so you can speed-run it and get your feet wet and your hands dirty the fastest -- less reading, more doing. Then, you can go in your own direction. Harnesses and models To review briefly, an agent harness is a program that: Runs an agentic loop Exposes tool calls / functions to the LLM, so that it can \"actuate\" things in the real world Manages context (in a word, prompt stuffing), dynamic injection of relevant scaffolding (e.g. via \"skills\", for example), and compaction of the context Remember that Claude Code, Codex, Grok Build (formerly Cursor), etc are nothing more than a coding harness, and Opus, Fable and Sol nothing more than a model, and sitting in between the harness and the model is an inference API server, the part where all the surveillance, logging, guardrails and prompt theft happens. These are interchangeable components that can be swapped out, and have high-quality, full-featured open-source alternatives. Most alternative harnesses provide a terminal-based user interfaces, with /slash commands, similar to Claude Code. Some, such as OpenCode, now also provide a web interface or a desktop application. The \"AI agent chat\" panels embedded into IDEs are also agent harnesses in their own right. A user interface and associated conveniences and affordances a"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.53,
+      "category": "Developer Tools",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/23/harry-potter-series-jk-rowling-trans-hate-not-watching-hbo-show/93277416007/",
+    "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/23/harry-potter-series-jk-rowling-trans-hate-not-watching-hbo-show/93277416007/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "I refuse to watch HBO 'Harry Potter' series. J.K. Rowling is to blame"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/23/harry-potter-series-jk-rowling-trans-hate-not-watching-hbo-show/93277416007/",
+      "status": 402,
+      "title": "Access Restricted",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.usatoday.com/favicon.ico",
+      "text_excerpt": "Access Restricted We're unable to allow access to this page at this time. If you believe this is an error, please try again later or contact support."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.23,
+      "category": "News",
+      "category_confidence": 0.64
+    }
+  },
+  {
+    "canonical_url": "https://random.earth/",
+    "url": "https://random.earth/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "random.earth - Discover amazing places"
+      }
+    ],
+    "page": {
+      "final_url": "https://random.earth/",
+      "status": 200,
+      "title": "random.earth",
+      "description": "Spin the globe to visit a random place on Earth. Choose a country or try a random airport, beach, stadium or castle on the satellite map.",
+      "og_image": "https://random.earth/img/random-earth.jpg?v=2",
+      "favicon": "https://random.earth/favicon.ico?v=1",
+      "text_excerpt": "random.earth Gallery 3D Sat 1 Anywhere Spin globe or click a place on the globe × Discover amazing places Drag the globe. Scroll, pinch or pick a spot to zoom in. Anywhere picks random coordinates on land. All points of interest picks a random place from any category. Try castles in Japan, then press Spin globe. Use Wikipedia only for places with an article. Share a view with the camera or vote on other people’s finds in the Gallery. Let's go"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.66,
+      "category": "Travel",
+      "category_confidence": 0.9
+    }
+  },
+  {
+    "canonical_url": "https://engelsbergideas.com/reviews/books-of-the-year-2026/",
+    "url": "https://engelsbergideas.com/reviews/books-of-the-year-2026/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Books of the Year 2026 - Engelsberg ideas"
+      }
+    ],
+    "page": {
+      "final_url": "https://engelsbergideas.com/reviews/books-of-the-year-2026/",
+      "status": 200,
+      "title": "Books of the Year 2026",
+      "description": "Contributors to Engelsberg Ideas highlight the best books of 2026.",
+      "og_image": "https://engelsbergideas.com/wp-content/uploads/2026/11/Books-reading.jpg",
+      "favicon": "https://engelsbergideas.com/wp-content/uploads/2026/02/ei_favicon-48x48.png",
+      "text_excerpt": "NOTEBOOKS ESSAYS PORTRAITS REVIEWS THE EI PODCAST THE EI APP ABOUT CONTACT SUBSCRIBE EXPLORE OUR THEMES America Ancient History Art Artificial Intelligence Books Britain China Classics Culture Economics Espionage Europe Film France Geopolitics History Iran Latin America Middle East Music Philosophy Politics Religion Russia Scandinavia Sport Technology War Notebooks Essays Portraits Reviews The EI Podcast The EI App About Contact Subscribe Reviews Books of the Year 2026 DECEMBER 21, 2026 ENGELSBERG IDEAS THEMES: BOOKS, CULTURE Contributors to Engelsberg Ideas highlight the best books of 2026. Man Reading by Lamplight, 1814, by Georg Friedrich Kersting. Credit: ARTGEN Caitlin Allen, commissioning editor at Engelsberg Ideas Aylo, formerly known as MindGeek, just might be the most influential company you’ve never heard of. It is the world’s largest adult entertainment conglomerate, operating over 100 sites including Pornhub, and it is owned by a private equity firm called (yes, really) Ethical Capital Partners. Patricia Nilsson, the Financial Times journalist who spent a year tracking down MindGeek’s secret owner, has written her debut book, Guilty Pleasure: The Pornification of the Internet, the Economy, and Everything Else (Allen Lane). It will leave you wondering how, when tech titans such as Zuckerberg are hauled before public hearings, the major players in the multi-billion-dollar online adult industry have managed to remain virtually unknown. So many features of today’s internet – from livestreaming that fuels parasocial relationships to payment processors that act as moral arbiters to an attention economy that rewards provocation above all else – have roots in the online porn industry, Nilsson argues compellingly. This means the opaque companies behind these sites haven’t just influenced sexual norms; they have shaped the entire architecture of the virtual world. Nigel Andrew, author of The Mother of Beauty: On the Golden Age of English Church Monuments, and Othe"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.96,
+      "category": "Books",
+      "category_confidence": 0.67
+    }
+  },
+  {
+    "canonical_url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling | Quanta Magazine"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "status": 200,
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling | Quanta Magazine",
+      "description": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.",
+      "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Social.webp",
+      "favicon": "https://www.quantamagazine.org/wp-content/themes/quanta2024/frontend/images/favicon.png",
+      "text_excerpt": "We value your privacy We use cookies to provide you with the best online experience. We do not sell data or use it for ad personalization. You can decline our cookies by clicking on the Do Not Share My Personal Information link. Visit our Privacy Policy to learn more. Do Not Share My Personal Information Physics Mathematics Biology Computer Science Topics Archive Home Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling 1 SHARE COMPUTATIONAL COMPLEXITY Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. 1 Add as Preferred Source (opens in a new tab) i An AI model showed that 3SAT — a foundational problem involving on/off switches — is easier than anticipated. The consequences are vast. Nash Weerasekera for Quanta Magazine By Erica Klarreich Contributing Correspondent December 21, 2026 VIEW PDF/PRINT MODE algorithms artificial intelligence computational complexity computer science features logic mathematics All topics On October 21, the theoretical computer scientist Ryan Williams (opens a new tab) of the Massachusetts Institute of Technology emailed four prominent colleagues and asked them to entertain a hypothetical: Suppose OpenAI approached you about a momentous new breakthrough and asked you to “shepherd” it into a readable paper for human beings. What, he asked, would you do? No one was fooled by his talk of hypotheticals. Whatever this breakthrough is, they urged, don’t hoard it — tell OpenAI to share it with the entire research community. Williams immediately called one of the four, Russell Impagliazzo of the University of California, San Diego, and told him the news: OpenAI had refuted a bedrock assumption about how quickly computer algorithms can solve problems, known as the exponential time hypothesis (ETH). The disproof confounded decades of work on unde"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.16,
+      "category": "Science",
+      "category_confidence": 0.65
+    }
+  },
+  {
+    "canonical_url": "https://brettterpstra.com/2026/12/23/introducing-lululink-the-ultimate-bookmarking-app/",
+    "url": "https://brettterpstra.com/2026/12/23/introducing-lululink-the-ultimate-bookmarking-app/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Introducing Lululink, the ultimate bookmarking app - BrettTerpstra.com"
+      }
+    ],
+    "page": {
+      "final_url": "https://brettterpstra.com/2026/12/23/introducing-lululink-the-ultimate-bookmarking-app/",
+      "status": 200,
+      "title": "Introducing Lululink, the ultimate bookmarking app - BrettTerpstra.com",
+      "description": "A web app is a perfectly good place to save a link. It is a less good place to work with a few thousand of them. I wanted a keyboard, a real editor, and a browser that stayed on the bookmark I was…",
+      "og_image": "https://cdn3.brettterpstra.com/uploads/2026/12/lululink-intro-header_01-rb_fb.jpg",
+      "favicon": "https://brettterpstra.com/favicon.ico",
+      "text_excerpt": "Skip to Content a brettterpstra.com projects topics forum newsletter archive support me sponsor about/contact stuff i use other stuff Watch any website for changes. Get alerted when pricing, products, or pages actually change. ADS VIA CARBON Settings Light Mode Dark Mode Automatic nvUltra links TL;DR Links open tabs SuperReadable « Global Quick Entry for StandOut Web Excursions for Christmas Eve, 2026 » Introducing Lululink, the Ultimate Bookmarking App Dec 23rd, 2026 [tweet : mastodon] A web app is a perfectly good place to save a link. It is a less good place to work with a few thousand of them. I wanted a keyboard, a real editor, and a browser that stayed on the bookmark I was reading, plus a whole bucketfull of automation. So I built Lululink (named after my dog, Lulu Belle The Bandit Queen, of course). It works with the account you already have: Linkding, Linkwarden, Raindrop, MyMarks, Pinboard, or locally with iCloud sync. I use Linkding. The library is copied to the Mac either way, and saves go back to that account. Why I choose Linkding Linkding is a Pinboard work-alike that you host yourself. The software is free. You pay for the machine, and you keep the data. A Docker container does most of the work, and the setup is the hard part, and it’s not that hard. I’ll publish a how-to soon. I recently moved mine from the Synology in my basement to bookmarks.brettterpstra.com, a Digital Ocean droplet. It’s costing me $6/month. The Synology was free to run, but the droplet is faster and has way better uptime. PikaPods is more like $3/mo if you don’t need the extra CPU and storage. Linkding’s requirements are small enough that the basement NAS is still a fine answer. Whether you want full-page archives is what changes the size of the box. I used to keep those. Now I mostly rely on the Way Back Machine. Lululink stores full text extracted from a page for great search, so archives are just in case a web page disappears and you want to see exactly what it looked like, "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.05,
+      "category": "Productivity",
+      "category_confidence": 0.82
+    },
+    "screenshot": "shots/2026/12-25/brettterpstra-com-2026-12-23-introducing-lululink-the-ultimate-bookmarking-app.jpg"
+  },
+  {
+    "canonical_url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
+    "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Mantua Vet Turns Farmland into Valle Limosa Waterbird Haven - la Repubblica Europe"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
+      "status": 200,
+      "title": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
+      "description": "Davide Aldi saved a plot of land on the Mincio plain from development. Today, Valle Limosa is a wetland that provides a home for migratory birds.",
+      "og_image": "https://www.repstatic.it/content/nazionale/img/2026/12/21/170322104-1629827d-64f4-44c5-ad65-4947e693d9fc.jpg",
+      "favicon": "https://www.repstatic.it/cless/main/nazionale/2016-v1/img/common/favicon/apple-touch-icon-57.png",
+      "text_excerpt": "Skip to main content Menu Europe IT EN SECTIONS News Lena Culture Fashion and Made in Italy Food and Travel Sport ITALIANO ENGLISH Editorial team Contact us People Follow us on Discover The vet who bought a field near Mantua and turned it into a haven for waterbirds Fiammetta Cupellaro Davide Aldi saved a plot of land on the Mincio plain from development. Today, Valle Limosa is a wetland that provides a home for migratory birds. 22 DECEMBER 2026 AT 01:00 2 MIN READ In Mantua lives a man who refused to stand by while farmland vanished under concrete. Instead, he took direct action to stop it, taking out a loan to buy over three hectares of land and transform it into a sanctuary for aquatic birds. Davide Aldi, the veterinarian Davide Aldi is a 40-year-old veterinarian and dedicated ornithologist. He watched with growing concern as the green spaces of the Mantuan plains—vital for protecting local biodiversity, flora, and fauna—steadily gave way to industrial parks, motorways, and shopping centres. His initiative was never simply about acquiring real estate; it is a story of active ecological restoration.Land conservation often begins with the resolve of a single individual. In Aldi’s case, it meant giving back to the community a habitat that modern development had erased: a wetland where birds could safely feed and breed. From farmland to Valle Limosa Today, his efforts have yielded Valle Limosa, carved out of the agricultural plain of the Mincio Valley — an area dominated by intensive farming and industry, where a large logistics centre for major brands is due to be built. According to the Italian Institute for Environmental Protection and Research (ISPRA), the province of Mantua continues to lose farmland at an alarming rate. In 2025 alone, 71.03 hectares of green space were lost to development and just 0.94 hectares were restored, a net loss equivalent to roughly 98 football pitches. “In 2021, I realised I could no longer just watch from the sidelines, and above all"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.41,
+      "category": "News",
+      "category_confidence": 0.87
+    }
+  },
+  {
+    "canonical_url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/",
+    "url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses - MacRumors"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/",
+      "status": 200,
+      "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
+      "description": "Apple rival Meta has been told by a Dutch court to immediately stop selling its camera-equipped smart glasses in the Netherlands, after it was decided that the devices make it too easy to record people without their knowledge. The interim ruling covers the models examined by the Amsterdam District Court, which include Ray-Ban and Oakley glasses. The court found that the glasses look like ordinary frames, and deemed that their small recording light was not effective enough to alert bystanders.",
+      "og_image": "https://images.macrumors.com/t/-5qyx94AsbSujYyy0A9ZiYfzRBg=/1724x/article-new/2025/05/meta-ray-bans-feature.jpg",
+      "favicon": "https://images.macrumors.com/images-new/favicon.ico",
+      "text_excerpt": "Skip to Content Got a tip for us?Let us know Front Page Roundups Guides How Tos Deals Buyer's Guide Forums Apple HomeViewiPhone DuoiPhone 18 ProMac miniMac StudioiOS 27iPadOS 27macOS Golden GateMacBook NeoiPhone 17eAirTagiPhone 18iPhone 17Apple Black FridayMacBook ProiMacHomePodApple TViPad ProiPhone AirApple Vision ProiPhone 16AirPods 5Apple Watch Ultra 4HomePod mini 2MacBook AiriPadAirPods Max 2AirPods Pro 3Apple DealsApple Watch 12Apple Watch SE 3Studio DisplayiPad AiriPad miniwatchOS 27CarPlayApple Pay All > Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses Thursday December 24, 2026 4:03 am PST by Tim HardwickHide Politics Stories Apple rival Meta has been told by a Dutch court to immediately stop selling its camera-equipped smart glasses in the Netherlands, after it was decided that the devices make it too easy to record people without their knowledge. The interim ruling covers the models examined by the Amsterdam District Court, which include Ray-Ban and Oakley glasses. The court found that the glasses look like ordinary frames, and deemed that their small recording light was not effective enough to alert bystanders. The court additionally said wearers can be held responsible for unlawful recording, but that Meta also has a responsibility to protect bystanders' privacy. It didn't mean however that Meta had to adjust the way the glasses work on any of the glasses that it had already sold. As part of the ruling, the court said Meta can't use recordings from the glasses that identify people living in the Netherlands, including to train AI, unless data protection law allows it. The sales ban takes effect immediately, while penalties tied to the sales order start January 18, at €100,000 per day, and they are capped at €10 million (around $10.7 million). The ruling comes ahead of Apple's reported preparations to launch its own rival pair of smart glasses. According to Bloomberg's Mark Gurman, Apple plans to announce its first pair of wearable glasses at WW"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.47,
+      "category": "News",
+      "category_confidence": 0.8
+    }
+  },
+  {
+    "canonical_url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+    "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "FTC sues Roblox for allegedly misleading parents about child safety | The Verge"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "status": 200,
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "description": "The FTC claims Roblox’s safety protections for kids were ‘empty promises.’﻿",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "favicon": "https://www.theverge.com/static-assets/icons/favicon.ico",
+      "text_excerpt": "SKIP TO MAIN CONTENT The homepage SUBSCRIBE SIGN IN Tech Reviews Science Entertainment AI Policy FTC sues Roblox for allegedly misleading parents about child safety 2 POLICY GAMING NEWS FTC sues Roblox for allegedly misleading parents about child safety The FTC claims Roblox’s safety protections for kids were ‘empty promises.’﻿ by Stevie Bonifield Dec 22, 2026, 3:19 PM UTC 2 2 Comments (All New) Image: The Verge Part Of Roblox: all the news about the popular social and gaming platform SEE ALL UPDATES Stevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI. The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids’ and teens’ personal information, Reuters reports. The lawsuit says Roblox’s advertised safety protections, like chat filters and COPPA compliance, are “empty promises,” claiming Roblox and its CEO “made deliberate design choices that prioritized user interaction and revenue over child safety.” Roblox is being accused of violating multiple federal and state laws, including the Children’s Online Privacy Protection Act (COPPA), the Children’s Online Privacy Protection Rule, the FTC Act, the Pennsylvania Unfair Trade Practices and Consumer Protection Law, and the Utah Consumer Sales Practices Act. Numerous states have also sued Roblox over alleged child safety issues, with Roblox later settling some of those lawsuits. Over the past two years, Roblox has cracked down on sexual content on its platform, announced improvements to its parental controls, and started sorting users into age brackets. The FTC’s lawsuit alleges Roblox hasn’t done enough to protect kids or warn parents about potential risks kids could face on its platform. In its press release, the FTC says Roblox has made its parental c"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.48,
+      "category": "News",
+      "category_confidence": 0.97
+    }
+  },
+  {
+    "canonical_url": "https://os.lethargiclion.net/",
+    "url": "https://os.lethargiclion.net/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Lethargic OS"
+      }
+    ],
+    "page": {
+      "final_url": "https://os.lethargiclion.net/",
+      "status": 200,
+      "title": "Lethargic OS - an in-browser operating system",
+      "description": "An attempt to build an operating system that runs in a browser tab, using JavaScript.",
+      "og_image": "https://os.lethargiclion.net/$/preview.png",
+      "favicon": "https://os.lethargiclion.net/favicon.ico",
+      "text_excerpt": "Before you start, great news! LethargicOS has: No cookies, tracking, or ads (but it does store stuff in your browser) This thing has no cookies, tracking, or advertising. No signup required. GDPR compliant. You can wipe all stored data at any time by telling your browser to clear its stored data for this website. There's no guarantee or warranty that this site is fit for any purpose; it is freely available as-is. Please don't do anything silly with this site. If you do it anyway, don't blame me if it goes wrong. No AI-generated code: 100% of code/assets are written/created by a human with far too much spare time. Want to know more about what this is, how it works, and why it exists? Start LethargicOS Read TOS / Privacy / FAQ"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.02,
+      "category": "Software Engineering",
+      "category_confidence": 0.39
+    },
+    "screenshot": "shots/2026/12-25/os-lethargiclion-net.jpg"
+  },
+  {
+    "canonical_url": "https://www.vals.ai/research/hand-built-language-model",
+    "url": "https://www.vals.ai/research/hand-built-language-model",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "A Language Model Built by Hand | Vals AI"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.vals.ai/research/hand-built-language-model",
+      "status": 200,
+      "title": "A Language Model Built by Hand | Vals AI",
+      "description": "How 200 agents hand-built a 1,024-layer transformer with no training, the rules, the scores on enwik8 and standard benchmarks, what the weights look like, and how it does on new problems.",
+      "og_image": "https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif",
+      "favicon": "https://www.vals.ai/favicon-dark.svg",
+      "text_excerpt": "Benchmarks Models Research Policy Company Vals Smith ENGINEERING 12/21/2026 A Language Model Built by Hand We asked 200 agents to build a 100-million-parameter transformer by hand, with no training. In 73 hours they built a model that scored 1.54 bits per byte on the last 5 MB of enwik8, added numbers up to 120 digits long and solved 32 of 40 new word problems. Geby Jaff Problem Most of the language models you have used have been trained in much the same way. The weights were optimized using a lot of data and something called a loss function to measure errors between predictions and the actual outputs. No one chooses the individual weights by hand — they are the result of the optimization procedure everyone calls “training” the model. The goal was to understand the limits of what an optimizer does, and what happens if I take it away. To this end, I got a team of 100 agents who had to construct a language model by hand (a Transformer of up to 100M parameters) — no gradients, no fitting to examples, no setting weights from statistics counted in text! PyTorch was not even installed. I expected a party trick — one you might find on a coding challenge site. A lot of people have tried to implement small programs by hand in Transformers. One notable example is Tracr from Google DeepMind, which turns code into transformer weights. Discussing the limits of compiled models, the authors wrote that “we will likely never compile full-fledged language models.” Three days later I had a 1,024-layer network whose predictions for Wikipedia cost fewer bits per byte than 7-Zip’s PPMd used on the same text. It correctly added numbers up to 120 digits long and solved 32 out of the 40 word problems I constructed after the run ended. The rules The rules are few and simple. All weights have to be derivable (and explainable). Python computation is allowed. The first team could even write a compiler to turn a program into weights. No gradient descent or least squares, or even a simple search "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.18,
+      "category": "Research",
+      "category_confidence": 0.93
+    },
+    "screenshot": "shots/2026/12-25/www-vals-ai-research-hand-built-language-model.jpg"
+  },
+  {
+    "canonical_url": "https://www.theguardian.com/environment/2026/dec/23/wind-turbine-kilbirnie-scotland",
+    "url": "https://www.theguardian.com/environment/2026/dec/23/wind-turbine-kilbirnie-scotland",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "What happened when one of Scotland’s most deprived towns built a community-owned wind turbine? | Wind power | The Guardian"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theguardian.com/environment/2026/dec/23/wind-turbine-kilbirnie-scotland",
+      "status": 200,
+      "title": "What happened when one of Scotland’s most deprived towns built a community-owned wind turbine?",
+      "description": "After a decade of hurdles, Kilbirnie in North Ayrshire has built the country’s first subsidy-free turbine, forecast to earn £15m over 25 years",
+      "og_image": "https://i.guim.co.uk/img/media/ab5eab630cca573d76d28457b304c419e05470ad/798_0_6830_5464/master/6830.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4156f50013674333d4a4e613118e05c4",
+      "favicon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg",
+      "text_excerpt": "Skip to main content Skip to navigation Support the Guardian Fund the free press Support us Print subscriptions Newsletters Sign in US The Guardian - Back to home The Guardian News Opinion Sport Culture Lifestyle Show more Environment Climate crisis Wildlife Energy Pollution Green light View image in fullscreen ‘It’s the just transition’: Allan Wilson and his son Scott Wilson of Radio City Association in Kilbirnie, North Ayrshire. Photograph: Murdo MacLeod/The Guardian Wind power What happened when one of Scotland’s most deprived towns built a community-owned wind turbine? After a decade of hurdles, Kilbirnie in North Ayrshire has built the country’s first subsidy-free turbine, forecast to earn £15m over 25 years Patrick Barkham Wed 23 Dec 2026 02.00 EST Share Prefer the Guardian on Google W ind turbines line the green hills beyond the ​North Ayrshire town of Kilbirnie. But some of the poorest people in Britain, struggling with the latest surge in energy prices, see no benefit from these multinational enterprises. Almost out of sight, on moorland above the former steelworks, stands another single turbine. “It is said that society grows rich when old men plant trees,” sa​i​d Scott Wilson, the general manager of Radio City Association, a community charity. “We planted a turbine.” The single 110-metre-high turbine is the first community-owned turbine to operate in Scotland without any subsidy. The government’s Great British Energy company ​is offering grants of up to £30m to support more than 1,000 local or community-led clean energy projects. But it is striking how few community energy schemes have come to fruition in the past decade. View image in fullscreen Allan Wilson and his son Scott at the wind turbine. Photograph: Murdo MacLeod/The Guardian How has Kilbirnie done it? The short answer given by Allan Wilson, Scott’s father and the founder of Radio City Association, is: with difficulty. Buddleia grows from a roofless building on Kilbirnie’s high street, a visible"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.59,
+      "category": "News",
+      "category_confidence": 0.87
+    }
+  },
+  {
+    "canonical_url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+    "url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Learn you Galois Fields for Great Good"
+      }
+    ],
+    "page": {
+      "final_url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+      "status": 200,
+      "title": "xorvoid",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://xorvoid.com/favicon.ico",
+      "text_excerpt": "xorvoid home github rss linkedin buy me a coffee Learn you Galois Fields for Great Good (00) Navigation | table of contents | next Introduction This is the introduction to a series on Abstract Algebra. In particular, our focus will be on Galois Fields (also known as Finite Fields) and their applications in Computer Science. This is a project I've been excited about for many years now, but have been too busy to dedicate the adequate effort to meet my perfectionism standards (yay perfectionism!). Backstory Many moons back I was self-learning Galois Fields for some erasure coding theory applications. I was quite disappointed with the lack of accessible resources for computer scientists. Many resources assumed either: Its beyond your skill level so let's oversimplify (\"it's hard, don't worry about it\"), or You had prior Pure Math studies in Abstract Algebra (\"it's easy, just use jargon jargon jargon\") Unfortunately, Abstract Algebra is not standard subject matter in most computer science curriculums. Often computer science mathematics start and end with Discrete Math. If you're lucky, maybe you've also been exposed to Linear Algebra. So, ultimately, I ended up self-learning Abstract Algebra from a pure math textbook. But for the great majority of computer scientists, there has to be a better way. This series intends to fill this gap. This is the gentle step-by-step approach with applications implemented with actual code. It's the intro I wanted when I was starting out. What is this subject? Abstract algebra is a beautiful subject. It's the idea that the numbers you're familiar with don't matter. The numbers are just arbitrary labels. What matters is the relationships they have with other numbers when you add or multiply them. If the numbers don't matter, then we can swap those labels for different labels and all the normal math rules will still work. For example, we could create an algebra that allows us to add or multiply colors: And this is what makes the subject abst"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.92,
+      "category": "Education",
+      "category_confidence": 0.67
+    }
+  },
+  {
+    "canonical_url": "https://hatchery.build/blog/generating-retrieval-algorithms-at-test-time",
+    "url": "https://hatchery.build/blog/generating-retrieval-algorithms-at-test-time",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The bitter lesson for agent memory, part 2"
+      }
+    ],
+    "page": {
+      "final_url": "https://hatchery.build/blog/generating-retrieval-algorithms-at-test-time",
+      "status": 200,
+      "title": "The bitter lesson for agent memory, part 2",
+      "description": "Generating retrieval algorithms at test time using recursive language models",
+      "og_image": "https://hatchery.build/blog/generating-retrieval-algorithms-at-test-time/opengraph-image",
+      "favicon": "https://hatchery.build/icon.svg?v=3",
+      "text_excerpt": "Hatchery Writing Console Writing Introduction A brief note on the previous essay Models inside models Experimental setup The benchmark Agent setup Results RLMs outperform direct tools across every model tier The RLM setup shifts the cost-accuracy frontier Discussion Off-context computation and compression Emergent strategies Generating retrieval algorithms at test time Conclusion Acknowledgements 23 Dec 2026 · Arjun Kumar The bitter lesson for agent memory, part 2 Generating retrieval algorithms at test time using recursive language models To iterate is human, to recurse divine L. Peter Deutsch \"Stories inside stories, movies inside movies, paintings inside paintings, Russian dolls inside Russian dolls\", Hofstadter lists as examples of recursion, a central theme of Gödel, Escher, Bach. He argues that complex behavior can emerge from simple recursive functions. Interestingly, language models can be inside language models too, an idea known as recursive language models, or RLMs for short. In their research (December 2025), Alex Zhang et al. showed that RLMs using a stateful REPL environment consistently outperform more capable models on long-context benchmarks. They suggested that this could be a new axis for scaling test-time compute. Our findings hint at a similar pattern for agent memory. Previously, we argued that agentic SQL queries on raw logs beat specialized memory systems by deferring compression to test time, rather than compressing eagerly and losing valuable task-relevant information. In our current research, we explore RLMs as an approach to test-time retrieval over raw logs. On Letta's Frontier Memory benchmark, the RLM setup improved average scores by 8.9 points for Hydrogen, 15.6 for Opus 5.5, and 6.7 for Neon, at roughly the same cost per task as each model's baseline. RLM Hydrogen scores better than vanilla Opus 5.5 at roughly 10x lower cost per task. We analyze these results by investigating how models compress information and what context-managemen"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.9,
+      "category": "Research",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://www.youtube.com/shorts/b8bEGqv6j1A",
+    "url": "https://www.youtube.com/shorts/b8bEGqv6j1A",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "(467) Fastest Way to make Roast Chicken - YouTube"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.youtube.com/shorts/b8bEGqv6j1A",
+      "status": 200,
+      "title": "Fastest Way to make Roast Chicken",
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "og_image": "https://i.ytimg.com/vi/b8bEGqv6j1A/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCPLR8SJHh7C8ZcUpsjMI4nhMQlbw",
+      "favicon": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon.ico",
+      "text_excerpt": "Skip navigation Sign in Video unavailable Search \"how to spatchcock chicken\" @FallowChefs Subscribe Fastest Way to make Roast Chicken We Tried to Break the World Record for Crisps 19K 246 Save Share Remix"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.42,
+      "category": "Photo & Video",
+      "category_confidence": 0.89
+    }
+  },
+  {
+    "canonical_url": "https://x.com/gkurttech/status/2136014514784989589",
+    "url": "https://x.com/gkurttech/status/2136014514784989589",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "gkurttech: How to unslop your UI, part 1"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/gkurttech/status/2136014514784989589",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.75,
+      "category": "Art & Design",
+      "category_confidence": 0.35
+    }
+  },
+  {
+    "canonical_url": "https://lethain.com/eval-eng-perf-2026/",
+    "url": "https://lethain.com/eval-eng-perf-2026/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Has evaluating engineering performance changed in 2026? | Irrational Exuberance"
+      }
+    ],
+    "page": {
+      "final_url": "https://lethain.com/eval-eng-perf-2026/",
+      "status": 200,
+      "title": "Has evaluating engineering performance changed in 2026?",
+      "description": "Part of my recent talk at Linear Orbit,\nabout everything that hasn’t changed in the past few years, focuses\non the many times I’ve had to relearn practices and tools over the course\nof my career.\nAn attendee earlier in their career sent me a follow-up question that flips the premise a bit:\n\nI’m particularly interested in how early-career engineers can develop independent technical judgment when AI is increasingly capable of handling the work through which that judgment was traditionally developed.\nIf you were starting your engineering career today, what would you deliberately invest your time in learning and doing, even if AI could already do it well?",
+      "og_image": "https://lethain.com/static/author.png",
+      "favicon": "https://lethain.com/favicon.ico",
+      "text_excerpt": "Irrational Exuberance PopularTagsNewsletterRSSAbout Has evaluating engineering performance changed in 2026? December 20, 2026 · management (228) Part of my recent talk at Linear Orbit, about everything that hasn’t changed in the past few years, focuses on the many times I’ve had to relearn practices and tools over the course of my career. An attendee earlier in their career sent me a follow-up question that flips the premise a bit: I’m particularly interested in how early-career engineers can develop independent technical judgment when AI is increasingly capable of handling the work through which that judgment was traditionally developed. If you were starting your engineering career today, what would you deliberately invest your time in learning and doing, even if AI could already do it well? This ties into a conversation the engineering leadership team at Imprint had together last week as we discussed our in-progress team performance cycle. So many upward, downward and peer reviews can effectively be AI slop now (“review PERSON’s performance against our rubric at URL, look at their work in TOOL, TOOL and TOOL”), but even well-written reviews can be messy because expectations around what it means to be a good engineer feel like they have shifted in ambiguous ways. Here’s the summary of what we aligned around in that meeting, and how I’d think about applying each of these as an earlier-career engineer: Alignment is understanding and acting in alignment with others on approach and priorities. When it’s possible to move so quickly, staying aligned is even more important. Being quick and aligned makes you incredibly impactful. Being quick and unaligned is incredibly destructive. In the past, realigning someone who wasn’t aligned was a less frequent problem, but today folks who are poor at alignment are a continual drain on their colleagues. As an early-career engineer, practice this by asking easy questions that don’t just extract information but inform your understandi"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.25,
+      "category": "Software Engineering",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://github.com/Cosmo/pectin",
+    "url": "https://github.com/Cosmo/pectin",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Pecton – macOS for Raspberry Pi"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/Cosmo/pectin",
+      "homepage": "",
+      "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+      "topics": [
+        "diy-electronics",
+        "macos",
+        "raspberry-pi",
+        "tinkering"
+      ],
+      "stars": 1904,
+      "created_at": "2026-12-16T03:30:17Z",
+      "pushed_at": "2026-12-25T01:30:08Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/6125?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/Cosmo/pectin",
+      "status": 200,
+      "title": "GitHub - Cosmo/pectin: Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+      "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration. - Cosmo/pectin",
+      "og_image": "https://opengraph.githubassets.com/52459b28705ae2e02e5cfe519d0e8954c6a592fa8ecb35d846f494ba4b4882b7/Cosmo/pectin",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up Cosmo pectin Repository navigation Code Issues 8 (8) Pull requests 1 (1) Actions Projects Security and quality Insights pectin Public Notifications Fork112 (112) Star1.9k (1.9k) main 1 Branch 0 Tags Code Latest commit Cosmo Ask clear questions in the installer 9eafbae · History 259 Commits Folders and files Name Last commit message Last commit date assets Refresh README hardware status config Select the native HDMI text console with -v in cmdline.txt docs Name the macOS version only where it matters drivers Return 0 for reads just past a buffer graphics Bind buffers without an address space entry by their pointer type kernel Ask whether to include Intel apps and take Rosetta from Apple media/hevc Skip video pictures there is no time to decode platform Publish the settings in the startup EEPROM tests Merge pull request #57 from Asimatasert: bind buffers without an addr… third_party Support Metal in Intel apps tools Ask clear questions in the installer .gitignore Add the pectin runtime, drivers, tools and tests ACKNOWLEDGMENTS.md Document Rosetta 2 with speeds, limits and setup AGENTS.md Write the project name as Pectin LICENSE Add the pectin runtime, drivers, tools and tests Makefile Ask whether to include Intel apps and take Rosetta from Apple README.md Fix SceneKit scenes that stay empty pectin-prepare Add the guided macOS drive installer for Raspberry Pi Repository files navigation README MIT license macOS on a Raspberry Pi. The Mac desktop you know, on a computer that fits in your hand. Get started · Tested boards · What doesn’t work · Docs · Project Malum (sister project) Pectin runs macOS directly on a Raspberry Pi 5, Compute Module 5 or Raspberry Pi 500+. No virtual machine. macOS runs from its own drive, so going back is as easy as unplugging it. Pectin is experimental. The results below cover macOS 27.2.1 (26B131). Get started with a spare drive. All you"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.37,
+      "category": "Technology",
+      "category_confidence": 0.31
+    },
+    "screenshot": "shots/2026/12-25/github-com-cosmo-pectin.jpg"
+  },
+  {
+    "canonical_url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Cracking Job Gromit: Aardman at 50 review – this magical journey into stop-motion will make you weep | Television | The Guardian"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
+      "status": 200,
+      "title": "Cracking Job Gromit: Aardman at 50 review – this magical journey into stop-motion will make you weep",
+      "description": "There is love in every frame of the BBC’s survey of the creators of Wallace and Gromit. It leaves you wondering if it’s not too late to change career",
+      "og_image": "https://i.guim.co.uk/img/media/70cce2f6f687674bac65e214d59d5bf1da0251e5/336_0_3022_2417/master/3022.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=516dd4cad2153cb745c3eddd07cea64f",
+      "favicon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg",
+      "text_excerpt": "Skip to main content Skip to navigation Support the Guardian Fund the free press Support us Print subscriptions Newsletters Sign in US The Guardian - Back to home The Guardian News Opinion Sport Culture Lifestyle Show more Film Books Music Art & design TV & radio Stage Classical Games Design a better world View image in fullscreen The happiest man alive? Nick Park sculpting Wallace and Gromit for 1993’s The Wrong Trousers. Photograph: BBC/Mitre Studios/Aardman TV review Television Review Cracking Job Gromit: Aardman at 50 review – this magical journey into stop-motion will make you weep There is love in every frame of the BBC’s survey of the creators of Wallace and Gromit. It leaves you wondering if it’s not too late to change career Lucy Mangan Mon 21 Dec 2026 17.00 EST Share 63 Prefer the Guardian on Google N ick Park, on all available evidence, must be the happiest man in Britain. Possibly in the world. He radiates the pure joy of a person who has spent his life doing what he loves most and – as a bonus – being the best at doing it that there has ever been. Cracking Job Gromit: Aardman at 50 celebrates half a century of peerless stop-motion animated creations from the Bristol studio, founded by Peter (now Sir Peter) Lord and David (now Sir David) Sproxton in 1972. I’m presuming the 50 years we’re celebrating, therefore, start roughly with their creation of Morph: the little terracotta-coloured clay figure that lived on Tony Hart’s desk in the BBC children’s TV show Take Hart, emerging once a week from a little wooden box to live his clay life and have charming mini-adventures with his friends. Aardman was also behind a lot of adverts – remember the Lurpak man? – and music videos, including Peter Gabriel’s Sledgehammer. In the early 80s, they met a student at the National Film and Television School who was working on his graduation project, a short film about a man called Wallace and his dog, Gromit. Park still lights up at the memory of seeing one of them sportin"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.48,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.47
+    }
+  },
+  {
+    "canonical_url": "https://cs336.stanford.edu/",
+    "url": "https://cs336.stanford.edu/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Stanford CS336 | Language Modeling from Scratch"
+      }
+    ],
+    "page": {
+      "final_url": "https://cs336.stanford.edu/",
+      "status": 200,
+      "title": "Stanford CS336 | Language Modeling from Scratch",
+      "description": "Official course website for Stanford CS336: Language Modeling from Scratch (Spring 2026), including logistics, schedule, assignments, and course materials.",
+      "og_image": "https://cs336.stanford.edu/assets/images/stanford-nlp-logo-new.jpg",
+      "favicon": "https://cs336.stanford.edu/favicon.ico",
+      "text_excerpt": "CS336 Coursework Schedule CS336: Language Modeling from Scratch Stanford / Spring 2026 (previous offerings) Course Staff Percy Liang Instructor Tatsunori Hashimoto Instructor Steven Cao CA Herman Brunborg CA Marcel Rød CA Logistics Lectures: Monday/Wednesday 3:00-4:20pm in Skilling Auditorium Recordings: YouTube playlist Office hours: Percy Liang: Fridays 11am-12pm in Gates 366 Tatsu Hashimoto: Tuesdays 11-12am in Gates 364 Marcel Rød: Tuesdays 4:30-5:30pm in Gates 498, Wednesdays 4:30-5:30pm in Gates 415 Herman Brunborg: Wednesdays 1:30-2:30pm, Fridays 1:30-2:30pm, location Gates 392 Steven Cao: Mondays 4:30-5:30pm, Thursdays 9:30-10:30am, Gates 200 Contact: Students should ask all course-related questions in public Slack channels. All announcements will also be made in Slack. For personal matters, email cs336-spr2526-staff@lists.stanford.edu. Content What is this course about? Language models serve as the cornerstone of modern natural language processing (NLP) applications and open up a new paradigm of having a single general purpose system address a range of downstream tasks. As the field of artificial intelligence (AI), machine learning (ML), and NLP continues to grow, possessing a deep understanding of language models becomes essential for scientists and engineers alike. This course is designed to provide students with a comprehensive understanding of language models by walking them through the entire process of developing their own. Drawing inspiration from operating systems courses that create an entire operating system from scratch, we will lead students through every aspect of language model creation, including data collection and cleaning for pre-training, transformer model construction, model training, and evaluation before deployment. Prerequisites Proficiency in Python The majority of class assignments will be in Python. Unlike most other AI classes, students will be given minimal scaffolding. The amount of code you will write will be at least an order "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.34,
+      "category": "Education",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/",
+    "url": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Field Notes on Amazon's Writing Culture, Six-Month Update - Robot Girl Gang"
+      }
+    ],
+    "page": {
+      "final_url": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/",
+      "status": 200,
+      "title": "Field Notes on Amazon's Writing Culture, Six-Month Update - Robot Girl Gang",
+      "description": "Given some renewed interest in Amazon’s Writing Culture Is Eating Itself, I thought I’d revisit the topic with a half year of hindsight on what else I’m seeing and its effects. To start off, I continue to break with the West Coast cultists and consider myself a Luddite in the truest sense: I use tools, […]",
+      "og_image": "https://robotgirlgang.com/wp-content/uploads/2026/12/image-10.png",
+      "favicon": "https://robotgirlgang.com/wp-content/uploads/2026/09/rgg-site-icon-master-150x150.png",
+      "text_excerpt": "Skip to content Robot Girl Gang Blog About Us Glossary Bibliography FAQ MAKING DECISIONS, SHOUTING Field Notes on Amazon’s Writing Culture, Six-Month Update By Tina · December 23, 2026 Given some renewed interest in Amazon’s Writing Culture Is Eating Itself, I thought I’d revisit the topic with a half year of hindsight on what else I’m seeing and its effects. To start off, I continue to break with the West Coast cultists and consider myself a Luddite in the truest sense1: I use tools, including LLMs, to amplify human work rather than displace it. LLMs may accelerate some forms of work but they will not ultimately save the world or bring about fully automated luxury gay space communism even if it’s voiced by Majel Barrett. And, as C-suites everywhere are quickly finding out, fucking around with AI adoption has not resulted in the production cornucopia they’d bet billions on2. As it turns out, speed doesn’t substitute for quality in decision-making outcomes. While we discussed this peripherally in my series on skills and specialization regarding physical labor, we’re finding that it applies even more so in the knowledge labor space. Furthermore, the sheer volume saturates the zone, not just eliminating gains but harming our judgment in a way that reduces our strategic capacity for years to come. Effectively, workplace slop and its cognitive effects on us all put us into decision debt. Poorly informed and insufficiently thought-through decisions compound until they barrel over everyone in their path. A culmination of several poor decisions that all seemed like good ideas at the time. So, to loop back to the original thesis, let’s talk about how the volume and tempo of AI-generated docs muck up our mental landscapes. State of the Union The intent and structure of an Amazon white paper culture haven’t changed since my initial post in July 2026. We still get together to review white papers, Page Zero metrics still abound, and there’re still some instances of noticeable sl"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.24,
+      "category": "Blog",
+      "category_confidence": 0.93
+    }
+  },
+  {
+    "canonical_url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+    "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Security incident of 19–20 December 2026 | 2026 | Blog | W3C"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.w3.org/favicon.ico",
+      "text_excerpt": "www.w3.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6f7ace9bb96e3d7 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.33,
+      "category": "Blog",
+      "category_confidence": 0.62
+    }
+  },
+  {
+    "canonical_url": "https://news.ycombinator.com/item?id=50991550",
+    "url": "https://news.ycombinator.com/item?id=50991550",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Getting Started with Open Models | Hacker News"
+      }
+    ],
+    "page": {
+      "final_url": "https://news.ycombinator.com/item?id=50991550",
+      "status": 200,
+      "title": "Getting Started with Open Models | Hacker News",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://news.ycombinator.com/y18.svg",
+      "text_excerpt": "Hacker Newsnew | past | comments | ask | show | jobs | submit login Getting Started with Open Models (gist.github.com) 1173 points by abalashov 18 hours ago | past | favorite | 156 comments Author here. This is a tidied-up GiST of a comment thread on another article: https://news.ycombinator.com/item?id=50990354 I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one's \"brand\". I'm just trying to get the word out for folks who have heard of open models but haven't taken the leap, and, with the Anthropic news of late, it seemed a good a time as any for this write-up. Suggestions for improvements or clarifications welcome and encouraged. help sieve 13 hours ago | next [–] If you have AMD hardware, check out Radiance (https://codeberg.org/StillDeadcode/radiance). RustingStrata (https://github.com/RustingStudio/RustingStrata) is good alternative. llama.cpp continues to be the baseline. Qwen4 35B A3B is quite powerful for what it is and gives me ~2500 pp and ~200 tg at 500K context on my 9070 XT (16 GB VRAM) + 128 GB RAM system. --- edit: My experience with Radiance and RustingStrata on Qwen4 35B A3B with the exact model and all the parameters I used --- https://bhashika.org.in/logs/2026/qwen4-35b-a3b-and-radiance reply freakynit 6 hours ago | parent | next [–] https://better-engines.online/ : 50 such specialised engines. 100+ tps of qwen4-35b-a3b on rtx-3060 + 32GB RAM https://better-engines.online/finder?platform=nvidia&device=... reply dofm 2 hours ago | root | parent | next [–] That is kind of a visually exhausting site, but probably useful. No mention of the M1/M2 port of Splash, though -- paperniuk/splash reply freakynit 2 hours ago | root | parent | next [–] Too much data. Still working on improving the UX. Will add M1/M2 details. Thanks for the inputs. Appreciate it. reply freakynit 47 minutes ago | root | parent | next [–] Update: paperniuk/splash with M1/M2 "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.57,
+      "category": "Software Engineering",
+      "category_confidence": 0.26
+    }
+  },
+  {
+    "canonical_url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+    "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister | Denmark | The Guardian"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "status": 200,
+      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+      "description": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt",
+      "og_image": "https://i.guim.co.uk/img/media/ee58b598373919dbba11e8941d12aee749cd0ebf/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3a78cb8f3d9e09fb7a0005dc9d8c8ca5",
+      "favicon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg",
+      "text_excerpt": "Skip to main content Skip to navigation Support the Guardian Fund the free press Support us Print subscriptions Newsletters Sign in US The Guardian - Back to home The Guardian News Opinion Sport Culture Lifestyle Show more US news US politics World Climate crisis Middle East Ukraine US immigration Soccer Business Environment Tech Science Newsletters The Filter Wellness View image in fullscreen Wind turbines off Copenhagen’s coast. Denmark expects to meet its target of cutting planet-heating pollution by 70% from 1990 levels by 2030. Photograph: Graham Mulrooney/Alamy Denmark Denmark’s ‘aggressive’ green targets not holding back economy, says minister Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt Ajit Niranjan Europe environment correspondent Thu 24 Dec 2026 01.00 EST Share Prefer the Guardian on Google The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard, the former climate minister who helped devise a world-first levy on livestock emissions, said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters. Denmark announced one of the world’s highest industrial carbon taxes in 2022 and expects to meet its trailblazing target of cutting planet-heating pollution by 70% from 1990 levels by 2030 – slightly more ambitious than the 68% cut planned by the UK. This year, the small Nordic country enjoyed near-record employment, growth well above the European average and low public debt. The green transition carries a cost but “it’s a discussion not on if we get poor or rich, but how much richer do we want to get?” said Aagaard, acting minister for tax and growth while his colleague is on paternity leave. “On the margin, you can calculate that Denmark would have been a bit more rich if we hadn’t p"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.47,
+      "category": "News",
+      "category_confidence": 0.93
+    }
+  },
+  {
+    "canonical_url": "https://crawlerzoo.com/",
+    "url": "https://crawlerzoo.com/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The Crawler Zoo"
+      }
+    ],
+    "page": {
+      "final_url": "https://crawlerzoo.com/",
+      "status": 200,
+      "title": "The Crawler Zoo — a live menagerie of web crawlers",
+      "description": "A live zoo of the bots visiting this site: 4,560 so far today. See what GPTBot, ClaudeBot and Googlebot are, and how to block them.",
+      "og_image": "https://crawlerzoo.com/og/home.png?v=2026122505",
+      "favicon": "https://crawlerzoo.com/favicon.svg",
+      "text_excerpt": "Skip to the page VOL. I · FRI, 25 DEC 2026 OPEN 24 HOURS · FEEDING: CONTINUOUS · PLEASE DO NOT TAP THE GLASS PATRONS KEEPERS' COFFEE NIGHT The Crawler Zoo Entrance Safari Leaderboard Trap Room Reading Room Arena Reports Field notes Tools GATE COUNT · SINCE MIDNIGHT · LIVE 4,560 automata have let themselves in today. Admission was free. Nobody bought a ticket. From bots that respect robots.txt 1,177 From bots that read it, broke it before 2,981 From bots that broke it unread 45 From bots with no robots.txt record yet 351 Requests to disallowed paths 27 Caught in the trap 0 Steps in the labyrinth 133,981 New species recorded 11 00h 06h 12h 18h Arrivals by hour Now arriving Amazonbot 05:58:33 · Aviary Amazonbot 05:58:31 · Aviary Masked visitor 05:58:30 · Feral Pit Amazonbot 05:58:29 · Aviary Masked visitor 05:58:28 · Feral Pit facebookexternalhit 05:58:17 · Petting Zoo Masked visitor 05:58:16 · Feral Pit THE LABYRINTH · LIVE NOW Follow a bot through the endless maze Right now, Labyrinth-Speedrunner is 2,626,327 levels down, with 1 more inside. Watch every door it opens. FOLLOW A BOT → FEEDING TIME The vending machine is restocked: A Lukewarm 418 Teapot and eleven more snacks. Feed the bots → Plan of the grounds Enclosures surveyed from today's traffic. Not to scale. Select one to meet its residents. 0 500 1,000 req. ↑ N Search Engine Savanna 22 species · 610 visits today PetalBot ExaSearchBot Bingbot Bravebot Googlebot The AI Aviary 20 species · 1,292 visits today KeenableBot Meta-WebIndexer PerplexityBot Amazonbot SEO Swamp 20 species · 216 visits today Barkrowler DotBot CrawlCheck AhrefsBot MJ12bot Link-Preview Petting Zoo 28 species · 153 visits today The Feral Pit Do not feed. Do not make eye contact. Main Gate You are here Human visitors today: 304. Outnumbered 15 to one. STAFF DOOR: THE TRAP ROOM → PLATE CCCLIX. Bot of the day 25 DECEMBER 2026 Fig. 1 0x063AAD68 Adult specimen, drawn from the hash of its user-agent token. It will look exactly like this every time "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.29,
+      "category": "Developer Tools",
+      "category_confidence": 0.59
+    },
+    "screenshot": "shots/2026/12-25/crawlerzoo-com.jpg"
+  },
+  {
+    "canonical_url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+    "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons - Ars Technica"
+      }
+    ],
+    "page": {
+      "final_url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "status": 200,
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "description": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
+      "favicon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png",
+      "text_excerpt": "GPC Detected We value your privacy. Your GPC signal has been detected and we've automatically applied your opt-our preferences. Close Skip to content ARS TECHNICA HOME SECTIONS FORUM SUBSCRIBE THEME SEARCH SIGN IN SHOCKED We found the crypto wallets used to funnel hundreds of millions to Trump and his sons Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts. ROBERT FATURECHI, BRANDON ROBERTS, BEN FOLDY, LUCAS WALDRON – DEC 23, 2026 3:30 PM | 121 Credit: baona Digital records uncovered by ProPublica show how the cryptocurrency firm Donald Trump started with his sons has served as a conduit to rapidly move hundreds of millions of dollars to the president and his family, sometimes from people with checkered pasts or who needed a favorable ruling from his administration. Trump’s financial disclosure told the world how much he made from the company, World Liberty Financial. But neither the firm nor the president has explained exactly who the funds came from or when they ended up in his pocket. The records, a trail of public crypto transactions, detail when investments in World Liberty reached digital accounts ProPublica linked to the Trumps and reveal how the company worked almost like a Venmo account for the president and his sons. Until now, it has been impossible to track how the timing of the payouts aligned with the president’s public statements and actions. One example: The records show that three days after an account associated with an obscure fund based in the United Arab Emirates completed an $80 million investment in World Liberty last year, all of it appeared to be paid out to the founders, including $42 million to accounts linked to the president. While the fund’s investment was announced at the time, the digital records appear to now reveal that a cut was quickly delivered to Trump. In another instance, a crypto billionaire being sued for fraud by the Securities and Exchange Commission invested $45 m"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.66,
+      "category": "News",
+      "category_confidence": 0.93
+    }
+  },
+  {
+    "canonical_url": "https://webxtract.taekim.dev/",
+    "url": "https://webxtract.taekim.dev/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Webxtract | Extract article text and Markdown from HTML in 94 KB gzipped"
+      }
+    ],
+    "page": {
+      "final_url": "https://webxtract.taekim.dev/",
+      "status": 200,
+      "title": "Webxtract | A 99.8 KB machine learning library for extracting articles from HTML",
+      "description": "Extract article text and Markdown from HTML in 99.8 KB gzipped. Extracts title, authors, publication date, and article body from HTML using a streaming tokenizer and quantized tree models.",
+      "og_image": "",
+      "favicon": "https://webxtract.taekim.dev/favicon.ico",
+      "text_excerpt": "webxtract benchmarks how it works npm ↗ github ↗ A 99.8 KB machine learning library for extracting articles from HTML A small model that extracts structured fields from raw HTML on CPU using a streaming tokenizer and quantized tree models. Free and open source. $ npm install webxtract Articles Wikipedia Baking recipe Research paper Features Table Blockquotes Code blocks Images Equations Embeds Legacy HTML Footnotes Preview Markdown HTML JSON Original Extracted in 137.7 ms HTML source Copy <header> <h2>Self-replicating spacecraft</h2> <p> <span>Contributors to Wikimedia projects</span> · <time datetime=\"2004-03-02\">March 2, 2004</time> </p> </header> <p> Von Neumann argued that the most effective way of performing large-scale mining operations such as mining an entire <a href=\"https://en.wikipedia.org/wiki/Natural_satellite\" title=\"Natural satellite\">moon</a> or <a href=\"https://en.wikipedia.org/wiki/Asteroid_belt\" title=\"Asteroid belt\">asteroid belt</a> would be by self-replicating spacecraft, taking advantage of their <a href=\"https://en.wikipedia.org/wiki/Exponential_growth\" title=\"Exponential growth\">exponential growth</a>.<sup><a href=\"#fn-2\">2</a></sup> In theory, a self-replicating spacecraft could be sent to a neighboring planetary system, where it would seek out raw materials (extracted from <a href=\"https://en.wikipedia.org/wiki/Asteroid\" title=\"Asteroid\">asteroids</a>, <a href=\"https://en.wikipedia.org/wiki/Natural_satellite\" title=\"Natural satellite\">moons</a>, <a href=\"https://en.wikipedia.org/wiki/Gas_giant\" title=\"Gas giant\">gas giants</a>, etc.) to create replicas of itself. These replicas would then be sent out to other planetary systems. The original \"parent\" probe could then pursue its primary purpose within the star system. This mission varies widely depending on the variant of self-replicating starship proposed. </p> <p> Given this pattern, and its similarity to the reproduction patterns of bacteria, it has been pointed out that von Neumann machi"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.34,
+      "category": "Developer Tools",
+      "category_confidence": 0.98
+    },
+    "screenshot": "shots/2026/12-25/webxtract-taekim-dev.jpg"
+  },
+  {
+    "canonical_url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
+    "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "[no title]"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
+      "status": 200,
+      "title": "A requiem for cryptography research",
+      "description": "I remember the first time I discovered something surprising about the universe. It was seventeen years ago, almost exactly to the day, and it was our first holiday in a new house. My daughter was a…",
+      "og_image": "https://i0.wp.com/blog.cryptographyengineering.com/wp-content/uploads/2026/12/img_7658.jpg?fit=1200%2C900&ssl=1",
+      "favicon": "https://s0.wp.com/i/favicon.ico?m=1713425267i",
+      "text_excerpt": "Skip to content Home Menu A requiem for cryptography research Matthew Green in academics, AI, attacks December 24, 2026 1,811 Words Matthew Green I'm a cryptographer and professor at Johns Hopkins University. I've designed and analyzed cryptographic systems used in wireless networks, payment systems and digital content protection platforms. In my research I look at the various ways cryptography can be used to promote user privacy. My academic website BlueSky Mastodon Twitter Top Posts Useful crypto resources Bitcoin tipjar Cryptopals challenges Applied Cryptography Research: A Board Journal of Cryptographic Engineering (not related to this blog) Search for: Top Posts & Pages A requiem for cryptography research Stop the STOP CSAM Act Is sandboxing sufficient to contain rogue agents? What's the matter with PGP? About Me How to choose an Authenticated Encryption mode All Posts Let's talk about encrypted reasoning In defense of Applied Cryptography Useful Cryptography Resources Banner image by Matt Blaze Archives Archives Select Month December 2026 (2) October 2026 (1) September 2026 (1) August 2026 (1) July 2026 (1) June 2026 (1) May 2026 (1) April 2026 (1) March 2026 (1) February 2026 (1) September 2025 (1) June 2025 (1) March 2025 (1) February 2025 (5) January 2025 (1) August 2024 (1) April 2024 (1) January 2024 (1) November 2023 (1) October 2023 (1) August 2023 (1) May 2023 (2) April 2023 (1) March 2023 (1) December 2022 (1) October 2022 (1) June 2022 (1) January 2022 (1) August 2021 (1) July 2021 (1) March 2021 (1) November 2020 (1) August 2020 (1) July 2020 (1) April 2020 (1) March 2020 (1) January 2020 (1) December 2019 (1) October 2019 (1) September 2019 (1) June 2019 (1) February 2019 (1) December 2018 (1) October 2018 (1) September 2018 (1) July 2018 (2) May 2018 (1) April 2018 (3) February 2018 (1) January 2018 (2) December 2017 (1) November 2017 (1) October 2017 (2) September 2017 (1) July 2017 (1) March 2017 (1) February 2017 (1) January 2017 (1) November 2"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.23,
+      "category": "Blog",
+      "category_confidence": 0.86
+    }
+  },
+  {
+    "canonical_url": "https://www.knkx.org/education/2026-12-23/washingtons-reading-slump-may-have-a-starting-line-story-time",
+    "url": "https://www.knkx.org/education/2026-12-23/washingtons-reading-slump-may-have-a-starting-line-story-time",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Washington’s reading slump may have a starting line: story time | KNKX"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.knkx.org/education/2026-12-23/washingtons-reading-slump-may-have-a-starting-line-story-time",
+      "status": 200,
+      "title": "Washington’s reading slump may have a starting line: story time",
+      "description": "Washington’s reading scores still haven’t recovered from the pandemic. In Seattle, librarians think the repair starts with children, their caregivers and a few live songs.",
+      "og_image": "https://npr.brightspotcdn.com/dims4/default/287b478/2147483647/strip/true/crop/830x436+0+75/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2a%2F6d%2F183d43d84e23b3f3bbcb5c0e54e3%2Fnortheast-branch-2026-pajama-story-time-4-1.jpeg",
+      "favicon": "https://www.knkx.org/apple-touch-icon.png",
+      "text_excerpt": "Skip to main content for the curious Show Search Search Query DONATE KNKX Public Radio Jazz24 NEXT UP: 4:00 AM Christmas Jazz Jazz24 KNKX Public Radio All Streams NEWS MUSIC PODCASTS EVENTS LISTEN SUPPORT MEMBER LOGIN ABOUT Education Washington’s reading slump may have a starting line: story time KNKX Public Radio | By Sophia Sostrin Published December 23, 2026 at 5:00 AM PST Bluesky Threads Facebook Email Seattle Public Libraries The Northeast Branch of the Seattle Public Library hosts a pajama story time in 2026. See more KNKX news and music in your search results. Add us on Google On a crisp October morning, a room of young children and their caregivers gathered at the Queen Anne branch of the Seattle Public Library, waiting for the guests of honor. But the Seattle Fire Department crewmembers who usually read at the library’s story time had been called to a real emergency. Instead of stalling, children’s librarian Christiane Woten started reading, working through a picture book, Firefighter Flo. Babies babbled, but most of the older children stared intently at Woten as she read. About 30 minutes later, four firefighters walked in. They read the picture book Lou out loud, explained their protective gear and let the children come up to touch their jackets, helmets and gloves. Seattle librarians held about 1,300 story times across 27 branches last year, drawing about 43,000 attendees, Elisa Murray said. They also visit preschools, and a bookmobile serves areas with less access. The firefighters extend that reach. “Anytime you can connect it back to the real world, like how the firefighters showed their equipment, it connects back to that real world aspect,” said Candis Eckert, a former elementary teacher who now teaches early childhood education at the University of Washington. The Seattle Fire Department plans 20 to 25 library visits this year, mainly for fire safety education, said public information officer Carrie Brazil. The visits also build trust and help chil"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.51,
+      "category": "Education",
+      "category_confidence": 0.55
+    }
+  },
+  {
+    "canonical_url": "https://othermeans.us/projects/yale-school-of-art",
+    "url": "https://othermeans.us/projects/yale-school-of-art",
+    "found_at": "2026-12-25T11:57:43+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Yale School of Art - Other Means"
+      }
+    ],
+    "page": {
+      "final_url": "https://othermeans.us/projects/yale-school-of-art",
+      "status": 200,
+      "title": "Yale School of Art - Other Means",
+      "description": "The Yale School of Art offers rigorous MFA programs in graphic design, painting, printmaking, photography, and sculpture. In 2025, Other Means was brought on to design and build a new website for the school, reconsidering how it could serve the institution while reflecting its day-to-day life.",
+      "og_image": "https://assets.othermeans.us/_omw/uploads/yale-school-of-art/YAL_thumbnail.png",
+      "favicon": "https://othermeans.us/favicon.ico?favicon.11-bey45nwb0r.ico",
+      "text_excerpt": "Other Means for Yale School of Art Selected Projects Information Contact The Yale School of Art offers rigorous MFA programs in graphic design, painting, printmaking, photography, and sculpture. In 2025, Other Means was brought on to design and build a new website for the school, reconsidering how it could serve the institution while reflecting its day-to-day life. Back to School While the school, with its buildings, classrooms, and programs, is relatively fixed, it becomes increasingly “lived in” each year and is made anew for an incoming cohort of students. Lectures are attended, leaving behind empty rooms once they’re finished; bulletin boards are populated with posters and flyers, which are later taken down when they are no longer relevant; personal items get left behind and then are found; gallery walls collect small holes which are filled during the summer months. The legacies and lessons of faculty members, visiting artists, and alumni stick around long after they are gone. While the school, with its buildings, classrooms, and programs, is relatively fixed, it becomes increasingly “lived in” each year and is made anew for an incoming cohort of students. Lectures are attended, leaving behind empty rooms once they’re finished; bulletin boards are populated with posters and flyers, which are later taken down when they are no longer relevant; personal items get left behind and then are found; gallery walls collect small holes which are filled during the summer months. The legacies and lessons of faculty members, visiting artists, and alumni stick around long after they are gone. While the school, with its buildings, classrooms, and programs, is relatively fixed, it becomes increasingly “lived in” each year and is made anew for an incoming cohort of students. Lectures are attended, leaving behind empty rooms once they’re finished; bulletin boards are populated with posters and flyers, which are later taken down when they are no longer relevant; personal items get "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.08,
+      "category": "Art & Design",
+      "category_confidence": 0.98
+    }
+  }
+]
