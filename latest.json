@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:57:43+00:00",
+  "updated_at": "2026-12-25T12:19:14+00:00",
   "coverage_gaps": [],
   "items": [
     {
@@ -11519,6 +11519,37 @@
         "score": 2.2,
         "category": "Blog",
         "category_confidence": 0.66
+      }
+    },
+    {
+      "canonical_url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "found_at": "2026-12-25T12:19:14+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "51045657",
+          "title": "Anacron was backdoored, what now",
+          "discussion_url": "https://news.ycombinator.com/item?id=51045657",
+          "score": 102,
+          "comments": 75,
+          "created_at": "2026-12-25T03:05:17Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+        "status": 200,
+        "title": "Anacron was backdoored, what now",
+        "description": "Anacron got backdoored and nobody noticed for about a year. In this case the effective upstream for Anacron is also the Debian maintainer, but also the backdoor was embedded sufficiently weirdly that maintainer review wouldn’t obviously have flagged it. There’s no evidence of the sort of social coercion campaign associated with the xz attack. This backdoor didn’t have the runtime performance impact that the xz backdoor did so was much less likely to be noticed by accident once merged.",
+        "og_image": "",
+        "favicon": "https://codon.org.uk/favicon.png",
+        "text_excerpt": "Matthew Garrett's Blog Power management, mobile and firmware developer on Linux. Security developer. Ex-biologist. Content here should not be interpreted as the opinion of my employer. Home Archives Search Links RSS Dark Mode Anacron was backdoored, what now Dec 24, 2026 3 minute read Anacron got backdoored and nobody noticed for about a year. In this case the effective upstream for Anacron is also the Debian maintainer, but also the backdoor was embedded sufficiently weirdly that maintainer review wouldn’t obviously have flagged it. There’s no evidence of the sort of social coercion campaign associated with the xz attack. This backdoor didn’t have the runtime performance impact that the xz backdoor did so was much less likely to be noticed by accident once merged. The bright side is that it seems to have been local privilege escalation rather than any sort of immediate remote vector so given how this year has been going it’s not clear that it actually changed the security posture of an average Linux system. But the fact that this not only landed in Debian and made it into Testing and also into Ubuntu 26.10 and likely various other derivatives and was only found because Google noticed something somehow is still bad! This could have been something worse and it could have gone unnoticed and it could have sat around for years. Many of the suggested mitigations from the xz case wouldn’t have helped here, either. Nobody socially engineered themselves into a position of responsibility. The backdoor was in the codebase, not partially embedded in artifacts that didn’t exist in git. The code was reviewed by someone else before it landed. How do we avoid this in future? I don’t think it’s reasonable to blame the maintainer here. We can see the conversation on the bug but not whatever conversation led to the commit being made. Someone was convinced that an issue existed and was presented as a mechanism for avoiding that issue without having to restructure the entire codebase i"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.19,
+        "category": "Blog",
+        "category_confidence": 0.67
       }
     },
     {
