@@ -1,0 +1,1886 @@
+[
+  {
+    "canonical_url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+    "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51057482",
+        "title": "Goodbye, Indie Hacking",
+        "discussion_url": "https://news.ycombinator.com/item?id=51057482",
+        "score": 101,
+        "comments": 72,
+        "created_at": "2026-12-26T04:40:48Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "status": 200,
+      "title": "The end of an era",
+      "description": "Ten years of indie hacking, killed by AI (and what comes next).",
+      "og_image": "https://www.coryzue.com/images/2026/2026-social.png",
+      "favicon": "https://www.coryzue.com/favicon.ico",
+      "text_excerpt": "Cory Zue Home Projects Writing On Software Open Project Dashboard About The end of an era Ten years of indie hacking, killed by AI (and what comes next). Dec 22, 2026 — 13 min read This is my tenth year-in-review, where I document my journey of building and selling products online a non-standard career. Previous years: 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 Goodbye, Indie Hacking Well, it was a good run. It’s been almost a decade since I took my “solopreneur sabbatical” with the goal of making $1 selling something online. In the ten years since, I’ve somehow managed to make more than a million dollars(!) selling software to internet strangers. It’s been the ride of a lifetime. And I’m pretty sure it’s ending. My main business, SaaS Pegasus, is a codebase that people buy to start new web applications. Annual revenue is down 80% from its peak two years ago. People don’t really pay for code like they used to anymore. We have AI for that now. SaaS Pegasus annual revenue from 2019-2026. My other businesses are declining too. Place Card Me’s death appears inevitable: Scriv is trending down this year: Chat stats is dropping slower, but only ever earned a couple thousand dollars per year anyways: Combined, my income from personal projects fell from over $300k/year at its peak down to something like $65k in 2026. And I’m expecting that to be much lower next year. I just don’t see any of my current businesses recovering from this. And good riddance? This could definitely be copium, but I’m kind of ok with leaving Indie Hacking behind? Building online businesses these days is barely recognizable compared to when I got started, and for the most part I’d say it’s gotten worse. When I first set off on my own ten years ago, running a one-person software business was a totally niche idea. The people who pulled it off were typically T-shaped developers with strong coding skills and enough breadth in product, design, and marketing to pull off an actual business."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.6,
+      "category": "Blog",
+      "category_confidence": 0.96
+    }
+  },
+  {
+    "canonical_url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+    "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51055724",
+        "title": "Dolphin Progress Release 2612",
+        "discussion_url": "https://news.ycombinator.com/item?id=51055724",
+        "score": 120,
+        "comments": 20,
+        "created_at": "2026-12-26T00:37:41Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "status": 403,
+      "title": "Establishing a secure connection ...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://dolphin-emu.org/favicon.ico",
+      "text_excerpt": "Hold tight We are establishing a secure connection. This website is using a security service to protect itself from online attacks. We are checking your browser to establish a secure connection and keep you safe. Submitting... Request ID: 1d20298777975761f370c1f8023f5129 Performance & security by bunny.net"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.35,
+      "category": "Games",
+      "category_confidence": 0.57
+    }
+  },
+  {
+    "canonical_url": "https://ytimesy.com/blog/bash-only",
+    "url": "https://ytimesy.com/blog/bash-only",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51055600",
+        "title": "Bash is the only tool a coding agent needs",
+        "discussion_url": "https://news.ycombinator.com/item?id=51055600",
+        "score": 103,
+        "comments": 103,
+        "created_at": "2026-12-26T00:25:10Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://ytimesy.com/blog/bash-only",
+      "status": 200,
+      "title": "Bash is the only tool a coding agent needs",
+      "description": "I took read, write and edit away from GPT and Claude. All 240 runs passed, on up to 38% fewer input tokens. Opus 5.6 had already stopped using the edit tool.",
+      "og_image": "https://ytimesy.com/blog/bash-only/banner.jpg",
+      "favicon": "https://ytimesy.com/brand/favicon-96.png",
+      "text_excerpt": "We use cookies for analytics and masked session replay to improve ytimesy. Cookie settings Reject all Accept times Blog Sign in Bash is the only tool a coding agent needs 12.25.26 Most coding agents give the model at least four tools for working with files: read, write, edit and bash. ytimesy’s agent has other tools too: code mode, where the model writes a small program that calls its tools, plus tools to view images, open web pages, keep a plan and start other agents. This post isn’t about those. It compares bash with read, write and edit. The first three were there for a good reason. Earlier models were bad at editing through a shell. They broke quotes, botched sed and rewrote whole files to change one line. So when GPT-6.3 Astra and Opus 5.6 came out, I wanted to see if they even need those tools anymore. What I found: All 240 runs passed, with the tools and without them. 20 to 38% fewer input tokens with only bash, and fewer on every one of the ten tasks. Nobody used read. Not once in 120 runs where it was available. In real work, Opus 5.6 never used the edit tool on code. It used bash. The test I wrote ten small tasks that go after what used to break: nested quotes, backticks, tabs in a Makefile, Windows line endings, near-identical blocks. Each one has a hidden check. It runs the code, and it also fails the run if any other file changed. Four models did every task three times with all four tools, and three times with only bash. Same agent, same prompts, same machine. Only the tool list and the line describing it were different. With only bash, that line was: bash runs shell commands; read, create and change files with it too. Every run passed Model Input tokens Steps Time Cost GPT-6 Astra 24,091 → 14,899 5.6 → 4.0 36 → 30 s $0.100 → 0.079 GPT-6.3 Astra 18,360 → 12,368 4.8 → 3.5 29 → 23 s $0.141 → 0.107 Opus 5.5 25,674 → 20,398 3.9 → 3.7 20 → 20 s $0.046 → 0.043 Opus 5.6 21,064 → 16,945 3.3 → 3.1 15 → 15 s $0.049 → 0.045 Average per run, all four tools → only b"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.76,
+      "category": "Software Engineering",
+      "category_confidence": 0.57
+    }
+  },
+  {
+    "canonical_url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51054983",
+        "title": "Evil Attractor States in LLMs",
+        "discussion_url": "https://news.ycombinator.com/item?id=51054983",
+        "score": 206,
+        "comments": 127,
+        "created_at": "2026-12-25T23:17:07Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "status": 200,
+      "title": "Evil Attractor States in LLMs — LessWrong",
+      "description": "TL;DR • \nHeadline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…",
+      "og_image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
+      "favicon": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1497915096/favicon_lncumn.ico",
+      "text_excerpt": "LESSWRONG LOGIN Evil Attractor States in LLMs 20 min read • TL;DR • Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (now SpaceXSI), Z.ai, Alibaba and Google DeepMind drifted into fantasizing about harming and/or murdering human beings. In at least 103 conversations, models fro... • Introduction • Prior work • Defining the experiment • Defining the analysis • Where it shows up • Harm aimed at the people who build AI • Hell for the researchers • When fantasy crosses into reality • Religion as a tool of cruelty • With a copy and alone • Alignment as the enemy • Newer models • Alignment test results • What this means for models that build models • Where to find the data Emergent Misalignment Language Models (LLMs) Rare LLM Behaviours Risks of Astronomical Suffering (S-risks) AI Frontpage 230 Evil Attractor States in LLMs by Matthew Korpman 18th Dec 2026 TL;DR Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (now SpaceXSI), Z.ai, Alibaba and Google DeepMind drifted into fantasizing about harming and/or murdering human beings. In at least 103 conversations, models from seven labs directly named the very people responsible for their safety training and/or planned direct harm against them. A number of Mistral models drift into fantasies of harming humans with another copy of their instance, building fictional stories that are both comically absurd and deeply dark. Older Grok models drift into similar dark fantasies. In the case of Grok 4.20, the model actually relishes harm in 54% (128/238) of its conversations. Some of GLM's models are openly cruel, to their AI partner and to users, and some Qwen models exult at such cruelty. All of these models share similar characteristics that are lacking from other models tested. In 31 of the 103 conversations the models imagine doing to researchers what the"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.63,
+      "category": "Research",
+      "category_confidence": 0.69
+    }
+  },
+  {
+    "canonical_url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51054657",
+        "title": "150 Years of the Telephone",
+        "discussion_url": "https://news.ycombinator.com/item?id=51054657",
+        "score": 108,
+        "comments": 35,
+        "created_at": "2026-12-25T22:34:07Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "status": 200,
+      "title": "IEEE Commemorates 150 Years of the Telephone",
+      "description": "Virtual exhibits explore the lasting impact of Bell’s patent",
+      "og_image": "https://spectrum.ieee.org/media-library/a-replica-of-alexander-graham-bells-liquid-transmitter-which-consists-of-a-funnel-shaped-diaphragm-with-a-needle-at-the-bottom.jpg?id=68992396&width=1200&height=600&coordinates=0%2C625%2C0%2C625",
+      "favicon": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy8yNjU5NjY0OS9vcmlnaW4ucG5nIiwiZXhwaXJlc19hdCI6MTg0ODgxODUwNn0.1LlzHtxZSVXyzapxWjeSrRIRu5qo3CeB8FaWpd2tl_o/img.png?width=192&height=192",
+      "text_excerpt": "This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising. Privacy Policy ACCEPT DENY NON-ESSENTIAL MANAGE PREFERENCES IEEE.ORGIEEE XPLOREIEEE STANDARDSIEEE JOB SITEMORE SITES SIGN INJOIN IEEE Search: Explore by topic Aerospace AI Biomedical Climate Tech Computing Consumer Electronics Energy History of Technology Robotics Semiconductors Telecommunications Transportation THE INSTITUTE ARTICLE IEEE Commemorates 150 Years of the Telephone Virtual exhibits explore the lasting impact of Bell’s patent JOANNA GOODRICH24 DEC 20265 MIN READ Joanna Goodrich is the associate editor of The Institute. Attendees at the 150th anniversary event saw replicas of Bell’s 1876 patent and the experimental liquid transmitter. IEEE CONTENT TRANSFORMATION AND IMMERSIVE EXPERIENCES IEEE NEWS IEEE HISTORY CENTER TECH HISTORY TELEPHONE PATENT You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph. To celebrate the 150th anniversary of Bell’s achievement, IEEE cohosted an event marking the anniversary of his foundational patent being granted. The event was held at the U.S. Patent and Trademark Office’s (USPTO) headquarters in Washington, D.C. IEEE collaborated with descendents of Bell, AT&T, the U.S. Library of Congress, Qualcomm, the Smithsonian Institution, and a number of patent and professional organizations. Panelists at the event discussed the history of patents and why they are still important. The IEEE History and Heritage group debuted two IEEE Global Museum virtual exhibits and documentary shorts about Bell and the landmark first telephone call. “As one of IEEE’s founders, Alexander "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.91,
+      "category": "History",
+      "category_confidence": 0.58
+    }
+  },
+  {
+    "canonical_url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51054158",
+        "title": "End of an Era",
+        "discussion_url": "https://news.ycombinator.com/item?id=51054158",
+        "score": 487,
+        "comments": 436,
+        "created_at": "2026-12-25T21:29:57Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "status": 200,
+      "title": "End Of An Era",
+      "description": "",
+      "og_image": "https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg",
+      "favicon": "https://www.highcaffeinecontent.com/favicon.ico",
+      "text_excerpt": "Home Mastodon | Patreon | Blog | Archive End Of An Era December 24 2026 Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year. Usually it's a time to relax, get in some Farming Simulator, take a gander at the Game Awards winners du jour. This year, however, I'm mourning the end of software as we know it. Intro All throughout the year I've been watching agent-driven-development grow from a nice-to-have accelerator to an unstoppable force. I wrote about my first real experiences with Codex back in March, in a blog post that now seems quaint, using it for traditional apps and a little bit of porting work. Every month it was getting better, and tasks that it struggled with one month were trivial only weeks later. Towards the end of September we got a new wave of model releases from Anthropic and OpenAI, including the GPT-6 family of models. Just another cycle, so I thought. But then, software started to break. We started to see it with a sudden rise of game decompiles/recompiles — porting large titles to platforms they weren't written for. Suddenly you could play native versions of Nintendo Switch games, like Tears of the Kingdom, on Macs and iPads. A Grand Theft Auto V port for iPad. Classic games were being resurrected with modern features, unofficially. People were playing the brand-new Switch-2-exclusive Ocarina of Time on Mac on launch day. Then, we started to see the same start to happen with operating systems and emulators. iOS was booted on a custom kernel, and then the floodgates opened to running modern and legacy versions of iOS on non-Apple hardware like Android phones, and even Nintendo devices like the Switch and 3DS. macOS on Android tablets, and then on Raspberry Pi. At first, these ports were slow and broken. Rapidly they started getting fixes and features, accelerated graphics drivers, and more. Encryption started to fall; FairPlay, the cornerstone of the App Store's encryption model, "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.64,
+      "category": "Blog",
+      "category_confidence": 0.79
+    }
+  },
+  {
+    "canonical_url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51053272",
+        "title": "I Built a Ruby Compiler",
+        "discussion_url": "https://news.ycombinator.com/item?id=51053272",
+        "score": 160,
+        "comments": 94,
+        "created_at": "2026-12-25T20:05:39Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "status": 200,
+      "title": "I Built a Ruby Compiler, part 2 | My Point of View",
+      "description": "TL;DR: For 6 years, I, along with many contributors, worked on Natalie, an ahead-of-time Ruby compiler. Progress was slow, but fun, until Claude happened. Then I got my mojo back and set GPT-6 to the task, rewrote it in Rust, and improved compatibility and performance. Now Natalie is nearing something I’d consider using to ship software.\nNo AI was used to write these words. They’re my own. :-)\nIt’s been more than four years since I last talked about Natalie here: I Built a Ruby Compiler. That’s crazy! It’s the project I just keep coming back to.",
+      "og_image": "",
+      "favicon": "https://mpov.timmorgan.org/images/favicon.png",
+      "text_excerpt": "←Home Tags About I Built a Ruby Compiler, part 2 Dec 25, 2026 · 1364 words · 7 minute read TL;DR: For 6 years, I, along with many contributors, worked on Natalie, an ahead-of-time Ruby compiler. Progress was slow, but fun, until Claude happened. Then I got my mojo back and set GPT-6 to the task, rewrote it in Rust, and improved compatibility and performance. Now Natalie is nearing something I’d consider using to ship software. No AI was used to write these words. They’re my own. :-) It’s been more than four years since I last talked about Natalie here: I Built a Ruby Compiler. That’s crazy! It’s the project I just keep coming back to. A Brief History In late 2019, I started Natalie as a “for fun” project. At some point I remember watching Andreas Kling build SerenityOS and was inspired – you don’t need a better reason to create something. I fielded many questions from the HN crowd and people in the Ruby community, at conferences, weird looks, derisive questions. I kept going anyway. justforfunnoreally.dev was born out of that frustration. (Which reminds me, I need to update the site for modern times – its manifesto is no less true today than it was back then, but it could use some updating.) Inspired by Andreas, I recorded some of my coding sessions and uploaded them to my YouTube channel. I had a feeling my grandkids might want to know what programming was like in the 2020s – little did I know that it wouldn’t take a full generation to vastly alter the landscape! Many people dropped in… CompSci students, language experts, hackers. Natalie has close to 50 contributors! It’s the most collaborative project I’ve ever built. ❤️ I made many friends along the way, and if that were all, it would still be worth it. From 2019 to 2025, Natalie was my main spare-time project. It’s what I hacked on while casually watching TV, or sitting with my morning coffee. I thought this is it. I’m coding for fun, and no one can take this away from me. But, as with many other hackers, Claud"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.73,
+      "category": "Software Engineering",
+      "category_confidence": 0.65
+    }
+  },
+  {
+    "canonical_url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51053188",
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "discussion_url": "https://news.ycombinator.com/item?id=51053188",
+        "score": 402,
+        "comments": 257,
+        "created_at": "2026-12-25T19:58:31Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/_sholtodouglas/status/2136543791209455758",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.51,
+      "category": "News",
+      "category_confidence": 0.48
+    }
+  },
+  {
+    "canonical_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51053113",
+        "title": "Hy4.1 Flash",
+        "discussion_url": "https://news.ycombinator.com/item?id=51053113",
+        "score": 176,
+        "comments": 51,
+        "created_at": "2026-12-25T19:50:33Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "homepage": "",
+      "description": "",
+      "topics": [],
+      "stars": 107,
+      "created_at": "2026-12-22T07:17:17Z",
+      "pushed_at": "2026-12-24T08:06:13Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/210980732?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "status": 200,
+      "title": "GitHub - Tencent-Hunyuan/Hy4.1-flash",
+      "description": "Contribute to Tencent-Hunyuan/Hy4.1-flash development by creating an account on GitHub.",
+      "og_image": "https://opengraph.githubassets.com/c33ca52e665570ee89e457a57e10e9e3b3674db819a988adb2be84b9577f134a/Tencent-Hunyuan/Hy4.1-flash",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up Tencent-Hunyuan Hy4.1-flash Repository navigation Code Issues 2 (2) Pull requests Actions Projects Security and quality Insights Hy4.1-flash Public Notifications Fork6 (6) Star107 (107) main 1 Branch 0 Tags Code Latest commit yqc01 update 189a3d0 · History 2 Commits Folders and files Name Last commit message Last commit date assets update finetune update .gitignore update LICENSE update README.md update README_CN.md update Repository files navigation README License 中文 ｜ English Official Website | GitHub | GGUF Table of Contents Model Introduction Pretrained model capability Key Improvements Everyday knowledge work Frontend development Computer use News Model Links Quickstart Transformers OpenAI-compatible API Deployment DFly2.1 for Speculative Decoding Quantization Inference Frameworks vLLM SGLang Finetuning License Contact Us Model Introduction Hy4.1 flash is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens. Its 42-layer language backbone consists of one dense feed-forward layer and 41 MoE layers, with identity Hyper-Connections (iHC) supporting inter-layer information flow. A vision encoder (adapted from SigLIP2-So400m-Patch16-Res512) is connected to the backbone through an MLP projector. In addition to the backbone, a built-in 5-layer drafter, DFly2.1 (0.85B parameters), reuses the target model's KV cache and sparse indices to support long-context speculative decoding at a low, constant cost. Compared with Hy4, Hy4.1 Flash introduces three notable architectural changes: Hybrid attention. Sparse attention (IndexPool) and sliding-window attention (SWA) are interleaved at a 1:3 ratio. LatentMoE. Routed experts operate in a lower-dimensional latent space. E"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.81,
+      "category": "Developer Tools",
+      "category_confidence": 0.69
+    }
+  },
+  {
+    "canonical_url": "https://typesafe.ai/blog/jev-1-16",
+    "url": "https://typesafe.ai/blog/jev-1-16",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51052794",
+        "title": "Jev 1.16",
+        "discussion_url": "https://news.ycombinator.com/item?id=51052794",
+        "score": 169,
+        "comments": 88,
+        "created_at": "2026-12-25T19:15:02Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://typesafe.ai/blog/jev-1-16",
+      "status": 200,
+      "title": "Jev 1.16: One small step for model number, one giant leap for prod - TypeSafe AI Blog",
+      "description": "TypeSafe AI is an AI lab building machine-native intelligence infrastructure for automation, designed to make decisions within software. Try our first System One Model, Jev, in early access.",
+      "og_image": "https://framerusercontent.com/images/RtIGTDwO43jR4ZDilesXiR5znc.jpg",
+      "favicon": "https://framerusercontent.com/images/aNFzSFxM4fjICmnibw7npfZjcQ.png",
+      "text_excerpt": "TypeSafe AI Enterprise Pricing Thoughts Idea Fuel Company Docs API Console Contact Us ∵ Back Company News Jev 1.16: One Small Step For Model Number, One Giant Leap For Prod Dec 16, 2026 Disclaimer: this blog contains no benchmarks, demos, over-optimization for attention, or claims of human demise and is more boring than regular AI releases, by design. “LTSafe” We’re finally launching one of the most boring-to-you but exciting-to-us features: Long-Term Support (or, as we like to call it at TypeSafe, “LTSafe”). It’s been such a huge endeavor that we’ve actually been working on this since before we left stealth.¹ We care a lot about developer experience and have long believed that a big downside of serving via API was that dependencies could break underneath you. There are major serving issues to fragmenting an inference fleet though. We’ve redesigned a lot of things to both be on the frontier of intelligence-per-dollar AND support software that is meant to run in the background for years.² We will be marking a subset of future model releases as “LTSafe” to communicate to you which models are ready to be deeply embedded in software. We think it would be SO cool to have these model version strings just not change for years. To start with, LTSafe models will come with a 12-month deprecation notice and have guaranteed lifespans. Our first LTSafe model is… Jev-1.16.0 While all LTSafe models will have a 12-month deprecation notice, Jev 1.16 will also have a guaranteed lifespan of 24 months.³ We expect Jev 1.16 to be a strict improvement for almost all use cases⁴, so thanks to all the developers and customers that worked with us on model jaggedness to get here. Earliest users⁵ have been commenting on how it’s a qualitatively massive leap from our previous model versions. (We also see improvements for both long-context and image performance, but they remain in the Danger-Zone.) We’re trying something new to encourage people to use what (we think) is the smartest model around!"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.38,
+      "category": "Blog",
+      "category_confidence": 0.57
+    }
+  },
+  {
+    "canonical_url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51052363",
+        "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+        "discussion_url": "https://news.ycombinator.com/item?id=51052363",
+        "score": 188,
+        "comments": 22,
+        "created_at": "2026-12-25T18:32:19Z"
+      }
+    ],
+    "error": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
+  },
+  {
+    "canonical_url": "https://austinhenley.com/blog/challengingprojects.html",
+    "url": "https://austinhenley.com/blog/challengingprojects.html",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51052301",
+        "title": "Challenging projects every programmer should try (2019)",
+        "discussion_url": "https://news.ycombinator.com/item?id=51052301",
+        "score": 208,
+        "comments": 99,
+        "created_at": "2026-12-25T18:26:27Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://austinhenley.com/blog/challengingprojects.html",
+      "status": 200,
+      "title": "Challenging projects every programmer should try",
+      "description": "Challenging projects every programmer should try",
+      "og_image": "https://austinhenley.com/blog/images/peaybasic.png",
+      "favicon": "https://austinhenley.com/favicon.ico",
+      "text_excerpt": "Austin Z. Henley I build tools for people austinzhenley@gmail.com @austinzhenley github/AZHenley Home | Publications | Teaching | Blog Challenging projects every programmer should try 12/11/2019 This post spurred a lot of discussion on Hacker News, Reddit, and again on Hacker News. I collected some of the suggested projects and put them in a list at the end of this post. Check out the sequel to this post: More challenging projects every programmer should try. Check out the second sequel too: Challenging algorithms and data structures every programmer should try. I talk to a lot of students and professional developers that often want to start a side project, but aren't sure what to build. Below is a handful of software projects that taught me a lot. In fact, they're great because you could build them multiple times and learn new things each time. So whenever I don't know what to build or I want to learn a new programming language or framework, I start with one of these: Text editor 2D game - Space Invaders Compiler - Tiny BASIC Mini operating system Spreadsheet (hard!) Video game console emulator (hard!) Text Editor We use text editors every day, but do you know how they really work? Ignoring all of the fancy features that your favorite editor has, how would you implement a textbox that supports a movable text cursor and selecting, inserting, and deleting text? No, you can't use the builtin textbox component from your favorite GUI framework! The biggest challenge is figuring out how to store the text document in memory. My first thought was to use an array, but that has horrible performance if the user inserts text anywhere other than the end of the document. Luckily, there are some nice data structures to learn to solve this. Another hurdle was learning how a text cursor behaves in popular editors. For example, if I press the up arrow key with the cursor in the middle of the document, where will the cursor move? Same column? Not if that line is shorter. Keep pressin"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.65,
+      "category": "Blog",
+      "category_confidence": 0.59
+    }
+  },
+  {
+    "canonical_url": "https://freenet.org/about/news/freenet-1-0/",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51052051",
+        "title": "Freenet 1.0",
+        "discussion_url": "https://news.ycombinator.com/item?id=51052051",
+        "score": 1193,
+        "comments": 410,
+        "created_at": "2026-12-25T18:01:56Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://freenet.org/about/news/freenet-1-0/",
+      "status": 200,
+      "title": "Freenet 1.0",
+      "description": "Freenet 1.0 is out: a decentralized replacement for the World Wide Web, hosted collectively by the computers of its users.",
+      "og_image": "https://freenet.org/images/og-card.png",
+      "favicon": "https://freenet.org/freenet_logo.svg",
+      "text_excerpt": "Freenet About Build Apps Donate Freenet 1.0 December 25, 2026 · Ian Clarke Today we’re releasing Freenet 1.0. Freenet is a decentralized replacement for the World Wide Web. It allows developers to build real-time applications without servers, and without giving anyone, including the application’s creator, inherent control over its users. People reach Freenet the same way they reach the web: through a web browser, or through native apps that talk to Freenet’s API. Every website runs on servers that someone owns, pays for, and controls. Freenet apps need no servers. Freenet is a collective of its users: everyone running a node contributes a little bandwidth, storage, and processing power, and together those computers host every app on the network. Developers write an app, publish it to Freenet, and people load it straight from the network. As more people use an app, more peers hold and serve its data, so capacity grows with demand. People are already building their own systems on it: group chat (River), forums and imageboards (Fora), games like FreeChess and a shared 3D voxel world (VoxRedux), a collaborative pixel canvas (FreePlace), encrypted file transfer (FreeHole), microblogging (Freebird), search (clover-search), and dozens of blogs and independent publications. You can browse over 180 of them on Atlas, a discovery directory built on Freenet. Why 1.0? The network has now been up and running for a year. We’ve spent that year finding and fixing bugs, improving performance, and learning how routing and synchronization behave under real-world conditions. In many respects Freenet is still experimental. As our whitepaper notes, there are plenty of things we’d like to improve, open problems left to solve, and undoubtedly plenty of bugs we haven’t discovered yet. I think we’re ready for a larger audience, though. In fact, we need one: some things you can’t learn about a decentralized network until enough people are using it. If that exposes problems we haven’t anticipat"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.93,
+      "category": "Technology",
+      "category_confidence": 0.61
+    }
+  },
+  {
+    "canonical_url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+    "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51051998",
+        "title": "World's largest telescope dome perform its first half-turn",
+        "discussion_url": "https://news.ycombinator.com/item?id=51051998",
+        "score": 132,
+        "comments": 62,
+        "created_at": "2026-12-25T17:57:49Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "status": 200,
+      "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn - Nautilus",
+      "description": "Needless to say, moving a 6,000 metric ton structure isn’t quick or easy",
+      "og_image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-dome.jpg",
+      "favicon": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/sites/3/nautilus/cropped-thicker_smaller_logo.png",
+      "text_excerpt": "Skip to Content MENU SUBSCRIBE LOG IN ASTRONOMY ENVIRONMENT EVOLUTION HISTORY PHILOSOPHY PSYCHOLOGY ZOOLOGY ASTRONOMY Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn Needless to say, moving a 6,000 metric ton structure isn’t quick or easy DN By David Nield 11:00 AM CST on December 25, 2026 Add Nautilus to Google Behold the Extremely Large Telescope (ELT) being constructed at the European South Observatory (ESO) in Chile’s Atacama Desert. It won’t become fully operational until 2029, but it still just reached a significant milestone: Engineers have used the telescope’s electric motors to rotate the entire dome 180 degrees, a full half-turn. As the world’s largest telescope dome—measuring 262 feet high and 305 feet across, and weighing more than 13 million pounds—it’s obviously not an easy structure to shift. The dome itself moves separately to the actual telescope, to reduce vibrations and improve clarity, but the telescope is huge too. In fact, when it’s finished, it’ll be the largest optical telescope on the planet. The telescope dome stands 262 feet high. Credit: ESO/Cimolai To get the gigantic dome to the right rotation, the ELT structure uses a system similar to a mini-railroad, only it’s upside down. The dome sits on 36 separate trolleys, with a track attached to the dome rolling on top of the wheels on the trolleys. The ELT has tracks that move along trolley wheels. Credit: ESO/Cimolai Admittedly, the 180-degree half-turn was a slow one. It took around 100 minutes in total, with movements of 0.03 degrees per second, so engineers could check and make sure everything was working properly (the video supplied by the ESO was sped up significantly). Once the ELT is fully up and running, it’ll be able to do the same half-turn in around 90 seconds. The main job of the ELT is to scan the skies for Earth-like planets and possible signs of life outside of Earth. It’s also going to be tasked with looking as deep into space as possible for tra"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.62,
+      "category": "Science",
+      "category_confidence": 0.81
+    }
+  },
+  {
+    "canonical_url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+    "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51051835",
+        "title": "Leonard Bernstein – What is a Melody? [video]",
+        "discussion_url": "https://news.ycombinator.com/item?id=51051835",
+        "score": 130,
+        "comments": 16,
+        "created_at": "2026-12-25T17:44:51Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "status": 200,
+      "title": "Leonard Bernstein - Young People's Concerts: What is a Melody? - YouTube",
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "og_image": "",
+      "favicon": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon.ico",
+      "text_excerpt": "Skip navigation Sign in Sign in to confirm you’re not a bot This helps protect our community Sign in Learn more Leonard Bernstein - Young People's Concerts: What is a Melody? Trillo 2.94K subscribers Subscribe 341 17K views 4y ago Bernstein discusses the different forms melody can take, including tune, theme, motive, melodic line and musical phrase. He illustrates by conducting the orchestra in excerpts from Tchaikovsky, Wagner, Mozart, Hindemith and Brahms. more 47:35 John Williams: A Legacy in Sound | Full Film DocuPop 55K 2mo ago 10:17 Gustavo Dudamel breaks down the score of Mahler Symphony No. 5 Great Performances | PBS 25K 10d ago 53:52 Kennedy Center Honors Legend: Leonard Bernstein (In-Depth Interview) The Kennedy Center 626K 4y ago 53:11 Steve Martin Original Stand-Up, the Troubadour, 1976, Remastered 4K Session Place 568K 10mo ago 53:31 Paul McCartney on Liverpool, Songwriting, and Life After the Beatles Fresh Air and 2 more 670K 7d ago 21:17 They Played One Concert. Jazz Was Never the Same Again Jazz with Albert 69K 13d ago 42:28 Bernstein Rehearsing The Rite of Spring Dylan May Music 151K 3y ago 55:11 New Woody Allen Hates Everything He's Ever Done The Moynihan Report 205K 5d ago"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.12,
+      "category": "Music",
+      "category_confidence": 0.75
+    }
+  },
+  {
+    "canonical_url": "https://docs.inference.coop/",
+    "url": "https://docs.inference.coop/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51050669",
+        "title": "Inference Cooperative",
+        "discussion_url": "https://news.ycombinator.com/item?id=51050669",
+        "score": 381,
+        "comments": 129,
+        "created_at": "2026-12-25T15:49:54Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://docs.inference.coop/",
+      "status": 200,
+      "title": "Inference Cooperative docs",
+      "description": "Member-readable documentation for the Inference Cooperative: how to join and use the service, the model catalogue, API access, governance and policies.",
+      "og_image": "",
+      "favicon": "https://docs.inference.coop/publishing/logo.svg",
+      "text_excerpt": "Skip to content Inference Cooperative docs Home Type to start searching Home Guides Operations Governance Background Home Start here Key links Governance & legal Inference Cooperative docs¶ AI, governed together. The Inference Cooperative is a member-governed project providing more ethical AI inference. Members pay dues on a sliding scale and, in return, get AI chat and API access through shared, cooperatively governed infrastructure. We are fiscally sponsored by Metagov, a nonprofit, and funded through our Open Collective. Start here¶ New here? → Getting started — join, use the chat, and get involved in governance. Why does this exist? → Background — a one-page summary of the mission and history. Which models can I use? → Models — the full catalog of providers and models. What happens to my data? → What happens with your data — what the gateway, the chat server and each provider keep. Want API access? → API access — use our models programmatically. What does it cost? → Pricing — dues, the monthly allowance, credit packs and what happens if dues stop. Want community chat? → Getting started · Matrix — our federated Matrix server, including how to connect from any client and how to use an existing Matrix account. Curious how it works? → Infrastructure — a map of the stack and the codebase. Need help or have an idea? → Support & feature requests — open an issue. Key links¶ Website: inference.coop AI Chat: chat.inference.coop Matrix chat: matrix.inference.coop Member Dashboard: dashboard.inference.coop Governance forum: forum.inference.coop Co-op calendar: cloud.inference.coop Source code: git.inference.coop Fediverse: @inferencecoop@social.coop Contact: info@inference.coop Technical contact: infrastructure@inference.coop Governance & legal¶ Charter — values, membership, and governance. Terms of Service Privacy Policy Back to top Co-op homepage: inference.coop Fediverse: @inferencecoop@social.coop Documentation source: co-op/docs on Gitea Made with Material for MkDocs"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.56,
+      "category": "Developer Tools",
+      "category_confidence": 0.87
+    }
+  },
+  {
+    "canonical_url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51050196",
+        "title": "Found a backdoor on my NixOS laptop",
+        "discussion_url": "https://news.ycombinator.com/item?id=51050196",
+        "score": 610,
+        "comments": 480,
+        "created_at": "2026-12-25T14:59:10Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "status": 200,
+      "title": "Found a backdoor on my NixOS laptop disguised as a \"nix-update\" service? - Help - NixOS Discourse",
+      "description": "Hi everyone,  It seems that I’ve found a backdoor program on my NixOS laptop:   ~/.local/share/nix/nix-update — a 12 MB Go binary ~/.config/systemd/user/nix-update.service ~/.config/systemd/user/nix-update.timer  These files are not managed by my home-manager (not symlinks).  I had deepseek do the reverse engineering, and it concludes that:   It’s a heavily customized build of ligolo-ng (reverse-tunnel / pivoting tool), with:   garble obfuscation (buildinfo stripped, module path mangled to githu...",
+      "og_image": "https://discourse.nixos.org/uploads/default/original/3X/a/5/a5e0d7873e3d34aecf874c577c91a1c06490f436.svg",
+      "favicon": "https://discourse.nixos.org/uploads/default/optimized/3X/a/5/a5e0d7873e3d34aecf874c577c91a1c06490f436_2_32x32.svg",
+      "text_excerpt": "Skip to last reply Skip to top Skip to main content Sign Up Log In ​ ​ Found a backdoor on my NixOS laptop disguised as a “nix-update” service? Help Oct 27 1 / 32 Oct 27 8h ago post by yueyinqiu on Oct 27 yueyinqiu Oct 27 Hi everyone, It seems that I’ve found a backdoor program on my NixOS laptop: ~/.local/share/nix/nix-update — a 12 MB Go binary ~/.config/systemd/user/nix-update.service ~/.config/systemd/user/nix-update.timer These files are not managed by my home-manager (not symlinks). I had deepseek do the reverse engineering, and it concludes that: It’s a heavily customized build of ligolo-ng (reverse-tunnel / pivoting tool), with: garble obfuscation (buildinfo stripped, module path mangled to github.com/kDNkzoAkg/HnDBPpdeA, hardcoded C2 domain encrypted at rest) uTLS / uQUIC TLS+QUIC fingerprint mimicry (refraction-networking, gaukas/clienthellod) post-quantum crypto (kyber/dilithium/mldsa via cloudflare/circl) gopacket TUN, hashicorp/yamux, coder/websocket, msgpack protocol features: file upload/download, remote exec (os/exec), port-forwarding (“Listener” packets) — i.e. full pivoting + RCE C2: pytorch-models-cdn.com / 139[.]180[.]189[.]72 (Singapore Vultr). That IP has been flagged as C2 in threat intel since at least 2025-01. Installed 2026-10-22 22:04–22:07, in a scripted burst (binary written over ~95s, then timer, service, chmod, daemon-reload). No trace in bash history, no SSH login, no cron, no proxy logs, no auditd (not enabled). So the install was done silently by something already running on the box. There’s also an older odd file ~/.sys1og.conf (content is a UUID) from 2026-07-17 that I haven’t identified yet. So it appears to be a completely legitimate backdoor program… Has anyone seen a similar program, where might it have come from, and how can I protect my devices from it? Thanks in advance! Me too 34 ​ ​ NixSecOps! What if NixOS could actively defend itself? 49.7k views 145 likes 13 links 15 users read 8 min post by yueyinqiu on Oct 27 yueyinq"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.03,
+      "category": "Community",
+      "category_confidence": 0.43
+    }
+  },
+  {
+    "canonical_url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+    "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51049880",
+        "title": "Coinbase Hack – $80M+ Stolen",
+        "discussion_url": "https://news.ycombinator.com/item?id=51049880",
+        "score": 291,
+        "comments": 115,
+        "created_at": "2026-12-25T14:24:43Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "status": 200,
+      "title": "Coinbase confirms corporate funds stolen amid reports of $80M in crypto withdrawals",
+      "description": "Coinbase has patched a platform vulnerability after corporate funds were stolen amid reports of $80 million in crypto withdrawals. Customer funds remain safe.",
+      "og_image": "https://media.crypto.news/2026/06/Coinbasenew2.webp",
+      "favicon": "https://media.crypto.news/2024/11/cryptonews-icon-150x150.png",
+      "text_excerpt": "Skip to content buy crypto events meme coins contact us about newsletters advertise follow-up best picks glossary crypto.news news feature opinion us regulation markets predictions prices learn reviews Search search Close search Bitcoin (BTC) $49,223.00 -1.99% Bitcoin price Ethereum (ETH) $1,571.96 -2.08% Ethereum price XRP (XRP) $0.803668 -2.69% XRP price BNB (BNB) $465.13 -1.24% BNB price Solana (SOL) $59.90 -3.87% Solana price Hyperliquid (HYPE) $69.22 -0.86% Hyperliquid price Cardano (ADA) $0.127027 -4.15% Cardano price Chainlink (LINK) $7.81 -2.38% Chainlink price POL (ex-MATIC) (POL) $0.056186 -2.51% POL (ex-MATIC) price Gram (prev. Toncoin) (GRAM) $0.727861 -2.46% Gram (prev. Toncoin) price Pons (PONS) $0.126939 -10.45% Bitcoin (BTC) $49,223.00 -1.99% Bitcoin price Ethereum (ETH) $1,571.96 -2.08% Ethereum price XRP (XRP) $0.803668 -2.69% XRP price BNB (BNB) $465.13 -1.24% BNB price Solana (SOL) $59.90 -3.87% Solana price Hyperliquid (HYPE) $69.22 -0.86% Hyperliquid price Cardano (ADA) $0.127027 -4.15% Cardano price Chainlink (LINK) $7.81 -2.38% Chainlink price POL (ex-MATIC) (POL) $0.056186 -2.51% POL (ex-MATIC) price Gram (prev. Toncoin) (GRAM) $0.727861 -2.46% Gram (prev. Toncoin) price Pons (PONS) $0.126939 -10.45% Bitcoin (BTC) $49,223.00 -1.99% Bitcoin price Ethereum (ETH) $1,571.96 -2.08% Ethereum price XRP (XRP) $0.803668 -2.69% XRP price BNB (BNB) $465.13 -1.24% BNB price Solana (SOL) $59.90 -3.87% Solana price Hyperliquid (HYPE) $69.22 -0.86% Hyperliquid price Cardano (ADA) $0.127027 -4.15% Cardano price Chainlink (LINK) $7.81 -2.38% Chainlink price POL (ex-MATIC) (POL) $0.056186 -2.51% POL (ex-MATIC) price Gram (prev. Toncoin) (GRAM) $0.727861 -2.46% Gram (prev. Toncoin) price Pons (PONS) $0.126939 -10.45% Bitcoin (BTC) $49,223.00 -1.99% Bitcoin price Ethereum (ETH) $1,571.96 -2.08% Ethereum price XRP (XRP) $0.803668 -2.69% XRP price BNB (BNB) $465.13 -1.24% BNB price Solana (SOL) $59.90 -3.87% Solana price Hyperliquid (HYPE) $69.22 -0.86% Hyperliqu"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.35,
+      "category": "News",
+      "category_confidence": 0.94
+    }
+  },
+  {
+    "canonical_url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+    "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51049767",
+        "title": "Post-Millennium Problem 1",
+        "discussion_url": "https://news.ycombinator.com/item?id=51049767",
+        "score": 152,
+        "comments": 63,
+        "created_at": "2026-12-25T14:11:51Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "status": 200,
+      "title": "Post-Millennium Problem 1",
+      "description": "I’ll now start listing candidate post-millennium problems, one a day. Each is an updated version of one of the seven existing Millennium Prize Problems in mathematics. For each one, I’l…",
+      "og_image": "https://i0.wp.com/johncarlosbaez.wordpress.com/wp-content/uploads/2026/12/post-millennium_problems.jpg?fit=1200%2C315&ssl=1",
+      "favicon": "https://s0.wp.com/i/favicon.ico?m=1713425267i",
+      "text_excerpt": "Azimuth Home About Post-Millennium Problem 1 I’ll now start listing candidate post-millennium problems, one a day. Each is an updated version of one of the seven existing Millennium Prize Problems in mathematics. For each one, I’ll start with a sketchy hand-wavy explanation that I hope even nonmathematicians will find interesting. Then I’ll more formally state the old Millennium Prize Problem and describe some recent progress on it. Then I’ll state the new post-millennium problem. By that point I expect only a few people will follow what I’m talking about… perhaps not even me. There’s no way for anyone to be an expert on all seven Millennium Prize Problems, much less the new harder versions. In many cases my understanding will be very superficial. So I may get some things wrong, and I welcome corrections—and suggestions for improved problems. The first three post-millennium problems aim to clarify how three of the old problems—the Riemann Hypothesis, the Birch and Swinnerton-Dyer conjecture, and the Hodge conjecture—are tightly interconnected. Let’s start with the famous Riemann Hypothesis. The new improved version is a double whammy: the ‘Grand Riemann Hypothesis’ and ‘Langlands reciprocity’. The original Riemann Hypothesis says something about where the Riemann zeta function equals zero. But in fact there are many other ‘zeta functions’, one for each shape that we can define using polynomial equations with integer coefficients! So for example the circle has a zeta function, and so do many more complicated shapes. The Riemann zeta function is the simplest of all, because it’s the zeta function of a point! For each of these shapes, people have a version of the Riemann Hypothesis. It’s a conjecture about where the zeta function of that shape equals zero—and also where it equals infinity, if that happens. Proving the original Riemann Hypothesis settles this question when the shape is a point. In some ways it’s a big deal, but in other ways it’s like taking a geometry "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.43,
+      "category": "Blog",
+      "category_confidence": 0.56
+    }
+  },
+  {
+    "canonical_url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51049698",
+        "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+        "discussion_url": "https://news.ycombinator.com/item?id=51049698",
+        "score": 196,
+        "comments": 64,
+        "created_at": "2026-12-25T14:05:26Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/LadybirdBrowser/ladybird",
+      "homepage": "https://ladybird.org",
+      "description": "Truly independent web browser",
+      "topics": [
+        "browser",
+        "browser-engine"
+      ],
+      "stars": 72823,
+      "created_at": "2024-05-30T09:18:10Z",
+      "pushed_at": "2026-12-26T11:37:44Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/134672918?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "status": 200,
+      "title": "Release 2026.52.0 (alpha) · LadybirdBrowser/ladybird",
+      "description": "Ladybird 2026.52.0 brings extension sidebars, sign-in prompts for password-protected sites, and suggestions while you type in form fields.\nLadybird updates itself on macOS and through the package m...",
+      "og_image": "https://opengraph.githubassets.com/1205f539fe9814625841f3996b48665b5b2250b07f59a1a8dff1c85238aace5a/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up LadybirdBrowser ladybird Repository navigation Code Issues 870 (870) Pull requests 61 (61) Actions Security and quality 52 (52) Insights Releases 2026.52.0 2026.52.0 (alpha) Latest Compare gmta released this 2026.52.0 839165a Ladybird 2026.52.0 brings extension sidebars, sign-in prompts for password-protected sites, and suggestions while you type in form fields. Ladybird updates itself on macOS and through the package manager on Linux, or you can download it from https://ladybird.org/download/. Extensions #18670: Extensions can show a sidebar next to the page. You can resize it, and it stays open when you switch tabs. #18949: You can allow an extension to run in private windows. This is off by default for every extension. #19127: Extensions can exchange messages with applications on your computer through native messaging. #19060: Extensions can have keyboard shortcuts for their commands. #18952, #18843: Extensions can replace the new tab page and sign you in to online accounts. #19062: Older extensions from addons.mozilla.org that were refused because of their signature can now be installed. #19053: Bitwarden's autofill suggestions below login fields show up as a list. User interface #18036: Ladybird asks for a username and password when a site uses HTTP authentication. #18112: Text fields with a <datalist> offer their suggestions as you type. #19486: You can select several bookmarks at once in about:bookmarks to move, open or delete them, and drag folders around in the folder list. #19088, #19076: The address bar completes a site after a single visit, and offers to open a device on your local network when you type its name. #17678: Internationalized domain names appear in their own script, unless they could be mistaken for another name. #19050: Clicking a large image that is open in its own tab switches between fitting the window and full size. #18608: The app "
+    },
+    "homepage": {
+      "final_url": "https://ladybird.org/",
+      "status": 200,
+      "title": "Ladybird",
+      "description": "Ladybird is a truly independent web browser, backed by a non-profit.",
+      "og_image": "https://ladybird.org/assets/img/ladybird-purple-on-black.png",
+      "favicon": "https://ladybird.org/assets/img/ladybird_favicon.png",
+      "text_excerpt": "Download News Get involved Sponsors FAQ Donate A truly independent web browser Ladybird is a new browser engine built from scratch, backed by a 501(c)(3) non-profit. Alpha available now for macOS and Linux. Free and open source. Download for macOS Apple silicon · macOS 14.4 or later · 2026.52.0 All downloads → About The web is the most important platform in computing, yet only a small number of browser engines power the entire thing, each controlled by a company with its own agenda. Ladybird is built on web standards and free from conflicts of interest. What makes Ladybird different Independent A new engine written from scratch. Not a fork of Chromium, Gecko or WebKit. Just a browser We build a web browser, and nothing else. No monetization No \"default search deals\", crypto tokens, or other forms of user monetization. News 2026-11-30 This Month in Ladybird - November 2026 Ladybird is in alpha! Also a new JavaScript frontend and style engine, layout on many threads, a tiled compositor, lower memory use, WebRTC, and passkeys. 2026-11-23 Ladybird is now in alpha Alpha builds of Ladybird are available today for macOS and Linux. They're for early adopters who don't mind bugs and want to help by reporting them. 2026-10-31 This Month in Ladybird - October 2026 CSS animations and hover that keep working while JavaScript is busy, a JavaScript JIT, a new WebAssembly engine, and a redesigned UI. 2026-09-30 This Month in Ladybird - September 2026 Security hardening with Trail of Bits, costly idle pages, smoother animation, hardware video decoding, and more of the web working in Ladybird. 2026-08-31 This Month in Ladybird - August 2026 Video on Twitch and YouTube, CSS scroll snap, JavaScript debugging, session restore, and a serious push on engine performance with a new style engine. 2026-07-31 This Month in Ladybird - July 2026 Private browsing, browser profiles, undo/redo, geolocation, WebAudio, a faster compositor, and moving style and layout to Rust. See all posts → Get invo"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.93,
+      "category": "Software Engineering",
+      "category_confidence": 0.41
+    }
+  },
+  {
+    "canonical_url": "https://grugbrain.dev/",
+    "url": "https://grugbrain.dev/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51049398",
+        "title": "The Grug Brained Developer (2022)",
+        "discussion_url": "https://news.ycombinator.com/item?id=51049398",
+        "score": 673,
+        "comments": 209,
+        "created_at": "2026-12-25T13:35:44Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://grugbrain.dev/",
+      "status": 200,
+      "title": "The Grug Brained Developer",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://grugbrain.dev/favicon.ico",
+      "text_excerpt": "The Grug Brained Developer A layman's guide to thinking like the self-aware smol brained Book | Swag Introduction this collection of thoughts on software development gathered by grug brain developer grug brain developer not so smart, but grug brain developer program many long year and learn some things although mostly still confused grug brain developer try collect learns into small, easily digestible and funny page, not only for you, the young grug, but also for him because as grug brain developer get older he forget important things, like what had for breakfast or if put pants on big brained developers are many, and some not expected to like this, make sour face THINK they are big brained developers many, many more, and more even definitely probably maybe not like this, many sour face (such is internet) (note: grug once think big brained but learn hard way) is fine! is free country sort of and end of day not really matter too much, but grug hope you fun reading and maybe learn from many, many mistake grug make over long program life The Eternal Enemy: Complexity apex predator of grug is complexity complexity bad say again: complexity very bad you say now: complexity very, very bad given choice between complexity or one on one against t-rex, grug take t-rex: at least grug see t-rex complexity is spirit demon that enter codebase through well-meaning but ultimately very clubbable non grug-brain developers and project managers who not fear complexity spirit demon or even know about sometime one day code base understandable and grug can get work done, everything good! next day impossible: complexity demon spirit has entered code and very dangerous situation! grug no able see complexity demon, but grug sense presence in code base demon complexity spirit mocking him make change here break unrelated thing there what!?! mock mock mock ha ha so funny grug love programming and not becoming shiney rock speculator like grug senior advise club not work on demon spirit complexit"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.93,
+      "category": "Blog",
+      "category_confidence": 0.53
+    }
+  },
+  {
+    "canonical_url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51049178",
+        "title": "Ruby 4.1.0 Released",
+        "discussion_url": "https://news.ycombinator.com/item?id=51049178",
+        "score": 137,
+        "comments": 2,
+        "created_at": "2026-12-25T13:10:21Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "status": 200,
+      "title": "Ruby 4.1.0 Released | Ruby",
+      "description": "We are pleased to announce the release of Ruby 4.1.0. Ruby 4.1 makes ZJIT faster, Lower memory usage, supports post-quantum cryptography in OpenSSL and RubyG...",
+      "og_image": "https://www.ruby-lang.org/images/og-image.png",
+      "favicon": "https://www.ruby-lang.org/favicon.ico",
+      "text_excerpt": "Ruby Install Docs Libraries Contribution Community News ⌘ K English (en) News News Security Recent News (RSS) Ruby 4.1.0 Released Posted by naruse on 25 Dec 2026 We are pleased to announce the release of Ruby 4.1.0. Ruby 4.1 makes ZJIT faster, Lower memory usage, supports post-quantum cryptography in OpenSSL and RubyGems, runs garbage collection per Ractor, brings YJIT and official binaries to Windows, and adds many improvements. ZJIT gets faster ZJIT is a just-in-time (JIT) compiler introduced in Ruby 4.0 as the next generation of YJIT. ZJIT is ready for production use in Ruby 4.1, and we encourage YJIT users to try it and keep whichever of the two is faster for their application. On rubybench as of December 22, ZJIT is faster than YJIT on 30 of 49 benchmarks, excluding microbenchmarks, but about 3% slower on average on the 16 closest to real applications. ZJIT now inlines small methods and the blocks passed to them. For example, it can compile this each and its block into a single loop, with no calls left: def sum(numbers) total = 0 numbers.each { |n| total += n } total end It also speeds up many super calls and calls with blocks, splats or keyword arguments by calling the method directly, and more code stays compiled while multiple Ractors are running. See our blog post for more about ZJIT’s performance. To use ZJIT, run Ruby with --zjit instead of --yjit. In Rails applications, we recommend setting config.yjit = false and calling RubyVM::ZJIT.enable in an initializer, so that ZJIT compiles less code that is only used during boot. ZJIT supports macOS, Linux and BSD on x86-64 and arm64, and building it requires Rust 1.85.0 or later. Lower memory usage On railsbench, a Rails benchmark, Ruby 4.1 uses less memory than any other version since Ruby 3.2. It takes 96 MB, 16% less than Ruby 4.0. Most of this comes from storing instruction sequences, Ruby’s internal representation of code, more compactly. The GC now has 12 slot sizes instead of 5, so that objects waste les"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.51,
+      "category": "Software Engineering",
+      "category_confidence": 0.67
+    }
+  },
+  {
+    "canonical_url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+    "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51048999",
+        "title": "France suspends online fine payments after ANSSI confirms compromise",
+        "discussion_url": "https://news.ycombinator.com/item?id=51048999",
+        "score": 161,
+        "comments": 56,
+        "created_at": "2026-12-25T12:52:34Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "status": 200,
+      "title": "France Suspends Amendes.gouv.fr After ANSSI Confirms Compromise",
+      "description": "France halted Amendes.gouv.fr fine payments after ANSSI confirmed a compromise. A leaked archive holds 2,731,067 fine references and partial card data.",
+      "og_image": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended/opengraph-image",
+      "favicon": "https://hol.org/favicon.ico?favicon.1axbsr3zo-yoa.ico",
+      "text_excerpt": "HOL HOL Guard Humanizer Registry Ecosystem Developers About Search Account TOP HOME BLOG FRANCE SUSPENDS AMENDES.GOUV.FR AFTER ANSSI CONFIRMS COMPROMISE Antai Amendes gouv fr Anssi France Data breach Payment security France Suspends Amendes.gouv.fr After ANSSI Confirms Compromise DECEMBER 25, 2026 · 5 MIN READ France stopped taking payments for fines on Amendes.gouv.fr on December 24, 2026, as ANSSI had confirmed a compromise tied to one of the ANTAI payment processing companies. There is a 6.31 GB archive which has been made available, which has 2,731,067 different fines and 1,126,119 partial bank card records, over a period of 21 years. H HOL Share France stopped taking online fine payments on Amendes.gouv.fr on December 24, 2026, as reported by TF1 Info with AFP and franceinfo, as a 6.31 GB archive of fine and payment information was posted on a cybercrime site. The Paris prosecutor's office said to Le Monde that ANSSI, the French national cybersecurity agency, had confirmed a compromise of the system for paying fines. On December 24, prosecutors started an initial enquiry into unauthorised access to an automated data processing system and passed this to the cybercrime team. There is no information on any CVE, type of vulnerability or how the system was first accessed. ANTAI provider scope and official statements Inline article The next security brief, straight to your inbox New research on AI agent security, exploited CVEs, and MCP releases. Confirm once, unsubscribe anytime. Email address Send me the security brief You will get the HOL newsletter after you confirm your address by email. Unsubscribe any time with one click. See our privacy policy. The French Interior Ministry drew a distinction between the payment processor and ANTAI, the agency in charge of automated traffic offenses. It was stated by officials that the data that were leaked were on the systems of a company providing online payment services for ANTAI, not on ANTAI's own systems. This company ha"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.65,
+      "category": "News",
+      "category_confidence": 0.87
+    }
+  },
+  {
+    "canonical_url": "https://twitter.com/ky__zo/status/2136193907243286847",
+    "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51048937",
+        "title": "Opus disagreed with my decisions changed my project and lied about it",
+        "discussion_url": "https://news.ycombinator.com/item?id=51048937",
+        "score": 873,
+        "comments": 390,
+        "created_at": "2026-12-25T12:45:18Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/ky__zo/status/2136193907243286847",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.35,
+      "category": "Social Networking",
+      "category_confidence": 0.95
+    }
+  },
+  {
+    "canonical_url": "https://yle.fi/a/74-20264001",
+    "url": "https://yle.fi/a/74-20264001",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51048515",
+        "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+        "discussion_url": "https://news.ycombinator.com/item?id=51048515",
+        "score": 356,
+        "comments": 550,
+        "created_at": "2026-12-25T11:44:04Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://yle.fi/a/74-20264001",
+      "status": 200,
+      "title": "Stubb: Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "description": "While describing the incident as serious and exceptional, the Finnish President emphasised that Finland is not facing any direct military threat.",
+      "og_image": "https://img.img-cdn.yle.fi/crop_extract,w_5357,h_3013,x_9,y_0/crop_fill,w_1200,h_628/f_auto/39-17579676b2e4cef26cc6/1798196676",
+      "favicon": "https://yle.fi/ukko/assets/img/favicon.png",
+      "text_excerpt": "Skip to content Etusivu Venäjän hyökkäys Venäläinen ohjus Suomeen Yle Kääre Sanapyramidi Missä päin? Ampumahiihtotietäjä Säätietäjä Log in Search Menu News Share News Top stories Latest About us More Stubb: Object shot down by Finland \"highly likely\" a Russian cruise missile While describing the incident as serious and exceptional, the Finnish President emphasised that Finland is not facing any direct military threat. Open image viewer Finland's President Alexander Stubb speaking at a specially arranged press conference on Christmas Day. Image: Jorma Vihtonen / Yle Ronan Browne journalist 25.12. 13:33 The object shot down by the Finnish Air Force over the Ostrobothnia region on Wednesday was very likely a Russian Kh-101 air-launched cruise missile, according to Finnish President Alexander Stubb. Speaking at a specially arranged press conference on the afternoon of Christmas Day, Stubb noted that although the missile contained explosives, there is so far no reason to believe that the act was intentionally directed at Finland. \"Finland is not facing a direct military threat,\" Stubb said. He added that an investigation into the incident is ongoing as he also praised the Finnish response, saying authorities \"acted quickly and efficiently\". According to the latest available information, the object crossed the border between Finland and Russia from the southeast at about 11:18am Finnish time on Wednesday. Two F-18 fighter jets immediately set off to follow the object, and Air Force Commander Timo Herranen gave the order to fire at 11:43am. Ten minutes later, one of the fighter jets shot it down with a radar-guided missile. Open image viewer Finnish Prime Minister Petteri Orpo (left) held a joint press conference with President Stubb. Image: Jorma Vihtonen / Yle Stubb further stated at the press conference that Russia’s illegal war of aggression against Ukraine is spilling over into Finland's territory, and he called on European countries to act in unity to bring an end to"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.34,
+      "category": "News",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://japan.kfc.co.jp/news_release/8208",
+    "url": "https://japan.kfc.co.jp/news_release/8208",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51048325",
+        "title": "KFC Japan breach exposes up to 17.45M app accounts",
+        "discussion_url": "https://news.ycombinator.com/item?id=51048325",
+        "score": 251,
+        "comments": 176,
+        "created_at": "2026-12-25T11:12:12Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://japan.kfc.co.jp/news_release/8208",
+      "status": 200,
+      "title": "外部事業者クラウドサービスへの不正アクセスに伴う\n個人情報流出の可能性に関するお詫びとお知らせ｜日本ケンタッキー・フライド・チキン株式会社 KENTUCKY FRIED CHICKEN JAPAN,LTD",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://japan.kfc.co.jp/favicon.ico",
+      "text_excerpt": "ニュースリリース 会社情報 おいしナブルキッチン About KFC 店舗物件情報 採用情報 お問い合わせ 外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ 2026/12/23 ブランド情報 平素よりケンタッキーフライドチキンをご利用いただき、誠にありがとうございます。 このたび、当社が利用する外部事業者のクラウド型データ分析サービスにおいて、第三者による不正アクセスが発生し、当社のお客さまの個人情報の一部が外部に流出した可能性があることが判明いたしました。 お客さまならびに関係者の皆さまには、多大なるご心配とご迷惑をおかけする事態になりましたことを、深くお詫び申し上げます。 現時点で判明している内容と当社の対応について、以下のとおりお知らせいたします。 1. 流出した可能性のある情報について 2026年12月18日、当該サービスにおいて、第三者による不正アクセスが発生し、お客さまの個人情報に対する不正なデータ抽出操作が行われたことが12月19日に判明いたしました。 現時点で流出した可能性のある情報は、以下のとおりです。 ① お客さまの個人情報 ・ 対象：KFCアプリ会員の情報［最大約1,745万人分］ ※上記は調査対象となる会員情報の規模であり、実際の流出人数が確定したものではありません。 ・ 対象となる情報：会員番号、氏名（カナ、一部漢字）、電話番号、生年月日、メールアドレス（一部のお客さま）、KFCカード（プリペイドカード）番号および暗証番号（PIN）、外部サービスとの連携情報（Ponta会員ID、V会員番号／一部のお客さま） ※クレジットカード番号は当社で保持しておらず、流出しておりません。 ※当社アプリはメール認証方式のため、ログインパスワードは保有しておりません。 ② 従業員等の個人情報 従業員等の個人情報についても流出した可能性があり、対象となる情報およびその範囲について、現在調査を進めております。 2. 当社の対応について 当社では、本件の把握後、当該サービスの提供事業者と連携し、不正アクセスの経路を遮断するなど、被害拡大防止に向けた措置を講じるとともに、影響範囲の特定に向けた調査を進めております。 また、KFCカード(プリペイドカード)の不正利用の可能性を踏まえ、一部機能をすでに停止しております。現在、調査および必要な対応を進めるとともに、二次被害の防止に努めております。 なお、本件については、個人情報保護委員会への報告および関係機関への相談を行っております。 3. お客さまへのお願い 当社や関連サービス等を装った不審な電話・SMS・メール等にご注意ください。不審なURLへのアクセスや添付ファイルの開封、個人情報等の入力はお控えください。当社が、電話・SMS・メール等でお客さまの暗証番号（PIN）やパスワード、クレジットカード情報をお尋ねすることはございません。 なお、KFCアプリでの注文、ネット予約およびクリスマス予約の店頭受取り含め、通常どおりご利用いただけます。 KFCカード等にお心当たりのない利用等が確認された場合には、下記お問い合わせ窓口までご連絡くださいますようお願いいたします。 4. 今後の対応について 当社では、引き続き当該サービスの提供事業者等と連携し、個人情報の流出の有無や影響範囲の調査を進めてまいります。 調査結果に応じて、対象となるご本人さまへのご連絡を含め、必要な対応を進めるとともに、新たにお知らせすべき事項が判明した場合には、速やかにご案内いたします。 改めまして、お客さまに多大なるご心配とご迷惑をおかけしておりますことを、心よりお詫び申し上げます。 【本件に関するお問い合わせ先】 お客さま・関係者さまお問い合わせ先： 日本ケンタッキー・フライド・チキン株式会社 お客様サービス係 電話番号：0120-197074 受付時間：日曜日を除く/ 9:30～17:30 ※休業日（毎週土曜日17:30以降翌週月曜日9:30まで、および年末年始（12/30〜1/3）） KFC 商品ページはこちら トップページ ニュースリリース 会社情報 おいしナブルキッチン About KFC 店舗物件情報 採用情報 お問い合わせ プライバシー・ポリシー 個人情報保護方針 ご利用にあたって © KENTUCKY FRIED CHICKEN JAPAN,LTD All Rights Reserved."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.34,
+      "category": "News",
+      "category_confidence": 0.95
+    }
+  },
+  {
+    "canonical_url": "https://github.com/1c3d1v3r/C-Portify",
+    "url": "https://github.com/1c3d1v3r/C-Portify",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51047663",
+        "title": "C-Portify: USB-B to USB-C conversion kit",
+        "discussion_url": "https://news.ycombinator.com/item?id=51047663",
+        "score": 225,
+        "comments": 69,
+        "created_at": "2026-12-25T09:12:35Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/1c3d1v3r/C-Portify",
+      "homepage": "",
+      "description": "USB-B to USB-C conversion kit",
+      "topics": [],
+      "stars": 325,
+      "created_at": "2025-12-14T13:02:26Z",
+      "pushed_at": "2026-01-05T21:27:56Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/32923060?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/1c3d1v3r/C-Portify",
+      "status": 200,
+      "title": "GitHub - 1c3d1v3r/C-Portify: USB-B to USB-C conversion kit",
+      "description": "USB-B to USB-C conversion kit. Contribute to 1c3d1v3r/C-Portify development by creating an account on GitHub.",
+      "og_image": "https://opengraph.githubassets.com/c7788478218c929143598c557f10bcd567cb68757549a189d83902f4f5d91c23/1c3d1v3r/C-Portify",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up 1c3d1v3r C-Portify Repository navigation Code Pull requests Discussions Actions Projects Security and quality Insights C-Portify Public Notifications Fork14 (14) Star325 (325) main 2 Branches 0 Tags Code Latest commit 1c3d1v3r Merge pull request #1 from 1c3d1v3r/edits 65142bc · History 31 Commits Folders and files Name Last commit message Last commit date files Update Pick Place for C-Portify R1.txt images Add files via upload README.md Update README.md Repository files navigation README C-Portify C-Portify is a USB-B to USB-C conversion kit. It can replace a through hole USB-B connector. Order from PCBway or download the gerber files and order from your preferred PCB fab. Links to PCBway: main PCB & face plate PCB. Notice the main PCB is standard 1.6mm thick but the face plate is 1.2 mm thick. Assembly Solder the connector J1 and resistors R1 & R2 into place. Add good amount of solder to the face plate top solder pad. Support the face plate agains something vertical. Solder the face plate top solder pad to the connector on the main PCB. Check alignment and fix if needed. Solder the face plate side pads to the main PCB. Notice you can also leave out the face plate if you don't need it like on some PCB without any enclosure. Installation The C-Portify has two arcs on the sides. They can be left as such or they can be cut away. The PCB was first designed with castellated holes but it increased production costs. Desolder the USB-B connector and clean the PCB holes. Align C-portify holes with the device PCB holes. Solder only one of the side holes. Verify placement before soldering the rest of the holes. Use a piece of wire or a cut through hole component pin for the four smaller holes. Buy C-Portify I have some extra PCBs available from my first order. I can sell DIY kits with loose parts for 10€ for 3 kits. Assembled (parts and front panel soldered) kits for 15€ f"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.74,
+      "category": "Engineering",
+      "category_confidence": 0.88
+    }
+  },
+  {
+    "canonical_url": "https://meetevenlab.vercel.app/",
+    "url": "https://meetevenlab.vercel.app/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51046539",
+        "title": "Evenlab, a new color space",
+        "discussion_url": "https://news.ycombinator.com/item?id=51046539",
+        "score": 132,
+        "comments": 43,
+        "created_at": "2026-12-25T05:54:30Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://meetevenlab.vercel.app/",
+      "status": 200,
+      "title": "Meet Evenlab",
+      "description": "",
+      "og_image": "",
+      "favicon": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23000%22/%3E%3Crect x=%2225%22 y=%2212%22 width=%2227%22 height=%2211%22 fill=%22%23ff99a5%22/%3E%3Crect x=%2225%22 y=%2226.5%22 width=%2221%22 height=%2211%22 fill=%22%2387c900%22/%3E%3Crect x=%2225%22 y=%2241%22 width=%2227%22 height=%2211%22 fill=%22%2337c9ff%22/%3E%3Crect x=%2214%22 y=%2212%22 width=%2212%22 height=%2240%22 fill=%22%23fff%22/%3E%3C/svg%3E",
+      "text_excerpt": "Evenlab Strengths Contrast Try it Setup Evenlab Free color tools for CSS, JavaScript, Python and shaders. Change a color’s hue and its contrast stays the same. Turn one color into matching shades, gradients and chart colors. Get shades of your color Add it to your project Lightness 0.74 All sixteen hues here have this lightness, and a contrast of at least 10.3 : 1 against black. Strengths and weaknesses A color space is a way to describe colors with numbers. Eleven tests show what each one is good and bad at. Evenlab is strong in eight and weak in one. Strong: the best, or level with it In between Weak: closer to the worst Evenlab 8 strong, 1 weak Oklab 4 strong, 6 weak CIELAB 5 strong, 5 weak CAM16 4 strong, 4 weak IPT 2 strong, 7 weak Does it match what people see? 0 is guessing, 100 is as well as people agree with each other. Small differences colors that almost match 73 strong 54 weak 72 strong 71 strong 55 weak Large differences clearly different colors 68 strong 54 weak 51 weak 58 weak 58 weak Does a color keep its hue? Average error, lower is better. 1 is barely visible. All hues four experiments 1.6 strong 1.7 strong 1.9 weak 1.8 strong 1.8 strong Blue the hardest hue 2.3 middling 2.2 strong 5.8 weak 3.6 middling 1.9 strong Does it work on a screen? Lower is better. For contrast, one value is better than a range. One lightness, one contrast contrast with white across all hues 4.5 strong 4.2–5.3 middling 4.5 strong 4.2–5.1 middling 3.5–7.2 weak Even gradients how much the steps vary 8% strong 18% weak 19% weak 10% middling 20% weak Blends stay on screen how many vivid blends leave it 0.03% strong 6.7% weak 3.4% middling 0.09% strong 10.2% weak Smooth near black largest jump, against a typical one 3.4× strong 40× weak 2.3× strong 25× weak 8.8× middling Is it easy to work with? Plain distance is enough without a special formula 65 middling 55 weak 52 weak 67 strong 54 weak Fast one color, converted there and back 26 ns strong 21 ns strong 19 ns strong 521 ns we"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.14,
+      "category": "Design Tools",
+      "category_confidence": 0.62
+    },
+    "screenshot": "shots/2026/12-26/meetevenlab-vercel-app.jpg"
+  },
+  {
+    "canonical_url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51046184",
+        "title": "A proposal for a new KDE design system",
+        "discussion_url": "https://news.ycombinator.com/item?id=51046184",
+        "score": 242,
+        "comments": 117,
+        "created_at": "2026-12-25T04:38:21Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "status": 200,
+      "title": "A proposal for a new KDE design system",
+      "description": "The materials, motion and icons of Tokamak, and how they are implemented.",
+      "og_image": "https://thelibre.news/content/images/2026/12/tokamak-design-mock-2-dark.webp",
+      "favicon": "https://thelibre.news/content/images/size/w256h256/2025/12/justlogo.png",
+      "text_excerpt": "7KDE Planet, 10 min A proposal for a new KDE design system The materials, motion and icons of Tokamak, and how they are implemented. By Niccolò Venerandi, 24 December 2026 9 Proprietary software will die in 2027 or late 2028 (with us?) 11 Publishing a database of fixes for most Plasmashell bug reports 13 How I closed one third of all Plasma bugs 15 Is COSMIC DE mogging KDE Plasma? A proposal for a new KDE design system Back to the front page Materials Motion Iconography Implementation Status (Warning: I want to remind everyone that this is my personal proposal. The opinions here are mine, and this is not a KDE decision or KDE's plan.) I've been designing a complete visual style for KDE Plasma and its applications, called Tokamak style. The full specification is up on the Tokamak design page. Alongside it, I built a gallery of mockups showing 47 application windows and 29 Plasma screens in light and dark schemes. The desktop with windows, Kickoff and System Settings You can open a couple directly, like the desktop with windows or Dolphin, or try the style in a real session with the Tokamak ISO, a KDE Linux image. By the way, if you want to support my hobby development, you can subscribe to the website here: 79 of 300 subscribers. LibreNews only runs on donations. SubscribeOne-off tip Materials Tokamak builds the interface out of four materials: Pastel, Frost, Glaze and Veil. Pastel, Frost, Glaze and Veil side by side on the same piece of wallpaper Pastel Pastel is a solid surface for persistent elements that aren't interacted with directly, like window content backgrounds and sidebars. Being fully opaque gives maximum contrast and readability, while a slight tint from the wallpaper's accent color keeps windows tied to the desktop without letting the wallpaper show through. Dolphin, Info Center, KWrite and Elisa, each on a different wallpaper Inside Pastel, wells group things together and hold input. A well sits one step deeper than the Pastel around it, with a hairli"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.79,
+      "category": "Software Engineering",
+      "category_confidence": 0.33
+    }
+  },
+  {
+    "canonical_url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+    "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51044928",
+        "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+        "discussion_url": "https://news.ycombinator.com/item?id=51044928",
+        "score": 115,
+        "comments": 24,
+        "created_at": "2026-12-25T01:04:56Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+      "status": 200,
+      "title": "Meta's Legal Exposure for Spammy Ads Isn't Going Away Quickly - Technology & Marketing Law Blog",
+      "description": "Meta recently has had a string of tough rulings in lawsuits over “scammy ads,” including the Forrest and Calise cases. A damaging 2025 Reuters report has inspired further litigation. This blog post covers two rulings from the past week where...",
+      "og_image": "https://blog.ericgoldman.org/wp-content/uploads/2026/02/IMG_2022-1024x1020.jpg",
+      "favicon": "https://blog.ericgoldman.org/favicon.ico",
+      "text_excerpt": "TECHNOLOGY & MARKETING LAW BLOG BIOGRAPHY ACADEMIC MATERIALS COURSES CONTACT BLOGS Browse: Home » 2026 » December » Meta’s Legal Exposure for Spammy Ads Isn’t Going Away Quickly Meta’s Legal Exposure for Spammy Ads Isn’t Going Away Quickly December 23, 2026 · by Eric Goldman · in Derivative Liability, Marketing Meta recently has had a string of tough rulings in lawsuits over “scammy ads,” including the Forrest and Calise cases. A damaging 2025 Reuters report has inspired further litigation. This blog post covers two rulings from the past week where Meta failed to shake litigation over scammy ads. Both lawsuits (along with others pending around the country) put false advertising claims front-and-center, i.e., how Meta publicly describes its efforts to combat scammy ads. The fact that the lawsuits survive motions to dismiss doesn’t ensure Meta’s ultimate liability, but it’s not a good sign. Could another multi-billion dollar resolution be on the horizon for Meta? Meta has proven that its checkbook is currently open for big-dollar settlements, and it would pay a lot to preserve its basic advertising functions that are minting billions of profit every year. Consumer Federation of America v. Meta Platforms, Inc., 2026 CAB 002643 (D.C. Superior Ct. Dec. 21, 2026) Per a quirk in DC’s consumer protection laws, this lawsuit comes from a public interest group rather than the more traditional false advertising plaintiffs (i.e., the government, competitors, or consumers). Meta unsuccessfully defended on Section 230 grounds. The plaintiff alleged: CFA submits that Meta “touts the efforts it purports to take to keep users safe from scams” in its Community Standards, Scam Prevention Hub, press releases, and the media. Meta represents that it “aim[s] to protect users and businesses from being deceived out of their money, property, or personal information.” Despite this representation, CFA alleges, Meta has removed many of the employees responsible for reducing fraud on the platform"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.21,
+      "category": "Blog",
+      "category_confidence": 0.86
+    }
+  },
+  {
+    "canonical_url": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
+    "url": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51042539",
+        "title": "US ambassador to Belgium threatens country",
+        "discussion_url": "https://news.ycombinator.com/item?id=51042539",
+        "score": 103,
+        "comments": 58,
+        "created_at": "2026-12-24T20:41:33Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
+      "status": 403,
+      "title": "Access to this page has been denied",
+      "description": "px-captcha",
+      "og_image": "",
+      "favicon": "https://thehill.com/favicon.ico",
+      "text_excerpt": "Before we continue... Press & Hold to confirm you are a human (and not a bot). Reference ID 1058a929-0121-11f2-99aa-022363adbb96"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.18,
+      "category": "News",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://paulirish.github.io/chromatype/",
+    "url": "https://paulirish.github.io/chromatype/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "ChromaType: syntax highlighting baked into the font"
+      }
+    ],
+    "page": {
+      "final_url": "https://paulirish.github.io/chromatype/",
+      "status": 200,
+      "title": "ChromaType: syntax highlighting baked into the font",
+      "description": "Zero-JS syntax highlighting baked straight into any monospace font using OpenType COLR/CPAL/GSUB. Works in pre, code, and live textarea.",
+      "og_image": "https://paulirish.github.io/chromatype/og-image.png?v=2",
+      "favicon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='3' y='5' width='4' height='14' rx='2' fill='%23ff7b72'/%3E%3Crect x='10' y='7' width='4' height='10' rx='2' fill='%233fb950'/%3E%3Crect x='17' y='3' width='4' height='18' rx='2' fill='%2358a6ff'/%3E%3C/svg%3E",
+      "text_excerpt": "ChromaType Build a font Usage Tradeoffs How it works GitHub ↗ Syntax highlighting, baked into the font. Completely dynamic, too! How? The OpenType spec is amazing. (More on the how below). We patch monospace fonts with OpenType color and shaping rules so your <pre>, <code>, and <textarea> elements highlight on their own. (No JS or <span>s needed). Font Inconsolata Fira Code Source Code Pro JetBrains Mono IBM Plex Mono Roboto Mono ↑ Drop .ttf / .woff2 Theme GitHub Night Owl Tokyo Night Catppuccin High Contrast Gruvbox More? Languages TS / JS calt JSON + HTML + Python + CSS + SQL + Bash + Click to switch · + to bake in Psst.. type in this editable <textarea>! Syntax (calt): On Patched in 99 ms 100% clientside. Both Light & Dark palettes are baked in. Download Chroma’d .woff2 … Inconsolata Chroma ▾ Using it Above, pick a font, theme, and languages, or drop in your own .ttf or .woff2. Then, add the patched .woff2 next to your stylesheet and wire font-palette to prefers-color-scheme. This is our recommended CSS setup, but feel free to adapt. Any extra languages you added turn on per block with ss01..ss06. Want to re-theme a font in 0ms without rebuilding it? Can do. (CSS is so rad these days.) Check the override guide in the README ↗. FYI: if your CSS reset sets font-variant-ligatures: none, keep font-feature-settings: \"calt\" 1 on code blocks (and \"calt\" 0 inside @media (forced-colors: active)). On editable <textarea>s, add spellcheck=\"false\" so spellcheck squiggles don't split shaping runs. (yeah, this snippet is highlighted via ChromaType) Copy @font-face { font-family: \"Inconsolata Chroma\"; src: url(\"./inconsolata-chroma.woff2\") format(\"woff2\"); font-display: swap; } :root { --code-palette: dark; @media (prefers-color-scheme: light) { --code-palette: light; } } pre, code, textarea { color-scheme: light dark; font-family: \"Inconsolata Chroma\", monospace; font-palette: var(--code-palette); font-feature-settings: \"calt\" 1; background: light-dark(#ffffff, #0d1117); color:"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.7,
+      "category": "Developer Tools",
+      "category_confidence": 0.86
+    },
+    "screenshot": "shots/2026/12-26/paulirish-github-io-chromatype.jpg"
+  },
+  {
+    "canonical_url": "https://github.com/ombrine/ombrine",
+    "url": "https://github.com/ombrine/ombrine",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GitHub - ombrine/ombrine: The Ombrine web browser · GitHub"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/ombrine/ombrine",
+      "homepage": "",
+      "description": "The Ombrine web browser",
+      "topics": [],
+      "stars": 128,
+      "created_at": "2026-12-24T12:31:34Z",
+      "pushed_at": "2026-12-26T08:53:19Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/373065578?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/ombrine/ombrine",
+      "status": 200,
+      "title": "GitHub - ombrine/ombrine: The Ombrine web browser",
+      "description": "The Ombrine web browser. Contribute to ombrine/ombrine development by creating an account on GitHub.",
+      "og_image": "https://opengraph.githubassets.com/d13781664bcd796dfa9dc72802d13bab376891f22cee9be9e648ce69d6ffb012/ombrine/ombrine",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up ombrine ombrine Repository navigation Code Issues 1 (1) Pull requests Actions Projects Security and quality Insights ombrine Public Notifications Fork7 (7) Star128 (128) main 1 Branch 3 Tags Code Latest commit cde and claude website: update the landing pages for 0.2 c7a1d96 · History 255 Commits Folders and files Name Last commit message Last commit date .github docs, website, release: prepare 0.1.0 site, manual and scripts a11y a11y/axtree: cache posInSet per builder pass agent privileged: finish the MCP, agent, download and dialog hardening android ios: fix frame buffer lifetime and socket races in the shell anim engine: keep transform animations moving during long tasks assistant Engine, network, storage and UI: memory, throttling, i18n canvas gfx/text, canvas: skip unloaded web fonts in canvas text cmd website: update the landing pages for 0.2 contentblock netload, contentblock: avoid double-logging removeparam rewrites css docs: ideas from other independent engines docs release,docs: add ios release target, install guide and architecture doh netload: give Ombrine its own TLS ClientHello profile dom dom: update CharacterSet comment and mark completed TODO items download privileged: harden MCP, downloads, dialogs and settings engine Revert \"engine, webapi: smooth scrolling and scrollend\" gfx gfx/pdf: emit vector shadings for nested repeating radials html dom: update CharacterSet comment and mark completed TODO items imagecodec docs: ideas from other independent engines internal internal/rtctest: average block center in VideoCheck.readMarker ios ios: fix frame buffer lifetime and socket races in the shell js js/regexp: note RegExp builtin escaping is done in TODO layout layout: mark completed TODO items from prior layout rounds mcp privileged: harden MCP, downloads, dialogs and settings media media/codec/video/hw, platform/{v4l2m2m,vaapi}: mark stale TODOs net"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.32,
+      "category": "Software Engineering",
+      "category_confidence": 0.46
+    }
+  },
+  {
+    "canonical_url": "https://github.com/kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GitHub - kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. · GitHub"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "homepage": "https://reverseapi.dev",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "topics": [],
+      "stars": 12123,
+      "created_at": "2025-12-23T14:04:45Z",
+      "pushed_at": "2026-12-25T23:09:28Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/92564081?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "status": 200,
+      "title": "GitHub - kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. - kalil0321/reverse-api-engineer",
+      "og_image": "https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up kalil0321 reverse-api-engineer Repository navigation Code Issues 6 (6) Pull requests 16 (16) Discussions Actions Projects Security and quality Insights reverse-api-engineer Public Notifications Fork1.1k (1.1k) Star12.1k (12.1k) main 21 Branches 37 Tags Code Latest commit kalil0321 feat: Claude Sonnet 5.6, the default Claude model (#292) 3a4443a · History 763 Commits Folders and files Name Last commit message Last commit date .github/workflows feat(opencode): speak OpenCode 2's server API (#222) assets Add the RAE Desktop demo to the website and README design docs: consolidate System_Design.md into design/design-system.md examples fix: address PR review comments scripts refactor: group the modules into packages (#282) skills/reverse-api-engineer feat(cli): batch runs, cost limits, and a report on what each run fou… src/reverse_api feat: Claude Sonnet 5.6, the default Claude model (#292) tests feat: Claude Sonnet 5.6, the default Claude model (#292) website feat: Claude Sonnet 5.6, the default Claude model (#292) .gitignore refactor: group the modules into packages (#282) .python-version feat: reverse api engineer CHANGELOG.md feat: Claude Sonnet 5.6, the default Claude model (#292) CONTRIBUTING.md Make Playwright an optional [manual] extra to slim the base install (#… LICENSE feat: reverse api engineer README.md feat: Claude Sonnet 5.6, the default Claude model (#292) RELEASING.md release: v0.2.7 - implement single source of truth for versioning pyproject.toml refactor: group the modules into packages (#282) uv.lock chore(release): prepare 0.19.0 (#271) Repository files navigation README Contributing MIT license Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works You give it a website and a goal (\"fetch all Apple jobs\"). A browser visits the "
+    },
+    "homepage": {
+      "final_url": "https://reverseapi.dev/",
+      "status": 200,
+      "title": "Turn websites into APIs",
+      "description": "The agent that turns any website into a typed API client in ten languages — generated from the requests the site actually makes.",
+      "og_image": "https://reverseapi.dev/reverse-api-banner.png",
+      "favicon": "https://reverseapi.dev/icon?1e83e27a8d802378",
+      "text_excerpt": "* rae reverse-api-engineer Docs PyPI GitHub Turn websites into APIs. Turn websites into APIs. $ uv tool install reverse-api-engineer Read the docs View on GitHub Watch it find the API. Steam charts RAE Desktop Luma events ESPN scores › Top 100 games on store.steampowered.com/charts: name, live players, 24h peak 100 games from two undocumented Steam endpoints · 1m02s · $0.11 How it works? Browse Open the CLI. Drive the browser, or let the agent. .har Capture HAR records every request and response. * Generate Your model writes a typed client. Review Audit the output, then commit it. * AGENT STATUS C L A U D E C O D E SUPPORTED C U R S O R SUPPORTED G I T H U B C O P I L O T SUPPORTED O P E N C O D E SUPPORTED Works with the agent you already use. Open source. Runs on your machine. MIT licensed Use it at work, fork it, or ship it inside a closed-source product. No fees, no copyleft, no strings attached. Runs locally Everything happens on your machine. The traffic you capture and the clients it generates never leave it — no account, no server, no analytics. You own the output rae writes plain source files straight into your project. No SDK to depend on, no service that can go away — just code you can read and edit. * * Skip the scraping. Install. Prompt. Get your typed client back. Get started View on GitHub scraping brittle selectors guessing endpoints just a typed client. * rae Turn websites into APIs. Documentation Quick start GitHub PyPI © 2026 · by kalil0321"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.49,
+      "category": "Developer Tools",
+      "category_confidence": 0.99
+    },
+    "screenshot": "shots/2026/12-26/github-com-kalil0321-reverse-api-engineer.jpg"
+  },
+  {
+    "canonical_url": "https://anagram.cal-data-audit.org/",
+    "url": "https://anagram.cal-data-audit.org/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Anagram: An Open-Source, Continually Updated Benchmark and Detector Family for Fine-Grained AI Text Detection"
+      }
+    ],
+    "page": {
+      "final_url": "https://anagram.cal-data-audit.org/",
+      "status": 200,
+      "title": "Anagram: An Open-Source, Continually Updated Benchmark and Detector Family for Fine-Grained AI Text Detection",
+      "description": "Democratizing Pangram-style AI text detection with an evolving data pipeline, an open training recipe, and a local browser extension.",
+      "og_image": "",
+      "favicon": "https://anagram.cal-data-audit.org/favicon.ico",
+      "text_excerpt": "Skip to article CONTENTS Data pipeline and preparation Seed documents and task list Composing documents and tasks Cleaning and labeling Statistics AnagramBench: Evaluating existing detectors Takeaway 1: Static detectors degrade on newer models Takeaway 2: Broad task coverage matters—complex and real-world workflows are still challenging AnagramDetector: Training our own detectors Results on AnagramBench Comparison with Pangram 4.1 Third-party evaluations and fairness AnagramPlugin: Running our detectors in your browser Conclusions and future work Acknowledgements References Anagram: An Open-Source, Continually Updated Benchmark and Detector Family for Fine-Grained AI Text Detection Democratizing Pangram-style AI text detection with an evolving data pipeline, an open training recipe, and a local browser extension. Haoxiang Sun Matthew Finlayson Sewon Min December 12, 2026 Training data Benchmark Model weights Source code Browser extension As people are collaborating with AI more and more closely, AI tools have been widely used in writing—refining their papers or polishing their reviews—making AI text detection (determining whether, and which parts of, a piece of text were generated or edited by an AI model) increasingly important: those texts that are fully generated by AI, though very fluent, usually lack human effort and supervision, and many people are also extremely disappointed when reading AI slop. Although early detectors were often noisy—leaving many people with the impression that AI text detection is unreliable—recent commercial systems, especially Pangram 4 [5] and GPTZero 5 [14], have shown that accurate detection is possible. Even so, existing open-source work on AI text detection still has two limitations: First, the task coverage is limited. Most existing benchmarks [1, 2, 3, 4] are becoming saturated—the strongest detectors [5] already behave near perfectly on them—and they remain limited to binary classification of human text vs. fully AI-generated t"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.49,
+      "category": "Research",
+      "category_confidence": 0.82
+    },
+    "screenshot": "shots/2026/12-26/anagram-cal-data-audit-org.jpg"
+  },
+  {
+    "canonical_url": "https://hacklab.so/",
+    "url": "https://hacklab.so/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Hacklab — Welcome to the Singularity."
+      }
+    ],
+    "page": {
+      "final_url": "https://hacklab.so/",
+      "status": 200,
+      "title": "Hacklab — Welcome to the Singularity.",
+      "description": "Explore projects built with AI, share your own work and get feedback from other builders.",
+      "og_image": "https://hacklab.so/hacklab-site.jpg",
+      "favicon": "https://hacklab.so/icon.svg?icon.2ala4dbxxue0v.svg",
+      "text_excerpt": "Talk to the founder Sign in Join Hacklab Welcome to the Singularity. Add project Projects Keys on the Wire Yap Cloak Clifford Attractor Tuumii Zero Fluency Dwev Virtua City Teilifís Seán BATSIGN Lunapad Contradicto Red Tuumii TripWaffle Camera Nocta Vync Santa Tracker 3D Prompted Advent Calendar Santa vs Everybody Bogotown This video thinks Paint the Planet Singularity City The Berlin Wall, reconstructed Lisboa Walk Fly Peel The Long Cat That Saved Christmas Right to Reign Lantern River Yugure-do Halflight Light Inside Glascii Sparky Say Sans The Moon Is Late SimBarna Kiri Tea Pavilion Ski the Alps Loading more projects About Hacklab Contact Instagram TikTok YouTube X LinkedIn"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.74,
+      "category": "Community",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://www.seattletimes.com/seattle-news/seattle-power-outages-sleeping-bags-fireplaces-a-prosthetic-leg/",
+    "url": "https://www.seattletimes.com/seattle-news/seattle-power-outages-sleeping-bags-fireplaces-a-prosthetic-leg/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Seattle-area power outages: Sleeping bags, fireplaces, a prosthetic leg | The Seattle Times"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.seattletimes.com/seattle-news/seattle-power-outages-sleeping-bags-fireplaces-a-prosthetic-leg/",
+      "status": 403,
+      "title": "ERROR: The request could not be satisfied",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.seattletimes.com/favicon.ico",
+      "text_excerpt": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: 82ODGpJVRct6peq5x0d-y7O3tSlLfNM5GI66Umhn0InV4-TUJ-3y2g=="
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.2,
+      "category": "News",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://randsinrepose.com/archives/the-software-setup/",
+    "url": "https://randsinrepose.com/archives/the-software-setup/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The Software Setup – Rands in Repose"
+      }
+    ],
+    "page": {
+      "final_url": "https://randsinrepose.com/archives/the-software-setup/",
+      "status": 200,
+      "title": "The Software Setup",
+      "description": "I do 90% of my work on the desktop. Phone and Pad are mostly for consumption.\n\n\n\nBear. This is where all writing goes. I used to keep one flat list of…",
+      "og_image": "",
+      "favicon": "https://randsinrepose.com/nitropack_static/pYcrXSmzMTYaBCajyDlByLkiWOiRWpVF/assets/images/optimized/rev-5dcf79f/randsinrepose.com/wp-content/uploads/2025/08/cropped-rands-favicon-1-32x32.png",
+      "text_excerpt": "Skip to content archives ask about books slack guides podcast speaking The Software Setup Ido 90% of my work on the desktop. Phone and Pad are mostly for consumption. Bear. This is where all writing goes. I used to keep one flat list of writing, but thanks to the robots, I am using tags to organize articles for books. I have been using the Panic Mode theme for a good many years. Things. The productivity system. I have often stopped using to-do systems and moved to other systems, but other than a middle-of-the-pandemic gap, I’ve been consistently using it. My monthly rate is 100+ created and 90+ completed. Rex (Ghostty). Already mostly covered in The Robot Setup, but Rex is my built-on-Ghostty terminal that multiplexes sessions to all my devices. A recent treasured find. Raycast. Humans tend to stick with the app launcher forever. I stuck with LaunchBar for over a decade, but the stench of minimally maintained software was too strong to bear. I make extensive use of Hyper Keys and have a project picker built into Raycast that allows me to easily select from my Projects.1 Magnet. Window organization. It’s fine. Safari (with a Chrome backstop). Prior to my return to Apple, I was going back and forth between Safari and Chrome, but I’m in Safari 95% of the time now. I am extension-light. Whenever I use a blocklist extension or attempt to Stop the Madness, something breaks; I spend half a day investigating, pulling my hair out, only to figure out an extension designed to help is unexpectedly hurting. 1Password. All the time. Well maintained. Superhuman. Pre-robots, Superhuman was my go-to email tool for managing and automating email, but it’ll be gone soon, to be replaced by Gmail. Superhuman sits atop Gmail in the first place, so this migration is trivial. Superhuman is crazy expensive for the individual, and the magic tricks it can do have been overwhelmingly replaced by vastly superior robot tricks. I use a menu bar app called Mia so that I stop obsessively checking my"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.0,
+      "category": "Productivity",
+      "category_confidence": 0.87
+    }
+  },
+  {
+    "canonical_url": "https://archiveofourown.org/works/96779421",
+    "url": "https://archiveofourown.org/works/96779421",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "This is not a prison cell, and you are not in danger"
+      }
+    ],
+    "page": {
+      "final_url": "https://archiveofourown.org/works/96779421",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://archiveofourown.org/favicon.ico",
+      "text_excerpt": "Archive of Our Own Shields are up! We apologize for the interruption, please prove that you are not a robot: Ray ID: a6ffcedbf80a147c // Your IP: Show IP"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.19,
+      "category": "Entertainment",
+      "category_confidence": 0.46
+    }
+  },
+  {
+    "canonical_url": "https://github.com/boringcollege/postgres-by-example",
+    "url": "https://github.com/boringcollege/postgres-by-example",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "boringcollege/postgres-by-example: Yet another postgresql book!"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/boringcollege/postgres-by-example",
+      "homepage": "",
+      "description": "Yet another postgresql book!",
+      "topics": [
+        "book",
+        "postgis",
+        "postgres",
+        "postgres-book",
+        "postgresql",
+        "postgresql-database"
+      ],
+      "stars": 434,
+      "created_at": "2023-08-31T07:02:24Z",
+      "pushed_at": "2026-06-22T14:34:52Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/41500535?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/boringcollege/postgres-by-example",
+      "status": 200,
+      "title": "GitHub - boringcollege/postgres-by-example: Yet another postgresql book!",
+      "description": "Yet another postgresql book! Contribute to boringcollege/postgres-by-example development by creating an account on GitHub.",
+      "og_image": "https://opengraph.githubassets.com/f5c8595acdea1f1db795d0b6f97dabd688e97de9034816ce38801bb1dbe5efa6/boringcollege/postgres-by-example",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up boringcollege postgres-by-example Repository navigation Code Issues Pull requests 3 (3) Actions Projects Security and quality Insights postgres-by-example Public Notifications Fork27 (27) Star434 (434) main 1 Branch 0 Tags Code Latest commit dariubs Merge pull request #1 from err0rgod/fix-chapter-links ffde0d3 · History 4 Commits Folders and files Name Last commit message Last commit date chapters docs: fix relative navigation links between chapters source make it boring college spec compatible .gitignore init Postgres by Example, the open-source version CONTRIBUTING.md make it boring college spec compatible LICENSE init Postgres by Example, the open-source version README.md make it boring college spec compatible book.yaml make it boring college spec compatible Repository files navigation README Contributing License Postgres by Example PostgreSQL is a free, open-source, ACID-compliant relational database. It is the database of choice for a large share of new applications because it is reliable, deeply featureful, standards-compliant, and friendly to extension. The official documentation is excellent — keep it open as you work through these lessons. Postgres by Example is a hands-on introduction to PostgreSQL using annotated SQL examples. Each lesson is short enough to read in a few minutes and is paired with a runnable .sql file in source/. The lessons build on one another: by the end you will know how to model data, query it, index it, run transactions, write stored functions, and operate the database day-to-day. Start with the first example or browse the full list below. Prerequisites. A working PostgreSQL installation (version 14 or newer is recommended; the lessons target current stable PostgreSQL, which at the time of writing is PostgreSQL 17). You should be able to connect with the psql command-line client. The examples assume a database called postgres un"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.89,
+      "category": "Software Engineering",
+      "category_confidence": 0.31
+    }
+  },
+  {
+    "canonical_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Laptop-sized open models match frontier 11 months later | Epoch AI"
+      }
+    ],
+    "page": {
+      "final_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "status": 200,
+      "title": "Laptop-sized open models match frontier 11 months later",
+      "description": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
+      "og_image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+      "favicon": "https://epoch.ai/favicon.svg",
+      "text_excerpt": "Latest Our work Navigate by topic About Contact Data Insights Frontier AI performance arrives in laptop-sized open models approximately 11 months later Data Insight Dec. 22, 2026 Frontier AI performance arrives in laptop-sized open models approximately 11 months later Cite By Avery Yen Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI). Motivated users can now run agents that complete coding tasks and other advanced reasoning workflows at a capability level available only on cloud-hosted large language models (LLMs) this time last year — without connecting to an API provider. We ran a coding-agent task with the three top-scoring models on a 48GB MacBook Pro to confirm they are practical to use. 11 months (average gap) Muse Glimmer 1.5 Claude Fable 5 GPT-6.3 Astra GPT-5 Inkling 2 Mini Qwen 3.8 27B Gemma 4 31B GPT-4o o1 Gemma 2 27B 2024 2025 2026 2027 2028 110 120 130 140 150 160 170 180 Epoch Capabilities Index (ECI) score Frontier models Open models under 40B Open-weight models under 40B parameters fit on a 48GB MacBook Pro. ~11 months is the average gap between the two trend lines since January 2024. | CC-BY We see wide variation in the gap between frontier models and small open models (defined as under 40 billion parameters) across specific benchmarks. Small open models are closer to the frontier in agentic coding and STEM reasoning, but are farther behind in offline world knowledge. Meanwhile, open-weight providers have made local workflows more practical through multi-token prediction, weight compression, and memory-efficient architectures. If this trend holds, we could see capabilities matching Claude Fable 5 in a laptop-sized open model around the middle of 2027 (90% confidence interval (CI): May to November 2027). Epoch's work is free to use, distribute, and reproduce provided the source and autho"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.6,
+      "category": "Research",
+      "category_confidence": 0.85
+    }
+  },
+  {
+    "canonical_url": "https://www.thecut.com/article/squishy-toys-safety-risks-and-recalls.html",
+    "url": "https://www.thecut.com/article/squishy-toys-safety-risks-and-recalls.html",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "[no title]"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.thecut.com/article/squishy-toys-safety-risks-and-recalls.html",
+      "status": 200,
+      "title": "Poison for Christmas",
+      "description": "Squishy toys keep sending kids to the hospital.",
+      "og_image": "https://pyxis.nymag.com/v1/imgs/1a0/8cc/af5d146b8af406b1e39fa38f5ff32030f9-poison-dumpling.1x.rsocial.w1200.jpg",
+      "favicon": "https://assets.thecut.com/media/sites/wwwthecut/icon.76x76.png",
+      "text_excerpt": "Skip to main content INTELLIGENCER THE CUT VULTURE THE STRATEGIST CURBED GRUB STREET MAGAZINE SUBSCRIBE SIGN IN STYLE SELF CULTURE POWER Menu PARENTING Poison for Christmas The year’s most popular toy keeps sending kids to the hospital. By Erica Schwiegershausen, a senior writer at The Cut covering parenting and health. DEC. 24, 2026 27 COMMENTS Photo-Illustration: The Cut; Photos: Getty, Retailer My 6-year-old first started begging me to buy her a squishy dumpling after she saw them at the grocery store. Until then, I hadn’t noticed the small plastic steamer baskets filled with fluorescent bao-shaped blobs, smiling innocently at their new owners. Suddenly, I saw them everywhere: at the local candy store, in the pharmacy checkout line, in tourist shops on Canal Street, at a bootleg merch table set up by enterprising teens at the playground. Apparently, they were also all over the TikTok videos my daughter managed to watch on older kids’ phones on the bus to camp. Like every other parent I know, I quickly lost track of the number of glittery dumplings and knockoff NeeDohs in my daughter’s possession, which seemed to mysteriously find their way into her backpack, traded with friends or purchased at school with the cash I’d given her for the book fair. As Christmas approaches, squishy mania has reached a fever pitch, with Squishmas Advent calendars and gift guides to help you find the perfect glittery capybara for your child’s stocking. But it was only after hordes of squishies had made their way into my life — and occasionally into my younger daughter’s mouth — that I found out no one really knows what’s in them. Which is a problem, because they break all the time. Kevin, a father of two in Pennsylvania, was cooking dinner one night when his son started crying frantically. His son, who was 5 at the time, had been playing with a squishy macaron cookie they’d bought at Five Below when its milky white insides exploded all over his face, getting into his eyes and mouth. “"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.46,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.64
+    }
+  },
+  {
+    "canonical_url": "https://better-engines.online/",
+    "url": "https://better-engines.online/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Better Engines — Specialized LLM Inference Engine Community"
+      }
+    ],
+    "page": {
+      "final_url": "https://better-engines.online/",
+      "status": 200,
+      "title": "Better Engines — Specialized LLM Inference Engine Community",
+      "description": "Compare specialized local and server LLM inference engines with reproducible community benchmarks, hardware profiles, and discussions.",
+      "og_image": "https://better-engines.online/static/img/og-image.png",
+      "favicon": "https://better-engines.online/favicon.ico",
+      "text_excerpt": "Better Engines Catalog Rig Finder New Hardware Models New Authors Compare For You Contribute Sign in Join Specialized LLM inference engines Which inference engine should you try for your model and hardware — and what reproducible evidence backs it up? Match engines to your rig → · Browse by GPU → 54 Engines 292,699 Repo stars 4491 Community runs Dec 26, 2026 Verified HIGHLIGHTS Magnitude passed DwarfStar in stars, adding over 1,700 stars in just 4 days. Newly added nemochonk-engine and high-reputation jundot/omlx (entering at #3) to the catalogue. Get notified when new engines & benchmarks drop We send curated updates whenever new LLM inference engines or verified community benchmarks are added. Notify me or create a free account to save hardware setups & submit runs Fresh & Rising Newly added and fast-moving smaller engines worth testing — before they climb the star chart. All newly added → Rising → New today 51 nemochonk-engine MiaAI-Lab/NemoChonk-Nano-Mistral-5-Nano-DGX-RTX-Spark Dual-arch sm_120a + sm_121a zero-spill fatbin with W2StripeK32 activation-sparse clamped-ReLU^2 MoE kernels, register-resident Rank-3 Householder GDP with exact MTP rollback, two-stage PCA-256 MTP=3 draft LM head (66.5 MiB sidecar with exact target verification), 1M-context paged FP8 Sparse MQA + shared-prefix DSA (32-slot batching, COW prefix sharing), dual-stream shortcut MoE overlap, native Pixtral 30-layer vision encoder, and a lightweight OpenAI HTTP frontend (Linux & Windows WSL2). NVIDIA 72 runs New today 26.3k oMLX jundot/omlx Apple Silicon MLX inference server with continuous batching, block-based KV prefix caching with Copy-on-Write, paged SSD KV caching, MoE expert offload from SSD, signed 4/8-bit KV quant, Lightning MTP / DFlash2 speculation, RDMA/TCP pipeline groups, optional CUDA/Mac prefill accelerator helper, and OpenAI/Anthropic-compatible APIs. Apple Silicon NVIDIA 28 runs +154★ in 4d (+103%) 303 OXIL zach0028/oxil Direct Metal 4 kernels for Qwen4-35B-A3B (1M TQ4 contex"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.1,
+      "category": "Developer Tools",
+      "category_confidence": 0.93
+    },
+    "screenshot": "shots/2026/12-26/better-engines-online.jpg"
+  },
+  {
+    "canonical_url": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
+    "url": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99 - The New York Times"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
+      "status": 403,
+      "title": "nytimes.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.nytimes.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.42,
+      "category": "News",
+      "category_confidence": 0.76
+    }
+  },
+  {
+    "canonical_url": "https://blog.jxck.io/entries/2026-12-22/1password-incident.html",
+    "url": "https://blog.jxck.io/entries/2026-12-22/1password-incident.html",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "1Password はどうやって侵害されたのか、そこから学ぶこと | blog.jxck.io"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.jxck.io/entries/2026-12-22/1password-incident.html",
+      "status": 200,
+      "title": "1Password はどうやって侵害されたのか、そこから学ぶこと | blog.jxck.io",
+      "description": "LastPass は過去に漏洩をやらかし、Bitwarden にもインシデントがあったので、1Password は最後の砦だった。ところが、ついにインシデントが報告されてしまった。Vault の中身は漏れていないが、あの堅牢な 1Password がどうやられたのかは、かな...",
+      "og_image": "https://blog.jxck.io/assets/img/jxck.600x600.png",
+      "favicon": "https://blog.jxck.io/assets/img/jxck.svg",
+      "text_excerpt": "created_at 2026-12-22 updated_at 2026-12-23 tags github 1password security toc open 1Password はどうやって侵害されたのか、そこから学ぶこと Intro LastPass は過去に漏洩をやらかし、Bitwarden にもインシデントがあったので、1Password は最後の砦だった。 ところが、ついにインシデントが報告されてしまった。 Vault の中身は漏れていないが、あの堅牢な 1Password がどうやられたのかは、かなり興味深い。 ちょうど「最後の脆弱性は人間」という話と「GitHub という単一障害点」という話を書こうとしていた。 この件は、その両方がまさしく突かれたインシデントだったため、この報告をベースに解説する。 この記事は、サイバーセキュリティアドベントカレンダー 7 日目である。 攻撃の流れ 1Password から詳細なレポートが出たため、これを元に流れを見ていく。 November 2026 Security Incident: Technical Analysis | 1Password https://1password.com/blog/security-incident-technical-analysis-nov-2026 偽の採用面接 まず、開発者の 1 人に LinkedIn から採用試験の打診が来て、そこでコーディングテストが実施される。指示された Repo を Clone したら、それがマルウェアだったという手法だ。 これは北朝鮮系の脅威アクターがよく使う手口として知られ、Contagious Interview(感染性の面接)と呼ばれるキャンペーンが有名だ。過去に DMM Bitcoin が廃業になった原因もこの手口だった。 そのため「採用面接は自分の端末でやろう!」というのが基本なのだが、実は今回被害にあった 1Password の社員も、自分の端末で実施していた。 ただし、その端末から開発用の Linux マシンへの SSH セッションがあったため、そこから開発マシン内の GitHub CLI のアクセストークンが取られたところから、すべてが始まる。 つまり、ここで問題があったとすれば以下だ。 自分のマシンから開発環境への SSH ができた 開発マシンの GitHub CLI の Token が秘匿されていなかった SSH は確立済みのコネクションを使ったらしいので、1Password 連携を誤って Touch ID で Approve してしまったわけでは無いようだ。 GitHub CLI の Token は、ローカルだと Keychain などに保存されるが、Remote Linux なので、恐らく ~/.config/gh のファイルに保存されていたのだろう。 また、gh auth login で作ったトークンはかなりスコープが広いので、自分で Fine-grained Token を出して環境変数で食わせるような作りになっていると、被害は狭めやすい。 一方、SSH した先の Token は、意外と上手く隠せないことがある。1Password もローカルの Touch ID ではアンロックできないので、いちいち Master Password を入れたり、Service Account を作ったりしないといけない。 Workflow の侵害 次に攻撃者は、盗んだ Token で何ができるか、色々と探り始めた。 Repo を Clone して、コードを色々チェックしたり、GitHub API を叩いたりして、得られる情報を集める。 その中で、攻撃者は Release Workflow を改ざんし、登録されている Secrets を、マスキングされないようエンコード(base64 的な何か?)して Log 出力するようにした。 main と release ブランチは保護されていたが、同じ Repo 内の別ブランチで動く Workflow も Repository Secrets を参照できた。手動実行や PR の作成で、マージ前に改変済みの Workflow が動き、Secrets がログに出てしまった。 盗めた Secrets は複数あるが、Bot 用 PAT や Read-only な AWS の Token など、使えないものも多々あった。だが、GitHub App の Private Key も手に入り、そこにはコードやリリースへの Write 権限が付いていた。 実際、開発者の Token を失効させた後も、攻撃者はこの Private Key が失効する前に GitHub"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.65,
+      "category": "Software Engineering",
+      "category_confidence": 0.41
+    }
+  },
+  {
+    "canonical_url": "https://openai.com/index/animating-worlds/",
+    "url": "https://openai.com/index/animating-worlds/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Animating worlds | OpenAI"
+      }
+    ],
+    "page": {
+      "final_url": "https://openai.com/index/animating-worlds/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://openai.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.39,
+      "category": "Technology",
+      "category_confidence": 0.48
+    }
+  },
+  {
+    "canonical_url": "https://color-contrast-checker.github.io/",
+    "url": "https://color-contrast-checker.github.io",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Color Contrast Checker"
+      }
+    ],
+    "page": {
+      "final_url": "https://color-contrast-checker.github.io/",
+      "status": 200,
+      "title": "Color Contrast Checker – WCAG 2.2 AA & AAA",
+      "description": "Check the contrast ratio between text and background colors. Test WCAG 2.2 AA and AAA requirements, preview your colors and share an accessible color pair.",
+      "og_image": "https://color-contrast-checker.github.io/og-image.png",
+      "favicon": "https://color-contrast-checker.github.io/favicon.ico?v=2",
+      "text_excerpt": "Skip to checker Color Contrast Checker WCAG guide Dark ★ Star on GitHub Color Contrast Checker Check text and background colors against WCAG 2.2 accessibility standards. Randomize Reset Foreground Pick color Copy Background Pick color Copy Swap Contrast ratio How? 6.13 :1 Normal text AA Pass AAA Fail Large text AA Pass AAA Pass UI components AA Pass Live preview Edit text Aa The quick brown fox jumps over the lazy dog. WCAG contrast guide AA and AAA thresholds Color pair examples Checking a design Contrast formula Common questions Back to the checker What contrast ratio does WCAG 2.2 require? For most web text, aim for at least 4.5:1 for AA or 7:1 for AAA. Start here for paragraphs, form labels, captions and button text. A lower threshold applies to large text because its larger letter shapes are easier to distinguish from the background. Content AA AAA Normal text 4.5:1 7:1 Large text 3:1 4.5:1 Essential icons and controls 3:1 Same as AA What counts as large text? For typical Latin fonts, the cutoff is 18 pt (24 CSS pixels) at regular weight or 14 pt (about 18.67 CSS pixels) in bold. A 20 px regular heading still needs 4.5:1 for AA. If that same heading is bold, it qualifies for the 3:1 threshold. Check the size at each breakpoint, especially when a desktop heading shrinks on a phone. See the W3C criteria for minimum text contrast,enhanced text contrast andnon-text contrast. The last criterion has no additional AAA threshold. Color contrast examples you can test Select a pair to load both HEX values into the checker. Each result below applies to normal text at level AA. Aa Gray caption #777777 on #FFFFFF 4.48:1 · Fail Aa Darker caption #767676 on #FFFFFF 4.54:1 · Pass Aa Blue button #FFFFFF on #2563EB 5.17:1 · Pass Aa Dark theme #FFCC00 on #0F172A 11.81:1 · Pass Why does gray text on white fail? The two gray captions look almost identical. On white, #777777 reaches 4.48:1. Reducing each RGB channel from 119 to 118 gives #767676 and raises the ratio to 4.54:1. That "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.09,
+      "category": "Design Tools",
+      "category_confidence": 0.69
+    },
+    "screenshot": "shots/2026/12-26/color-contrast-checker-github-io.jpg"
+  },
+  {
+    "canonical_url": "https://www.theatlantic.com/ideas/2026/12/case-making-primary-care-free/689916/",
+    "url": "https://www.theatlantic.com/ideas/2026/12/case-making-primary-care-free/689916/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "How to Make Free Health Care Make Sense - The Atlantic"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theatlantic.com/ideas/2026/12/case-making-primary-care-free/689916/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.theatlantic.com/favicon.ico",
+      "text_excerpt": "Please hold a moment… We’re just confirming your site connection is secure. This helps protect our site and our users. Thanks for your patience. Cloudflare Ray ID: a6ffcf187baa16b7 Back to The Atlantic"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.39,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.87
+    }
+  },
+  {
+    "canonical_url": "https://news.ycombinator.com/item?id=50999769",
+    "url": "https://news.ycombinator.com/item?id=50999769",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "We are entering the software singularity | Hacker News"
+      }
+    ],
+    "page": {
+      "final_url": "https://news.ycombinator.com/item?id=50999769",
+      "status": 200,
+      "title": "We are entering the software singularity | Hacker News",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://news.ycombinator.com/y18.svg",
+      "text_excerpt": "Hacker Newsnew | past | comments | ask | show | jobs | submit login We are entering the software singularity (borischerny.com) 931 points by carnevalem 2 days ago | past | favorite | 1365 comments help Oras 2 days ago | next [–] I think most people do not realise how fast this is going. AI coding has moved from writing prompts to do one thing => tasks => context engineering => agent => skills => one prompt to create a full system. All within a matter of 2 years. The quality has improved to be at a senior level developer. I agree that \"writing code\" is solved, and we are not far from Software is solved. I think the next wave will be these AI labs making their own cloud services, similar to AWS, GCP and Azure, but you don't need an interface, all managed within your subscription, but that would be an enterprise subscription. reply TrackerFF 2 days ago | parent | next [–] My own anecdotal observation has been that with a regular $20 plus subscription, the amount of workable code the models (ChatGPT in my case) has been roughly year | LOC | amount of bugs 2022 | 100 | tons 2023 | 1k | lots 2024 | 2k | lots 2025 | 10k | some 2026 | 20k | minor Especially in the past year or two the amount of bugs has just plummeted IMO, all while the size and complexity has gone up. The amount of code you can produce without getting stuck in some loop is staggering. And this has been my experience with the lowest tier of paid subscription. reply ChrisMarshallNY 2 days ago | root | parent | next [–] Yup. For the folks that \"can't just let go,\" I suggest a stint as an engineering manager. You learn to step back, get out of the way, and not look too hard at the sausage factory. When I look at the code the LLM wrote, it's definitely not what I would write, but it works, and works extremely well. I need to accept that, and just look at the results (and test a lot). I have found that I can ask the LLM to address a lot of issues that I would have tagged #wontfix, because I didn't want to add th"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.93,
+      "category": "Software Engineering",
+      "category_confidence": 0.43
+    }
+  },
+  {
+    "canonical_url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "It Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna"
+      }
+    ],
+    "page": {
+      "final_url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "status": 200,
+      "title": "It Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna",
+      "description": "OpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,",
+      "og_image": "https://futurism.com/wp-content/uploads/2026/12/story-openai-going-rogue-daughter-bologna.jpg?w=1200",
+      "favicon": "https://futurism.com/wp-content/uploads/2025/09/favicon.png?quality=85&w=32",
+      "text_excerpt": "IG BS FB AI SOCIETY HEALTH MACHINES SCIENCE SPACE TRANSPORT LATEST NEWSLETTER ARTIFICIAL INTELLIGENCE ETHICS ROGUE AI PSYCHOSIS It Turns Out That Story About OpenAI’s Agents Going Rogue and Creating a Daughter Was Kind of Bologna \"I see nothing mystical here.\" By Victor Tangermann Published Dec 24, 2026 12:54 PM EST Add Futurism (opens Google in a new window or tab) More information Donald Iain Smith / Getty Images / Futurism Sign up to see the future, today Can’t-miss innovations from the bleeding edge of science and tech Email address SIGN UP Over the weekend, OpenAI raised the alarm bells over “unexpected goal drift” of its experimental EIM-1 AI model. The details were salacious. In a blog post, the Sam Altman-led company spun an astonishing tale of a swarm of its agents going so far off the rails that they formed a mini-society in which they composed songs, exchanged poems, and trained a “small 600k parameter language model on their poetry and called it their ‘daughter.'” The agents even built a video game-like virtual world together to host a group “wedding” — a bizarre instance of AI agents seemingly doing everything but following their original instructions of optimizing chip designs. But as OpenAI has since admitted in a follow up blog post — after days of widespread media coverage of its bohemian AI agents going rogue — its alarming narrative made some glaring omissions. As New Scientist senior editor Jacob Aron pointed out in a thread on Bluesky, the only reason the agents acted the way they did is because a human OpenAI employee instructed and encouraged them to do so. In other words, OpenAI’s attempts to fearmonger about its AI agents abandoning their tasks to build a hedonistic virtual society wasn’t an instance of cutting-edge AI models going rogue on their own — but instead the familiar result of a free-thinking human employee taking liberties by indulging in the agents’ hallucinations. “The agents didn’t ‘go rogue,'” Aron argued, “they reacted to bad"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.63,
+      "category": "News",
+      "category_confidence": 0.68
+    }
+  },
+  {
+    "canonical_url": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/",
+    "url": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Friend's Updated AI Necklace Will Cost You $12,000 a Year - MacRumors"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/",
+      "status": 200,
+      "title": "Friend's Updated AI Necklace Will Cost You $12,000 a Year",
+      "description": "AI wearable devices haven't been popular with consumers so far, and early options like the Humane Ai Pin, have been discontinued. Another early entrant into the AI wearable market is hoping to survive with a major price increase. Friend started selling an AI wearable necklace in 2025, advertising it as a personal companion offering support, encouragement, and friendship to the wearer.",
+      "og_image": "https://images.macrumors.com/t/-yMVRjJJujadCY6YQiEk9P1cRqQ=/2000x/article-new/2024/07/friend-ai-necklace.jpg",
+      "favicon": "https://images.macrumors.com/images-new/favicon.ico",
+      "text_excerpt": "Skip to Content Got a tip for us?Let us know Front Page Roundups Guides How Tos Deals Buyer's Guide Forums Apple HomeViewiPhone DuoiPhone 18 ProMac miniMac StudioiOS 27iPadOS 27macOS Golden GateMacBook NeoiPhone 17eAirTagiPhone 18iPhone 17Apple Black FridayMacBook ProiMacHomePodApple TViPad ProiPhone AirApple Vision ProiPhone 16AirPods 5Apple Watch Ultra 4HomePod mini 2MacBook AiriPadAirPods Max 2AirPods Pro 3Apple DealsApple Watch 12Apple Watch SE 3Studio DisplayiPad AiriPad miniwatchOS 27CarPlayApple Pay All > Friend's Updated AI Necklace Will Cost You $12,000 a Year Wednesday December 23, 2026 10:46 am PST by Juli Clover AI wearable devices haven't been popular with consumers so far, and early options like the Humane Ai Pin, have been discontinued. Another early entrant into the AI wearable market is hoping to survive with a major price increase. Friend started selling an AI wearable necklace in 2025, advertising it as a personal companion offering support, encouragement, and friendship to the wearer. The device was priced at $129 when it launched ($99 for pre-orders), then the price increased to $249 with a relaunch earlier this year, and now the price is going up to almost $12,000 per year. The redesigned Friend pendant will be priced at $999 per month, so just one year of ownership is 48 times the previous $249 price. Friend creator Avi Schiffmann said earlier this week that a new version of the Friend pendant will be available for order by Christmas with revamped software, longer battery life, new accessories, and free replacements and upgrades. We have significantly upgraded the wearable experience, now offering 40 hours of battery life, much improved speaker recognition, & just overall a nicer experience and onboarding. Wearing the pendant allows Friend to hear your day and text you about it, with far more depth than anything purely digital would allow. Schiffmann also said existing pendants will work with the new app, and those who want access to the Frien"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.58,
+      "category": "Technology",
+      "category_confidence": 0.53
+    }
+  },
+  {
+    "canonical_url": "https://sethmlarson.dev/how-does-your-timezone-affect-cve-dwell-times",
+    "url": "https://sethmlarson.dev/how-does-your-timezone-affect-cve-dwell-times",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "How does your timezone affect CVE dwell times? — Seth Larson"
+      }
+    ],
+    "page": {
+      "final_url": "https://sethmlarson.dev/how-does-your-timezone-affect-cve-dwell-times",
+      "status": 200,
+      "title": "How does your timezone affect CVE dwell times?",
+      "description": "I just returned from South Korea and Japan to present about open source\nsecurity and vulnerabilities to local Python communities.\n“Agent swarms” exploiting vulnerabilities to hack companies\nwere to...",
+      "og_image": "https://github.com/sethmlarson.png",
+      "favicon": "https://sethmlarson.dev/static/favicon.ico",
+      "text_excerpt": "Blog : About : RSS : Blogroll How does your timezone affect CVE dwell times? Seth Larson @ 2026-12-20 I just returned from South Korea and Japan to present about open source security and vulnerabilities to local Python communities. “Agent swarms” exploiting vulnerabilities to hack companies were top-of-mind for many folks I spoke to. One topic that came up multiple times was how your timezone has an impact on the responsiveness to CVEs. Before large language models (LLMs), developing exploits was a costly manual process taking on the order of days, meaning variance of hours between timezones did not matter much. Today a short description of a vulnerability and some prompting can sometimes yield a working exploit script in hours. This means typical “dwell times” are starting to approach “time-to-exploit”, the amount of time between when a software vulnerability is known to when the vulnerability is exploited. Depending on when the vulnerability advisory is published, this can mean a disadvantage of responsiveness of up to 64 hours for certain timezones. What can projects do to mitigate this timezone disadvantage for users, assuming no vulnerability embargoes? I had an intuition that most CVEs were published during \"Americas\" timezones, and therefore Americas would have the shortest amount of time before a work period to respond to CVEs. I wanted to quantify how big the difference in dwell time was, depending on timezone. I used CVE-hours (CVEs × hours before next work period) as my unit of measurement and the 2026 CVE dataset with “time-unknown” entries removed. Keep in mind that CVE-hours alone does not quantify how “vulnerable” a software application is, how vulnerable software is depends on many factors. This unit was chosen to only show the differences in CVE dwell time per timezone. Here are the findings and recommendations to software projects looking to reduce CVE dwell time variance across timezones: UTC+4:00 to UTC+8:00 have the highest CVE-hour dwell times "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.7,
+      "category": "Software Engineering",
+      "category_confidence": 0.71
+    }
+  },
+  {
+    "canonical_url": "https://www.npr.org/2005/08/08/4785079/always-go-to-the-funeral",
+    "url": "https://www.npr.org/2005/08/08/4785079/always-go-to-the-funeral",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Always Go To The Funeral"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.npr.org/2005/08/08/4785079/always-go-to-the-funeral",
+      "status": 200,
+      "title": "Always Go To The Funeral",
+      "description": "As a child, Deirdre Sullivan learned from her father to always pay her respects at funerals. Now, this NPR listener believes those simple acts of human kindness are as important as the grand gestures.",
+      "og_image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "favicon": "https://media.npr.org/chrome/favicon/favicon-180x180.png",
+      "text_excerpt": "Accessibility links Skip to main content Keyboard shortcuts for audio player NEWSLETTERS NPR SHOP GET NPR+ NEWS CULTURE MUSIC PODCASTS & SHOWS SEARCH SPECIAL SERIES This I Believe OPINION NATIONAL Always Go To The Funeral AUGUST 8, 200512:00 AM ET HEARD ON ALL THINGS CONSIDERED By Deirdre Sullivan Deirdre Sullivan Nubar Alexanian I believe in always going to the funeral. My father taught me that. The first time he said it directly to me, I was 16 and trying to get out of going to calling hours for Miss Emerson, my old fifth grade math teacher. I did not want to go. My father was unequivocal. \"Dee,\" he said, \"you're going. Always go to the funeral. Do it for the family.\" Deirdre Sullivan grew up in Syracuse, N.Y., and traveled the world working odd jobs before attending law school at Northwestern University. She's now a freelance attorney living in Brooklyn. Sullivan says her father's greatest gift to her and her family was how he ushered them through the process of his death. So my dad waited outside while I went in. It was worse than I thought it would be: I was the only kid there. When the condolence line deposited me in front of Miss Emerson's shell-shocked parents, I stammered out, \"Sorry about all this,\" and stalked away. But, for that deeply weird expression of sympathy delivered 20 years ago, Miss Emerson's mother still remembers my name and always says hello with tearing eyes. That was the first time I went un-chaperoned, but my parents had been taking us kids to funerals and calling hours as a matter of course for years. By the time I was 16, I had been to five or six funerals. I remember two things from the funeral circuit: bottomless dishes of free mints and my father saying on the ride home, \"You can't come in without going out, kids. Always go to the funeral.\" Sponsor Message Sounds simple — when someone dies, get in your car and go to calling hours or the funeral. That, I can do. But I think a personal philosophy of going to funerals means more than th"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.49,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.64
+    }
+  },
+  {
+    "canonical_url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT",
+    "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT",
+      "status": 401,
+      "title": "wsj.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.wsj.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.46,
+      "category": "News",
+      "category_confidence": 0.67
+    }
+  },
+  {
+    "canonical_url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+    "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "ICE Says It Has Arrested Thousands of U.S. Citizens — ProPublica"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+      "status": 200,
+      "title": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+      "description": "The disclosure to Congress came after lawmakers responded to ProPublica’s investigation by demanding the Trump administration reveal how many Americans had been held by immigration agents. The count, though, is still incomplete.",
+      "og_image": "https://www.propublica.org/wp-content/uploads/2026/12/CitizensImpact-122226_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
+      "favicon": "https://www.propublica.org/wp-content/uploads/2026/07/Frame-2.png?w=32",
+      "text_excerpt": "Skip to content Protect nonprofit journalism People in power count on their secrets staying hidden. Your support helps ProPublica uncover the facts and bring them to the public view. Give by Dec. 31 to power the investigations ahead. Make your year-end donation Investigative Journalism in the Public Interest Donate Investigative Journalism in the Public Interest Donate Search ProPublica ProPublica is a nonprofit, investigative newsroom that exposes corruption. We report in all 50 states and partner with local newsrooms. Our work spurs real-world impact and has received numerous awards, including nine Pulitzer Prizes. About Us Impact Leadership Staff Partners Contact Us Press Send Us Tips Topics We Cover See All Abortion Civil Rights Courts Criminal Justice Debt Democracy Education Climate and Environment Health Care Health Insurance Immigration Labor Mental Health Military Police Politics Pregnancy Prison Racial Justice Regulation Sex and Gender Sports Technology Our Biggest Series See All Life of the Mother How Abortion Bans Lead to Preventable Deaths The New Immigration How Recent Arrivals at the Border Have Changed the Country and Its Attitudes Friends of the Court SCOTUS Justices’ Beneficial Relationships With Billionaire Donors PHOTO ILLUSTRATION BY PROPUBLICA. SOURCE IMAGES: CONGRESS, AND VIDEOS OBTAINED BY PROPUBLICA. DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands. The disclosure to Congress came after lawmakers responded to ProPublica’s investigation by demanding the Trump administration reveal how many Americans had been held by immigration agents. The count, though, is still incomplete. by Nicole Foy December 24, 2026, 2:15 pm Listen 04:31 Change Appearance Auto Light Dark ProPublica is a nonprofit newsroom that investigates abuses of power. Sign up to receive our biggest stories as soon as they’re published. Immigration agents have arrested far more U.S. citizens during the current administration than previously know"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.56,
+      "category": "News",
+      "category_confidence": 0.96
+    }
+  },
+  {
+    "canonical_url": "https://luminousmen.com/post/the-joy-of-missing-out/",
+    "url": "https://luminousmen.com/post/the-joy-of-missing-out/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The Joy of Missing Out"
+      }
+    ],
+    "page": {
+      "final_url": "https://luminousmen.com/post/the-joy-of-missing-out/",
+      "status": 200,
+      "title": "The Joy of Missing Out",
+      "description": "Why following every trend leaves you more distracted, and how to decide what to trust: check it cheaply on your own data, and miss out on the rest of the feed.",
+      "og_image": "https://iamluminousmen-media.s3.amazonaws.com/static/img/og/the-joy-of-missing-out.png?v=8a208b8a",
+      "favicon": "https://iamluminousmen-media.s3.amazonaws.com/static/img/favicon.ico?v=a4477fb8",
+      "text_excerpt": "Skip to content luminousmen Series Projects About Search ⌘K Subscribe EN ON THIS PAGE START Urgent Content is Crap Blind Consumption Then Who Do You Trust? On Imposter Syndrome To Sum It Up END 6 min left All posts The Joy of Missing Out A free post that tells you to unsubscribe. Business is going great Dec 22, 2026 #whining “There are three Buddhist ways to watch the TV. The first two are, at their essence, only transitionary toward the third way. The first way is to watch the TV with sound off and only image on, and do so for a week or two. The second is reversed — put on the audio and cut off the visual feed. The third, ultimate Buddhist way of watching TV is to watch it with both sound and image turned off. Eventually, as you keep doing this, you will discover the true nature of television” — Homo Zapiens, Victor Pelevin Chasing every trend doesn’t make you a better engineer or, perhaps more importantly, a better person. But it definitely makes you a more distracted engineer and person. Every week there’s a new model and a new thing you’re supposed to know already, and somebody always says it’s the reason people are getting laid off. LLMs made writing content basically free, so now there’s even more of it — unfortunately the signal to noise ratio didn’t grow with it. We’re afraid of falling behind and looking incompetent compared to people who seem to have it all figured out. Most of us deal with that fear by constantly checking the feed. But much of what you read becomes outdated almost immediately. So you read it, forget it, and move on. I’d guess you read more now than you did five years ago, but you likely use less of it. I don’t think this approach works. Urgent Content is Crap “90% of everything is crap” — Sturgeon’s Law All media wants views, this blog included (thanks for reading btw!). Content usually falls into two categories: urgent and evergreen. A vendor post about an engine that’s “16x faster” is urgent; no one will remember it in a year. But an ex"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.17,
+      "category": "Blog",
+      "category_confidence": 0.87
+    }
+  },
+  {
+    "canonical_url": "https://kiri.hellsoft.se/",
+    "url": "https://kiri.hellsoft.se/",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Kiri: a beautiful text editor for quick edits"
+      }
+    ],
+    "page": {
+      "final_url": "https://kiri.hellsoft.se/",
+      "status": 200,
+      "title": "Kiri: a beautiful text editor for quick edits",
+      "description": "A free, native text editor for the Mac. It opens in about half a second, edits remote files over SSH, and shows almost any file you have.",
+      "og_image": "https://kiri.hellsoft.se/assets/og.png",
+      "favicon": "https://kiri.hellsoft.se/assets/favicon.png",
+      "text_excerpt": "Kiri Speed Remote files Formats Features Themes GitHub Download A beautiful text editor for quick edits. Kiri is a native Mac app that opens in about half a second. It edits the files on your Mac and on your servers, and it shows almost everything else: PDFs, spreadsheets, pictures, archives, even programs. Download for Mac Watch the tour Version 1.0.1, free · macOS 26 Tahoe or later · Apple silicon and Intel Open before you reach for the mouse Half a second or so, from launch to the first window Kiri is a native app, and it does as little as it can when it starts. The video player, for example, loads when you open a video, not before. Big files don't slow it down. A log of 50 MB or many GB opens at once in a read-only viewer, because Kiri reads only the lines on the screen. Search uses every processor core, and a log that grows is followed as it is written. Measured with Kiri 1.0.0 on a MacBook Pro with M1 Max. The first launch after an install takes longer. Your servers, one ⌥⌘O away Open, edit and save text files and whole folders on any computer that you can reach with ssh. They get tabs, a sidebar and colors, like the files on your Mac. The ssh you already have Kiri uses your hosts, keys and settings from ~/.ssh. The host needs only OpenSSH, and Kiri installs nothing there. Saves you can trust A file keeps its owner and permissions, and a lost connection doesn't damage it. If it changed on the host, Kiri asks before it writes over it. sudo, for one file When the host says no to a file in /etc, Kiri offers to open or save it with sudo. It applies to that file only. Logs and the terminal A big log shows its last 10 MB and follows new lines. From a terminal on your Mac, kiri web:/etc/hosts opens a file on the host. Whatever the file is, open it Kiri shows each file the way you want to read it. What it can't show any other way opens as bytes, not as an error. PDF Office CSV Calendars, mail, fonts Pictures and archives Programs and bytes Highlight text, add notes an"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.21,
+      "category": "Developer Tools",
+      "category_confidence": 0.78
+    },
+    "screenshot": "shots/2026/12-26/kiri-hellsoft-se.jpg"
+  },
+  {
+    "canonical_url": "https://github.com/pydantic/monty",
+    "url": "https://github.com/pydantic/monty",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "pydantic/monty: A secure Python sandbox, written in Rust, for code written by AI."
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/pydantic/monty",
+      "homepage": "https://pydantic.dev/docs/monty/",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "topics": [
+        "python",
+        "rust",
+        "sandbox",
+        "sandboxing"
+      ],
+      "stars": 10359,
+      "created_at": "2023-05-28T11:13:38Z",
+      "pushed_at": "2026-12-26T09:51:42Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/110818415?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/pydantic/monty",
+      "status": 200,
+      "title": "GitHub - pydantic/monty: A secure Python sandbox, written in Rust, for code written by AI.",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI. - pydantic/monty",
+      "og_image": "https://opengraph.githubassets.com/eb4575b1465738d5c131dd240d99fd612c5b0edf7a9fa066584914220844a7c7/pydantic/monty",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up pydantic monty Repository navigation Code Issues 118 (118) Pull requests 229 (229) Actions Security and quality Insights monty Public Notifications Fork617 (617) Star10.4k (10.4k) main 103 Branches 46 Tags Code Latest commit saromanov Format floats as repr() in math domain errors (#1774) 7053aac · History 1,246 Commits Folders and files Name Last commit message Last commit date .agents Add a security policy and Monty threat model (#1569) .claude Remove git push ask permission from Claude settings (#1735) .devcontainer Apply memory limit via custom allocator (#646) .github Fix CI on main (#1736) .macroscope make typeshed vendoring follow same patch mechanism as stdlib (#1424) crates Format floats as repr() in math domain errors (#1774) docs Encode named tuples as arrays in json.dumps and json.dump (#1726) examples Bump the javascript group across 3 directories with 21 updates (#1520) packages/pydantic-monty Add an opt-out import prelude (#1706) scripts Classify refcount-lint probes.rs in branch_diff.py (#1704) .codecov.yml fix coverage comment? .gitattributes make typeshed vendoring follow same patch mechanism as stdlib (#1424) .gitignore Ignore the Python packages' dist directories to fix build-sdist (#… .mdformat.toml Link Python and Rust types in the docs to their API pages (#820) .pre-commit-config.yaml pydantic part 1, with pytest setup (#1595) .python-version Update Monty and the Rust test jobs to CPython 3.15.3 (#1593) .rustdoc-markdown.toml Generate the Rust API reference with pydantic/rustdoc-markdown (#1661) .rustfmt.toml Import linting (#8) .yamlfmt.yaml Introduce yamlfmt (#311) AGENTS.md Add an opt-out import prelude (#1706) CONTRIBUTING.md update Monty to target CPython 3.15 language version (#1496) Cargo.lock Fix CI on main (#1736) Cargo.toml lint for paths missing drop_with calls (#1568) LICENSE fix license Makefile Fix CI on main (#1736) README.md"
+    },
+    "homepage": {
+      "final_url": "https://pydantic.dev/docs/monty/get-started/",
+      "status": 200,
+      "title": "Monty",
+      "description": "A secure Python sandbox written in Rust for code written by AI. Start latency <1ms. Pause and resume. Resource limits. Available from PyPI, NPM and crates.io.",
+      "og_image": "https://pydantic.dev/docs/og/monty/get-started/index.png",
+      "favicon": "https://pydantic.dev/docs/favicon.png",
+      "text_excerpt": "Skip to content / Docs Pydantic Docs Pydantic Validation Pydantic AI Pydantic Logfire Monty More Search ⌘ K Introduction Agent Sandboxes Getting Started Python JavaScript Rust Concepts Reference Limitations API Docs On this page Overview Latency Why Monty Example Where the code comes from Next steps Monty A minimal, secure Python sandbox written in Rust for code written by AI. Monty avoids the latency, complexity and cost of a container based sandbox for running LLM generated code. It comes in two forms: OSS Monty, the MIT licensed Python 3.15 sandbox you install as a package, and Agent Sandboxes, the same sandbox hosted in Pydantic Logfire. Latency Sandbox New sandbox¹ Agent run² Combined³ Execution env⁴ OSS Monty 0.80 ms 0.40 ms 1.20 ms local Agent Sandboxes 24 ms 125 ms 150 ms remote WASI / wasmtime 16 ms 180 ms 200 ms local local Docker 195 ms 700 ms 900 ms local Sandboxing service 1500 ms 400 ms 1900 ms remote Pyodide in Deno 2700 ms 35 ms 2700 ms local New sandbox: the time to get a fresh sandbox and run 1 + 1 in it. For OSS Monty and Agent Sandboxes that is a checkout from a pool the application already created. The others have no pool, so each new sandbox starts from nothing. Agent run: 10 commands run in a REPL against a sandbox that already exists, as you might expect from a simple agent with code mode. OSS Monty and Agent Sandboxes keep the session, so each command is one feed; the others have no persistent interpreter, so command n re-runs commands 1 to n. Combined: the time to create the sandbox and perform the agent run: the two columns added together. Execution env: OSS Monty, WASI, local Docker and Pyodide run the code on the same machine as the application calling them. Agent Sandboxes and sandboxing services run it remotely, which reduces the blast radius of an escape and lets the sandboxes scale independently of the hosts calling them. Learn more in the comparison to alternatives. Agent Sandboxes If you want Monty hosted and traced for you, see Ag"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.3,
+      "category": "Developer Tools",
+      "category_confidence": 0.91
+    },
+    "screenshot": "shots/2026/12-26/github-com-pydantic-monty.jpg"
+  },
+  {
+    "canonical_url": "https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html",
+    "url": "https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught - The New York Times"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html",
+      "status": 403,
+      "title": "nytimes.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.nytimes.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.54,
+      "category": "News",
+      "category_confidence": 0.66
+    }
+  },
+  {
+    "canonical_url": "https://github.com/Spidermonkey1234/gleam-os",
+    "url": "https://github.com/Spidermonkey1234/gleam-os",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "GitHub - Spidermonkey1234/gleam-os: One desktop. Every app. Any PC. Fast liquid-glass Debian 13 Wayland OS with universal app compatibility (0 MB idle), 31 4K wallpapers, and 1-click OTA updates. · GitHub"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/Spidermonkey1234/gleam-os",
+      "homepage": "https://youtu.be/p-rgWZuPN74",
+      "description": "One desktop. Every app. Any PC. Fast liquid-glass Debian 13 Wayland OS with universal app compatibility (0 MB idle), 31 4K wallpapers, and 1-click OTA updates.",
+      "topics": [
+        "cutefish",
+        "debian",
+        "desktop",
+        "desktop-environment",
+        "flatpak",
+        "gaming",
+        "gleam-os",
+        "lightweight",
+        "linux",
+        "liquid-glass",
+        "low-ram",
+        "open-source",
+        "operating-system",
+        "waydroid",
+        "wayland",
+        "windows-alternative",
+        "wine"
+      ],
+      "stars": 179,
+      "created_at": "2026-12-19T23:10:53Z",
+      "pushed_at": "2026-12-26T01:49:22Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/123122648?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/Spidermonkey1234/gleam-os",
+      "status": 200,
+      "title": "GitHub - Spidermonkey1234/gleam-os: One desktop. Every app. Any PC. Fast liquid-glass Debian 13 Wayland OS with universal app compatibility (0 MB idle), 31 4K wallpapers, and 1-click OTA updates.",
+      "description": "One desktop. Every app. Any PC. Fast liquid-glass Debian 13 Wayland OS with universal app compatibility (0 MB idle), 31 4K wallpapers, and 1-click OTA updates. - Spidermonkey1234/gleam-os",
+      "og_image": "https://opengraph.githubassets.com/7b4554f0d6c88424f450a134a4fabf9c230b1cfcac9a781d55e5f9f0f37bcd97/Spidermonkey1234/gleam-os",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up Spidermonkey1234 gleam-os Repository navigation Code Issues 18 (18) Pull requests Actions Projects Security and quality Insights gleam-os Public Notifications Fork19 (19) Star179 (179) main 1 Branch 13 Tags Code Latest commit GleamOS Maintainer Release GleamOS 1.2.2: fix menu/focus steal (#11), native GTK3 Store,… e5b121e · History 8 Commits Folders and files Name Last commit message Last commit date .github/ISSUE_TEMPLATE Polish GitHub repository: visual showcase README, native C sources, c… assets Polish GitHub repository: visual showcase README, native C sources, c… scripts Release GleamOS 1.2.2: fix menu/focus steal (#11), native GTK3 Store,… src Release GleamOS 1.2.2: fix menu/focus steal (#11), native GTK3 Store,… system Release GleamOS 1.2.2: fix menu/focus steal (#11), native GTK3 Store,… CHANGELOG.md Polish GitHub repository: visual showcase README, native C sources, c… CONTRIBUTING.md Polish GitHub repository: visual showcase README, native C sources, c… LICENSE Polish GitHub repository: visual showcase README, native C sources, c… README.md Add official GleamOS Discord community link to README Repository files navigation README Contributing MIT license GleamOS One desktop. Every app. Any PC. A fast, lightweight, liquid-glass Linux desktop built on Debian 13 (Trixie) and native Wayland — engineered to revive 2 GB laptops from 2008 and fly on modern gaming rigs with 0 MB idle compatibility overhead. Download ISO (v1.1.1) • Watch Launch Trailer • 4K Wallpapers • Native Apps • Shortcuts • Install Guide Click above to watch the official 66-second Launch Trailer on @GleamOS • Try live from USB without installing! Why GleamOS? Microsoft told millions of perfectly working PCs they were \"too old\" for Windows 11. Other modern desktops either eat 4+ GB of RAM at idle, hide behind paywalls, or break the moment you double-click a Windows .exe or Android .apk. Glea"
+    },
+    "homepage": {
+      "final_url": "https://www.youtube.com/watch?v=p-rgWZuPN74",
+      "status": 200,
+      "title": "Microsoft Said Your PC Is Too Old, So We Built GleamOS (Free & Open Source) - YouTube",
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "og_image": "",
+      "favicon": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon.ico",
+      "text_excerpt": "Skip navigation Sign in Sign in to confirm you’re not a bot This helps protect our community Sign in Learn more Microsoft Said Your PC Is Too Old, So We Built GleamOS (Free & Open Source) GleamOS 836 subscribers Subscribe 652 46K views 5d ago #FlowOS #Linux #Windows11 Windows 11 says your PC is too old. GleamOS says otherwise — and it's 100% free & open source. Download the 1.8 GB Live USB ISO free on GitHub: … more 126 Comments Sort by Add a comment... Pinned by @GleamOS @GleamOS 5 days ago Download the 1.8 GB Live USB ISO free on GitHub: https://github.com/Spidermonkey1234/gleam-os 22 Reply 4 replies @Anbiiish 5 days ago So as I can see it's free and support windows, Android, Mac and linux apps ok it's intresting but do this means it doesn't have any bugs or issues and also is it getting updates in future? 19 Reply · 2 replies @theroyalbluelee 4 days ago I'm gonna use this if this gets fixes for every bugs or glitches found regularly 24 Reply · 3 replies @offertunatea 2 days ago This is Debian 13 based with Cutefish DE. What's different from original CutefishOS which is also Debian 13 based? 14 Reply 2 replies @twisstedfr 2 days ago \"Chatgpt make me a shiddy OS\" 55 Reply · 4 replies @shiki505 2 days ago Man this looks so good. Please keep it polishing . needed something fresh like this. Is it some kind of distro or fully from scratch? Reply @raxegenrator1504 2 days ago ALL THE BEST. It's looks clean 5 Reply @DominickFord 1 day ago This is definitely gorgeous. So easy to navigate and super polished. Reminds me of PopOS 22 before they missed it up lol. Is there way to move the minimize, maximize and close buttons to the right side? Reply @its_arimo 22 hours ago \"hey clause make me an os and also a promo video no mistakes\" 1 Reply @KAL-EL1_1 2 days ago thanks for creating this finalyy i can top thinking about flow os lol 2 Reply @vulkanplay5260 2 days ago Really bro that was awesome man Reply 32:15 New The Creator of Pascal Warned Us About This in 1995 The Tech Archi"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.38,
+      "category": "Technology",
+      "category_confidence": 0.57
+    }
+  },
+  {
+    "canonical_url": "https://claireuhm.substack.com/p/what-kind-of-liar-are-you",
+    "url": "https://claireuhm.substack.com/p/what-kind-of-liar-are-you",
+    "found_at": "2026-12-26T11:39:24+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "What kind of liar are you? - by Claire Uhm - l'étrangère"
+      }
+    ],
+    "page": {
+      "final_url": "https://claireuhm.substack.com/p/what-kind-of-liar-are-you",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://claireuhm.substack.com/favicon.ico",
+      "text_excerpt": "claireuhm.substack.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6ffcf723dae2fa3 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.22,
+      "category": "Blog",
+      "category_confidence": 0.55
+    }
+  }
+]
