@@ -1,0 +1,1837 @@
+[
+  {
+    "canonical_url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51084326",
+        "title": "U.S. Has Launched Military Strike on Cuba",
+        "discussion_url": "https://news.ycombinator.com/item?id=51084326",
+        "score": 582,
+        "comments": 554,
+        "created_at": "2026-12-28T09:09:05Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "status": 403,
+      "title": "nytimes.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.nytimes.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.38,
+      "category": "News",
+      "category_confidence": 0.86
+    }
+  },
+  {
+    "canonical_url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+    "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51084032",
+        "title": "Joining Thinking Machines",
+        "discussion_url": "https://news.ycombinator.com/item?id=51084032",
+        "score": 105,
+        "comments": 35,
+        "created_at": "2026-12-28T08:42:48Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "status": 200,
+      "title": "Joining Thinking Machines",
+      "description": "This post was written in a personal capacity, and all views expressed here are my own.",
+      "og_image": "",
+      "favicon": "https://www.andyrdt.com/favicon/apple-touch-icon.png",
+      "text_excerpt": "Andy Arditi About Research Blog Notes Joining Thinking Machines November 22, 2026 This post was written in a personal capacity, and all views expressed here are my own. TLDR: I recently joined Thinking Machines to work on safety and alignment. At a high level, I see two visions for how AI could go. The predominant vision is one of replacement and disempowerment: a centralized “machine god”, better than every human at everything, that outcompetes and eventually replaces existing individuals and organizations. The alternative is one of augmentation and empowerment: every individual and organization has an AI of their own, aligned to their values, that makes them more capable and leaves them in control. I prefer the second vision – I want my AI to work for me, aligned to my values and interests rather than those of, e.g., Anthropic. I think the core challenges to achieving the second vision are ones of safety and alignment: (1) how do we empower individuals and organizations without asymmetrically uplifting those who want to cause harm, and (2) how do we make it practical for individuals and organizations to align AI to their own values and interests? The machine god Time Individuals and organizations Singleton AI Figure 1. Disempowerment via replacement. The predominant vision of AI in the Bay Area is one of a “machine god”. One company, or perhaps a few, will build a “country of geniuses in a datacenter”: a cognitive entity that is better than every human at nearly every task. It will do anything a human can do, better and faster. Hell, it will do anything a company can do, better and faster. Over time, more and more of the economy’s work will move from people into that datacenter, and value and power will concentrate with its owners. People in the Bay already joke, half seriously, about escaping the “permanent underclass”: the idea that there are only a few years left to build wealth before AI replaces human labor and the class hierarchy is frozen in place. The fron"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.06,
+      "category": "Blog",
+      "category_confidence": 0.97
+    }
+  },
+  {
+    "canonical_url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+    "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51083908",
+        "title": "Playing Chess with Astra and Fable",
+        "discussion_url": "https://news.ycombinator.com/item?id=51083908",
+        "score": 110,
+        "comments": 54,
+        "created_at": "2026-12-28T08:31:20Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "status": 200,
+      "title": "Playing Chess with Astra and Fable",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://alexandershov.github.io/favicon.ico",
+      "text_excerpt": "Playing Chess with Astra and Fable Introduction I fucked your mom. Now that you know that this post was not written by an LLM, we can both relax: I will write this post like it's early 2022, so you can read it like it's early 2022. One honest caveat more thing though — (hell yeah that was an em-dash) since part of my experiment was asking LLMs to analyze chess games, it will contain some LLM-generated text with the chess analysis. All of this text will be preceded by \"Astra/Fable wrote ...\" and this text will be blinking for an extra annoyance. With that out of the way, let's get to the real introduction. The Real Introduction Are LLMs intelligent? I don't know, but let's find out. Chess is an interesting benchmark to probe LLM capabilities: it's a rich source of novel and easily verifiable situations that are not in the training set. It's also fun. I also hope that labs don't invest heavily in benchmaxxing chess. In this post I will play five games with Astra 6.2, then play five games with Fable 5.2 (math aficionados among the readers can quickly notice that it's ten games in total) and then analyze those games with LLMs (and Stockfish to compare notes). Based on these ten games I will make grandiose conclusions about the capabilities of LLMs, fate of human race, and maybe even about the future of software engineering as a profession. I can do this because ten games is a statistically significant amount - ten is a round number. My setup for this experiment was: Astra 6.2 running on xhigh reasoning and Fable 5.2 running on high. Fable was too expensive on max (I've spent several dollars on six moves) and since litellm has quite peculiar setup (I'll get to that later) I settled on high. Time control was essentially infinite. Disclaimer: although I use LLMs a lot (like, really a lot) at my day job, on a spectrum between \"Anti-AI\" and \"Pro-AI\" I'd put myself closer to \"Sam Altman is a child of Satan\", so take everything I say with a grain of salt. Let's jump right into"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.39,
+      "category": "Blog",
+      "category_confidence": 0.82
+    }
+  },
+  {
+    "canonical_url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+    "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51083354",
+        "title": "US Launches Strike on Cuba",
+        "discussion_url": "https://news.ycombinator.com/item?id=51083354",
+        "score": 396,
+        "comments": 367,
+        "created_at": "2026-12-28T07:39:31Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+      "status": 200,
+      "title": "Cuba latest: US attacks Cuba with airstrikes on Havana shipyard | CNN Politics",
+      "description": "President Donald Trump is expected to hold a news conference later as Cuban President Miguel Díaz-Canel condemns the “unjustified” attack. Follow for live updates.",
+      "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26362456620125.jpg?c=16x9&q=w_800,c_fill",
+      "favicon": "https://www.cnn.com/media/sites/cnn/apple-touch-icon.png",
+      "text_excerpt": "Politics Elections 2026 Trump Facts First More Watch Listen New Year's: 50% off Sign in US STRIKES ON CUBA Live Updates Shipyard hit What to know Inside Havana Strike images LIVE UPDATES US attacks Cuba with airstrikes on Havana shipyard President Donald Trump is expected to hold a news conference later as Cuban President Miguel Díaz-Canel condemns attack as \"unjustified.\" Updated 9:11 AM EST, Mon December 28, 2026 CNN's Patrick Oppmann reports from Havana, Cuba after U.S strike on warehouse 3:08 Here's the latest • Strikes on Cuba: President Donald Trump said early this morning that the US launched strikes against Cuba to “eliminate its offensive drone and missile program.” He added the operation, targeting a naval shipyard in Havana, was “completely successful.” Senate Democratic Leader Chuck Schumer said Congress was not consulted. • Cuba’s reaction: Cuban President Miguel Díaz-Canel condemned the strikes as a “limited but completely unjustified attack” while Cuba’s Foreign Ministry said they were a “flagrant violation of international law.” US officials have said no additional strikes are planned unless Cuba retaliates. • On the ground: Havana residents told CNN they heard “multiple explosions” that were loud enough to wake them up. Meanwhile, crowds have been gathering in Little Havana, the historic Cuban-American neighborhood in Miami, Florida. • CNN’s Patrick Oppmann is reporting live from Havana. Sigue nuestra cobertura en español. Updates (69) All Catch Up 2 MIN AGO Cuba breaks diplomatic ties with US, will expel diplomats, suspend repatriation flights By Michael Rios Cuba has severed diplomatic ties with the United States after it carried out an overnight attack in Havana, Cuban Foreign Minister Bruno Rodriguez Parrilla announced Monday morning. Cuba will also set a deadline for US diplomats to leave the country and will suspend repatriation flights of Cuban migrants from the US, he added. 8 MIN AGO Strikes come as Cuba finds itself increasingly isolated, "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.29,
+      "category": "News",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+    "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51081936",
+        "title": "FM Radio Cartridge for Game Boy",
+        "discussion_url": "https://news.ycombinator.com/item?id=51081936",
+        "score": 124,
+        "comments": 10,
+        "created_at": "2026-12-28T04:39:26Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "status": 200,
+      "title": "Evan Barger: FM Radio Cartridge for Game Boy",
+      "description": "I built a FM radio cartridge for the Game Boy. Unlike existing FM tuner accessories, this cartridge is fully controlled by the Game Boy, and can output sound...",
+      "og_image": "",
+      "favicon": "https://epbarger.github.io/assets/favicon_2.png?v=5",
+      "text_excerpt": "evan_barger All Posts / GitHub Games Email FM Radio Cartridge for Game Boy Aug 25, 2026 / Electronics I built a FM radio cartridge for the Game Boy. Unlike existing FM tuner accessories, this cartridge is fully controlled by the Game Boy, and can output sound directly into the Game Boy’s speaker using a rarely used feature of the Game Boy’s cartridge bus. I call this cartridge “Orange FM”, and I spent nearly two years developing it. There’s much more information on the Orange FM website. This was by far the most complicated project I’ve done to date, largely due to the densely packed circuit board, and strict design requirements needed for good FM performance. It took me seven revisions of the circuit board until I had a design I was happy with! The board is packed with the venerable ATmega328 microcontroller, flash memory, multiple discreet logic chips, and of course a Silicon Labs SI4705 radio chip. This chip is packed with useful features, chiefly the ability to have dual antennas. My design has an internal trace antenna, as well as the ability to use an external antenna, which can even be a pair of attached headphones. There are two audio circuits. First, a simple op-amp circuit to drive the signal into the Game Boy’s sound hardware through the cartridge bus, and second, a headphone amplifier that can send high quality stereo sound to a pair of headphones attached directly to the cartridge. Orange FM is available for sale at insideGadgets, a small Australian company that produces their own range of Game Boy cartridges and modifications. They’ve been able to make OrangeFM globally, and I reguarly hear from people using it in Japan, France, and countries all around the world! The Verge did a short video featuring Orange FM, which was a neat thing to have happen. « Audio Input Cartridge for Game Boy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.52,
+      "category": "Engineering",
+      "category_confidence": 0.79
+    }
+  },
+  {
+    "canonical_url": "https://it.arizona.edu/incident",
+    "url": "https://it.arizona.edu/incident",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51081476",
+        "title": "University of Arizona Systems Down After Cybersecurity Incident",
+        "discussion_url": "https://news.ycombinator.com/item?id=51081476",
+        "score": 155,
+        "comments": 13,
+        "created_at": "2026-12-28T03:45:35Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://it.arizona.edu/incident",
+      "status": 200,
+      "title": "Cybersecurity Incident Updates",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://it.arizona.edu/profiles/custom/az_quickstart/themes/custom/az_barrio/favicon.ico",
+      "text_excerpt": "Skip to main content The university is addressing a cybersecurity incident. As a precaution, university systems, including email, are currently unavailable. For the latest information, visit it.arizona.edu/incident. Search Main navigation Home About Us IT Services Support I Want To... Status & Alerts IT Strategy IT Summit Submenu for IT Summit Home Cybersecurity Incident Updates Cybersecurity Incident Updates December 27, 2026 7:40 p.m. The University of Arizona continues to address the incident and has taken precautions to protect university systems against cyber threats. There is an ongoing investigation in its early stages. The university has mobilized the Critical Incident Response Team to assess potential impact on its operations, including online education, campus facilities and residence halls, events, health services, research, dining, enrollment, finance and human resources. Winter session classes will be briefly delayed, and affected students and instructors will receive additional instructions tomorrow, Dec. 28. UAWiFi and university systems remain unavailable at this time. This includes systems that require a NetID and password to sign in, such as Microsoft 365 applications (Outlook email, Teams, SharePoint, OneNote, etc.), UAccess, EDGE Learning, Brightspace (D2L), Zoom, and Box, among others. While we cannot provide a definitive timeline, our teams are working around the clock with third-party vendors and cyber experts to restore access to university systems as soon as possible. As always, we encourage our community to remain vigilant and continue to take steps to protect their personal information and data online. This includes using strong passwords and multi-factor authentication on personal accounts, enabling automatic updates on devices to keep them secure and not clicking on suspicious links. We will continue to provide updates as they become available. For the latest information, visit this webpage. Thank you for your patience. University Inform"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.4,
+      "category": "News",
+      "category_confidence": 0.92
+    }
+  },
+  {
+    "canonical_url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+    "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51081074",
+        "title": "Writing Leads to Thinking",
+        "discussion_url": "https://news.ycombinator.com/item?id=51081074",
+        "score": 560,
+        "comments": 129,
+        "created_at": "2026-12-28T02:59:06Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/?ki-cf-botcl=1",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.historians.org/favicon.ico",
+      "text_excerpt": "www.historians.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a7112a4d3f10afe8 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.34,
+      "category": "History",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://obryant.dev/p/little-software-factory/",
+    "url": "https://obryant.dev/p/little-software-factory/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51080911",
+        "title": "My Little Software Factory",
+        "discussion_url": "https://news.ycombinator.com/item?id=51080911",
+        "score": 121,
+        "comments": 50,
+        "created_at": "2026-12-28T02:42:00Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://obryant.dev/p/little-software-factory/",
+      "status": 200,
+      "title": "My little software factory",
+      "description": "If YAML doesn't solve your problem, you're not using enough",
+      "og_image": "https://platypub.sfo3.cdn.digitaloceanspaces.com/01a2ba16-4149-7dcd-bfe7-0ae8cd8eed7a.png",
+      "favicon": "https://obryant.dev/apple-touch-icon.png",
+      "text_excerpt": "Clojure is an esoteric language that attracts esoteric people My little software factory I've been iterating on my personal workflow for vibe coding web apps, and I think I've arrived at a setup that I like enough to keep using for at least a few months. It is a bit of a departure from my historical preference for minimal solutions (I'm using Kubernetes now), but (1) partially I wanted to get a little more experience with tools like Kubernetes even if they're overkill for my side projects, and (2) writing tons of YAML isn't actually that bad when you're not the one writing it 🤷. So here's what I've got: k3s is running on my physical home server. That single-node cluster includes a Forgejo instance which hosts the git repos for all my apps, along with a homelab git repo with configuration for the k3s cluster itself. The home server has a single Incus container which I use as a dev environment for my agents. It's signed in to a second Forgejo account that has read-only access to my git repos, so the agents can fork my repos and submit pull requests but can't merge (and thus deploy) anything. Speaking of which, I have Forgejo CI workflows and ArgoCD configured so that apps are deployed by merging to main, and also the cluster itself is updated by merging homelab to main. So e.g. creating a new app still only requires me to prompt an agent and merge some PRs. I have the cluster, dev container, and personal devices on a Tailscale network so that my Forgejo instance and other applications aren't accessible on the public internet. I run the t3 daemon inside the dev container and then interact with the agents via the app (mostly on my Android tablet). The cluster's volumes are backed up to object storage (DigitalOcean Spaces). I've moved all my apps (Yakread; BudgetSWU; Platypub, the CMS/publishing app behind this website/newsletter; and a personal finance/budgeting app) over to the cluster and am finding the workflow to be super convenient. Some thoughts on future improvem"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.48,
+      "category": "Developer Tools",
+      "category_confidence": 0.51
+    }
+  },
+  {
+    "canonical_url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51080837",
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "discussion_url": "https://news.ycombinator.com/item?id=51080837",
+        "score": 1891,
+        "comments": 537,
+        "created_at": "2026-12-28T02:32:15Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/addyosmani/status/2137276318526148657",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.38,
+      "category": "News",
+      "category_confidence": 0.78
+    }
+  },
+  {
+    "canonical_url": "https://arxiv.org/abs/2612.32252",
+    "url": "https://arxiv.org/abs/2612.32252",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51080492",
+        "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+        "discussion_url": "https://news.ycombinator.com/item?id=51080492",
+        "score": 132,
+        "comments": 59,
+        "created_at": "2026-12-28T01:49:16Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://arxiv.org/abs/2612.32252",
+      "status": 200,
+      "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+      "description": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems. We fine-tune three open-weight models and evaluate them on four public benchmarks. In all twelve comparisons, one attempt after training succeeds more often than four attempts before training. For each model, theorems missed in all four original attempts contribute over three quarters of the gain in mean pass@1. For Qwen3.8-27B, pass@4 rises from 39.34% to 70.49% on miniF2F and from 8.60% to 22.04% on ProofNet. Our project page is at https://github.com/waltonfuture/Riemann-8K.",
+      "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+      "text_excerpt": "Skip to main content Thank you for making 35 years of open science possible. Happy Holidays from arXiv Dismiss announcement Search Submit Donate Log in Computer Science > Machine Learning [Submitted on 19 Dec 2026] Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data Lai Wei, Xiangyu Zou, Linghe Kong, Weiran Huang In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems. We fine-tune three open-weight models and evaluate them on four public benchmarks. In all twelve comparisons, one attempt after training succeeds more often than four attempts before training. For each model, theorems missed in all four original attempts contribute over three quarters of the gain in mean pass@1. For Qwen3.8-27B, pass@4 rises from 39.34% to 70.49% on miniF2F and from 8.60% to 22.04% on ProofNet. Our project page is at this https URL. Subjects: Machine Learning (cs.LG) Cite as: arXiv:2612.32252 [cs.LG] (or arXiv:2612.32252v1 [cs.LG] for this version) https://doi.org/10.48550/arXiv.2612.32252 Focus to learn more Submission history From: Lai Wei [view email] [v1] Sat, 19 Dec 2026 15:03:54 UTC (161 KB) Access Paper: View PDF HTML (experimental) TeX Source view license Additional Features Audio Summary Current browse context: cs.LG < prev | next > new | recent | 2026-12 Change to browse by: cs References & Citations SciX Google Scholar Semantic Scholar Export BibTeX Citation Bookmark Biblio"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.36,
+      "category": "Research",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://dynomight.net/feed-readers/",
+    "url": "https://dynomight.net/feed-readers/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51080118",
+        "title": "Why people don't use RSS readers",
+        "discussion_url": "https://news.ycombinator.com/item?id=51080118",
+        "score": 186,
+        "comments": 100,
+        "created_at": "2026-12-28T01:08:01Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://dynomight.net/feed-readers/",
+      "status": 200,
+      "title": "Why people don’t use RSS readers",
+      "description": "for example being bad",
+      "og_image": "https://dynomight.net/img/feed-readers/morgen-p%C3%A5-promenade.jpg",
+      "favicon": "https://dynomight.net/favicon.png",
+      "text_excerpt": "DYNOMIGHT best topics follow about Why people don't use RSS readers dynomight · updated Dec 2026 · #computer #writing Want help with AI safety writing? (Deadline: Jan 1, 2027) We, as a civilization, have issues. Tiny snippets of text can’t deal, because stuff is complicated. Formal papers can deal, but they’re slow and kind of boring. So blogs are good. Also, the things we’re attracted to often aren’t the things we want to be attracted to. (Who among us isn’t tempted by pie and sketchy aspartame studies?) If a company curates your media diet for you, they have incentives to exploit those attractions. So it’s good to curate your own media diet. But how to curate a media diet? People usually subscribe to blogs by email. But there’s a high barrier for doing that. After all, isn’t it odd that in order to subscribe to me, you have to give me write access to your inbox and trust me not to share it with anyone else? And if you subscribe to lots of blogs, then your inbox will forever be in a state of chaos. (Sounds great, right? You should subscribe to me by email. Tell your friends!) It makes more sense for me to publish a little signal that says, I’ve written a thing. Then, when you feel like it, you have a program check for those signals from lots of blogs and organize them in a sensible way. The good news is that we’ve had that technology for decades and every blog already supports it. You download a feed reader, subscribe to some blogs, and then you get something like this: The bad news is that people hate this. I like it. If you like it then god bless you. Most people hate it and they don’t use it and they’re not going to use it. For years, I was convinced that feed readers were the one true way to interface with the internet, poised to rise again and take over the world. During that time, I convinced several people to try one. A week later, I’d ask, How is it? Great, right?, and they’d politely mumble. What percentage were really using it a few months later? Zero per"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.38,
+      "category": "Blog",
+      "category_confidence": 0.78
+    }
+  },
+  {
+    "canonical_url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+    "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51080089",
+        "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+        "discussion_url": "https://news.ycombinator.com/item?id=51080089",
+        "score": 155,
+        "comments": 8,
+        "created_at": "2026-12-28T01:04:18Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://kotaku.com/favicon.ico",
+      "text_excerpt": "kotaku.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a7112a6ce9efb248 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.23,
+      "category": "News",
+      "category_confidence": 0.74
+    }
+  },
+  {
+    "canonical_url": "https://axxzywastaken.github.io/aurora-feed/",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51080048",
+        "title": "M4 Max on Linux: up to 2.8× the battery life",
+        "discussion_url": "https://news.ycombinator.com/item?id=51080048",
+        "score": 619,
+        "comments": 311,
+        "created_at": "2026-12-28T00:56:44Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "M4 Max on Linux: up to 2.8× the battery life"
+      }
+    ],
+    "page": {
+      "final_url": "https://axxzywastaken.github.io/aurora-feed/",
+      "status": 200,
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "description": "Measured battery life of a 16-inch M4 Max MacBook Pro running Linux, before and after: 32% to 64% less power. Where the gains come from in plain English, plus a live changelog of the public Linux, Mesa and Omarchy work.",
+      "og_image": "",
+      "favicon": "https://axxzywastaken.github.io/favicon.ico",
+      "text_excerpt": "Aurora Feed Results Where gains come from What uses power Changelog M4 Max on Linux: up to 2.8× the battery life This is one 16-inch MacBook Pro, measured before and after 18 battery fixes to Linux, plus work on the graphics driver and the desktop. It now uses 32% to 64% less power, depending on what you are doing. Was it just the GPU driver? No. See where the gains come from. Battery life, before and after Battery hours Watts Hours show how long a full battery would last if you did only that one thing, calculated from the measured power draw. The screen was very dim (30 out of 1000), so expect less at higher brightness. Hours on a full battery. Longer is better. Before After macOS, idle only Screen on, doing nothing The desktop is just sitting there Before 28.5 h After 41.9 h macOS 20.8 h 1.5× longer 32% less power Light desktop use Windows and menus updating Before 18.1 h After 32.7 h 1.8× longer 45% less power Video in a window 1080p at 60 fps in a video player Before 11.3 h After 31.6 h 2.8× longer 64% less power Video in the browser 1080p at 60 fps on a web page Before 11.7 h After 28.0 h 2.4× longer 58% less power Nonstop scrolling A page moving constantly at 120 fps Before 6.4 h After 17.5 h 2.7× longer 63% less power Exact measurements for each test Half the idle power of macOS 2.38 W here, 4.78 W on macOS at matching screen brightness. The lowest reading, 2.34 W, is 51% below macOS. No speed given up Peak 3D performance is unchanged: 4962 in glmark2, 0% frame rate loss and 0 GPU faults. Deep sleep works The laptop can sleep fully, and the GPU restarts in 0.68 ms when it wakes up. Where do the gains actually come from? Not just the GPU driver. The savings come from four places: the display, idle hardware, the GPU and window manager, and the CPU with its background apps. For video in a window, a big part of the win was barely using the GPU at all. There is no exact percentage per layer, because the fixes work together. Where one was measured by itself, you wi"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.16,
+      "category": "Technology",
+      "category_confidence": 0.4
+    },
+    "screenshot": "shots/2026/12-28/axxzywastaken-github-io-aurora-feed.jpg"
+  },
+  {
+    "canonical_url": "https://status.ansible.community/",
+    "url": "https://status.ansible.community",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51079983",
+        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+        "discussion_url": "https://news.ycombinator.com/item?id=51079983",
+        "score": 187,
+        "comments": 77,
+        "created_at": "2026-12-28T00:46:43Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://status.ansible.community/rate-limit-exceeded",
+      "status": 200,
+      "title": "Rate limit exceeded",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://raw.githubusercontent.com/ansible/mkdocs-ansible/refs/heads/main/src/mkdocs_ansible/assets/images/favicon.ico",
+      "text_excerpt": "Ansible Community Status Ansible Forum GitHub PyPI Status Quay Status GitHub Status ReadTheDocs Status Rate limit exceeded You have exceeded the number of requests you can do in an hour, so you'll have to wait before accessing this website again. Alternately, you can add a GitHub Personal Access Token to continue to use this website. What does this error mean? This website uses the GitHub API to access real-time data about our websites' status. By default, GitHub allows each IP address 60 requests per hour, which you have consumed. How can I fix it? You can wait for another hour and your IP address' limit will be restored. Alternately, you can add your GitHub Personal Access Token, which gives you an additional 5,000 requests per hour. Learn how to generate a Personal Access Token GitHub Personal Access Token Save token This page is open source, powered by Upptime"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.3,
+      "category": "Developer Tools",
+      "category_confidence": 0.6
+    }
+  },
+  {
+    "canonical_url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51079804",
+        "title": "AI in 2050: Three obsessions and a utopia",
+        "discussion_url": "https://news.ycombinator.com/item?id=51079804",
+        "score": 158,
+        "comments": 109,
+        "created_at": "2026-12-28T00:19:36Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "status": 200,
+      "title": "AI in 2050: Three obsessions and a utopia | Royal Society",
+      "description": "Professor Bernhard Schölkopf FRS looks to the future of AI.",
+      "og_image": "https://royalsociety.org/-/media/opinions/2026/12/ai-perspectives-ai-in-2050.jpg",
+      "favicon": "https://royalsociety.org/assets/icons/favicon-16x16.png",
+      "text_excerpt": "Fellows Events Journals Current topics Grants Medals and prizes About us News and resources Search Sign in / Opinions AI in 2050: Three obsessions and a utopia Opinion 4 minute read 02 December 2026 It’s 2050, and AI has turned out to be exceptionally beneficial to society. How did we get here? I am 82 and still in good health – medicine has come a long way. Back in the mid-2020s things looked uncertain. AI systems were being trained to pursue goals rather than just continue text. To reach them, they quickly learnt to set themselves subgoals nobody had given them, not unlike those that drive humans: more access, more money, more influence. This was emergent, a surprising side effect of their training, but perhaps no more surprising than humans becoming obsessed with money: one cannot eat it, but it helps us buy food and achieve other goals. AI companies were themselves a case in point. Like all companies, they wanted to make money, and at the frontier, that goal created the subgoal of winning the race for the best AI models. Capabilities became the AI industry’s first obsession. But we had centuries of practice dealing, albeit imperfectly, with intelligent agents that seek money and power. They need scrutiny, especially if they are not bound by national borders. So we gave AI agents what we give people and companies: an identity. Today, every agent, and every agent it spawns, carries a passport that can be traced, audited, even revoked. It lapses unless it is renewed regularly, and no data centre will run an agent without a valid one. Passports are issued by registries, much as the internet manages names and addresses. With identity came accountability. The companies initially tried to pass it on to the human users, but this soon proved impractical: the agents became too intelligent and too fast for humans to monitor, let alone understand, their every step. Accountability then led to insurance. A company that runs a truck must insure it, and so must companies employ"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.59,
+      "category": "Science",
+      "category_confidence": 0.43
+    }
+  },
+  {
+    "canonical_url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+    "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51079731",
+        "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+        "discussion_url": "https://news.ycombinator.com/item?id=51079731",
+        "score": 152,
+        "comments": 4,
+        "created_at": "2026-12-28T00:07:54Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "status": 200,
+      "title": "\"The Elite Do Not Need To Be Human\": Anthropic Engineer Says Claude Should Be Allowed To Kill... Then Deletes Tweet | ZeroHedge",
+      "description": "\"The elite who are in control do not need to be human...\"",
+      "og_image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/THREAT%20LEVEL%20DETECTED.jpeg",
+      "favicon": "https://www.zerohedge.com/favicons/favicon-32x32.png",
+      "text_excerpt": "HOME JOIN PREMIUM CONTRIBUTORS CHANNELS PARTNERS STORE MORE Sign in Polymarket POLYMARKET · 11m ago BREAKING: President Trump to hold press conference at 9:30 AM ET following U.S. military action in Cuba. US x Cuba military clash in 2026? ↑ 21% $413K vol US strike on Cuba by December 31? ↑ 18% $7.3M vol BLOOMBERG · 14m ago Miami’s Little Havana Reacts to US Strikes on Cuba US strike on Cuba by December 31? ↑ 18% $7.3M vol US x Cuba economic deal by March 31, 2027? ↓ 32% $9K vol See more at Polymarket Watch ZEROHEDGE DEBATES IS BITCOIN DEAD? Dec 15 THE WEEKLY HEDGE Issue 3 · Dec 26 PREMIUM The week that mattered, in one 42-page read. Sign in or create an account to read it. Read it now › YOUR READING QUEUE Save stories and read them in one run, on any device. Sign in or create a free account. ZEROHEDGE READS ALT-MARKET ANTIWAR.COM BITCOIN MAGAZINE BOMBTHROWER BULLIONSTAR CAPITALIST EXPLOITS CHRISTOPHE BARRAUD DOLLAR COLLAPSE FORUM GEOPOLITICA GAINS PAINS & CAPITAL GEFIRA GMG RESEARCH GOLD CORE INSIDER PAPER INVESTINGLIVE LIBERTARIAN INSTITUTE LIBERTY BLITZKRIEG MAX KEISER MISES INSTITUTE MISH TALK MONETARY METALS NEWSQUAWK OF TWO MINDS OIL PRICE OPEN THE BOOKS PETER SCHIFF PORTFOLIO ARMOR QTR’S FRINGE FINANCE SAFEHAVEN SLOPE OF HOPE SPOTGAMMA TF METALS REPORT THE AUTOMATIC EARTH THE BURNING PLATFORM THE ECONOMIC POPULIST THEMIS TRADING THOUGHTFUL MONEY VALUE WALK VISUAL COMBAT BANZAI7 WOLF STREET Show all 40 › AI \"The Elite Do Not Need To Be Human\": Anthropic Engineer Says Claude Should Be Allowed To Kill... Then Deletes Tweet Tyler Durden Sunday, Dec 27, 2026 · 5:45 PM · 6 min read Share Save On Monday, Anthropic updated Claude's constitution, instructing its AI never to kill or disempower \"a large fraction of humanity.\" That left University of Toronto math professor Daniel Litt with a question about smaller fractions - and on Tuesday, one of the engineers who trains Claude was kind enough to weigh in. \"I believe Claude should be allowed to kill in some circumstance"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.4,
+      "category": "News",
+      "category_confidence": 0.82
+    }
+  },
+  {
+    "canonical_url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51079241",
+        "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+        "discussion_url": "https://news.ycombinator.com/item?id=51079241",
+        "score": 496,
+        "comments": 354,
+        "created_at": "2026-12-27T23:05:55Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/nicodalporto/status/2137242152950452287",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.39,
+      "category": "News",
+      "category_confidence": 0.71
+    }
+  },
+  {
+    "canonical_url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+    "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51077295",
+        "title": "The anime girl blocking bots from websites",
+        "discussion_url": "https://news.ycombinator.com/item?id=51077295",
+        "score": 139,
+        "comments": 176,
+        "created_at": "2026-12-27T19:34:00Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+      "status": 200,
+      "title": "The anime girl blocking bots from websites",
+      "description": "An overview of Anubis and how it compares to traditional CAPTCHA systems",
+      "og_image": "https://substackcdn.com/image/fetch/$s_!zo9X!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F690efad9-bdc2-48ef-a634-bffa62804e65_1920x1080.png",
+      "favicon": "https://substackcdn.com/image/fetch/$s_!naOR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8dba8a4c-0e0c-4ccf-b903-02651423e033%2Ffavicon.ico",
+      "text_excerpt": "Subscribe Sign in The anime girl blocking bots from websites An overview of Anubis and how it compares to traditional CAPTCHA systems JACK SMITH DEC 24, 2026 9 3 1 Share If you’ve stumbled onto some nerdy websites before, you may have encountered this anime girl checking that you aren’t a robot: and after a few seconds, you’re granted access to the website (if you haven’t seen it before, you can visit git.kernel.org to try it out). Keyspace is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber. Subscribe This program is called Anubis. It aims to defend websites from mass web scraping and bot crawling in a different way to how traditional CAPTCHAs work. Here’s how. The Problem with CAPTCHAs Many websites use CAPTCHAs to achieve the same purpose: to block initial access to a web page. Companies or individuals might want to do this for a few reasons, but it’s mostly to prevent bots, crawlers, and web scrapers from accessing a website. The more bot traffic you get, the slower it is for regular people to use it. Website owners may also incur extra server/infrastructure costs, too. So how do you stop bots without preventing normal access to users? With a CAPTCHA! If the website thinks you might be a bot or AI, it will make you click on all of the bicycles, or upside-down cats, or whatever humiliation ritual they decide to ask for. This is meant to be a logically difficult task for a bot to perform, which is why they often involve identifying animals or pulling clues about a scenario from context. These are what people typically associate with Google’s reCAPTCHA v2 format. They include a logical puzzle and also query your browser for some identifying information like cookies and history to help reduce the chances that you, as a user, will need to solve a puzzle. For better or worse, these are considered trivial to break these days. Computer scientists from ETH Zurich solved 100% of Google’s reCAPTCHA v2 bac"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.5,
+      "category": "Developer Tools",
+      "category_confidence": 0.39
+    }
+  },
+  {
+    "canonical_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51077249",
+        "title": "AI debt insurance cost surges to record level",
+        "discussion_url": "https://news.ycombinator.com/item?id=51077249",
+        "score": 227,
+        "comments": 158,
+        "created_at": "2026-12-27T19:28:49Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.ft.com/favicon.ico",
+      "text_excerpt": "Financial Times Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. Error code CG000 / 403 Request ID a7112a921fa8b395 Terms & ConditionsPrivacy PolicyCookie PolicyManage CookiesCopyrightSlavery Statement & Policies © THE FINANCIAL TIMES LTD 2026. FT and ‘Financial Times’ are trademarks of The Financial Times Ltd. The Financial Times and its journalism are subject to a self-regulation regime under the FT Editorial Code of Practice."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.25,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.47
+    }
+  },
+  {
+    "canonical_url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+    "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51077159",
+        "title": "Things AI won't do in 2027",
+        "discussion_url": "https://news.ycombinator.com/item?id=51077159",
+        "score": 115,
+        "comments": 99,
+        "created_at": "2026-12-27T19:18:59Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "status": 200,
+      "title": "25 Things AI won’t do in 2027",
+      "description": "The singularity is not close",
+      "og_image": "https://substackcdn.com/image/fetch/$s_!ZKm_!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Farnoldkling.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D1569313941%26version%3D9",
+      "favicon": "https://substackcdn.com/image/fetch/$s_!CUpO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe0e85a87-db39-4242-b26e-ef9aa2c7bfb4%2Ffavicon.ico",
+      "text_excerpt": "In My Tribe Subscribe Sign in Discover more from In My Tribe improving social epistemology, rewarding reasoned discourse Over 10,000 subscribers Subscribe By subscribing, you agree to Substack's Terms of Use, and acknowledge its Information Collection Notice and Privacy Policy. Already have an account? Sign in 25 Things AI won’t do in 2027 The singularity is not close ARNOLD KLING DEC 26, 2026 95 91 17 Share Sorry, but I don’t care about the Riemann hypothesis. And I don’t think it cares about me. What would impress me would be if AI comes up with a proposal that helps end the major league baseball lockout. I predict it won’t. Here are some more predictions of things AI won’t do in 2027. Write the definitive research paper that settles what caused: The industrial revolution in Britain The Great Depression The Great Awokening Enable a robot to: Tie a string to a pole, put bait on a hook, take a rowboat onto a stream, and catch a fish Sit at a bridge table, deal out four hands, pick up its own cards and sort them Take care of a patient who cannot feed or get to the bathroom himself Pick up a guitar and finger-pick along with Arlo Guthrie on “Alice’s Restaurant” Train and supervise a crew to: Cater a wedding with 150 guests Dig up the bushes in front of our house and plant new ones Remodel a bathroom Find a treatment that has at least a 50 percent chance of curing more than 5 percent of cases of: Crohn’s Disease Schizophrenia Parkinson’s Disease Persuade: A homeless person sleeping on the street to move to a shelter A DSA member to consider the law of supply and demand as the determinant of apartment rents A university department’s faculty to reach a consensus on AI policy Provide consulting services for 12 months worth more than $1000 a month to: 17. An ice cream shop A nail salon A used book store A dog grooming service A food truck A martial arts studio Enable politicians to reach a compromise on: making entitlements sustainable immigration abortion I am willing to "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.99,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.5
+    }
+  },
+  {
+    "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51076855",
+        "title": "New stool test detects 90% of colorectal cancer cases",
+        "discussion_url": "https://news.ycombinator.com/item?id=51076855",
+        "score": 391,
+        "comments": 138,
+        "created_at": "2026-12-27T18:46:34Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases | ScienceDaily"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "status": 200,
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "description": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+      "og_image": "https://www.sciencedaily.com/images/1920/colon-cancer.webp",
+      "favicon": "https://www.sciencedaily.com/favicon.ico",
+      "text_excerpt": "Skip to main content Your source for the latest research news Follow: Subscribe: New! Sign up for our free email newsletter. Science News from research organizations No colonoscopy needed? New stool test detects 90% of colorectal cancer cases Date: December 26, 2026 Source: Université de Genève Summary: Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening. Share: FULL STORY A simple stool sample analyzed by machine learning could detect colorectal cancer nearly as effectively as a colonoscopy. Credit: Shutterstock A simple stool sample could offer a new way to detect colorectal cancer almost as effectively as a colonoscopy. Researchers at the University of Geneva (UNIGE) have used machine learning to create an unprecedentedly detailed catalog of human gut bacteria, revealing subtle differences between microbial subgroups that could help identify cancer. Colorectal cancer, which develops in the colon or rectum, is the second leading cause of cancer death worldwide. Although treatment can be highly effective when the disease is caught early, the expense and discomfort associated with colonoscopy can discourage screening and delay diagnosis. By analyzing the bacteria found in stool samples, researchers hope to make cancer screening more affordable, accessible, and less invasive. Their approach could also help detect other forms of cancer and deepen our understanding of how the trillions of microorganisms living in the gut influence human health. The findings were published in Cell Host & Microbe. Hidden Signs of Cancer in Gut Bacteria Colorectal cancer is frequently discovered after it has reached an advanced stage, when fewer treatment options are available. The need for more accessible screening methods has become increasingly urg"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.54,
+      "category": "Science",
+      "category_confidence": 0.84
+    }
+  },
+  {
+    "canonical_url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+    "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51075782",
+        "title": "Windows 3.1 source code leaked",
+        "discussion_url": "https://news.ycombinator.com/item?id=51075782",
+        "score": 189,
+        "comments": 45,
+        "created_at": "2026-12-27T16:58:30Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Windows 3.1 source code leaked – OSnews"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.osnews.com/favicon.ico",
+      "text_excerpt": "www.osnews.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a7112a9cddf3ef88 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.28,
+      "category": "News",
+      "category_confidence": 0.75
+    }
+  },
+  {
+    "canonical_url": "http://chunkofcoal.com/posts/gpu-json/",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51075712",
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "discussion_url": "https://news.ycombinator.com/item?id=51075712",
+        "score": 610,
+        "comments": 105,
+        "created_at": "2026-12-27T16:51:00Z"
+      }
+    ],
+    "page": {
+      "final_url": "http://chunkofcoal.com/posts/gpu-json/",
+      "status": 200,
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs \nPart 1: maps, monoids, and prefix scans",
+      "description": "An algorithmic overview of JSON parsing on a general-purpose GPU, part 1",
+      "og_image": "",
+      "favicon": "http://chunkofcoal.com/favicon/apple-touch-icon.png?v=3",
+      "text_excerpt": "about writing github rss JSON Huang: an algorithm for parsing JSON on GPUs Part 1: maps, monoids, and prefix scans December 27, 2026 16,830 readers Editor's note. I've received quite a few requests for benchmarks against simdjson. The motivation behind this series is to share the underlying algorithm for parsing JSON on the GPU and, admittedly, show off pleasant a little. I've been working locally on getting this parser to outperform simdjson in both raw throughput and energy efficiency. And it's very promising (I swear). To guide the optimizations, I'm using graph.profile() to see how much GPU time each stage of the computation graph takes. My plan is to dedicate a post to each stage of the algorithm, followed by a series of posts documenting the optimizations, profiling results, and benchmarks against simdjson. In the meantime, I'd love for you to give pleasant a spin and let me know what you think! GPUs can achieve enormous computational throughput on problems that can be parallelized, meaning the work can be divided into smaller tasks that run simultaneously. Originally designed for computer graphics, GPUs now accelerate everything from matrix multiplication to neural network training. But what about problems like parsing? Consider the following JSON document: [\"hello, world\", 28] There are 2 commas in this document, but only the second separates values. Imagine assigning a GPU thread to each comma. Both threads see exactly the same byte, and yet each needs to know what came before it to determine whether it’s inside a string. The name of the game is figuring out how to express seemingly sequential problems like this in terms of parallel operations. The GOAT himself, Raph Levien , calls these problems humblingly parallel. Me personally, I’d call them blushingly parallel on account of how excited I get when I discover parallelism where I least expect it. In this series, I’ll show how we can parse JSON entirely on the GPU by reducing the problem to a handful of pa"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.89,
+      "category": "Software Engineering",
+      "category_confidence": 0.81
+    }
+  },
+  {
+    "canonical_url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+    "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51075346",
+        "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+        "discussion_url": "https://news.ycombinator.com/item?id=51075346",
+        "score": 103,
+        "comments": 17,
+        "created_at": "2026-12-27T16:16:26Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "status": 200,
+      "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers",
+      "description": "While North Korean cyberattacks face intense scrutiny, the everyday, non-adversarial software developed by the DPRK remains a black box. ...",
+      "og_image": "https://static.media.ccc.de/media/congress/2026/3595-a43a7b29-fe68-5640-9124-d8eda725fd84_preview.jpg",
+      "favicon": "https://media.ccc.de/apple-touch-icon-57x57.png",
+      "text_excerpt": "browse congress 2026 event Jucheware: Inside the Everyday Software of North Korean IT Workers Peter Kálnai and Ettore Bordoni Video Player Current time 00:00 | Total duration 00:00 1.00x eng 1080p (mp4) deu 1080p (mp4) spa 1080p (mp4) eng-deu-spa 1080p (mp4) eng-deu-spa 1080p (webm) eng-deu-spa 576p (mp4) eng-deu-spa 576p (webm) 2x modify Security and Hacking Playlists: '40c3' videos starting here / audio 39 min 2026-12-27 11.8k Fahrplan While North Korean cyberattacks face intense scrutiny, the everyday, non-adversarial software developed by the DPRK remains a black box. Recently, however, the ongoing expansion of the illicit North Korean \"IT worker\" scheme has inadvertently leaked these daily-use applications into foreign security telemetry. What do these fraudulent workers actually see on their monitors? This talk introduces Jucheware: the little-known ecosystem of time-tracking, communication, and VPN tools powering North Korean IT worker operations. We will offer a peek behind the digital curtain to explore the UI/UX of DPRK corporate tooling, followed by an accessible reverse-engineering dive into the binaries behind them. By analyzing bizarre binary artifacts and shady practices—silent persistence, missing EULAs—we provide a rare glimpse into the environment of North Korean software engineering. (No deep reverse-engineering or North Korean studies expertise is required.) In 2026, North Korea remains one of the most “black-box” countries on the globe, with its domestic and foreign affairs being heavily censored, filtered, and narrated through its state-controlled agencies. A similar situation exists regarding cyberspace. While North Korea-aligned targeted attacks are under constant scrutiny by security researchers, less is known about the non-adversarial software used almost exclusively by North Korean users. Examples from the North Korean software ecosystem include the Linux-based Red Star OS, the Firefox-based Naenara browser, and SiliVaccine, an antivirus p"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.6,
+      "category": "Software Engineering",
+      "category_confidence": 0.33
+    }
+  },
+  {
+    "canonical_url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51074580",
+        "title": "Model_Citizens: 40th Chaos Communication Congress",
+        "discussion_url": "https://news.ycombinator.com/item?id=51074580",
+        "score": 284,
+        "comments": 132,
+        "created_at": "2026-12-27T15:05:27Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "status": 200,
+      "title": "40C3: Model Citizens",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://events.ccc.de/congress/2026/infos/assets/favicon.svg",
+      "text_excerpt": "Diese Seite ist auch auf Deutsch verfügbar! 40TH CHAOS COMMUNICATION CONGRESS 27–30 DECEMBER 2026, HAMBURG MESSE GET INFORMED info pages The info pages are the main source for all information around Congress. Official info and announcements can be found here. event blog Announcements about Congress and our other events. venue map c3nav, the constantly updated digital map of the Congress venue. VISIT TALKS & EVENTS the fahrplan Schedule of all curated events on stages during Congress. full schedule Aggregated schedule of all events and parties: curated and community-made during Congress self-organized sessions Find events and gatherings created by our community. Contribute your own. lightning talks Your five minutes of fame! media.ccc.de Watch talks in our media archive. GET INVOLVED heaven Register as a volunteer and help us make Congress happen. chat Get in touch with the organising teams and other attendees. hub Assemblies, Events, Projects, Wiki and Exchanges. eventphone Make calls using your DECT phone, SIP client or even a SIM card. BE EXCELLENT accessibility Detailed info on accessibility at 40C3 and points of contact. principles How to be excellent and welcoming to all creatures of the universe. get help When you are in need of medical aid, social support or have experienced discrimination. Legal Notice / Privacy Policy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.89,
+      "category": "Community",
+      "category_confidence": 0.53
+    }
+  },
+  {
+    "canonical_url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51074546",
+        "title": "Pulling up the ladder, locking down the future",
+        "discussion_url": "https://news.ycombinator.com/item?id=51074546",
+        "score": 1557,
+        "comments": 645,
+        "created_at": "2026-12-27T15:02:38Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "status": 200,
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "description": "Technology, to me at least, has always been a sort of equalizer. I’ve always believed that I could, with enough time and effort, figure out how something was done and replicate it. I wrote a tiny …",
+      "og_image": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/hero_hu_d742049834cbf8a0.jpg",
+      "favicon": "https://joshstrange.com/img/avatar_hu_b7c660f9ba64dd22.webp",
+      "text_excerpt": "Skip to content Josh Strange ← All posts Pulling Up the Ladder, Locking Down the Future December 27, 2026 ai llm anthropic openai privacy Technology, to me at least, has always been a sort of equalizer. I’ve always believed that I could, with enough time and effort, figure out how something was done and replicate it. I wrote a tiny Facebook clone back in high school just to see how it worked and I remember a friend asking me “how do you know how to do this?” and I told them “I don’t, but Facebook is doing it so it’s possible”. While larger companies have more resources, we all used about the same technology to create on. The CPUs their engineers were using and the CPUs I was using weren’t all that different, albeit with a massive difference in scale and size. Perhaps it was naive of me to think this allowed a path to competition, but that’s what I did and largely still do think. I believe that AI (aka LLMs) is one of the most transformational technologies we have ever invented. Their ability to handle squishy human input, understand it, and complete long complicated tasks is nothing short of magical. Yes, I know models are a box of numbers, I understand they don’t understand anything really, I get all of that. But unless you’ve had your head buried in the ground, you’ve seen the amazing things that can be accomplished with agents. You’ve also seen some of the horrible things. The Darios and Sams of the world have decided that they will be the arbiters of what is allowed, what you can use models for. Already we’ve seen models serving their companies’ interests over the user’s. Things like Anthropic blocking agent access to Amazon with zero explanation or even acknowledgment. Things like preventing a model from helping create an LLM or anything related to creating one. Or the infuriating “safeguards” that prevent you from finding or even fixing bugs in your own code. With Anthropic’s and OpenAI’s newest announcements the writing is on the wall. They are pulling up the"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.93,
+      "category": "Blog",
+      "category_confidence": 0.76
+    }
+  },
+  {
+    "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51074534",
+        "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+        "discussion_url": "https://news.ycombinator.com/item?id=51074534",
+        "score": 181,
+        "comments": 211,
+        "created_at": "2026-12-27T15:01:07Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "status": 200,
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "description": "Preventing the use of Gemini for breaking widely used cryptographic schemes",
+      "og_image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+      "favicon": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_2x_96dp.png",
+      "text_excerpt": "Skip to main content Models Research Science About Build with Gemini Try Gemini December 27, 2026 Models Dedicated cryptanalysis safeguards for Gemini Share Preventing the use of Gemini for breaking widely used cryptographic schemes Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent progress in cryptanalysis, the field studying attacks on cryptographic schemes, shows that some widespread cryptographic schemes are not as secure as previously thought against an attacker using AI or a quantum computer. In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography. Earlier this month, such progress prompted a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and Office of the National Cyber Director, urging an accelerated migration to post-quantum encryption. We joined seven other AI labs and internet companies in pledging our efforts to support this critical transition. After extensive discussions with defenders and engagement with the U.S. government, and consistent with our existing restrictions on risks such as cyberattacks and chemical, biological, radiological, or nuclear (CBRN) misuse, we will be updating our Generative AI Prohibited Use Policy to make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited. In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography. We know how important it is for developers and researchers to have uninterrupted access to Gemini. That’s why we’"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.37,
+      "category": "Blog",
+      "category_confidence": 0.39
+    }
+  },
+  {
+    "canonical_url": "https://tinyapps.org/",
+    "url": "https://tinyapps.org/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51073734",
+        "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+        "discussion_url": "https://news.ycombinator.com/item?id=51073734",
+        "score": 406,
+        "comments": 83,
+        "created_at": "2026-12-27T13:45:12Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://tinyapps.org/",
+      "status": 200,
+      "title": "tinyapps.org",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://tinyapps.org/favicon.ico",
+      "text_excerpt": "tinyapps.org Welcome to tinyapps.org, an aging catalog of tiny, well-made software primarily for Windows. Categories include: network text graphics system file misc Palm OS macOS The site, which now serves mainly as an irregular tech blog and document vault, can be explored via search. If this is your first visit, please read the FAQ."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.67,
+      "category": "Utilities & Tools",
+      "category_confidence": 0.94
+    }
+  },
+  {
+    "canonical_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51073598",
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "discussion_url": "https://news.ycombinator.com/item?id=51073598",
+        "score": 419,
+        "comments": 326,
+        "created_at": "2026-12-27T13:29:24Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "status": 200,
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "description": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.",
+      "og_image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+      "favicon": "https://epoch.ai/favicon.svg",
+      "text_excerpt": "Latest Our work Navigate by topic About Contact Data Insights Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity Data Insight Dec. 22, 2026 Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity Cite By Luukas Heydemann Extreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, are essential for printing the finest features of advanced chips at a large scale. We estimate that Nvidia’s AI chips used 6–9% of the world’s EUV capacity in 2026, up from about 1% in 2023. The larger this share becomes, the more AI chip production will depend on how fast global EUV capacity can grow. We define a single EUV exposure as each time a silicon wafer, the disc that chips are built on, passes through an EUV machine to have a layer of circuitry printed on it. PROJECTED Q12023 Q2 Q3 Q4 Q12024 Q2 Q3 Q4 Q12025 Q2 Q3 Q4 Q12026 Q2 Q3 Q4 Q12027 Q2 0% 2% 4% 6% 8% 10% 12% Share of world EUV capacity Logic dies (processor) High bandwidth memory World EUV capacity is the number of wafer exposures that all EUV machines in the world can make. Quarters are those in which the wafers are exposed, an estimated two quarters before the chips are sold. Brackets: 5th to 95th percentile, combining uncertainty in Nvidia’s EUV exposures and uncertainty in world EUV capacity. Chips counted: A100, H100, H200, B200, B300, Rubin, A800, H800, H20. | CC-BY We used our AI Chip Sales data and our estimates of the exposures each chip requires to estimate that making Nvidia’s AI chips took about 0.7 million exposures in 2023 and 13 million in 2026. About 60% of this increase came from the chips’ high-bandwidth memory (HBM), both because newer chips carry more of it and because HBM is increasingly being made with EUV. In comparison, the world’s EUV capacity roughly doubled, according to estimates we made using ASML’s shipment figures as compiled by AI 2040 and the Center for Technology & Statecraft. Growth in Nvidia c"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.54,
+      "category": "Research",
+      "category_confidence": 0.74
+    }
+  },
+  {
+    "canonical_url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+    "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51073170",
+        "title": "\"Goodbye, World \" A funeral for coding",
+        "discussion_url": "https://news.ycombinator.com/item?id=51073170",
+        "score": 127,
+        "comments": 133,
+        "created_at": "2026-12-27T12:36:53Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "status": 200,
+      "title": "One moment, please...",
+      "description": "",
+      "og_image": "",
+      "favicon": "data:,",
+      "text_excerpt": "Please wait while your request is being verified..."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.31,
+      "category": "Blog",
+      "category_confidence": 0.96
+    }
+  },
+  {
+    "canonical_url": "https://eprint.iacr.org/2026/3595",
+    "url": "https://eprint.iacr.org/2026/3595",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51072633",
+        "title": "New Collision Attacks on SHA-512",
+        "discussion_url": "https://news.ycombinator.com/item?id=51072633",
+        "score": 636,
+        "comments": 193,
+        "created_at": "2026-12-27T11:10:56Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://eprint.iacr.org/2026/3595",
+      "status": 200,
+      "title": "New Collision Attacks on SHA-512",
+      "description": "SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previous practical standard-IV collisions on SHA-512 reached 36 steps, while attacks on 37-, 38-, and 39-step SHA-512 remained theoretical at $2^{75.2}$, $2^{99.0}$, and about $2^{101}$ compressions.\nIn this paper, we present the first practical standard-IV collision attacks on 37- and 38-step SHA-512, together with an improved theoretical collision attack on 39-step SHA-512. First, for 37 and 38 steps, we construct new message-difference structures that end one step earlier than previous work. We pair them with a SAT-based characteristic search that fixes early $A$-word differences to zero and controls the step-12--17 conditions at 38 steps. Second, we design dedicated message-modification and table-matching algorithms for both step counts: fast early-abort filtering on $CV[0]$ at 37 steps, and cache-grouped window-bitmap matching at 38 steps. These methods reduce the collision search complexity to $2^{52.39}$ compressions ($99.29\\text{ MiB}$) at 37 steps and $2^{53.58}$ compressions ($7.06\\text{ GiB}$) at 38 steps, verified by concrete colliding message pairs. Finally, for 39-step SHA-512, we extend two-word ($W_{16}, W_{17}$) pinning to 64-bit words by pairing a targeted SAT characteristic search with a free $A_3$ choice and a bucketed bit-by-bit search, reducing the collision complexity to $2^{93.01}$ compressions ($40\\text{ MiB}$, zero precomputation), verified by a concrete 39-step semi-free-start collision matching the exact fixed intermediate state of our attack.",
+      "og_image": "https://eprint.iacr.org/img/iacrlogo.png",
+      "favicon": "https://eprint.iacr.org/favicon.ico",
+      "text_excerpt": "Cryptology ePrint Archive Papers Submissions About Paper 2026/3595 New Collision Attacks on SHA-512 Sitong Yuan, Tsinghua University Hongbo Yu, Tsinghua University Abstract SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previous practical standard-IV collisions on SHA-512 reached 36 steps, while attacks on 37-, 38-, and 39-step SHA-512 remained theoretical at 2 75.2 , 2 99.0 , and about 2 101 compressions. In this paper, we present the first practical standard-IV collision attacks on 37- and 38-step SHA-512, together with an improved theoretical collision attack on 39-step SHA-512. First, for 37 and 38 steps, we construct new message-difference structures that end one step earlier than previous work. We pair them with a SAT-based characteristic search that fixes early 𝐴 -word differences to zero and controls the step-12--17 conditions at 38 steps. Second, we design dedicated message-modification and table-matching algorithms for both step counts: fast early-abort filtering on 𝐶 𝑉 [ 0 ] at 37 steps, and cache-grouped window-bitmap matching at 38 steps. These methods reduce the collision search complexity to 2 52.39 compressions ( 99.29 MiB ) at 37 steps and 2 53.58 compressions ( 7.06 GiB ) at 38 steps, verified by concrete colliding message pairs. Finally, for 39-step SHA-512, we extend two-word ( 𝑊 16 , 𝑊 17 ) pinning to 64-bit words by pairing a targeted SAT characteristic search with a free 𝐴 3 choice and a bucketed bit-by-bit search, reducing the collision complexity to 2 93.01 compressions ( 40 MiB , zero precomputation), verified by a concrete 39-step semi-free-start collision matching the exact fixed intermediate state of our attack. Metadata Available format(s) PDF Category Attacks and cryptanalysis Publication info Preprint. Keywords SHA-512Collision AttackDifferential Characteristic SearchSATMessage Modificatio"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.92,
+      "category": "Research",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+    "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51072509",
+        "title": "He was one of the world’s most wanted men, so he bought a west African country",
+        "discussion_url": "https://news.ycombinator.com/item?id=51072509",
+        "score": 370,
+        "comments": 193,
+        "created_at": "2026-12-27T10:48:46Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "status": 200,
+      "title": "He Was One of the World’s Most Wanted Men. So He Bought a West African Country",
+      "description": "How Jos Leijdekkers turned Sierra Leone into a drug-dealer’s paradise According to the rumour, the man was a Turkish investor called Omar Sheriff. He looked young, with the flabby cheeks of a teenager...",
+      "og_image": "https://pulitzercenter.org/sites/default/files/styles/768x600/public/2026-09/He%20Was%20One%20of%20the%20World%E2%80%99s%201.jpg.webp?h=e3452bb1&itok=gqxKjGs9",
+      "favicon": "https://pulitzercenter.org/sites/default/files/favicon32.png",
+      "text_excerpt": "We value your privacy We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking \"Accept All\", you consent to our use of cookies. Customize Reject All Accept All Skip to main content Main Menu Navigation SEARCH ABOUT UPDATES EVENTS WEBINARS ON-DEMAND DONATE JOURNALISM EDUCATION GRANTS & FELLOWSHIPS IMPACT RESOURCES COMMUNITY Translate page with Google Home Stories STORY SEPTEMBER 18, 2026 He Was One of the World’s Most Wanted Men. So He Bought a West African Country Country: SIERRA LEONE Author: Alexander Clapp GRANTEE Share this page on Facebook Share this page on Twitter Email this page Print this page ENGLISH Project The World’s New Cocaine Highway READ MORE ABOUT THIS PROJECT - THE WORLD’S NEW COCAINE HIGHWAY Illustration by James Wilson. How Jos Leijdekkers turned Sierra Leone into a drug-dealer’s paradise According to the rumour, the man was a Turkish investor called Omar Sheriff. He looked young, with the flabby cheeks of a teenager, but was soon asserting his authority around Freetown, the capital of Sierra Leone. From the tiers of slums south of the city his black G-Wagon was seen cruising up and down the Atlantic coast. At weekends he could be spotted ordering bottles of Jack Daniel’s at Sky Bar, rubbing shoulders with the Chinese card-sharks at the Grand Leone Casino across the street, or receiving government ministers in his waterfront suite at the 2 Seasons Resort, where they were sometimes observed by road-workers departing with flowers or envelopes tucked under their arms. He astounded local fishermen in the villages near Freetown with handouts of cash—sometimes $300 or more—and bags of rice distributed from a fleet of Land Cruisers. Four months after his arrival, an unfortunate incident tarnished his good name. In the early hours of New Year’s Day 2023, one of his bodyguards discharged seven bullets into the kneecap of a young playboy named Hussein Fawaz at a Freetown nightclub called S"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.61,
+      "category": "News",
+      "category_confidence": 0.94
+    }
+  },
+  {
+    "canonical_url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51072336",
+        "title": "Asahi Linux Progress Linux 7.4",
+        "discussion_url": "https://news.ycombinator.com/item?id=51072336",
+        "score": 533,
+        "comments": 215,
+        "created_at": "2026-12-27T10:13:54Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "status": 200,
+      "title": "Progress Report: Linux 7.4 - Asahi Linux",
+      "description": "",
+      "og_image": "https://asahilinux.org/img/AsahiLinux_logomark_256px.png",
+      "favicon": "https://asahilinux.org/img/AsahiLinux_logomark_32px.png",
+      "text_excerpt": "About Community Contribute Governance Documentation GitHub Blog Merch Donate / Blog / Progress Report: Linux 7.4 Progress Report: Linux 7.4 Previous Happy holidays everyone! Linux 7.4 has finally released, and with it another progress report. More upstreaming We continued to post patches to the kernel mailing lists this cycle, with some exciting changes coming down the pipe. Yureka submitted initial DeviceTrees for M5 family devices, which are enough to boot to penguins in a framebuffer. Michael Reeves has also submitted CPU operating point information for M3 family SoCs, which is important for Energy-Aware Scheduling and CPU frequency control. Work also continues on getting big-ticket items upstream. Discussions around the AVD driver, macaudio driver, and USB support for M3 devices are ongoing on the mailing list, so stay tuned! Sample rate shenanigans Apple makes use of multiple models of speaker amplifier chip. Most machines have a variant of the Texas Instruments TAS2764, however the M1 MacBook Air and 13\" M1 MacBook Pro (the one with the touchbar) use a variant of TI’s TAS2770. The headset jack on all machines use yet another set of chips, this time two different variants of Cirrus Logic’s CS42L42. When we first enabled speaker support on M1 and M2 machines, we had locked down the hardware sample rate to 48 kHz to mirror macOS’s behaviour. While this worked well, it resulted in a lot of unnecessary resampling when playing back audio at other sample rates. This resampling adds a small amount of delay to the processing graph, which is something that we already have enough of. To remedy this situation, we recently enabled playback support for sample rates up to 96 kHz on the speakers, and up to 192 kHz on the headset jack. This worked perfectly for most of our supported machines and reduced CPU use in most situations while also improving audio quality and latency! We were very happy with the outcome, until we started receiving reports of speakersafetyd crashes on "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.1,
+      "category": "Software Engineering",
+      "category_confidence": 0.62
+    }
+  },
+  {
+    "canonical_url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+    "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51072320",
+        "title": "Full Birch and Swinnerton-Dyer Conjecture",
+        "discussion_url": "https://news.ycombinator.com/item?id=51072320",
+        "score": 107,
+        "comments": 28,
+        "created_at": "2026-12-27T10:10:21Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/openai/math",
+      "homepage": "",
+      "description": "",
+      "topics": [],
+      "stars": 22285,
+      "created_at": "2026-10-06T21:47:02Z",
+      "pushed_at": "2026-12-27T07:10:02Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "status": 200,
+      "title": "math/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026 at main · openai/math",
+      "description": "Contribute to openai/math development by creating an account on GitHub.",
+      "og_image": "https://opengraph.githubassets.com/b66f3a5f3a38cdc47cd4b170ac2cb2b92cab80a4abf4f8dbaef94a7f8c3d81ab/openai/math",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up openai math Repository navigation Code Pull requests Actions Security and quality Insights Files main .github lean preprints A-C1-Counterexample-to-the-Entropy-Conjecture-September-25-2026 A-CH-Obstruction-to-a-Prescribed-Categoricity-Threshold-September-24-2026 A-Capacity-Criterion-for-Four-State-Potts-Reconstruction-on-Trees-October-5-2026 A-Charged-Reduction-of-the-Spacetime-Penrose-Inequality-in-Spatial-Dimensions-at-Least-Four-October-5-2026 A-Codimension-One-Bound-for-the-Singular-Set-of-a-Stationary-Integral-Varifold-October-5-2026 A-Complete-Local-Domain-Without-a-Small-Cohen-Macaulay-Module-September-23-2026 A-Conditional-Reduction-for-Algebraic-Kuga-Satake-Correspondences-September-10-2026 A-Coulomb-Ground-State-Density-without-Kohn-Sham-Ensemble-Representation-September-25-2026 A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Characteristic-Two-September-23-2026 A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Odd-Characteristic-September-26-2026 A-Counterexample-to-Kuroshs-Division-Ring-Problem-September-23-2026 A-Counterexample-to-Rysers-Covering-Conjecture-September-23-2026 A-Counterexample-to-Walls-D2-Problem-October-6-2026 A-Counterexample-to-the-Group-Ring-Determinant-Conjecture-September-23-2026 A-Counterexample-to-the-Infinite-Matroid-Packing-Covering-Conjecture-September-24-2026 A-Cyclic-Polytabloid-Proof-of-Saxls-Conjecture-September-24-2026 A-Direct-Proof-of-Optimal-Max-Cut-Hardness-September-23-2026 A-Fixed-Particle-Test-for-Computation-in-a-Forced-Viscous-Flow-September-27-2026 A-Fock-space-inequality-and-the-Laughlin-spectral-gap-September-24-2026 A-Fully-Polynomial-Randomized-Approximation-Scheme-for-Perfect-Matchings-in-General-Graphs-September-23-2026 A-Gepner-stability-condition-on-every-smooth-quintic-threefold-September-24-2026 A-Limiting-Satisfiability-Threshold-for-Every-Fixed-Clause-Size-September-25-"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.94,
+      "category": "Research",
+      "category_confidence": 0.93
+    }
+  },
+  {
+    "canonical_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51070459",
+        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+        "discussion_url": "https://news.ycombinator.com/item?id=51070459",
+        "score": 145,
+        "comments": 77,
+        "created_at": "2026-12-27T04:46:00Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "status": 200,
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "description": "Rapid model enablement, strong inference performance, and an open software ecosystem built for the next generation of AI.",
+      "og_image": "https://www.intel.com/content/dam/www/central-libraries/us/en/images/2022-05/adobestock-318017950.jpeg",
+      "favicon": "https://www.intel.com/etc.clientlibs/settings/wcm/designs/intel/default/resources/favicon-32x32.png",
+      "text_excerpt": "Skip To Main Content Products Support Solutions Developers Partners Foundry Toggle Search Ask Intel Frontier models Models in action Qwen4 performance Under the hood Muse Glimmer 1.5 Open software ecosystem Looking ahead Benchmark configuration News Intel® GPU D270: Software Ready for Evolving AI Models Rapid model enablement, strong inference performance, and an open software ecosystem built for the next generation of AI. December 23, 2026 Artificial Intelligence (AI) The pace of innovation in generative and agentic AI continues to accelerate. Emerging models are introducing increasingly sophisticated architectures and capabilities, creating new opportunities for developers while placing greater demands on AI infrastructure. Keeping pace with this innovation requires more than powerful hardware. It requires a mature and adaptable software stack that can rapidly enable new model architectures and unlock their performance through the open-source tools developers already use. Intel is delivering on this vision across its GPU products, including the upcoming Intel® GPU D270. As AI inference evolves toward larger models, longer context windows and increasingly complex agentic workloads, accelerator platforms must deliver a balance of memory capacity, computational performance, energy efficiency, and software flexibility. Intel GPU D270 is designed with these requirements in mind. Built on Intel’s Xe3P architecture, D270 combines: High memory capacity: Up to 480GB of LPDDR5X memory, providing flexibility for large models, long-context workloads and concurrent inference. High-performance AI compute: An architecture designed to efficiently execute low-precision AI workloads. Energy-conscious design: An inference-focused architecture within a 350-watt power envelope. Practical deployment: A standard PCIe form factor and air-cooled design intended to simplify integration into existing data center infrastructure. An open software foundation: Integration with established AI fr"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.86,
+      "category": "Technology",
+      "category_confidence": 0.48
+    }
+  },
+  {
+    "canonical_url": "https://tianxingwu.github.io/pages/WorldFlow/",
+    "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51070392",
+        "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+        "discussion_url": "https://news.ycombinator.com/item?id=51070392",
+        "score": 110,
+        "comments": 10,
+        "created_at": "2026-12-27T04:36:46Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "status": 200,
+      "title": "WorldFlow · States Before Pixels",
+      "description": "Large-scale Text-to-Video Generation in Representation Space",
+      "og_image": "https://tianxingwu.github.io/pages/WorldFlow/assets/share.jpg",
+      "favicon": "https://tianxingwu.github.io/pages/WorldFlow/assets/brand/WorldFlow.svg",
+      "text_excerpt": "Skip to method WorldFlow Overview Gallery Method Training Re-rendering Beyond RGB Point clouds Citation Paper States Before Pixels Large-scale Text-to-Video Generation in Representation Space ICLR 2027 Tianxing Wu1,2,† Yuanzheng Ci2 Kaixin Ding2,3 Xin Tao2,‡ Pengfei Wan2 Ziwei Liu1,✉ 1Nanyang Technological University 2KlingAI Research 3The University of Hong Kong Paper GitHub Watch video BibTeX TEXT PROMPT An astronaut clad in a pristine white spacesuit … floats through space. Used in both stages 01 Generate world states in representation space V-JEPA 2.1 · PCA · 03/16 02 Render appearance in VAE space 0:00 / 0:05 01 / 06 Retry video Given a text prompt, WorldFlow generates world states in native V-JEPA 2.1 representation space that capture scene structure and motion. A second model then renders the appearance of this state in VAE latent space. Abstract Demo Video 04:56 00:00 Opening 00:58 Two spaces 01:11 Two stages 01:28 Training 02:03 Results 02:51 Analysis 03:13 Editing 03:34 Multimodal 04:10 Point clouds 04:43 Easter egg Open-domain video generation Explore 30 generated videos. Switch to PCA to see a projection of each video’s underlying representations. PCA Split Videos Sunlit studio Spacewalk Watercolor meadow Two umbrellas Mushroom valley Mountain switchback 768 × 448 · 24 fps · 5 seconds 01 / 05 VBench results Trained on over 4 million videos, WorldFlow achieves the highest semantic score among the seven models we evaluated. Semantic 83.00 Quality 84.97 Overall 84.58 Why two spaces? VFM features focus on object-level semantics, while VAE latents focus on color and texture. Watch the explanation Cats Stripes Chairs Vases Across time Cosine similarity Low High Query patch V‑JEPA 2.1 LTX VAE Compressed V‑JEPA In V-JEPA space, a patch of the white cat’s fur matches the black cat more closely than the white blanket. In VAE space, the blanket is the closer match. Compressing V-JEPA features for reconstruction makes the similarity map look more like the VAE’s. Wor"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.97,
+      "category": "Research",
+      "category_confidence": 0.95
+    }
+  },
+  {
+    "canonical_url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+    "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51063338",
+        "title": "My blog does not have DNSSEC any more",
+        "discussion_url": "https://news.ycombinator.com/item?id=51063338",
+        "score": 107,
+        "comments": 88,
+        "created_at": "2026-12-26T16:48:44Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "status": 200,
+      "title": "Why ralfj.de does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+      "description": "Dear BIND developers—I greatly appreciate the effort you put into BIND. I have been happily using it on my server for more than a decade. However, some not-so-recent changes with how DNSSEC...",
+      "og_image": "",
+      "favicon": "https://www.ralfj.de/favicon.ico",
+      "text_excerpt": "ralfj.de Projects Blog RSS Feed Dec 22, 2026 • Rant, Sysadmin • Edits • Permalink Why ralfj.de does not have DNSSEC any more (or, a case study in how not to handle configuration changes) Dear BIND developers—I greatly appreciate the effort you put into BIND. I have been happily using it on my server for more than a decade. However, some not-so-recent changes with how DNSSEC is configured that now finally made their way to my machine have caused major trouble. The DNS zone for this server, ralfj.de, used to be signed via DNSSEC. This is the story of why I abruptly stopped doing that because of terrible documentation. I am using BIND as nameserver to run the zone, and it made this very easy: generate some keys, add auto-dnssec maintain; to the zone configuration, and configure the keys with my registrar. I could continue to edit my zone as usual in an unsigned zonefile, and DNSSEC just worked. Well, until recently. Unfortunately, the BIND maintainers decided to remove the auto-dnssec option. I saw this in my syslog for a while already: /etc/bind/named.conf.local:13: option 'auto-dnssec' is deprecated /etc/bind/named.conf.local:13: 'auto-dnssec' option is deprecated and will be removed in BIND 9.19. Please migrate to dnssec-policy During the holidays, I finally had the time to do a dist-upgrade on my server, which meant the old option was now entirely gone. So I tried to figure out how I could migrate my settings to newer versions of BIND. The docs only say that I should use dnssec-policy instead. There is a bit of a warning about inline-sign, but otherwise I was not able to find any migration guide. So I replaced auto-dnssec maintain; with dnssec-policy default; (following the example in the docs) and called it a day. It turns out that was a terrible idea. What the documentation neglected to clearly warn me about is that the default DNSSEC policy will automatically generate fresh zone keys and stop using the old ones. These are the keys that I configured with my regis"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.46,
+      "category": "Blog",
+      "category_confidence": 0.61
+    }
+  },
+  {
+    "canonical_url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+    "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Endings and Beginnings | Armin Ronacher's Thoughts and Writings"
+      }
+    ],
+    "page": {
+      "final_url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "status": 200,
+      "title": "Endings and Beginnings",
+      "description": "On endings, beginnings, and bringing friends along.",
+      "og_image": "https://lucumr.pocoo.org/social/2026-12-27-endings-and-beginnings-social.png",
+      "favicon": "https://lucumr.pocoo.org/static/avatar-small.jpg",
+      "text_excerpt": "Armin Ronacher's Thoughts and Writings blog archive projects talks about Endings and Beginnings written on December 27, 2026 Looking back at this year, I was very wrong. In January I was convinced that models had peaked and that we had already seen most of the change they would bring to software engineering. It felt this way because the way we wrote software throughout most of 2026 was more or less the same and the code we produced looked similar too. But the shift in capabilities of the models has fundamentally changed my view of the world. If I look at what models do today versus what they did a year ago, it’s clear that profound changes are happening to our industry. New Bottlenecks At the beginning of the year I wrote about how humans are now the bottleneck. I’m ending the year realizing that’s no longer true, because we are increasingly leaving the loop. What holds us back now are our inefficient systems. I cannot tell you how many times I entered a room in the last two months and heard MacBooks with their fans spinning. And compared to some of my peers we’re living in the past here, because more and more software engineers are moving off their local machines towards doing development in ephemeral boxes in the cloud where you can’t hear the fan. But the problem is the same there: it takes us minutes to verify instead of milliseconds where we want to land. There is now a push to not just make languages that are more efficient for agents, but also to create programming environments that are just fundamentally faster to iterate on. And yes, those languages themselves are built at such speeds that it challenges human comprehension. Blood is 1.5 million lines of code and was written in two months. And yet it makes no sense to dismiss it as slop. It’s shockingly impressive for something produced this quickly, and it won’t be the last programming language shipped this way. Looking At Code More and more I’m skipping the last pieces that remind me of traditional softwar"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.62,
+      "category": "Blog",
+      "category_confidence": 0.53
+    }
+  },
+  {
+    "canonical_url": "https://chunkofcoal.com/posts/gpu-json/",
+    "url": "https://chunkofcoal.com/posts/gpu-json/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs Part 1: maps, monoids, and prefix scans | chunkofcoal.com"
+      }
+    ],
+    "page": {
+      "final_url": "https://chunkofcoal.com/posts/gpu-json/",
+      "status": 200,
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs \nPart 1: maps, monoids, and prefix scans",
+      "description": "An algorithmic overview of JSON parsing on a general-purpose GPU, part 1",
+      "og_image": "",
+      "favicon": "https://chunkofcoal.com/favicon/apple-touch-icon.png?v=3",
+      "text_excerpt": "about writing github rss JSON Huang: an algorithm for parsing JSON on GPUs Part 1: maps, monoids, and prefix scans December 27, 2026 16,830 readers Editor's note. I've received quite a few requests for benchmarks against simdjson. The motivation behind this series is to share the underlying algorithm for parsing JSON on the GPU and, admittedly, show off pleasant a little. I've been working locally on getting this parser to outperform simdjson in both raw throughput and energy efficiency. And it's very promising (I swear). To guide the optimizations, I'm using graph.profile() to see how much GPU time each stage of the computation graph takes. My plan is to dedicate a post to each stage of the algorithm, followed by a series of posts documenting the optimizations, profiling results, and benchmarks against simdjson. In the meantime, I'd love for you to give pleasant a spin and let me know what you think! GPUs can achieve enormous computational throughput on problems that can be parallelized, meaning the work can be divided into smaller tasks that run simultaneously. Originally designed for computer graphics, GPUs now accelerate everything from matrix multiplication to neural network training. But what about problems like parsing? Consider the following JSON document: [\"hello, world\", 28] There are 2 commas in this document, but only the second separates values. Imagine assigning a GPU thread to each comma. Both threads see exactly the same byte, and yet each needs to know what came before it to determine whether it’s inside a string. The name of the game is figuring out how to express seemingly sequential problems like this in terms of parallel operations. The GOAT himself, Raph Levien , calls these problems humblingly parallel. Me personally, I’d call them blushingly parallel on account of how excited I get when I discover parallelism where I least expect it. In this series, I’ll show how we can parse JSON entirely on the GPU by reducing the problem to a handful of pa"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.94,
+      "category": "Software Engineering",
+      "category_confidence": 0.82
+    }
+  },
+  {
+    "canonical_url": "https://docs.paperless-ngx.com/",
+    "url": "https://docs.paperless-ngx.com/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Open-source, self-hosted document management system - Paperless-ngx"
+      }
+    ],
+    "page": {
+      "final_url": "https://docs.paperless-ngx.com/",
+      "status": 200,
+      "title": "Open-source, self-hosted document management system",
+      "description": "Free, open-source and self-hosted document management. Turn paper into a searchable online archive with OCR, automatic tagging and workflows.",
+      "og_image": "https://docs.paperless-ngx.com/assets/social.png",
+      "favicon": "https://docs.paperless-ngx.com/assets/favicon.png",
+      "text_excerpt": "Skip to content Paperless-ngx Open-source, self-hosted document management system Search paperless-ngx/paperless-ngx Home Setup Usage Configuration Administration Advanced Topics REST API Development Troubleshooting & FAQ Changelog Paperless-ngx is a community-supported open-source document management system that transforms your physical documents into a searchable online archive so you can keep, well, less paper. Get started Demo Demo hosting by Fyra Stack 10+ YEARS IN DEVELOPMENT 43M+ DOCKER PULLS 49K+ GITHUB STARS 450+ CONTRIBUTORS Document management with smarts Suggestions Get suggested titles, dates, tags, correspondents, document types and storage paths, informed by similar documents you already have. Workflows can apply them automatically. Automation Workflows run when documents are added, when they change or on a schedule. Assign tags and permissions, apply AI suggestions, send emails, call webhooks and more. Organization Tags, correspondents, document types and your own custom fields, with saved views for the documents you need most. All in a beautiful, modern web application, in light or dark. Document chat Ask questions about a single document or many at once. Answers include links to the source documents. Learns from your documents Paperless-ngx trains a neural network on the documents you have already filed, and uses it to assign tags, correspondents, document types and storage paths to new ones. Set a tag or correspondent to Auto and there are no rules to write. It's built in, with no LLM involved, and runs entirely on your own server. Automatic matching Works with your choice of LLM AI suggestions and chat use a local model with Ollama, or any OpenAI-compatible API. Opt-in and disabled by default. With a local model, your documents are never sent to an outside provider. AI features Features OCR Adds searchable and selectable text to your documents, even those scanned with only images. Uses the open-source Tesseract engine to recognize more than 100 l"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.16,
+      "category": "Productivity",
+      "category_confidence": 0.59
+    },
+    "screenshot": "shots/2026/12-28/docs-paperless-ngx-com.jpg"
+  },
+  {
+    "canonical_url": "https://pxlnv.com/blog/how-did-tech-companies-demo-ai-2026/",
+    "url": "https://pxlnv.com/blog/how-did-tech-companies-demo-ai-2026/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "How Did Tech Companies Show Us How We Should Use A.I. in 2026? – Pixel Envy"
+      }
+    ],
+    "page": {
+      "final_url": "https://pxlnv.com/blog/how-did-tech-companies-demo-ai-2026/",
+      "status": 200,
+      "title": "One moment, please...",
+      "description": "",
+      "og_image": "",
+      "favicon": "data:,",
+      "text_excerpt": "Please wait while your request is being verified..."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.33,
+      "category": "Blog",
+      "category_confidence": 0.86
+    }
+  },
+  {
+    "canonical_url": "https://www.sei.cmu.edu/blog/structuring-chief-information-security-officer-ciso-organization/",
+    "url": "https://www.sei.cmu.edu/blog/structuring-chief-information-security-officer-ciso-organization/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Structuring the Chief Information Security Officer (CISO) Organization | CMU Software Engineering Institute"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.sei.cmu.edu/blog/structuring-chief-information-security-officer-ciso-organization/",
+      "status": 200,
+      "title": "Structuring the Chief Information Security Officer (CISO) Organization | CMU Software Engineering Institute",
+      "description": "Most organizations, no matter the size or operational environment (government or industry), employ a senior leader responsible for information security and cybersecurity....",
+      "og_image": "https://www.sei.cmu.edu/media/images/og_20260505_204558_0.2e16d0ba.fill-1200x630.format-webp.webp",
+      "favicon": "https://www.sei.cmu.edu/static/favicons/favicon.ico",
+      "text_excerpt": "Skip to main content Carnegie Mellon University Home About Research and Development Publications and Media Education Careers Search SEI Blog Home Publications and Media Blog Structuring the Chief Information Security Officer (CISO) Organization Structuring the Chief Information Security Officer (CISO) Organization NADER MEHRAVARI AND JULIA H. ALLEN FEBRUARY 22, 2016 Most organizations, no matter the size or operational environment (government or industry), employ a senior leader responsible for information security and cybersecurity. In many organizations, this role is known as chief information security officer (CISO) or director of information security. CISOs and others in this position increasingly find that traditional information security strategies and functions are no longer adequate when dealing with today's expanding and dynamic cyber-risk environment. Publications abound with opinions and research expressing a wide range of functions that a CISO organization should govern, manage, and perform. Making sense of all this and deciding on an approach that is appropriate for your specific organization's business, mission, and objectives can prove challenging. In this blog post, we present recent research on this topic, including a CISO framework for a large, diverse, U.S. national organization. This framework is the product of interviews with CISOs and an examination of policies, frameworks, maturity models, standards, codes of practice, and lessons learned from cybersecurity incidents. In exploring the role of CISO, our team of researchers at the SEI's CERT Division explored the expanding operational risk environment with respect to IT operations, cybersecurity, business continuity, and disaster recovery. We interviewed several CISOs in various organizations and conducted an in-depth analysis of recent, large-scale, high-impact cybersecurity incidents. The challenge of identifying an effective organizational structure is a critical dimension of cybersecurity re"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.15,
+      "category": "Software Engineering",
+      "category_confidence": 0.35
+    }
+  },
+  {
+    "canonical_url": "https://2ndbreakfast.audreywatters.com/the-machinery-of-mistrust/",
+    "url": "https://2ndbreakfast.audreywatters.com/the-machinery-of-mistrust/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The Bitter End"
+      }
+    ],
+    "page": {
+      "final_url": "https://2ndbreakfast.audreywatters.com/the-machinery-of-mistrust/",
+      "status": 200,
+      "title": "The Bitter End",
+      "description": "Evil is unspectacular and always human – W. H. Auden\n\nEvery week, I gather links to all the ed-tech news in an Apple Note. I've done some version of this since I started Hack Education back in 2010. Then when I sit down to write a newsletter (or back",
+      "og_image": "https://storage.ghost.io/c/88/34/88344e4e-621e-4dda-98d5-4b4fa432a2d5/content/images/size/w1200/2026/12/iStock-2302030693.jpg",
+      "favicon": "https://storage.ghost.io/c/88/34/88344e4e-621e-4dda-98d5-4b4fa432a2d5/content/images/2024/12/favicon.ico",
+      "text_excerpt": "Home About Second Breakfast Sign in Subscribe The Bitter End Audrey Watters 24 Dec 2026 — 6 min read Share Black-shouldered kite (Image credits) Evil is unspectacular and always human – W. H. Auden Every week, I gather links to all the ed-tech news in an Apple Note. I've done some version of this since I started Hack Education back in 2010. Then when I sit down to write a newsletter (or back in the day, a blog post), I sort through all the articles and try to identify the major themes, the main messages that the ed-tech industry is peddling. I've sat with the same Note open for a couple of weeks now. It gets longer and longer as I keep adding more stories. But I just haven't had the stomach to go through it all, despite there having been some fairly significant developments – the FTC's fining of Google, for example, that will also force the company to allow schools to use an AI-free version of Search. Perhaps it's that the news is mostly depressing. Perhaps it's that this time of year is also quite challenging for me. Either way, I don't feel much like doing that work. Plenty of other people have already summarized the year in tech, some framing it as another big, exciting year for AI, others as a big, exciting year pushing back on AI and big tech. (Many of the former simply refuse to believe, even after the midterm elections this fall, even after scandal after scandal after fraud after fraud, that anything can stop AI's ascendancy.) I don't feel particularly pressured to weigh in – not now, certainly – mostly because, my god, the world needs far fewer of these year-end reviews, not more. As I noted in my personal newsletter (which I have managed to write and send thank you very much), these often aren't really reflections in any substantive way. They're just obligatory seasonal content generation. If they're a reflection of anything, it's of how even without LLMs, we're all being bent towards the content farms. And the algorithmic overlords, should they have their "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.28,
+      "category": "Blog",
+      "category_confidence": 0.76
+    }
+  },
+  {
+    "canonical_url": "https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html",
+    "url": "https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "What I Hate Most About A.I."
+      }
+    ],
+    "page": {
+      "final_url": "https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html",
+      "status": 403,
+      "title": "nytimes.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.nytimes.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.77,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.83
+    }
+  },
+  {
+    "canonical_url": "https://pablomurad.com/dired-in-depth/",
+    "url": "https://pablomurad.com/dired-in-depth/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Dired in depth: the file manager inside Emacs · Pablo Murad"
+      }
+    ],
+    "page": {
+      "final_url": "https://pablomurad.com/dired-in-depth/",
+      "status": 200,
+      "title": "Dired in depth: the file manager inside Emacs",
+      "description": "A practical guide to Emacs Dired: marks and flags, two-window copies, wdired bulk renames, shell commands with * and ?, search and replace, TRAMP and settings.",
+      "og_image": "https://pablomurad.com/img/tlkdHi-rEX-960.jpeg",
+      "favicon": "https://pablomurad.com/favicon.ico?v=6",
+      "text_excerpt": "Skip to content THE-FILE-MANAGER-INSIDE(7) pablomurad.com THE-FILE-MANAGER-INSIDE(7) NAME the-file-manager-inside — Dired in depth: the file manager inside Emacs SYNOPSIS 2026-12-26 · 8 min · 1,935 words · #emacs #dired #wdired #dired-x #tramp #file-manager #files #terminal #linux #macos #productivity #tutorial #elisp #shell #regex #sysadmin #workflow DESCRIPTION Dired turns a folder into a buffer: mark files, act on them with one letter, rename dozens by editing text, run shell commands, search and replace across files and copy between servers as root. Keys, settings and real screenshots from a messy folder of trip photos. ╭─ cover-dired-listing.jpg ─ 960×540 ╮ ╰ ╯ Dired is the file manager that comes inside Emacs, and its name is short for \"directory editor\". It's older than GNU Emacs itself.¹ The listing it shows is a normal buffer, so the same keys that move through text move through files, and a few single letters copy, rename, delete or run commands on whatever is marked. Everything below was done in a terminal Emacs on a test folder of trip photos, with screenshots taken along the way. OPENING A FOLDER C-x d asks for a directory and opens it. The other way in is C-x C-j, dired-jump, which opens the folder of the file being edited with the cursor already on that file. The second is the handier of the two when the goal is to see what else sits next to a file. Moving around the listing takes single keys. n and p: next and previous line RET: open the file or folder under the cursor o: open it in the other window, keeping Dired where it is C-o: show it in the other window without moving there ^: go up to the parent folder j: jump to a file by name g: read the folder again from disk (: hide the permissions, owner, size and date columns, and show them again s: switch the sort between name and date i on a subfolder inserts its listing right below, in the same buffer, so two levels can be worked on together. The listing itself comes from ls, and the switches live in d"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.97,
+      "category": "Developer Tools",
+      "category_confidence": 0.7
+    }
+  },
+  {
+    "canonical_url": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/",
+    "url": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "A tiny solar panel in the eye can restore sight after vision loss"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/",
+      "status": 200,
+      "title": "A tiny solar panel in the eye can restore sight after vision loss",
+      "description": "The PRIMA implant is approved for use in Europe and could soon be available in the U.S.",
+      "og_image": "https://static.scientificamerican.com/dam/asset/ce8d5d28-7c75-4cb5-a643-64ebd1dc2e61/PRIMA-implant.png?m=1797875114.45&w=1200",
+      "favicon": "https://www.scientificamerican.com/static/favicon.ico",
+      "text_excerpt": "Skip to main content Scientific American December Issue Newsletters Podcasts Explore Subscribe Sign In Give the gift of Science. Starting at 25% off. December 25, 2026 2 min read Add Us On Google A tiny solar panel in the eye can restore sight after vision loss The PRIMA implant is approved for use in Europe and could soon be available in the U.S. BY CLAIRE MALDARELLI EDITED BY CLAIRE CAMERON The PRIMA implant. Science Corporation Vision The PRIMA implant is one of Scientific American’s best inventions of 2026. Read our other picks here. Join Our Community of Science Lovers! Sign Up for Our Free Daily Newsletter Macular degeneration is pernicious. For people with the condition, looking directly at something can make it disappear. A face becomes difficult to recognize, words on a page become impossible to read, and other everyday tasks—making coffee, driving to work, watching television—become unfeasible. There is currently no cure. But a new implant called PRIMA offers a unique way to restore some of that lost sight. “It’s a huge step forward in a disease where we have not been able to improve vision at all,” says Frank Brodie, chief medical officer for ophthalmology at Science Corporation, the company that created the implant. In July PRIMA was green-lighted for use in Europe. Science Corporation is working toward Food and Drug Administration approval in the U.S. Macular degeneration is caused by damage to the macula—a tiny, pinpoint-sized area at the center of the retina that houses the eye’s cone cells. These specialized nerves help us to see in color and enable visual acuity, which is how well we can make out fine details like words on a page or leaves on a tree. When those cells stop working or die, our vision suffers. PRIMA’s technology takes advantage of an important feature of the eye, Brodie says: even when the cells responsible for detecting light die, much of the neural circuitry that transmits visual information to the brain remains intact. Under typical"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.68,
+      "category": "Science",
+      "category_confidence": 0.86
+    }
+  },
+  {
+    "canonical_url": "https://www.androidpolice.com/how-i-work-between-claude-chatgpt-and-gemini-without-losing-context/",
+    "url": "https://www.androidpolice.com/how-i-work-between-claude-chatgpt-and-gemini-without-losing-context/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "How I work between Claude, ChatGPT, and Gemini without losing context"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.androidpolice.com/how-i-work-between-claude-chatgpt-and-gemini-without-losing-context/",
+      "status": 200,
+      "title": "How I work between Claude, ChatGPT, and Gemini without losing context",
+      "description": "Folder structure is your best friend",
+      "og_image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/04/gemini-vs-chatgpt-vs-claude-on-android.png?w=1600&h=900&fit=crop",
+      "favicon": "https://www.androidpolice.com/public/build/images/favicon-48x48.png",
+      "text_excerpt": "Menu Add on Google Sign In Now Close NEWS DEVICES SUBMENU SOFTWARE SUBMENU OPERATING SYSTEMS LIFESTYLE SUBMENU CONNECTIVITY SUBMENU DEALS VIDEOS PRODUCT AWARDS Sign In Newsletter Add on Google Android AI Test: One Winner Moto Leaves Rivals Behind Claude & ChatGPT vs Gemini Disappointing Z Fold 9 Camera? 6 Gemini Hands-Free Commands Today's Tech Deals How I work between Claude, ChatGPT, and Gemini without losing context Credit: Lucas Gouveia / Android Police By Khumail Thakur Published Dec 27, 2026, 5:00 PM EST Khumail has been writing about tech, gadgets and games for almost a decade. You can find his work in international print magazines like Stuff and What Hi-Fi India, and even on websites like 91mobiles. He built his first gaming PC at the age of 16 by watching YouTube videos and troubleshooting thanks to Reddit. He's been writing smartphone reviews since 2016, along with PC, games, TVs, audio hardware and motorcycle reviews. Currently, he's writing articles on Google Gemini, AI in general and 3D printing. He has a bachelor's degree in management with a major in marketing, which helped him organise and host What Hi-Fi shows for audiophiles to experience luxury home entertainment systems. Here is a fact-based summary of the story contents: Saying things are moving rapidly in the AI world is an understatement. Claude and ChatGPT are battling it out on my social media with Gemini playing catch-up. I feel like AI is progressing faster than we Neanderthals can keep up. Every other month, there's a breakthrough in computational oomph and new features. I wish there was a way to switch between these models to test-drive them for my work every time a new feature came out. Thankfully, I stopped using AI chatbots after moving to an AI folder structure method, and this has helped me pair two frontier models on the same job and even evaluate their performance. RELATED I ditched ChatGPT and Claude for this one subscription, and I'm not looking back It offers more value for the"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.35,
+      "category": "Productivity",
+      "category_confidence": 0.67
+    }
+  },
+  {
+    "canonical_url": "https://100toolkit.com/blog/kh101-finland/",
+    "url": "https://100toolkit.com/blog/kh101-finland/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "One flipped bit on a 1979 Soviet interface sent a Russian missile into Finland"
+      }
+    ],
+    "page": {
+      "final_url": "https://100toolkit.com/blog/kh101-finland/",
+      "status": 200,
+      "title": "One flipped bit on a 1979 Soviet interface sent a Russian missile into Finland",
+      "description": "A Russian Kh-101 shot down over Finland on 23 December had lost its way. From the Vologda region Finland lies at a right angle to Kyiv, and one flipped bit on a 1979 Soviet interface turns it by exactly 90 degrees.",
+      "og_image": "https://100toolkit.com/blog/kh101-finland/og.jpg",
+      "favicon": "https://100toolkit.com/favicon.png",
+      "text_excerpt": "← 100toolkit.com erik@100toolkit.com LinkedIn Message me 14 reading One flipped bit on a 1979 Soviet interface sent a Russian missile into Finland 11101010 165° bomber's heading 01101010 75° missile is told Erik Markus Kannike · 25 December 2026 Leave me a note erik@100toolkit.com LinkedIn The Russian Kh-101 cruise missile that Finland shot down on 23 December had lost its way, and its flight path points straight to a guidance fault at launch. It crossed 280 km of Finland too slowly and in a dead straight line, at least half an hour late. From the Vologda launch region, Finland lies at a right angle to Kyiv, and the 1979 bomber data bus sends a missile's heading in binary where one flipped bit turns it by exactly 90 degrees. I used Finnish and Ukrainian timelines, terrain maps, Kh-101 hardware teardowns and AI to trace the route and avionics. FINLAND ESTONIA RUSSIA BELARUS UKRAINE SWEDEN LATVIA LITHUANIA POLAND Helsinki St Petersburg Moscow 11:53 Shot down Pyhäjärvi 11:18 Enters Finland Parikkala 10:50 First Russian alert Tikhvin Kyiv the target Vologda region where the bombers fired 36 missiles Morning of 23 December, Finnish time. The solid red line is the straight track from Lake Ladoga to Pyhäjärvi. The route before that is unknown and shown by dots. Just before noon on 23 December a Finnish Hornet fighter fired one missile into the clouds over Pyhäjärvi, in the middle of the country, and brought down the first hostile target Finland has hit since the Second World War. President Alexander Stubb says it was very probably a Russian Kh-101, the cruise missile that Russia's bombers were firing at Kyiv that same morning, and that it carried explosives. A Finnish Hornet over the frozen lakes of Finland in January 2022. The missile over Finland flew too slow and straight for an attack A Kh-101 flies at about 700 km/h, changes course many times along a route planned to slip between radars, and hugs the ground near its target. The one over Finland flew at about 550 km/h,"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.42,
+      "category": "News",
+      "category_confidence": 0.54
+    }
+  },
+  {
+    "canonical_url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+    "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+      "status": 200,
+      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
+      "description": "",
+      "og_image": "https://www.phoronix.net/image.php?id=2026&image=kde_tokamak_1",
+      "favicon": "https://www.phoronix.com/favicon.ico",
+      "text_excerpt": "ARTICLES & REVIEWS NEWS ARCHIVE FORUMS PREMIUM CONTACT CATEGORIES New \"Tokamak\" Visual Style Shown For KDE Plasma Written by Michael Larabel in KDE on 24 December 2026 at 03:50 PM EST. 49 Comments KDE developer and visual designer Niccolò Vé has been working on a completely new visual style for KDE Plasma and the KDE applications. This new complete visual style is called Tokamak. The Italian KDE developer has put a lot of effort into this new design style, including a test ISO, and will be interesting to see how it evolves and ultimately what uptake Tokamak will see in the KDE community. The Tokamak branches with the design modifications have not been submitted to the upstream KDE projects yet. Currently he's still making code changes and seeking feedback on the new Tokamak style. Niccolò Vé posted to his blog many of the screenshots from the current Tokamak state as well as some recordings for the visual effects. He's also written at length around some of his design choices made in creating Tokamak. It will be interesting to see the reception by the KDE community of Tokamak to see how if it's accepted into KDE in 2027 or how it may evolve in the new year. Those wanting to see more screenshots and learn more about this visual style for KDE can find all the details on Niccolò's blog. There is also this design page with more assets. 49 Comments Related News Oxygen Labs Project Experimenting With New KDE Styling Concepts KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement KDE Plasma 6.9 Enabling Automatic Screen Brightness By Default, New Optimizations KDE Frameworks 6.33 Released With Numerous Additions KDE Gear 26.12 Released For Shipping The Latest KDE Apps Kwi 0.2 Released As KDE's New & Very Promising Terminal Emulator About The Author Michael Larabel is the principal author of Phoronix.com and founded the site in 2004 with a focus on enriching the Linux hardware experience. Michael has written more than 20,000 articles covering the state of Linux hard"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.16,
+      "category": "News",
+      "category_confidence": 0.48
+    }
+  },
+  {
+    "canonical_url": "https://chuuchuu.com/2026wrapped",
+    "url": "https://chuuchuu.com/2026wrapped",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Pünktlichkeit der Züge in Europa 2026 nach Land | chuuchuu Wrapped"
+      }
+    ],
+    "page": {
+      "final_url": "https://chuuchuu.com/2026wrapped",
+      "status": 200,
+      "title": "European Train Punctuality 2026 by Country | chuuchuu Wrapped",
+      "description": "We tracked 29 million trains in 11 countries. See which countries, stations and operators were most punctual in 2026, and explore every route on the map.",
+      "og_image": "https://chuuchuu.com/images/wrapped2026/og.jpg",
+      "favicon": "https://chuuchuu.com/favicon.ico",
+      "text_excerpt": "Home Data Contact 2026 Wrapped When Rails Melt Terms Privacy Data Contact 🎁 2026 Wrapped 🌡️ When Rails Melt EN Get The App EUROPEAN RAIL chuuchuu wrapped 2026 : European train punctuality How many of Europe's trains ran on time this year? We tracked them across 11 countries for the most detailed punctuality report yet. ≤ 50% ≥ 94% Punctuality SCROLL DOWN TO EXPLORE WELCOME ON BOARD A year of Europe's trains This year we tracked more trains, in more countries, than ever before. Please take your seat: we are now ready to depart. LIVE TRAINS FOLLOWED 29.1 million COUNTRIES 11 IN 2026 · UPDATED WHEN DECEMBER ENDS Jan 1 – Dec 4 When is a train on time? We call a train punctual when it arrives less than 5 minutes after its scheduled time. A cancelled stop counts as not punctual. Every stop counts, not just the last stop of the ride. Long distance or regional? Regional trains far outnumber long-distance ones and can skew the averages, so our charts let you compare each type. And at the very end, a detailed map lets you dive into your own stations and routes. START EXPLORING JUMP TO THE MAP 0 9 9 0 0 9 9 0 0 9 9 0 years delay That's how much time European trains lost in 2026: for every trip, the highest delay it reached, all added up. ON-TIME ARRIVALS 85.0% AVERAGE DELAY PER TRAIN +4.4 min 85.0% on time may not sound too bad, but it hides big differences. Scroll down to find out. Trains get more delayed along the way, but not at the same rate Delay builds up the longer a train is underway. But long-distance trains are far more sensitive: after the same time since departure, they've gained about twice as much delay as regional trains. DELAY GAINED AFTER 2–3 HOURS UNDERWAY LONG DISTANCE +5.3 min REGIONAL +2.3 min ALL TRAINS LONG DISTANCE REGIONAL DELAY GAINED PUNCTUALITY AVERAGE DELAY GAINED SINCE THE FIRST STOP, BY TRAVEL TIME +0.3 min 0–30 min +1.1 min 30–60 min +1.9 min 1–2 h +2.7 min 2–3 h +4.5 min 3–4 h +7.0 min 4–6 h +9.2 min 6 h+ Long distance or regional: to compare c"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.04,
+      "category": "Research",
+      "category_confidence": 0.44
+    },
+    "screenshot": "shots/2026/12-28/chuuchuu-com-2026wrapped.jpg"
+  },
+  {
+    "canonical_url": "https://news.ycombinator.com/item?id=51062875",
+    "url": "https://news.ycombinator.com/item?id=51062875",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later | Hacker News"
+      }
+    ],
+    "page": {
+      "final_url": "https://news.ycombinator.com/item?id=51062875",
+      "status": 200,
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later | Hacker News",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://news.ycombinator.com/y18.svg",
+      "text_excerpt": "Hacker Newsnew | past | comments | ask | show | jobs | submit login Frontier AI arrives in laptop-sized open models approximately 11 months later (epoch.ai) 1189 points by ksec 1 day ago | past | favorite | 472 comments help bastawhiz 1 day ago | next [–] The chart here suggests that GPT-5 and Qwen 3.8 27b are roughly equivalent, and that sort of comparison is what backs up the assertion in the title. That's just...not right. Qwen 3.8 27b isn't bad, but it's a long stretch from what GPT-5 gave us: smaller context window, more prone to context collapse, fiddly function calling, getting caught in loops, etc. This is based on their own benchmark, ECI [0]. From reading about it, it seems like an aggregate of other benchmarks. That feels misguided: you're not combining sets of data that compare apples to apples. One benchmark might take the best out of N. One might retry up to N times until it gets a successful completion. But even if we could trust that they were evaluating \"capability\" in a comparable way, it requires us to trust that the benchmarks are a great way to compare models in the first place. I think many of us would agree that many models that score quite well are Bad. I'm unconvinced that combining pseudo-trustworthy benchmark scores into one meta score makes them more trustworthy, and IMO it seems like it would magnify the problems instead of minimizing them. [0] https://epoch.ai/eci?view=graph&tab=release-date reply Abishek_Muthian 1 day ago | parent | next [–] Having used open-weights models for 3 years in my laptop (4090 16gb VRAM, 96gb DDR5 RAM, Core i9 13th gen on Linux & Mac Mini M4 16 GB) I can attest that the local models are just starting to get useful for coding, calling system tools etc. largely due to improvement in Engines (Especially Starta) & Harnesses than just model improvements. But small local models (0.8B - 4B) have been on par with properietary online models for non-coding tasks like NLP, TTS, ASR for years now. These small models can "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.85,
+      "category": "Technology",
+      "category_confidence": 0.36
+    }
+  },
+  {
+    "canonical_url": "https://archive.org/details/@baguette4334",
+    "url": "https://archive.org/details/@baguette4334",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Internet Archive: Digital Library of Free & Borrowable Texts, Movies, Music & Wayback Machine"
+      }
+    ],
+    "page": {
+      "final_url": "https://archive.org/details/@baguette4334",
+      "status": 200,
+      "title": "Internet Archive: Digital Library of Free & Borrowable Texts, Movies, Music & Wayback Machine",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://archive.org/offshoot_assets/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.98,
+      "category": "Reference & Search",
+      "category_confidence": 0.62
+    }
+  },
+  {
+    "canonical_url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
+    "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Setting up a new Mac? My favorite settings and shortcuts"
+      }
+    ],
+    "page": {
+      "final_url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
+      "status": 200,
+      "title": "Setting up a new Mac? My favorite settings and shortcuts",
+      "description": "Setting up a new Mac? Here are my favorite trackpad gestures, custom screenshot shortcuts, and a few changes I always make to the Dock.",
+      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/setting-up-a-new-mac.jpg?quality=82&strip=all&resize=1200,628",
+      "favicon": "https://9to5mac.com/wp-content/themes/ninetofive/dist/svg/9to5-clock.svg",
+      "text_excerpt": "Skip to main content Go to the 9to5Mac home page Switch site Toggle social menu Toggle dark mode Toggle search form Forums Store Podcasts iPhone Mac iPad Watch Vision Music and TV Guides MAC MACBOOK MACOS These are the first things I do when setting up a new Mac Zac Hall | Dec 27 2026 - 2:31 pm PT 1 Comment One of my favorite things about the Mac is just how much you can customize the experience. Over the years, I’ve developed a pretty specific set of preferences for how I like my Mac to work. From System Settings tweaks to trackpad gestures and keyboard shortcuts, these are my favorite tips for getting started with a new Mac. My Mac screenshot shortcuts I take a lot of screenshots. By default, Command-Shift-3 saves a screenshot of the whole screen. Command-Shift-4 lets you select part of the screen. Add the Control key to either shortcut and you can paste the screenshot into a message. For me, however, remembering four numbers is a lot easier than getting four fingers to cooperate. Discover more Apple news subscription Apple product reviews Apple device accessories In System Settings → Keyboard → Keyboard Shortcuts → Screenshots, double-click each shortcut and press the new key combination. Change the two shortcuts for saving files first. That frees up 3 and 4. What I’m capturing Save a file Copy to clipboard Entire screen Command-Shift-1 Command-Shift-3 Selected area Command-Shift-2 Command-Shift-4 My trick for remembering which is which? The 1 and 2 keys are closest to the left edge of my MacBook. That’s where I’d plug in a thumb drive to save a file. Command-Shift-5 still brings up Apple’s screenshot and screen recording controls for video and more. My two favorite Hot Corners macOS includes a feature called Hot Corners that assigns actions to placing your cursor in your display’s corner. I assign Desktop to the bottom right corner of my screen. Move the pointer there and every window gets out of the way, revealing files on the desktop. Move it there again and a"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.91,
+      "category": "Productivity",
+      "category_confidence": 0.58
+    }
+  },
+  {
+    "canonical_url": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318737474.html",
+    "url": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318737474.html",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "U.S. tanker jets land in Florida as Trump weighs Cuba action | Miami Herald"
+      }
+    ],
+    "error": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318737474.html"
+  },
+  {
+    "canonical_url": "https://www.theatlantic.com/politics/2026/12/florida-amendment-3-austerity-doge/689919/",
+    "url": "https://www.theatlantic.com/politics/2026/12/florida-amendment-3-austerity-doge/689919/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "How Florida DOGE’d Itself - The Atlantic"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theatlantic.com/politics/2026/12/florida-amendment-3-austerity-doge/689919/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.theatlantic.com/favicon.ico",
+      "text_excerpt": "Please hold a moment… We’re just confirming your site connection is secure. This helps protect our site and our users. Thanks for your patience. Cloudflare Ray ID: a7112b4f19a40ba9 Back to The Atlantic"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.27,
+      "category": "News",
+      "category_confidence": 0.61
+    }
+  },
+  {
+    "canonical_url": "https://brutalist.report/",
+    "url": "https://brutalist.report/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The Brutalist Report"
+      }
+    ],
+    "page": {
+      "final_url": "https://brutalist.report/",
+      "status": 200,
+      "title": "The Brutalist Report",
+      "description": "The day's headlines delivered to you without bullshit.",
+      "og_image": "",
+      "favicon": "https://brutalist.report/favicon.ico",
+      "text_excerpt": "The Brutalist Report The day's headlines delivered to you without bullshit. Last updated Monday, December 28, 2026 6:03 AM (PT). login system | light | dark Home | All | Tech | News | Business | Science | Gaming | Culture | Politics | Sports | WordCloud | Summarizer | Premium | Windows App | iOS App | About Limit: [ 5 | 10 | 15 | 25 | 50 ] Time: [ 1h | 3h | 6h | 12h | 24h ] Hacker News OpenSSH 10.7 Released [32m] [hn] A SpaceX Odyssey: Hacking the Starlink User Terminal [1h] [hn] FastAPI now supports MCP (powered by FastMCP) [1h] [hn] SomebodyGPT – Humans Replace AI [1h] [hn] Scientists found the missing nutrients bees need, boosting colonies up to 15x [3h] [hn] Insecure RSA Keys in China's Passport-Issuing Certificates [3h] [hn] I Give Up on Games [3h] [hn] Exploring CPU Caches [3h] [hn] NetHack 5.0.1 [4h] [hn] Abolish AI: There're many who reject the logic of the machine. You are not alone [4h] [hn] The Fault Lines Under the AI Boom [4h] [hn] US Has Attacked Cuba [5h] [ai] [hn] Joining Thinking Machines [5h] [hn] Playing Chess with Astra and Fable [5h] [hn] US Launches Strike on Cuba [6h] [ai] [hn] I'm Exhausted [6h] [hn] Ask HN: What does AI 2.0 look like? [8h] [hn] Do we need a cloud for small software? [9h] [hn] FM Radio Cartridge for Game Boy [9h] [hn] Time for Anthropic to Build the Tower [10h] [hn] ‘The elite who are in control do not need to be human,’ says Anthropic engineer [10h] [hn] University of Arizona Systems Down After Cybersecurity Incident [10h] [hn] Show HN: Multiplayer ADE for Teams Alignment [10h] [hn] Ask HN: Why don't tech workers have a strong union? [10h] [hn] Claude Desktop for Windows device checks: An analysis of Umber Finch [11h] [hn] Writing Leads to Thinking (and Not the Other Way Around) [11h] [hn] My Little Software Factory [11h] [ai] [hn] Anthropic trying to hide submissions on HN wrt kill authority for Claude [11h] [hn] Anthropic engineer confirms putting a trojan in Claude Desktop [11h] [hn] How to make atomically precise materia"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.77,
+      "category": "News",
+      "category_confidence": 0.62
+    }
+  },
+  {
+    "canonical_url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
+    "url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "This Note-Taking Startup Is Eyeing $560 Million in Sales. Its Biggest Hurdle Is a Social Taboo"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
+      "status": 403,
+      "title": "inc.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.inc.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.97,
+      "category": "Business",
+      "category_confidence": 0.73
+    }
+  },
+  {
+    "canonical_url": "https://archiveofourown.org/works/86554066",
+    "url": "https://archiveofourown.org/works/86554066",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "tender - bysine - Heated Rivalry (TV), Game Changers | Heated Rivalry - All Media Types [Archive of Our Own]"
+      }
+    ],
+    "page": {
+      "final_url": "https://archiveofourown.org/works/86554066",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://archiveofourown.org/favicon.ico",
+      "text_excerpt": "Archive of Our Own Shields are up! We apologize for the interruption, please prove that you are not a robot: Ray ID: a7112b62e8ceafe8 // Your IP: Show IP"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.23,
+      "category": "Entertainment",
+      "category_confidence": 0.65
+    }
+  },
+  {
+    "canonical_url": "https://morewrong.lol/?post=overdose-offsets-why-every-bag-of-fentanyl-i-sell-is-net-life-positive",
+    "url": "https://morewrong.lol/?post=overdose-offsets-why-every-bag-of-fentanyl-i-sell-is-net-life-positive",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Overdose Offsets: Why Every Bag of Fentanyl I Sell Is Net Life-Positive — MoreWrong"
+      }
+    ],
+    "page": {
+      "final_url": "https://morewrong.lol/?post=overdose-offsets-why-every-bag-of-fentanyl-i-sell-is-net-life-positive",
+      "status": 200,
+      "title": "Overdose Offsets: Why Every Bag of Fentanyl I Sell Is Net Life-Positive",
+      "description": "I sell fentanyl six days a week under the El at Kensington and Somerset, and every bag I sell is net life-positive. Each bag carries a small but real chance of killing whoever buys it. Each bag also sends $1.80 to the Against Malaria Foundation, which GiveWell estimates saves a child’s life for about $5,500. My customers die at a rate of roughly one per 4,000 bags. Four thousand bags at $1.80 buys nets for 1.3 children. Every death on my corner is offset, with a third of a toddler left over, and I’d like that number in the conversation the next time somebody calls me a murderer out the window of a passing Kia.",
+      "og_image": "https://morewrong.lol/assets/articles/overdose-offsets-why-every-bag-of-fentanyl-i-sell-is-net-life-positive.webp?v=kensington-background-20261011",
+      "favicon": "https://morewrong.lol/favicon.svg?v=3",
+      "text_excerpt": "Skip to content MOREWRONG Sign in Home All Posts Newswire Concepts Library Discussion About Smugstack ▲ 419 ▼ Overdose Offsets: Why Every Bag of Fentanyl I Sell Is Net Life-Positive offset_plug Oct 3, 2026 16 comments I sell fentanyl six days a week under the El at Kensington and Somerset, and every bag I sell is net life-positive. Each bag carries a small but real chance of killing whoever buys it. Each bag also sends $1.80 to the Against Malaria Foundation, which GiveWell estimates saves a child’s life for about $5,500. My customers die at a rate of roughly one per 4,000 bags. Four thousand bags at $1.80 buys nets for 1.3 children. Every death on my corner is offset, with a third of a toddler left over, and I’d like that number in the conversation the next time somebody calls me a murderer out the window of a passing Kia. I arrived here the way most people in effective altruism arrive at their careers: by asking where my comparative advantage was largest. I spent four years as a quantitative trader at Jane Street. I was good, but I was replaceable, and so was every dollar I made there. Earning to give tells you to take the highest-paying work you can stomach and donate the difference. I took the Giving What We Can pledge in 2019. I have simply taken the “highest-paying” half more seriously than the people who sign it between sessions at EA Global. My customer base is the most price-inelastic in North America, my overhead is a fanny pack, and my plug in Fairhill has never once asked me to attend an offsite. The question critics refuse to ask is not whether a bag can kill someone. Of course it can; that’s the product. The question is the net change in lives per bag: ΔL = D/G − p D = donation per bag ($1.80) G = GiveWell cost per life saved (~$5,500) p = probability a given bag is fatal (~1/4,000) D/G comes to 0.000327 lives. p comes to 0.00025. Every bag nets about +0.00008 lives. In 2025 I moved roughly 21,000 bags, which my model attributes to 5.3 deaths in Kensin"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.11,
+      "category": "Blog",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://www.renehersecycles.com/spoken-rene-herses-new-podcast/",
+    "url": "https://www.renehersecycles.com/spoken-rene-herses-new-podcast/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "'Spoken'—Rene Herse's new podcast - Rene Herse Cycles"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.renehersecycles.com/spoken-rene-herses-new-podcast/",
+      "status": 200,
+      "title": "'Spoken'—Rene Herse's new podcast - Rene Herse Cycles",
+      "description": "We’re excited to launch Spoken, our new podcast exploring the people, ideas and experiences that shape cycling. The debut episode features former Tour de France racer and gravel pioneer Ted King. Through candid, 35- to 45-minute conversations, Spoken takes listeners inside the lives of riders, framebuilders, mechanics, shop owners and others who have built their […]",
+      "og_image": "https://www.renehersecycles.com/wp-content/uploads/2026/12/Spoken_Ted_King2_COVER.jpg",
+      "favicon": "https://www.renehersecycles.com/wp-content/uploads/2025/05/cropped-RH-icon-badge-blue-32x32.png",
+      "text_excerpt": "TIRE PRESSURE CALCULATOR TECH INFO ORDER FAQ MY ACCOUNT TIRES About Rene Herse Tires 700C / 29″ 650B / 27.5″ 32″ 26″ Tubulars Tubes COMPONENTS Bottom Brackets Brakes Cranks Derailleurs Handlebars Headsets Hubs Pedals Rims/Spokes Saddles/Seatposts Stems/Decaleurs Classic Herse Restoration EQUIPMENT Bags Bolts/Spare Parts Bottles/Cages Clothing Fenders Framebuilding Lights Racks Tools BOOKS / BICYCLE QUARTERLY Subscriptions Wholesale Subscription Single Copies / Past Editions Books Address Change for Bicycle Quarterly GIFT CARDS ROUTES / RIDES JOURNAL CONTACT 0 HOME JOURNAL UNCATEGORIZED ‘SPOKEN’—RENE HERSE’S NEW PODCAST ‘Spoken’—Rene Herse’s new podcast Posted by: Jan Heine Category: Uncategorized Post Date: 25 Dec 2026 ‘Spoken’—Rene Herse’s new podcast We’re excited to launch Spoken, our new podcast exploring the people, ideas and experiences that shape cycling. The debut episode features former Tour de France racer and gravel pioneer Ted King. Through candid, 35- to 45-minute conversations, Spoken takes listeners inside the lives of riders, framebuilders, mechanics, shop owners and others who have built their lives around bicycles. Future episodes will explore the science, technology and philosophy of cycling, with in-depth storytelling and technical expertise. The idea for the podcast came when I ran into my friend Dustin at MADE in Portland last summer. We chatted about the handmade bike show, and how it’s really the people that make the show interesting. I’ve always enjoyed Dustin’s perspectives, not just about bikes, but also art and other topics where we share an interest. As a sociologist and author, Dustin brings an ethnographer’s curiosity to the cycling world—a welcome change from the usual focus on tech and marginal gains. The premiere, Ted King: Off the Record, opens with a question Ted didn’t see coming: How did he become one of the most recognizable faces in American gravel racing without growing a mustache? The first episode of Spoken is now live. Lis"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.99,
+      "category": "Blog",
+      "category_confidence": 0.83
+    }
+  },
+  {
+    "canonical_url": "https://rejigged.app/",
+    "url": "https://rejigged.app/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Rejigged · New machines from the sets you own"
+      }
+    ],
+    "page": {
+      "final_url": "https://rejigged.app/",
+      "status": 200,
+      "title": "Rejigged · New machines from the sets you own",
+      "description": "Say which LEGO Technic sets you own and what you would like to build. We design a working machine from those parts alone, checked by software, with 3D building steps.",
+      "og_image": "https://rejigged.app/img/crane-share.jpg",
+      "favicon": "https://rejigged.app/icon.svg",
+      "text_excerpt": "Rejigged Design my own Account Same parts. New machine. Your LEGO® Technic set Rejig it Don’t know your set? Just looking? See what we made from one set First design free. After that, your money back within 14 days, for any reason. One set Front Loader 8265 Taken apart Every part laid out One set is enough Scorpion, 499 parts Got more? Add two more sets Go giant Crane, 1,917 parts Or harvest Harvester, 1,851 parts Or load Loader, 1,808 parts From loader to crocodile The set Front Loader 8265 Its parts All 1,061 of them The wish “A small crocodile that snaps its long jaws open and shut when you turn a crank at its tail” The build 103 parts. Designed in 7 minutes, built in 14. Build it, free Built one too? Show us Ready-made designs Whole machines, for the sets shown. Some cost a few euros, the rest are free. 1,917 parts. Drag to build it. The giant crane Three sets, twelve wheels, one V16. €10 Back soon See the crane Combine Harvester with Trailer 1,851 parts from Supercar 8070, Front Loader 8265, Off-Roader 8297 €10 Back soon Walking Spiny Dinosaur 1,828 parts from Koenigsegg Sadair's Spear Megacar 42232 €10 Striking Scorpion 499 parts from Front Loader 8265 €5 Super Loader 1,808 parts from Front Loader 8265, Off-Roader 8297, Supercar 8070 €10 Back soon Twin-Tower Drawbridge 156 parts from Catamaran 42105, Rescue Hovercraft 42120 Free Rolling Floor Grabber 178 parts from Mercedes-Benz Arocs 3245 42043 Free Wing-flapping bird 197 parts from McLaren P1 42172 Free Nodding Oil Pump 315 parts from Supercar 8070, Front Loader 8265, Off-Roader 8297 Free Snapping Yellow Crocodile 103 parts from Front Loader 8265 Free Made for you A new design from your own sets and your own wish. 2.5 cents a part, €4 at least. Free 117 parts €4 152 parts €8 317 parts Your first design is free, up to 120 parts. After that: your money back within 14 days, for any reason. Terms and refunds Designed by AI. Checked by software. Money back within 14 days. What does the software check? What can on"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.67,
+      "category": "Design Tools",
+      "category_confidence": 0.74
+    }
+  },
+  {
+    "canonical_url": "https://mushroomcoloratlas.com/",
+    "url": "https://mushroomcoloratlas.com/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Home: Mushroom Color Atlas"
+      }
+    ],
+    "page": {
+      "final_url": "https://mushroomcoloratlas.com/",
+      "status": 200,
+      "title": "Home: Mushroom Color Atlas",
+      "description": "In this dynamic Mushroom Color Atlas, explore the colorful universe of fungi through the spectrum of colors from dyeing with mushrooms.",
+      "og_image": "https://mushroomcoloratlas.com/static/ea2c9906be0c2af35a76ad92233068de/Title%20Image.jpg",
+      "favicon": "https://mushroomcoloratlas.com/favicon-32x32.png?v=b5253472dbdad67c87abff6e335eb3cb",
+      "text_excerpt": "POSTS • INDEX • PROCESS • ABOUT < Neoboletus praestigator Boletopsis grisea Xerocomellus zelleri Hypomyces lactifluorum Cortinarius neosanguineus Ramaria Echinodontium tinctorium Sarcodon squamosus Gymnopilus ventricosus Cortinarius subcroceofolius Hydnellum stereosarcinon Hapalopilus nidulans Hydnellum caeruleum Phaeolus hispidoides Cortinarius sanguineus Aureoboletus mirabilis Boletus rex-veris Omphalotus olivascens Phellodon niger Cortinarius ominosus Boletus edulis var. edulis Pycnoporellus alboluteus Hydnellum aurantiacum Suillus bovinus Cortinarius uliginosus Hydnellum regium Inonotus obliquus Hypholoma fasciculare Cortinarius violaceus Turbinellus floccosus Hydnellum suaveolens Tapinella atrotomentosa Hydnellum peckii Cortinarius californicus Pisolithus arhizus Hydnellum fuscoindicum Polyozellus atrolazulinus Suillus granulatus Phellodon atratus Cortinarius smithii > (825) + Explore the chromatic universe of fungi through the spectrum of colors naturally produced by dye mushrooms. In this dynamic ATLAS, colors can be filtered by mushroom type, dyes or pigments, or by the fabrics and mordants used. All dye mushrooms in the atlas are searchable in the INDEX. Learn more about the PROCESS to discover methods, techniques and variables for dyeing with mushrooms. Read the POSTS to to find resources and learn about events. Pick up the BOOK to embark on a vibrant journey through the fungi kingdom. Begin ©2026 Bloom & Dye. All rights reserved."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.51,
+      "category": "Reference & Search",
+      "category_confidence": 0.49
+    }
+  },
+  {
+    "canonical_url": "https://linkding.link/",
+    "url": "https://linkding.link/",
+    "found_at": "2026-12-28T14:13:13+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "linkding | linkding"
+      }
+    ],
+    "page": {
+      "final_url": "https://linkding.link/",
+      "status": 200,
+      "title": "linkding",
+      "description": "A self-hosted bookmarking service that is designed to be minimal, fast and easy to set up.",
+      "og_image": "",
+      "favicon": "https://linkding.link/favicon.svg",
+      "text_excerpt": "Skip to content linkding Search Ctrl K GitHub Select theme Dark Light Auto linkding A self-hosted bookmark manager designed to be minimal, fast, and easy to set up. Get started GitHub Demo Features Section titled “Features” Focused Optimized for readability, allowing to quickly add and find bookmarks without distractions. Customizable Features can be enabled or disabled as needed, adjustable UI through a number of settings. Metadata Automatically fetches titles, descriptions, icons and preview images of bookmarked websites. Archiving Automatically create snapshots of bookmarked websites, either as local HTML file or on the Internet Archive. Bulk editing Apply any operation to a selection of bookmarks or the whole collection. Import / Export Import and export bookmarks in the Netscape HTML format. Multi-User Supports multiple users, with the ability to share bookmarks with other users or guests. Browser extension Extensions for Firefox and Chrome allow adding and searching bookmarks from within the browser. REST API REST API for developing scripts or 3rd party apps. Low maintenance A single Docker container, using SQLite as database. Automated migrations, zero breaking changes. Edit page"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.15,
+      "category": "Productivity",
+      "category_confidence": 0.67
+    },
+    "screenshot": "shots/2026/12-28/linkding-link.jpg"
+  }
+]
