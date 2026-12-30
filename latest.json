@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:48:33+00:00",
+  "updated_at": "2026-12-30T14:42:30+00:00",
   "coverage_gaps": [],
   "items": [
     {
@@ -6945,6 +6945,37 @@
       }
     },
     {
+      "canonical_url": "https://arxiv.org/abs/2612.42643",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "found_at": "2026-12-30T14:42:30+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "51115843",
+          "title": "A fast, formally verified, and trustworthy Wasm compiler",
+          "discussion_url": "https://news.ycombinator.com/item?id=51115843",
+          "score": 130,
+          "comments": 42,
+          "created_at": "2026-12-30T07:55:12Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://arxiv.org/abs/2612.42643",
+        "status": 200,
+        "title": "A fast, formally verified, and trustworthy Wasm compiler",
+        "description": "We describe Unute, the first formally verified WebAssembly (Wasm) compiler. Wasm is widely used as an intermediate language for isolation: systems ranging from Firefox to Akamai's serverless platform simply compile untrusted code to Wasm (before compiling to native code) to get isolation \"for free\". Alas, the recent flurry of AI-driven vulnerability reports has not spared the Wasm ecosystem: toolchains like Wasmtime release security patches almost weekly. Rather than chasing bugs, we address correctness at the source: we implement Unute in Rocq and, like recent verification efforts, use AI agents to develop its proof. Unlike these efforts, however, we write the specifications ourselves. Our initial attempt took a wholly agent-driven approach and produced a compiler with a mechanically checked 100KLOC proof that passed all Wasm specification tests, but whose seemingly reasonable specifications were subtly wrong. Instead, we build on trustworthy semantics from WasmCert-Coq and CompCert, write our own ~2.4 KLOC specification, and implement the compiler in ~4 KLOC. This simplifies the proof (we generate a ~50 KLOC proof in roughly 20 hours) and lets agents optimize the compiler without compromising correctness. Unute implements Wasm 1.0 to spec and is fast: on SPEC 2006, it matches production wasm2c (compiled with Clang) and is more than twice as fast as vWasm, even with CompCert as its backend, while providing much stronger guarantees.",
+        "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+        "text_excerpt": "Skip to main content New user registration has reopened following a security incident that has been resolved. Read more on our blog Dismiss announcement Search Submit Donate Log in Computer Science > Programming Languages [Submitted on 26 Dec 2026] A fast, formally verified, and trustworthy Wasm compiler Shun Kashiwa, Sierra Rowley, Daniel Bonkowsky, Vivien Rindisbacher, Shravan Narayan, Deian Stefan We describe Unute, the first formally verified WebAssembly (Wasm) compiler. Wasm is widely used as an intermediate language for isolation: systems ranging from Firefox to Akamai's serverless platform simply compile untrusted code to Wasm (before compiling to native code) to get isolation \"for free\". Alas, the recent flurry of AI-driven vulnerability reports has not spared the Wasm ecosystem: toolchains like Wasmtime release security patches almost weekly. Rather than chasing bugs, we address correctness at the source: we implement Unute in Rocq and, like recent verification efforts, use AI agents to develop its proof. Unlike these efforts, however, we write the specifications ourselves. Our initial attempt took a wholly agent-driven approach and produced a compiler with a mechanically checked 100KLOC proof that passed all Wasm specification tests, but whose seemingly reasonable specifications were subtly wrong. Instead, we build on trustworthy semantics from WasmCert-Coq and CompCert, write our own ~2.4 KLOC specification, and implement the compiler in ~4 KLOC. This simplifies the proof (we generate a ~50 KLOC proof in roughly 20 hours) and lets agents optimize the compiler without compromising correctness. Unute implements Wasm 1.0 to spec and is fast: on SPEC 2006, it matches production wasm2c (compiled with Clang) and is more than twice as fast as vWasm, even with CompCert as its backend, while providing much stronger guarantees. Subjects: Programming Languages (cs.PL) Cite as: arXiv:2612.42643 [cs.PL] (or arXiv:2612.42643v1 [cs.PL] for this version) https://doi.org/"
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.74,
+        "category": "Research",
+        "category_confidence": 0.88
+      }
+    },
+    {
       "canonical_url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
       "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
       "found_at": "2026-12-26T11:39:24+00:00",
@@ -10223,6 +10254,37 @@
         "score": 2.38,
         "category": "Blog",
         "category_confidence": 0.78
+      }
+    },
+    {
+      "canonical_url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "found_at": "2026-12-30T14:42:30+00:00",
+      "sources": [
+        {
+          "name": "hn",
+          "id": "51117176",
+          "title": "Show HN: Websites that closed for the holidays for security reasons",
+          "discussion_url": "https://news.ycombinator.com/item?id=51117176",
+          "score": 158,
+          "comments": 95,
+          "created_at": "2026-12-30T10:37:45Z"
+        }
+      ],
+      "page": {
+        "final_url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+        "status": 200,
+        "title": "A list of websites that are closed for the holidays",
+        "description": "I've noticed more and more emails from organisations (e.g. insurers, governments, schools) that are taking services offline over the holidays due to the risk of cyberattacks. To quantify that feeling, I started building a list of all of them.",
+        "og_image": "https://www.adriankrebs.ch/_astro/holiday-shutdowns.Bk72hvRF.png",
+        "favicon": "https://www.adriankrebs.ch/favicon.svg?v=2",
+        "text_excerpt": "Adrian Krebs Blog About A list of websites that are closed for the holidays I've noticed more and more emails from organisations (e.g. insurers, governments, schools) that are taking services offline over the holidays due to the risk of cyberattacks. To quantify that feeling, I started building a list of all of them. Published Dec 30, 2026 Sorry, we’re CLOSED for the holidays Website hours: Mon–Fri, 9–5 119 organisations in 15 countries Online services switched off or restricted as a precaution or because of recovery from an incident, December 2026 to January 2027. You can open a row for additional metadata and a screenshot. Know one that is missing? The list is open to everyone on GitHub. Add a website Find an organisation or service Country All countries Australia (28) Belgium (4) Canada (6) Finland (1) France (5) Germany (30) Ireland (3) Japan (10) Netherlands (5) New Zealand (2) Slovakia (2) Spain (1) Switzerland (10) United Kingdom (1) United States (11) Category All categories Company (10) Education (38) Finance (16) Government (32) Health (3) Local government (14) Nonprofit (1) Research (5) Status All Offline Partly offline Restricted Incident recovery 119 results Sort by Added: newest first Added: oldest first Until: latest first Until: earliest first From: earliest first From: latest first Organisation: A to Z Organisation: Z to A Status: offline first Status: incident recovery first Category: A to Z Category: Z to A Country: A to Z Country: Z to A Organisation Country What is affected Status Until Details DigitalOcean Paperspace United States Console login and API of the cloud GPU platform Partly offline No date Synergy Australia Customer accounts and online forms, nights and public holidays Partly offline 4 Jan Canton of St. Gallen (eFJ) Switzerland Hunting and fishing permits, shared by six cantons Incident recovery No date Canadian Blood Services Canada Website and appointment booking Incident recovery No date BNG Bank Netherlands Customer portal, incl."
+      },
+      "verdict": {
+        "model": "jev-1.13.0",
+        "score": 2.38,
+        "category": "Reference & Search",
+        "category_confidence": 0.34
       }
     },
     {
