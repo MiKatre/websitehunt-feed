@@ -1721,5 +1721,99 @@
       "category": "News",
       "category_confidence": 0.89
     }
+  },
+  {
+    "canonical_url": "https://font.subf.dev/?v=8",
+    "url": "https://font.subf.dev/?v=8",
+    "found_at": "2027-01-02T12:20:01+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51157653",
+        "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+        "discussion_url": "https://news.ycombinator.com/item?id=51157653",
+        "score": 112,
+        "comments": 37,
+        "created_at": "2027-01-02T08:15:53Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://font.subf.dev/?v=8",
+      "status": 200,
+      "title": "Maple Mono — Smooth your agent flow",
+      "description": "Open-source rounded variable monospace font with smart ligatures, infinite arrows, Nerd Font icons, and strict 2:1 CJK alignment.",
+      "og_image": "https://font.subf.dev/og-image.png",
+      "favicon": "https://font.subf.dev/favicon.svg?v=8.0",
+      "text_excerpt": "Maple Mono $ Maple Mono In Action Design Compare Ligatures Playground EN / 简 / 繁 / 日 / 한 Get Font Maple Mono ascender: 1020 cap-height: 740 x-height: 550 baseline: 0 descender: -300 Smooth your agent flow A rounded monospace font for code, terminals, and AI conversations. With expressive italics, smart ligatures, and strict 2:1 CJK alignment. Get Font Try online 01 / IN ACTION Made for real workflows Playground Get This Font Agent Editor Terminal Markdown Diff Weight 400 Width Default Narrow Slim Ligatures > Dialog focus jumps to <body> when closing with Escape — restore focus to the trigger. Read src/components/dialog.tsx lines 42–64 Edit src/components/dialog.tsx +7 -3 - if (ev.key === \"Escape\" && open()) setOpen(false); + if (ev.key === \"Escape\" && open()) { + ev.stopPropagation(); + closeAndRestoreFocus(); + } Bash pnpm test dialog.focus.test.ts 14 passed (0.38s) Captured the active trigger before open and restored focus via queueMicrotask when connected. ✓ 14 focus tests passed (0.38s) · Escape & backdrop restore trigger focus 02 / DESIGN & COMPARE Design & comparison Distinction Il1 Distinct serifs & tails 0Oo Slashed zero by default rn m Clear gap between rn and m Browse characters 1,923 codepoints · 2,517 glyphs Latin U+0040 @ Wireframe Italic Latin Math Sup/Sub Greek Arrows Braille Flowers Box ! \" # $ % & ' ( ) * + , - . / 0 1 2 3 4 5 6 7 8 9 : ; < = > ? @ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z [ \\ ] ^ _ ` a b c d e f g h i j k l m n o p q r s t u v w x y z { | } ~ Compare with other fonts Open full Playground JetBrains Mono Side by Side Split Toggle Maple Mono 14px 01 # Maple Mono — Agent Notes 02 03 > Calm, rounded monospace for **prompts**, **plans**, and **code** -> `v8.0` 04 05 ## Checklist 06 - [x] Smart ligatures: `===`, `!==`, `=>`, `>>=`, `-|>` 07 - [x] Normalizable symbols: `@agent`, `$HOME`, `&`, `%`, `Q`, `0` (port `8070`) 08 - [x] In-browser font builder powered by WebAssembly 09 10 | Variant | Width | Best For | Status | 11 | ----"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.35,
+      "category": "Developer Tools",
+      "category_confidence": 0.67
+    },
+    "screenshot": "shots/2027/01-02/font-subf-dev.jpg"
+  },
+  {
+    "canonical_url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+    "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+    "found_at": "2027-01-02T12:20:01+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51153477",
+        "title": "U.S. and Israel launch major strikes against Iran",
+        "discussion_url": "https://news.ycombinator.com/item?id=51153477",
+        "score": 100,
+        "comments": 62,
+        "created_at": "2027-01-01T23:01:36Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.axios.com/favicon.ico",
+      "text_excerpt": "www.axios.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a739b73e4cd3f818 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.19,
+      "category": "News",
+      "category_confidence": 0.96
+    }
+  },
+  {
+    "canonical_url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+    "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+    "found_at": "2027-01-02T12:20:01+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51148809",
+        "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+        "discussion_url": "https://news.ycombinator.com/item?id=51148809",
+        "score": 100,
+        "comments": 15,
+        "created_at": "2027-01-01T16:58:18Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "status": 200,
+      "title": "The Kernel is Optional: Running Wi-Fi Drivers in Userspace",
+      "description": "Kernel drivers are supposed to run inside the kernel. What if they didn’t have to?\nThis talk shows how a real Linux Wi-Fi driver can be l...",
+      "og_image": "https://static.media.ccc.de/media/congress/2026/2663-c441969b-a2cf-5dca-943e-acc8c7b527b6_preview.jpg",
+      "favicon": "https://media.ccc.de/apple-touch-icon-57x57.png",
+      "text_excerpt": "browse congress 2026 event The Kernel is Optional: Running Wi-Fi Drivers in Userspace Edoardo Mantovani Video Player Current time 00:00 | Total duration 00:00 None eng (auto) 1.00x eng 1080p (mp4) deu 1080p (mp4) fra 1080p (mp4) eng-deu-fra 1080p (mp4) eng-deu-fra 1080p (webm) eng-deu-fra 1080p (webm;codecs=av01) eng-deu-fra 576p (mp4) eng-deu-fra 576p (webm) eng-deu-fra 576p (webm;codecs=av01) 2x modify Security and Hacking Playlists: '40c3' videos starting here / audio / related events 38 min 2026-12-27 2026-12-28 1.6k Fahrplan Kernel drivers are supposed to run inside the kernel. What if they didn’t have to? This talk shows how a real Linux Wi-Fi driver can be lifted out of kernel space and executed as an ordinary userspace process. We start from the basics: what a kernel module really is, how Linux loads it, and how that same process can be reproduced in userspace by re-implementing the kernel services the driver depends on. The target is not a toy module, but a real upstream Realtek Wi-Fi 7 USB adapter and its Linux driver, running as a normal program on a standard Linux desktop. The result is a new way to analyze, instrument, and fuzz production kernel drivers without risking a kernel crash, and a practical demonstration of how far userspace can be pushed once kernel boundaries stop being treated as untouchable. Linux kernel modules are relocatable ELF objects requiring section allocation, symbol resolution and architecture-specific relocations. Reproducing these operations in userspace is straightforward, executing production drivers, however, requires reimplementing substantial portions of the Linux kernel API and handling its internal ABI. This talk presents Exsul, a userspace runtime capable of loading and executing Linux kernel drivers, targeting Realtek Wi-Fi 7 chipsets through the rtw89 driver family, alongside older Wi-Fi 6/6E devices. Exsul implements x86-64 ELF relocations, dynamic symbol resolution through generated callback tables, and Linux static"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.54,
+      "category": "Software Engineering",
+      "category_confidence": 0.67
+    }
   }
 ]
