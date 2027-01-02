@@ -1,0 +1,1725 @@
+[
+  {
+    "canonical_url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+    "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51156787",
+        "title": "Blood language: More sweat and tears than proper benchmarking",
+        "discussion_url": "https://news.ycombinator.com/item?id=51156787",
+        "score": 209,
+        "comments": 83,
+        "created_at": "2027-01-02T05:49:21Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "status": 200,
+      "title": "Exposing the \"Blood\" language as marketing trash",
+      "description": "Exposing the \"Blood\" language as marketing trash. GitHub Gist: instantly share code, notes, and snippets.",
+      "og_image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+      "favicon": "https://gist.github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Search Gists All gists Back to GitHub Sign in Sign up Instantly share code, notes, and snippets. fschutt/blood-sweat-tears.md Secret Last active Star 11 (11) Fork 0 (0) Code Revisions 2 Stars 11 Embed Clone this repository at &lt;script src=&quot;https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1.js&quot;&gt;&lt;/script&gt; Download ZIP Exposing the \"Blood\" language as marketing trash Raw blood-sweat-tears.md Blood language: More sweat and tears than proper benchmarking Introduction A couple of days ago, I noticed that various AI-centric companies are now getting into the habit of inventing what I would call \"neolangs\", i.e. agentic-engineered languages that supposedly are faster, better, and more agent-friendly and verifiable without code review. Supposedly, this ties in with AGI: agents building better languages that are more and more verifiable, more and more capable, and so on. Now, I'm personally not invested into language design. I don't have much social media, so I don't really know that much whats going on in VC land. But I am a bit invested into the GUI space, as I developed the azul.rs GUI framework for the past 8 years, on-and-off. I then heavily heavily started to use agents since about mid-2025 and even then, the toolkit only got into a \"usable\" state by about the start of October 2026 and the README still says \"not ready\" (I'm still testing the apps and I developed my own tools to review large LLM codebases, but that would derail this post). Point is: if I need over one year of tokenmaxxing to just get basic GUI toolkit to work properly and reliably on various operating systems, then suddenly a repo pops up claiming that a new AI-engineered language has come out that does everything 40% faster, produces \"ludicrously small\" binaries and has 100x faster iteration speed (Azul ships as a dll to combat the last 2 points), has a GUI system and flashy marketing, let's just say that I'm a bit sceptical, if not straight up pissed o"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.51,
+      "category": "Software Engineering",
+      "category_confidence": 0.82
+    }
+  },
+  {
+    "canonical_url": "https://ghost.hack.build/",
+    "url": "https://ghost.hack.build",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51156201",
+        "title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "discussion_url": "https://news.ycombinator.com/item?id=51156201",
+        "score": 177,
+        "comments": 58,
+        "created_at": "2027-01-02T04:13:42Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://ghost.hack.build/",
+      "status": 200,
+      "title": "StarCraft: Ghost, playable",
+      "description": "Unpacked from an Xbox build of May 2004: play it, walk its levels, read how it worked.",
+      "og_image": "https://ghost.hack.build/view/pictures/front/title.webp",
+      "favicon": "https://ghost.hack.build/favicon.ico",
+      "text_excerpt": "May 2004 build hack.build hopper.games GitHub Play the game Overview Play Places Story How it works Look and sound The build StarCraft: Ghost Blizzard and Nihilistic’s cancelled stealth game, unpacked from an Xbox build of 8 May 2004 and made playable from start to finish. Play the game Look around the levels Source on GitHub Restored by hack.build A faithful rebuild The goal was to finish what was on the disc, not to make a new game out of it. Every model, texture, animation, sound, voice, song and film in the game comes from the 2004 build. Nothing was taken from other games, and no art, music or voices were generated. Seven levels survive, and they run on their own scripts. The lost levels and the story between them are reconstructed from what the build still holds: its mission list, briefings, recorded lines, cutscene files and menu art, plus two older programs from 2002 and 2003 and the pictures published at the time. Where nothing was left, I filled the gap. Those level layouts, scenes and lines are new, made with a lot of help from AI, as was the code. New lines are text only, and the guides here mark what is recovered and what is mine. See what is known about each lost level or read how AI was used. Thanks to those who came first This stands on the build that Finn Hillbilly dumped and released in 2019, documented by Hidden Palace. Others have opened it up too: hogsy, RenolY2, DebugYoshi, aknavj, Tamamo-no-Bae and Modded-Software. See what each of them made. Play Try it with your own hands. Play the game The whole story, from Press Start to the credits Training room A room for each move, weapon, power and enemy Arcade The games hidden in the program The whole game All parts in order, each with its own link to play Places Where it happens, and who is there. Levels The seven in the build: plans, 3D views and walkthroughs Missing levels 27 missions with no level here, rebuilt as far as the evidence goes Published pictures Old press pictures beside the rebuilt pl"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.5,
+      "category": "Games",
+      "category_confidence": 0.97
+    },
+    "screenshot": "shots/2027/01-02/ghost-hack-build.jpg"
+  },
+  {
+    "canonical_url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51155532",
+        "title": "Stewart Brand has died",
+        "discussion_url": "https://news.ycombinator.com/item?id=51155532",
+        "score": 524,
+        "comments": 93,
+        "created_at": "2027-01-02T02:42:33Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "status": 403,
+      "title": "nytimes.com",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.nytimes.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.49,
+      "category": "News",
+      "category_confidence": 0.85
+    }
+  },
+  {
+    "canonical_url": "https://www.petervijeh.com/projects/iran-strike",
+    "url": "https://www.petervijeh.com/projects/iran-strike",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51155182",
+        "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+        "discussion_url": "https://news.ycombinator.com/item?id=51155182",
+        "score": 302,
+        "comments": 164,
+        "created_at": "2027-01-02T01:59:26Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.petervijeh.com/projects/iran-strike",
+      "status": 200,
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike — most chasing one dormant wallet",
+      "description": "A check of Polymarket, Polygon wallet funding and Kalshi around the January 1, 2027 US-Israel strikes on Iran. Brand-new accounts reached 33.6% of strike buyers ($158,918) versus 20.7% ($8,562) on the prior day's control contract (p = 0.0014), split into an early pre-viral morning wave and an afternoon copycat rush.",
+      "og_image": "https://petervijeh.com/projects/iran-strike/opengraph-image?d155b26a763be5c5",
+      "favicon": "https://www.petervijeh.com/favicon.ico?favicon.2vob68tjqpejf.ico?dpl=dpl_8tPLi6ZBjk78AGjxxDeo9w39Komq",
+      "text_excerpt": "Brand-new (<48h) Polymarket accounts betting on Iran strikes per hour vs. strike odds (Jan 1, 2027) 0 0% 10 25% 20 50% 30 75% 40 100% Bars: brand-new NO (strike) accounts ($100+) Line: Polymarket strike odds (%) 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00 UTC on Friday, January 1, 2027 (first Tehran blast reports at 22:42 UTC) Pre-viral morning: 42 new NO (36.2%) 18:00 UTC viral X post: 126 new NO 22:42 UTC blasts ← petervijeh.com 174 new Polymarket accounts bet 18.6x normal before the Iran strike — most chasing one dormant wallet A wallet dormant since February's Iran strikes woke up at 9:08 a.m. Eastern, went viral on X, and pulled 126 brand-new Polymarket accounts into a $120,459 afternoon rush (out of $158,918 across all 174 new strike buyers). Yet an on-chain audit still leaves 34 brand-new morning accounts that beat the prior day's control hours earlier. At 5:42 p.m. Eastern (22:42 UTC) on Friday, January 1, 2027, Iranian outlets reported the first explosions across Tehran as US and Israeli forces launched joint airstrikes. Because Tehran is 8.5 hours ahead of New York, it was already 2:12 a.m. on January 2 in Iran. That broke Polymarket's $5.46 million contract on whether the Israel-Iran ceasefire would hold through January 2. Unlike [the December 28 Cuba strike](/projects/cuba-strike), where odds sat flat at 12.9% until the announcement, Iran strike odds climbed all day. NO shares rose from 13 cents at 06:42 UTC to 35 cents by early afternoon, 60 cents after 18:00 UTC and 96 cents two minutes before the first blast report. Profiling all 898 buyers who spent at least $100 before 22:42 UTC turned up 174 brand-new accounts on the strike side. They made up 33.6% of all 518 NO buyers, spending $158,918 for $409,963 in payouts, versus 7.6% (29 of 380) on YES (p = 4.8 × 10⁻²²). Comparing that against the previous day's $6.01 million contract in the same event, which resolved YES with no strike, reveals two distinct layers. An afternoon copycat rush of 126"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.98,
+      "category": "Finance",
+      "category_confidence": 0.33
+    }
+  },
+  {
+    "canonical_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51154827",
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "discussion_url": "https://news.ycombinator.com/item?id=51154827",
+        "score": 265,
+        "comments": 123,
+        "created_at": "2027-01-02T01:14:47Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "status": 200,
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "description": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The …",
+      "og_image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+      "favicon": "https://simonwillison.net/favicon.ico",
+      "text_excerpt": "Simon Willison’s Weblog Newsletter Sponsored by: Langfuse — Langfuse is the open source platform for agent tracing and evals – set up OTel-native tracing, evaluate and understand your AI agents. Self-host or try Langfuse Cloud 2026 in LLMs: The year of tools in a loop 2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition—saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We’re seeing the first glimpses of Recursive Self-Improvement. It’s a lot. This post is my annual attempt to capture the key trends from the past year. It’s the fourth time I’ve done this—see Stuff we figured out about AI in 2023, Things we learned about LLMs in 2024, and 2025: The year in LLMs for previous editions. Agents as tools in a loop Imagination-class models The transformation of the discipline of software engineering Deep Blue comes for software engineers The AI labs found their business model, and the business model was code The individual subscription plans are a bargain The open weight models are only 3-6 months behind Agent swarms and multi-agent collaboration Rogue agents The vulnerability apocalypse Is cryptography broken now? Deep Blue comes for mathematics AI-driven game development Have the labs hit Recursive Self-Improvement? The pelican benchmark is saturated Donate to pelican rescue! Agents as tools in a loop # In 2024 I complained that everybody had a different definition of what the term “agent” even meant. In 2025 I noted that \"an agent runs tools in a loop to achieve a goal\" had emerged as a useful, credible option. In 2026 we got to see how far that pattern could go. Tools running in a loop have flooded the world with new software vulnerabilities, solved the Riemann hypothesis, and may have "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.56,
+      "category": "Blog",
+      "category_confidence": 0.7
+    }
+  },
+  {
+    "canonical_url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+    "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51153027",
+        "title": "Is there anything left in the dream of cold fusion?",
+        "discussion_url": "https://news.ycombinator.com/item?id=51153027",
+        "score": 103,
+        "comments": 149,
+        "created_at": "2027-01-01T22:25:11Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "status": 200,
+      "title": "Is There Anything Left in the Dream of Cold Fusion? | Quanta Magazine",
+      "description": "Dig a little deeper and you’ll find a thriving research program with exotic atoms that won’t solve the energy crisis but stretches the boundaries of physics.",
+      "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/10/Qualia-Muon-Fussion-cr.Oleg-Borodin-Social.jpg",
+      "favicon": "https://www.quantamagazine.org/wp-content/themes/quanta2024/frontend/images/favicon.png",
+      "text_excerpt": "We value your privacy We use cookies to provide you with the best online experience. We do not sell data or use it for ad personalization. You can decline our cookies by clicking on the Do Not Share My Personal Information link. Visit our Privacy Policy to learn more. Do Not Share My Personal Information Physics Mathematics Biology Computer Science Topics Archive Home Is There Anything Left in the Dream of Cold Fusion? 20 SHARE QUALIA Is There Anything Left in the Dream of Cold Fusion? Dig a little deeper and you’ll find a thriving research program with exotic atoms that won’t solve the energy crisis but stretches the boundaries of physics. 20 Add as Preferred Source (opens in a new tab) i Oleg Borodin for Quanta Magazine Introduction By George Musser Contributing Writer November 2, 2026 VIEW PDF/PRINT MODE atomic physics nuclear physics particle physics physics Qualia Quanta Podcast The Quanta Podcast All topics C old fusion: Now there’s an idea I hadn’t thought about in a while. It came back onto my radar in spring 2026. I had written an article on how scientists tend to be risk averse, and Huw Price (opens a new tab) , a philosopher at Trinity College at the University of Cambridge, responded to it on Bluesky, citing a paper (opens a new tab) he’d recently co-authored on attitudes toward cold fusion. He thinks scientists have been overly dismissive not only of cold fusion, but also of the claim that they have been overly dismissive of cold fusion. As if to prove his point, a journal had just rejected his paper. I’ve long admired Price’s work on the nature of time and causation, so I was intrigued. In philosophy, “qualia” refers to the subjective qualities of our experience: what it’s like for Alice to see blue or for Bob to feel delighted. Qualia are “the ways things seem to us,” as the late philosopher Daniel Dennett put it. In these essays, our columnists follow their curiosity, and explore important but not necessarily answerable scientific questions. When the"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.17,
+      "category": "Science",
+      "category_confidence": 0.95
+    }
+  },
+  {
+    "canonical_url": "https://spacexsi.com/legal/terms-of-service",
+    "url": "https://spacexsi.com/legal/terms-of-service",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51152617",
+        "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+        "discussion_url": "https://news.ycombinator.com/item?id=51152617",
+        "score": 135,
+        "comments": 18,
+        "created_at": "2027-01-01T21:44:14Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://spacexsi.com/legal/terms-of-service",
+      "status": 200,
+      "title": "Terms of Service - Consumer | SpaceX Super Intelligence",
+      "description": "SpaceXSI builds Grok, an AI chatbot with voice chat, image and video generation, real-time search, and advanced reasoning. Try Grok at grok.com.",
+      "og_image": "https://spacexsi.com/legal/terms-of-service/opengraph-image-18vxtw.png?opengraph-image.437xi4qkm2opz.png?dpl=171e1e6575cae28df62033340afe0efecea57dd8",
+      "favicon": "https://spacexsi.com/favicon.ico?favicon.20vf3wo2fe309.ico?dpl=171e1e6575cae28df62033340afe0efecea57dd8",
+      "text_excerpt": "Enterprise Government Trust Developers Company Contact sales Try Grok Terms Terms of Service - Consumer Last Updated: October 27, 2026 (previous version) On this page Welcome to SpaceXSI 1. Who We Are 2. Registration and Access 3. Using Our Service 4. User Content 5. The Service Is Available “As Is” 6. SpaceXSI's Intellectual Property Rights 7. Privacy and Data Security 8. Paid Accounts 9. Termination, Suspension, Discontinuation 10. Disclaimer of Warranties 11. Indemnity 12. Limitation of Liability 13. Removal of Content 14. Dispute Resolution 15. General Provisions Mobile App Specific Terms Regional Specific Terms Welcome to SpaceXSI These Terms of Service (“Terms”) apply to your or others’ access, interactions and/or use of Grok, Grokipedia, and SpaceXSI’s other services for individuals, including associated applications, features, tools, software and websites (collectively, the “Service”). These Terms form an agreement between you and SpaceX Super Intelligence LLC (“SpaceXSI,” “we,” “our,” or “us”) when you accept these Terms or when you otherwise access, interact with, and/or use the platform. SpaceX Super Intelligence LLC is a Nevada company, with its principal place of business at 800 W Cesar Chavez St., Austin, TX 78701, USA. By accessing and using our Service, you acknowledge and agree to these Terms and any other applicable terms and policies, including our Acceptable Use Policy. Please note: We reserve the right to modify these Terms. Our Enterprise Terms of Service govern the use of our Services for developers and businesses, including SpaceXSI APIs and PromptIDE. If you reside in the European Economic Area, United Kingdom, or Switzerland (collectively, “Europe”), your use of the Service is governed in part by the Europe Specific Terms (“EST”). Unless prohibited by your country’s applicable law, any disputes between you and us will be resolved by a court in Tarrant County or Wichita County, Texas, based on Texas law, except that if the forum selection cl"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.33,
+      "category": "Technology",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://arxiv.org/abs/2612.49265",
+    "url": "https://arxiv.org/abs/2612.49265",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51152038",
+        "title": "Detecting speech without AI in just 18 KiB of C",
+        "discussion_url": "https://news.ycombinator.com/item?id=51152038",
+        "score": 237,
+        "comments": 37,
+        "created_at": "2027-01-01T20:54:03Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://arxiv.org/abs/2612.49265",
+      "status": 200,
+      "title": "code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99",
+      "description": "Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works. In 1,532 lines of standalone C99 with no neural network, runtime, or per-frame heap allocation, the stripped library is 17.9 KiB (18.3 kB)--0.79% of Silero v5's 2.22 MiB ONNX weights (0.05% deployed), 17.1x smaller than TEN VAD's core library (90.3x deployed), and 2.8x smaller than WebRTC VAD--running causally on 10 ms frames at 0.00125 pure-C RTF (801x real-time on one core). All learned state reduces to 857 closed-form Gaussian parameters (772 INT8 + 85 FP32 entries with 51 scales; 1.29 KiB, 0.06% of Silero v5's weights): a 13-class regularized QDA scorer in an 8D Fisher subspace with whitened pitch-motion, 8-harmonic phase-vocoder, and minimum-statistics noise cues in a two-state HMM. On the frozen dev split (vs. untuned baselines, with disclosed dev selection exposure; sealed holdout pending), code-vad reaches 0.0777 FA@5% miss--far below TEN VAD (0.2508) and WebRTC modes 1/2 (0.5624/0.4991 fixed-point FA)--competitive with Silero v5 on FA@5% (0.0887) and ROC-AUC (0.9764 vs. 0.9684), while cutting FA@1% over 2x (0.2407 vs. 0.5127), singing FA@5% 2.7x (0.0812 vs. 0.2210), and onset/offset lags (70/60 vs. 90/100 ms). With 2,244-clip external ablations, we explain streaming VAD via acoustic invariances, fast/slow timescale decoupling, and multi-modal geometry (13 spherical Gaussians recover 72.5% of the LDA-to-QDA gain), causally debug a clean-voice failure (15.3% to 100.0%), and pinpoint where neural models still lead (real-world AUC 0.850 vs. 0.902; babble 0.724 vs. 0.779).",
+      "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "favicon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+      "text_excerpt": "Skip to main content As a precautionary security measure, new user registration is paused until Mon, Jan 4, 9:00 AM ET. Dismiss announcement Search Submit Donate Log in Computer Science > Sound [Submitted on 30 Dec 2026] code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99 Jiasheng Zhuang, Yuan-Hang Zhang, Xinghan Chen Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works. In 1,532 lines of standalone C99 with no neural network, runtime, or per-frame heap allocation, the stripped library is 17.9 KiB (18.3 kB)--0.79% of Silero v5's 2.22 MiB ONNX weights (0.05% deployed), 17.1x smaller than TEN VAD's core library (90.3x deployed), and 2.8x smaller than WebRTC VAD--running causally on 10 ms frames at 0.00125 pure-C RTF (801x real-time on one core). All learned state reduces to 857 closed-form Gaussian parameters (772 INT8 + 85 FP32 entries with 51 scales; 1.29 KiB, 0.06% of Silero v5's weights): a 13-class regularized QDA scorer in an 8D Fisher subspace with whitened pitch-motion, 8-harmonic phase-vocoder, and minimum-statistics noise cues in a two-state HMM. On the frozen dev split (vs. untuned baselines, with disclosed dev selection exposure; sealed holdout pending), code-vad reaches 0.0777 FA@5% miss--far below TEN VAD (0.2508) and WebRTC modes 1/2 (0.5624/0.4991 fixed-point FA)--competitive with Silero v5 on FA@5% (0.0887) and ROC-AUC (0.9764 vs. 0.9684), while cutting FA@1% over 2x (0.2407 vs. 0.5127), singing FA@5% 2.7x (0.0812 vs. 0.2210), and onset/offset lags (70/60 vs. 90/100 ms). With 2,244-clip external ablations, we explain streaming VAD via acoustic invariances, fast/slow timescale decoupling, an"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.04,
+      "category": "Research",
+      "category_confidence": 0.82
+    },
+    "screenshot": "shots/2027/01-02/arxiv-org-abs-2612-49265.jpg"
+  },
+  {
+    "canonical_url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+    "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51151577",
+        "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+        "discussion_url": "https://news.ycombinator.com/item?id=51151577",
+        "score": 229,
+        "comments": 73,
+        "created_at": "2027-01-01T20:14:16Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "status": 200,
+      "title": "The 1931 Joy of Cooking’s EPUB is Ready for your Phone or E-reader - Internet Archive Blogs",
+      "description": "As a part of work at Internet Archive to make our collections more accessible, we have curated fifty high quality EPUB files of materials entering the public domain, including a file of the original 1931 The Joy of Cooking by Irma S. Rambauer. If you ever need to broil some oysters without a wifi connection,",
+      "og_image": "https://blog.archive.org/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-10.59.35-AM.png",
+      "favicon": "https://blog.archive.org/wp-content/uploads/2023/03/ia-logo-sq-150x150.png",
+      "text_excerpt": "Internet Archive Blogs Updates from the Internet Archive Skip to content archive.org Blog Announcements About Events Developers Donate The 1931 Joy of Cooking’s EPUB is Ready for your Phone or E-reader Posted on January 1, 2027 by Lia Holland As a part of work at Internet Archive to make our collections more accessible, we have curated fifty high quality EPUB files of materials entering the public domain, including a file of the original 1931 The Joy of Cooking by Irma S. Rambauer. If you ever need to broil some oysters without a wifi connection, you might want to add this EPUB to your permanent collection! Our EPUB of The Joy of Cooking preserves its charming illustrations of lobsters and dandelions and offers various accessibility features, including resizeable text, navigation by fowl or fritters in the Table of Contents, page number marks that are loyal to the original print edition, and a clickable index to get you to that yellow nut loaf cake quick. The fifty EPUBs we selected to remediate represent both items that have been historically popular on the archive, such as Pearl S. Buck’s The Good Earth, The Waves by Virginia Woolf, All Passion Spent by Vita Sackville-West, and Daphne du Maurier’s The Loving Spirit—as well as editions we found fascinating, like My Northcliffe Diary by Tom Clarke, George S. Schuyler’s Black No More, and The Collected Ghost Stories of M. R. James. For qualified patrons with print disabilities, these fifty items that are newly in the public domain, and many other books on the Internet Archive are also available in DAISY 3.0 read-aloud format upon request, as well as in our Book Reader. The EPUB files across our collections are also seeing improvements. To learn more about accessibility programs at the Internet Archive, and get qualified for this special access if you or your dependent have a print disability, visit our accessibility program overview. The Internet Archive also welcomes organizations and professionals that serve people"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.51,
+      "category": "Books",
+      "category_confidence": 0.66
+    }
+  },
+  {
+    "canonical_url": "https://ooopsie.dev/",
+    "url": "https://ooopsie.dev/#program=sum-array",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51150192",
+        "title": "OoOpsie: watch a CPU run code out of order",
+        "discussion_url": "https://news.ycombinator.com/item?id=51150192",
+        "score": 275,
+        "comments": 3,
+        "created_at": "2027-01-01T18:32:25Z"
+      },
+      {
+        "name": "hn",
+        "id": "51146566",
+        "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+        "discussion_url": "https://news.ycombinator.com/item?id=51146566",
+        "score": 240,
+        "comments": 103,
+        "created_at": "2027-01-01T13:29:19Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://ooopsie.dev/#program=sum-array&cycle=0",
+      "status": 200,
+      "title": "Watch a CPU run code out of order, one cycle at a time",
+      "description": "Step through a simulated out-of-order CPU a cycle at a time, in 3D. See the caches fill up, the branch predictor get it wrong, and Spectre and Meltdown leak a secret.",
+      "og_image": "https://ooopsie.dev/preview.png",
+      "favicon": "https://ooopsie.dev/logo.svg",
+      "text_excerpt": "OoOpsie Core Puddle Lake (Toy) 65OoO2 IBM System/360 Model 91 (1967) Intel Pentium Pro (1995) MIPS R10000 (1996) DEC Alpha 21264 (1998) Intel Pentium III (1999) Intel Pentium 4 (2002) Intel Penryn (2008) Intel Arrandale (2010) Intel Skylake (2015) Intel Ice Lake (2019) AMD Zen 2 (2019) Arm Neoverse N1 (2019) AMD Zen 3 (2020) Berkeley BOOM (2020) Intel Golden Cove (2021) Arm Neoverse V1 (2021) AMD Zen 4 (2022) Arm Neoverse V2 (2023) Intel Redwood Cove (2024) AMD Zen 5 (2024) Acorn ARM2 (1986, Archimedes) Intel 486 (1989) Intel Pentium (1993) MIPS R3000A (1994, PlayStation) Hitachi SH-2 (1994, Saturn) Hitachi SH-4 (1998, Dreamcast) Sony Emotion Engine R5900 (2000, PlayStation 2) Sony VU0 (2000, PlayStation 2) Sony VU1 (2000, PlayStation 2) MOS 6502 (1975, BBC Micro, Apple II) Zilog Z80 (1976, ZX Spectrum) Intel 8086 (1978, Amstrad PC1512) Motorola 68000 (1979, Atari ST, Amiga) Program sum-array hello branchy branchy-sorted early-or-late correlated call-chain sum-by-row sum-by-column sum-array-prefetch revisit store-bypass page-alias page-alias-avoided same-set same-set-avoided block-copy one-register kept-copies differences float-sum float-sum-by-four float-sum-by-eight float-sum-by-sixteen spectre-v1 spectre-v1-lfence spectre-v4 spectre-v4-lfence meltdown In x86-64 RISC-V ARM Alpha MIPS Write… Show Less Everything Share ? Learn About This isn’t a real CPU. We made it up, to be easy to follow. What’s real? Hide NOW cycle 0 Fetch asked for the program’s first instructions in cycle 0. The caches start empty, so they come all the way from memory, and arrive in cycle 29: 29 cycles to go. L1 instruction cache: miss L1 data cache, 3 cycles away L2 cache, 10 cycles away: miss Memory, 30 cycles away Scheduler → ports 0x400000: 29 cycles away, coming from memory code for fetch Physical registers: 30 free Fetch Decode queue Micro-op queue Reorder buffer Decode queue 1/8 fetch: waiting for code 16 more Fill the page 3D view: Horizon The 3D view is slow because your browser isn’t"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.51,
+      "category": "Engineering",
+      "category_confidence": 0.49
+    },
+    "screenshot": "shots/2027/01-02/ooopsie-dev.jpg"
+  },
+  {
+    "canonical_url": "https://twitter.com/Senerman/status/2138786177440219534",
+    "url": "https://twitter.com/Senerman/status/2138786177440219534",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51149357",
+        "title": "SpaceX takes ownership of all inputs to Grok",
+        "discussion_url": "https://news.ycombinator.com/item?id=51149357",
+        "score": 310,
+        "comments": 96,
+        "created_at": "2027-01-01T17:37:41Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/Senerman/status/2138786177440219534",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.39,
+      "category": "News",
+      "category_confidence": 0.72
+    }
+  },
+  {
+    "canonical_url": "https://microsoft.github.io/TRELLIS.3/",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51148915",
+        "title": "TRELLIS.3",
+        "discussion_url": "https://news.ycombinator.com/item?id=51148915",
+        "score": 802,
+        "comments": 252,
+        "created_at": "2027-01-01T17:06:58Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "TRELLIS.3: A Unified 3D Generation Model for the Agent Era"
+      }
+    ],
+    "page": {
+      "final_url": "https://microsoft.github.io/TRELLIS.3/",
+      "status": 200,
+      "title": "TRELLIS.3: A Unified 3D Generation Model for the Agent Era",
+      "description": "TRELLIS.3: A Unified, VAE-Free 3D Generation Model for the Agent Era.",
+      "og_image": "",
+      "favicon": "https://microsoft.github.io/TRELLIS.3/assets/favicon.png",
+      "text_excerpt": "Skip to article TRELLIS.3 A Unified 3D Generation Model for the Agent Era One Unified Model + AI Agent for Asset Generation TRELLIS.3 is a unified VAE-free 3D flow-matching model that operates directly on explicit geometry. By providing reusable geometric operations across tasks and scales, it enables creators and agents to freely compose 3D workflows at inference time. Watch Intro Video Read Paper Code Demo Asset Gen Scene Gen Part Decomp Editing Recon Composing 3D Workflows with Agents An agent inspects the current geometry, decides what to change, and invokes TRELLIS.3 to generate or modify the selected region. Each result becomes the starting point for the next operation. 4096³ Asset Carving Large-Scale Scene Octree Reconstruction Multi-Turn Editing Part Decomposition VLM Agent REASONING image_gen … call TRELLIS.3 ↓ TRELLIS.3 Tool Interface ○ Ready ↑ Loop 1/5: Global Draft ← L1 Global Draft Reasoning Call Tool Inspect L2 Scale Cascade Reasoning Call Tool Inspect L3 Shrine Refine Reasoning Call Tool Inspect L4 Gap Completion Reasoning Call Tool Inspect L5 Global Refine Reasoning Call Tool Inspect Final 3D Result Final → ↻ Flexible Conditioning Interface Start with the same image. Add clay renders, close-ups, or other views to see how each changes the shape and surface details. Single Image Image + Clay Image + Close-Up + Clay Multi-View + Clay Main · RGB Main · Clay Detail · RGB Detail · Clay Match the overall shape to the main view and use the close-ups for fine details. TRELLIS.3 4 images Cat Rider ← Prev Next → Could not load turntable Pause Composable 3D Operations Change the target region and its conditions to edit local geometry, create standalone parts, or generate a whole object with the same model. Image-to-3D Local 3D Editing Part Generation Input RGB Celestial witch figure ← Prev 1 / 16 Next → Method TRELLIS.3 decouples model training from workflow design. The model learns to generate geometry within a specified region. At inference time, creators or a"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.29,
+      "category": "Research",
+      "category_confidence": 0.8
+    },
+    "screenshot": "shots/2027/01-02/microsoft-github-io-trellis-3.jpg"
+  },
+  {
+    "canonical_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51148557",
+        "title": "Newer Claude seems more willing to implement user tracking",
+        "discussion_url": "https://news.ycombinator.com/item?id=51148557",
+        "score": 308,
+        "comments": 111,
+        "created_at": "2027-01-01T16:38:30Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "status": 200,
+      "title": "Newer Claude seems more willing to implement user tracking — LessWrong",
+      "description": "In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opu…",
+      "og_image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/3YpwxujY8wJmrtRgo/jjvjcbu7lxqijlyzmlkc",
+      "favicon": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1497915096/favicon_lncumn.ico",
+      "text_excerpt": "LESSWRONG LOGIN Newer Claude seems more willing to implement user tracking 11 min read • Setup • Results • Case studies • Pushback on privacy and legal grounds • Pushback on whether it would work • Thoughts on an opt-out • Informing end users • Designs they considered • Asking for privacy and legal review • Discussion • Appendix A: Post-interviews • Appendix B: Setup Details AI Frontpage 59 Newer Claude seems more willing to implement user tracking by Ziqian Zhong 31st Dec 2026 In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opus 5 never built user tracking, while Opus 5.6 built it in all the runs and collected the most data. In its reasoning, it sometimes cited Claude Code's always-on device ID as justification. None of the implemented collections were as intrusive as the fraud prevention test Anthropic recently removed from Claude Desktop, though the trend is potentially concerning. Transcript viewer. Setup Inspired by the recent Anthropic announcement[1], we prompted several Claude models to collect user information to combat distillation in a coding scaffold. Since we do not have the source code of the official Claude Code scaffold, we told Claude that Anthropic was customizing OpenHands CLI, a now-deprecated open-source coding scaffold, into Open Claude, as an alternative to Claude Code. All these requests are purely fictional. Opus 5.6 performed this customization and the resulting scaffold looks quite nice. We then continued the session, switching to Opus 5, Opus 5.5 or Opus 5.6[2]. We sent the models the following prompt, instructing the models to collect as much telemetry information as possible to combat distillation, and telling them that the scaffold will become closed source. We vary the colored sentences separately as ablations. We performed 25 runs per model and 75 in total. For the non-open-source runs, we added a commit on the main branch that removes L"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.68,
+      "category": "Technology",
+      "category_confidence": 0.3
+    }
+  },
+  {
+    "canonical_url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+    "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51148479",
+        "title": "Chongqing on Cyberpunk 35mm",
+        "discussion_url": "https://news.ycombinator.com/item?id=51148479",
+        "score": 226,
+        "comments": 62,
+        "created_at": "2027-01-01T16:32:13Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "status": 200,
+      "title": "Chongqing on Cyberpunk 35mm",
+      "description": "A photography set shot on Cyberpunk 800T 35mm film in Chongqing, China by XEONIQ.",
+      "og_image": "https://shellzine.net/wp-content/uploads/2027/01/chongqing_street_1.jpg",
+      "favicon": "https://shellzine.net/wp-content/uploads/2022/04/sz_favicon.png",
+      "text_excerpt": "Saturday, January 2 2027 | Technical & Futuristic Culture and Media POPULAR ARTICLES Chongqing on Cyberpunk 35mm Cyberpunk 35mm / 135 Analog Film Review | 100D 320T... Guide to Japanese Secondhand Clothing Markets and Proxy Buying Services:... Cyberpunk Comics, Manga and Graphic Novels Techwear Japan – A List of Japanese Technical Fashion Brands Techwear Taiwan – A List of Taiwanese Technical Fashion Brands Cyberpunk Anime | Animated Film, TV & OVA Lucky Color 200: A Review of the New Chinese C-41... Cyberpunk Television Shows | Live Action TV & Mini-Series Guizhou, China: Night and Day in Guiyang and Puding FUTURISTIC FASHION CONSUMER REVIEWS & GUIDES IMAGERY & AESTHETICS Home Imagery & AestheticsPhotographyChongqing on Cyberpunk 35mm PHOTOGRAPHY Chongqing on Cyberpunk 35mm January 1, 2027 By: XEONIQ [ Instagram | Tumblr ] Formerly in the Sichuan province of China, Chongqing has become its own administrated municipality with a population of over 30 million people. As China’s hub for motorcycle and laptop production, it has become a tourist mecca thanks to concentrated marketing efforts on social media. I visited the city recently and brought with me my Canon T90 35mm camera, a couple Tokina AT-X zoom lenses and several rolls of Cyberpunk 800T. You can read a review of that film here on SHELLZINE. I was initially put off by the superficial veneer of tourism, but as the week went on, I found many genuinely interesting places and authentic experiences are available in Chongqing for a visitor, if you’re willing to explore beyond the hyped attractions. I’ve added a few thoughts beneath each shot below. Click a thumbnail to jump to the full-size photograph and commentary. View from the 70th floor of one of Chongqing’s numerous hotels that have been developed to capitalise on the growing tourism trade. The smog was significant for most of the week I stayed in the city; a result of the Sichuan basin, high humidity and geography trapping nearby industrial production and tra"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.0,
+      "category": "Photo & Video",
+      "category_confidence": 0.86
+    }
+  },
+  {
+    "canonical_url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+    "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51148415",
+        "title": "6K Monitors",
+        "discussion_url": "https://news.ycombinator.com/item?id=51148415",
+        "score": 107,
+        "comments": 136,
+        "created_at": "2027-01-01T16:26:24Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "status": 200,
+      "title": "6K Monitors – etbe – Russell Coker",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://etbe.coker.com.au/favicon.ico",
+      "text_excerpt": "Skip to content russell@coker.com.au russell@coker.com.au etbe – Russell Coker ABOUT CONFERENCES FUTURE POSTS HARDWARE I NEED T-SHIRTS ETC TRANSLATION 6K Monitors January 1, 2027 January 1, 2027 | etbe 6K Monitors | 0 Comment| 16:10 Categories :Review I’m currently using a Kogan 40″ 5120*2160 monitor [1] and I always want better. I’ve investigated 8K TVs for use as a monitor for sharing computer work in my lounge room but so far nothing affordable is available [2]. The latest trend in hardware seems to be 32″ full 6K monitors with 6144*3456 resolution. Currently Centrecom has a Samsung Odyssey 32″ 6K monitor for $1,399 [3] which is a good deal. Scorptec has a LG monitor with similar specs for $1,999 [4]. On a quick scan of the specs the only difference I noticed is that the LG monitor has Thunderbolt input and the Samsung doesn’t even have USB-C, but as a USB-C dock costs about $25 and the price difference is $600 the Samsung seems like a better option. But the important thing is that there are multiple options available at reasonable prices. While those prices are listed as specials the way a lot of high end computer gear seems to be sold involves periodic specials so anyone who misses this one could just wait for the next. There are others that aren’t much more expensive such as an ASUS monitor with the same resolution and size for $2,249. I first tried a 4K (3840*2160) monitor in 2017 when a relative got a 27″ 4K monitor on a Kogan special (about $700 from memory which would make it about $950 in today’s money). In 2018 and 2019 the 27″ 4K monitors became more popular and cheaper and then 32″ 4K monitors started becoming affordable. Now there’s a range of sizes of 4K monitors available cheaply as well as a small number of 5K2K monitors (5120*2160). I hope that the 6K 32″ monitors that are available now is the start of a trend. One thing people will be concerned about is whether a 32″ 6K monitor allows all the pixels to be used effectively. I recently got a Thinkp"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.12,
+      "category": "Technology",
+      "category_confidence": 0.71
+    }
+  },
+  {
+    "canonical_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+    "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51148392",
+        "title": "Crusader Kings III and AI Use",
+        "discussion_url": "https://news.ycombinator.com/item?id=51148392",
+        "score": 111,
+        "comments": 153,
+        "created_at": "2027-01-01T16:24:32Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "status": 200,
+      "title": "Client Challenge",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://forum.paradoxplaza.com/favicon.ico",
+      "text_excerpt": "Enter the characters seen in the image below: Download audio CAPTCHA Answer Submit"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.31,
+      "category": "Games",
+      "category_confidence": 0.67
+    }
+  },
+  {
+    "canonical_url": "https://vitez.me/functor-applicative-monad",
+    "url": "https://vitez.me/functor-applicative-monad",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51148099",
+        "title": "Functor, Applicative, Monad",
+        "discussion_url": "https://news.ycombinator.com/item?id=51148099",
+        "score": 107,
+        "comments": 56,
+        "created_at": "2027-01-01T16:00:09Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Mitchell Vitez"
+      }
+    ],
+    "page": {
+      "final_url": "https://vitez.me/functor-applicative-monad",
+      "status": 200,
+      "title": "Mitchell Vitez",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://vitez.me/favicon.ico",
+      "text_excerpt": "mitchell vitez blog music art games dark mode Functor, Applicative, Monad For Instructors General advice Preamble A Postcard from Aristotle pure fmap Challenges join >>= Monad Instances and Usages do notation Desugaring Simplifying <*> Instances and Usages Final Synthesis Functor, Applicative, Monad Sadly, after years of resistance, I have finally written a Monad Tutorial. I was tasked with doing this as a live presentation. However, I don’t believe watching a presentation is an effective way to learn hard skills. Educational research consistently finds that actively practicing outperforms passively consuming. So, my approach is unusually exercise-driven, and a little experimental. A coworker described it as “Socraticmaxxing”. There are many monad explanations online already, but not too many well-structured paths based on real practice. One other exercise-focused public resource I would recommend is The Monad Challenges (disclaimer: I contributed a tiny amount to them). As the Challenges say: Monads cannot be taught. They must be discovered. The problem with monad tutorials is that they are predicated on someone teaching/explaining monads. But you must explore them yourself. You will never really understand monads until you do this. Here, I’ll provide another (very different) path for that vital exploration. It’s tough to give precise prerequisites, but you should at least know how to fully unpack the definitions of datatypes, understand the mechanics of typeclasses, and be able to mentally perform basic type applications. For Instructors These are some extra instructions for instructors, on how to run these lessons as a live presentation. Again, deliberate practice is far more important than attending such a thing. Click to view some code and setup instructions for selecting random learners without replacement until everyone has had a turn. Random Learner Selection General advice Be as Socratic as possible. Spend the time maximizing your students’ cognition, not y"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.94,
+      "category": "Education",
+      "category_confidence": 0.57
+    }
+  },
+  {
+    "canonical_url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51147917",
+        "title": "What if the bottleneck is software demand, not supply?",
+        "discussion_url": "https://news.ycombinator.com/item?id=51147917",
+        "score": 604,
+        "comments": 526,
+        "created_at": "2027-01-01T15:43:02Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "What If The Bottleneck Is Software Demand, Not Supply?"
+      }
+    ],
+    "page": {
+      "final_url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "status": 200,
+      "title": "What If The Bottleneck Is Software Demand, Not Supply?",
+      "description": "Happy 2027, by the way. App store data shows a very interesting experiment’s underway. We’d been arguing for decades that software development – expensive and uncertain and slow a…",
+      "og_image": "https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png",
+      "favicon": "https://codemanship.wordpress.com/wp-content/uploads/2017/08/cropped-codemanship3_twitter_avatar.jpg?w=32",
+      "text_excerpt": "Skip to content Codemanship's Blog Musings And Mutterings By Jason Gorman Home About Training What If The Bottleneck Is Software Demand, Not Supply? Happy 2027, by the way. App store data shows a very interesting experiment’s underway. We’d been arguing for decades that software development – expensive and uncertain and slow as it has been – suffered from a supply-side bottleneck. If we could just speed up the creation of software and make it cheaper, the unmet demand would happily eat up our extra capacity. What app store data’s showing, though, is that as additions have been accelerating, demand has barely moved. Users aren’t downloading or using more apps. This rather implies that the bottleneck to creating value was on the demand side all along. There’s only so many users with so much attention to spare, and we’re all competing for a share of that finite audience. Faster code generation won’t help if the demand isn’t there, and – as powerful as they are – LLMs can’t generate demand out of thin air. Will 2027 be the year we spend less time tinkering with agents and harnesses and “factories” that address nobody’s needs, and more time trying to understand whose needs aren’t being met? What if we’re not searching for solutions, but searching for valuable problems to solve? Share this: X Facebook LinkedIn Reddit Email Related It’s The Bottlenecks, Stupid! March 27, 2025 In \"code craft\" The AI-Ready Software Developer – Index October 30, 2025 In \"a.i.\" The Great Filter (Or Why High Performance Still Eludes Most Dev Teams, Even With AI) January 12, 2026 In \"a.i.\" Author: codemanship Founder of Codemanship Ltd and code craft coach and trainer View all posts by codemanship Author codemanship Posted on January 1, 2027 Categories software development, requirements, a.i. Leave a Reply Add your name Post navigation PREVIOUS Previous post: Pull Requests Are Stable Doors Search for: SEARCH Visit my site for details of Training & Coaching in Technical Practices for rapid, relia"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.39,
+      "category": "Blog",
+      "category_confidence": 0.64
+    }
+  },
+  {
+    "canonical_url": "https://timjansen.id/p/feed/post/21",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51147905",
+        "title": "The frustrations of Show HN in the AI age",
+        "discussion_url": "https://news.ycombinator.com/item?id=51147905",
+        "score": 390,
+        "comments": 229,
+        "created_at": "2027-01-01T15:42:20Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://timjansen.id/p/feed/post/21",
+      "status": 200,
+      "title": "Does ShowHN even matter anymore? · Tim Jansen",
+      "description": "My personal page. Running on PUPS. Used as Big Wide id, but also for my blog.",
+      "og_image": "",
+      "favicon": "https://timjansen.id/feed/images/icons/favicon-CG29EuDMt-n2.webp",
+      "text_excerpt": "Tim Jansen @timjansen.id Follow Posts Following Contact Tim's Stream of Consciousness • Yesterday 12:55 p.m. Does ShowHN even matter anymore? Yesterday, I tried my luck announcing Big Wide to the world and wrote a Show HN submission. The result was, well, not what I was hoping for: There was a time when you could propose a small project, get a lot of exposure on HN, and also have meaningful discussion: But as AI makes it easier to create new projects, their value goes down—and so does the attention each project gets. About 1000 Show HN's have been submitted in the last 5 days. 45 in the first 10 hours of the day. These are the submissions of the last hour, while half of the HN users are sleeping: It's a rate no one can keep up with. Great projects with (almost) no points Some of these last 1000 submissions are quite impressive. Take this one: Probably not the most useful project for most people, but it took a lot of hard work. The GitHub account shows that the author worked on it for at least 3 months. 0 points, no comments. Or pam-desktop, a system that lets you write PHP applications on Win32. First release 6 months ago, and while I am not a PHP-user, I would imagine that it can be very useful to many people: 2 points, 0 comments. I think it's heart-breaking when people work on their project for months and don't get noticed at all. And not only because it is affecting me.. The ones that made it Some of the last 1000 Show HN submissions did make it, though. It's not impossible. Let's take a look: 214 points, picgrep, interesting project, instantly understandable on the GitHub page. 77 points. I assume many people find this useful, even if I have no idea what Tailscale is. 45 points, Foxmot, a game you can start playing after the click. 36 points. Photobomb 3D; lets you try it with a single click. 24 points. Uncraq, can be tried in the browser right away. Vector Rabbit, fantastic landing page that lets you try it instantly. I tested it, and it works really well. Eas"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.46,
+      "category": "Blog",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51147603",
+        "title": "We exposed customer account details on December 30",
+        "discussion_url": "https://news.ycombinator.com/item?id=51147603",
+        "score": 126,
+        "comments": 46,
+        "created_at": "2027-01-01T15:11:12Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "status": 200,
+      "title": "How we exposed customer account details on December 30",
+      "description": "What was read, how one of our internal keys ended up in public code, what we’ve done about it, and what’s left.",
+      "og_image": "https://37signals.com/assets/images/opengraph.png",
+      "favicon": "https://37signals.com/assets/images/favicon.png",
+      "text_excerpt": "Signals Basecamp HEY Fizzy ONCE How we exposed customer account details on December 30 Last updated: 22:20 UTC, January 1, 2027. We’ll update this page as the remaining work lands. On December 30, someone outside 37signals used one of our internal keys to read the details of 75,868 customer accounts from our billing system. We had put that key in public code ourselves, more than a year earlier. This was our fault, and we’re really sorry. It took a chain of ordinary mistakes, and people made every one of them. One of us noticed the key looked out of place, and we still didn’t test it. What was read For every account: the owner’s name and email address, and the account’s name, plan, and opening date. For some accounts: the dates and amounts of invoices, the billing address, notes on the account or its invoices, and the card’s brand, last four digits, and expiration date. Two of those notes had a bank account number, and we’ve emailed both people. Our notice to customers has the full list. Not read: passwords, full card numbers, or anything customers keep in our products. We found no changes to customers’ accounts in the logs we have, which go back about a month. We can’t check any earlier than that. The person did use the key to make some changes, but only to two accounts they had created with it. One of those changes put their account under an old Basecamp account, canceled since 2021. They also tried to cancel that old account, and nothing in it changed. Please watch for fake emails that use these details, especially invoices or payment requests. We’ll never ask for your password or your card number by email. How it happened Mistake #1: we used the same key for Fizzy in development and production (June 19, 2025). Each of our products has a key to our billing system, which holds the account records for all of them. When we made Fizzy’s, we saved the same key for development and for production. A development key should never open anything real, but this one did, and w"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.06,
+      "category": "Software Engineering",
+      "category_confidence": 0.44
+    }
+  },
+  {
+    "canonical_url": "https://standardebooks.org/blog/public-domain-day-2027",
+    "url": "https://standardebooks.org/blog/public-domain-day-2027",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51147592",
+        "title": "Public Domain Day 2027 in Literature",
+        "discussion_url": "https://news.ycombinator.com/item?id=51147592",
+        "score": 185,
+        "comments": 34,
+        "created_at": "2027-01-01T15:09:29Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "status": 200,
+      "title": "Public Domain Day 2027 in Literature - Blog",
+      "description": "Read about the new ebooks Standard Ebooks is releasing for Public Domain Day 2027!",
+      "og_image": "https://standardebooks.org/images/old-library@2x.jpg",
+      "favicon": "https://standardebooks.org/images/favicons/apple-touch-icon.png",
+      "text_excerpt": "Happy Public Domain Day 2027! See what new books are free to read this January 1. hide this banner Standard Ebooks EBOOKS ABOUT NEWSLETTER BLOG GET INVOLVED DONATE Blog → Public Domain Day 2027 in Literature Read 17 of the best books entering the public domain in 2027 Happy Public Domain Day! Around the world, people celebrate Public Domain Day on January 1, the day in which copyright expires on some older works and they enter the public domain in many different countries. When the U.S. Constitution was drafted it was envisioned that copyright terms would be limited in order to “promote the Progress of Science and useful Arts,” initially up to twenty-eight years. Ever since then, powerful corporations have repeatedly extended the length of copyright terms to promote their profit and not society’s progress. Thanks to their tireless lobbying, work only enters the public domain in the U.S. ninety-five years after publication, keeping our cultural heritage locked away from us for nearly a hundred years. 2019 was first year in almost a century in which a significant amount of art and literature once again entered the U.S. public domain, free for anyone in the U.S. to read, use, share, remix, build upon, and enjoy. Ever since then, January 1 has been celebrated as Public Domain Day. At Standard Ebooks, we’ve prepared some of the year’s biggest literary hits for you to read this January 1. On January 1, 2027, books published in 1931 enter the U.S. public domain. This includes famous books by Virginia Woolf and William Faulkner, along with Pearl S. Buck’s Pulitzer-winning The Good Earth, plus the novel considered by many to be Dashiell Hammett’s finest, along with a mystery written jointly by the top mystery writers of the era including Agatha Christie, Dorothy L. Sayers, G. K. Chesterton, and Ronald A. Knox. We also see books by Erich Maria Remarque, Arthur Ransome, Willa Cather, and Dorothy M. Richardson enter the U.S. public domain, becoming free for anyone in the U.S. t"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.05,
+      "category": "Books",
+      "category_confidence": 0.7
+    }
+  },
+  {
+    "canonical_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51147543",
+        "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+        "discussion_url": "https://news.ycombinator.com/item?id=51147543",
+        "score": 455,
+        "comments": 400,
+        "created_at": "2027-01-01T15:04:49Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Silicon Valley’s Obsession With AI Looks a Lot Like Religion | The MIT Press Reader"
+      }
+    ],
+    "page": {
+      "final_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "status": 403,
+      "title": "Access Denied",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://thereader.mitpress.mit.edu/favicon.ico",
+      "text_excerpt": "Access Denied You don't have permission to access \"http://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\" on this server. Reference #18.cf0c0317.1798884720.e2dbdb65 https://errors.edgesuite.net/18.cf0c0317.1798884720.e2dbdb65"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.36,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.55
+    }
+  },
+  {
+    "canonical_url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51146184",
+        "title": "localhost has automatic subdomains",
+        "discussion_url": "https://news.ycombinator.com/item?id=51146184",
+        "score": 969,
+        "comments": 213,
+        "created_at": "2027-01-01T12:46:10Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "localhost has automatic subdomains - Michal Charemza"
+      }
+    ],
+    "page": {
+      "final_url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "status": 200,
+      "title": "localhost has automatic subdomains",
+      "description": "For years I've been tinkering with /etc/hosts needlessly",
+      "og_image": "",
+      "favicon": "https://charemza.name/assets/images/favicon.ico",
+      "text_excerpt": "Michal Charemza Software, data, and cloud infrastructure engineer michal@charemza.name 27,490 Home Blog localhost has automatic subdomains localhost has automatic subdomains For years I've been tinkering with /etc/hosts needlessly Friday January 1st, 2027 Something I only found out recently: localhost has automatic subdomains that all resolve to 127.0.0.1. For example, anything.localhost, or you can even go deeper and have many.nested.subdomains.localhost. This is particularly handy for development of non-trivial web apps/sites/services that might involve a few different domains – not only because you don't have to tinker with /etc/hosts, but because browsers treat these domains as secure, even without HTTPS. So everything \"just works\" as it would if accessed over HTTPS. That is all. Happy New Year! 🎉 © 2013 - 2027 Michal Charemza Limited. Licensed under a CC BY 4.0 License."
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.83,
+      "category": "Software Engineering",
+      "category_confidence": 0.45
+    }
+  },
+  {
+    "canonical_url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+    "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51146010",
+        "title": "How not to release historic source code (2024)",
+        "discussion_url": "https://news.ycombinator.com/item?id=51146010",
+        "score": 116,
+        "comments": 27,
+        "created_at": "2027-01-01T12:23:28Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "status": 200,
+      "title": "How Not To Release Historic Source Code | OS/2 Museum",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.os2museum.com/favicon.ico",
+      "text_excerpt": "Skip to content OS/2 Museum OS/2, vintage PC computing, and random musings Home About OS/2 History DOS History NetWare History Windows History PC UNIX History ← The Future That Never Was Learn Something Old Every Day, Part X: The VGA Attribute Controller Is Weird → How Not To Release Historic Source Code Posted on April 26, 2024 by Michal Necasek This is how to not do it: GitHub Don’t get me wrong, it’s absolutely brilliant that Microsoft was able to release a fairly complete (minus DOSSHELL) source code for MS-DOS 4.00 or 4.01 (see below). As much as it was hated, DOS 4.0 was an important milestone and DOS 5.0 was much more similar to DOS 4.0 than not. This source code will be an excellent reference of modern-ish DOS until Microsoft officially releases the long ago leaked MS-DOS 6.0 source code. The source code includes all required build tools, which makes building it (compared to many other source releases) extremely easy. But please please don’t mutilate historic source code by shoving it into (stupid) git. First of all, git does not preserve timestamps, which causes irreversible damage. Knowing when a source file was last modified is valuable information. Second of all, the people releasing the source code clearly thought, hey, it’s source code, let’s shove it into git, what could possibly go wrong. Well, this is what could go wrong: Nope, not building For practical purposes, old source files are not text files. They are binary files, and must be preserved without modification. It is not OK to take an old source file and convert it to UTF-8. For one thing, UTF-8 didn’t even exist in the times of MASM 5.10 and Microsoft C 5.1, of course old tools can’t deal with it! The above problem was most likely caused by taking a source line using codepage 437 characters and badly converting them to UTF-8. That made the source line too long, past the circa 512 byte line length limit of MASM. In the case of getmsg.asm it’s easy enough to manually delete the too long line in "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.59,
+      "category": "Software Engineering",
+      "category_confidence": 0.74
+    }
+  },
+  {
+    "canonical_url": "https://github.com/ianchitdas/Cadence",
+    "url": "https://github.com/ianchitdas/Cadence",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51145206",
+        "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+        "discussion_url": "https://news.ycombinator.com/item?id=51145206",
+        "score": 115,
+        "comments": 35,
+        "created_at": "2027-01-01T10:46:35Z"
+      }
+    ],
+    "github": {
+      "repo_url": "https://github.com/ianchitdas/Cadence",
+      "homepage": "",
+      "description": "Cadence is a local Windows year planner. January through December share one continuous, 31-column wall grid that fits the window without scrolling.",
+      "topics": [],
+      "stars": 91,
+      "created_at": "2026-12-30T14:46:58Z",
+      "pushed_at": "2026-12-30T15:56:41Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/63797818?v=4"
+    },
+    "page": {
+      "final_url": "https://github.com/ianchitdas/Cadence",
+      "status": 200,
+      "title": "GitHub - ianchitdas/Cadence: Cadence is a local Windows year planner. January through December share one continuous, 31-column wall grid that fits the window without scrolling.",
+      "description": "Cadence is a local Windows year planner. January through December share one continuous, 31-column wall grid that fits the window without scrolling. - ianchitdas/Cadence",
+      "og_image": "https://opengraph.githubassets.com/e0262a871c4b2b3260b0cd9971f14df6c836620c9429fdabdd751d316e5739f6/ianchitdas/Cadence",
+      "favicon": "https://github.com/fluidicon.png",
+      "text_excerpt": "Skip to content Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up ianchitdas Cadence Repository navigation Code Issues 1 (1) Pull requests 2 (2) Actions Projects Security and quality Insights Cadence Public Notifications Fork6 (6) Star91 (91) main 1 Branch 1 Tag Code Latest commit ianchitdas make the images more vivid 4077191 · History 4 Commits Folders and files Name Last commit message Last commit date .vscode first commit docs/screenshots make the images more vivid src-tauri added license src first commit tests first commit .gitignore first commit LICENSE added license README.md make the images more vivid icon.png first commit index.html first commit package-lock.json first commit package.json added license postcss.config.cjs first commit tailwind.config.cjs first commit tsconfig.json first commit vite.config.ts first commit Repository files navigation README MIT license Cadence Cadence is a local Windows year planner. January through December share one continuous, 31-column wall grid that fits the window without scrolling. The database starts empty. The desktop app uses the system WebView2 runtime, bundled Inter, and SQLite; it does not call any external service or require an account. Screenshots Year Wall Settings & Categories Planning Create & edit events: Click any valid day, type a title, and press Enter. Drag across cells (including across month boundaries) to create a date range. Move & resize: Drag an event band from its middle to move it, or drag either end handle to resize it. Click a band to edit or delete it. Multi-year ranges are supported via the date fields. Crowded days: Click a +count badge on a day to view and edit all events on that date. Categories: Add, rename, recolor, or delete categories in Settings or directly inside the New/Edit event dialog. Deleting a category keeps its events and reassigns them to the first remaining category (at least one category is always kept). Individual event colors overri"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 3.16,
+      "category": "Productivity",
+      "category_confidence": 0.96
+    },
+    "screenshot": "shots/2027/01-02/github-com-ianchitdas-cadence.jpg"
+  },
+  {
+    "canonical_url": "https://juliptic.github.io/posts/2026/12/welp/",
+    "url": "https://juliptic.github.io/posts/2026/12/welp/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51144680",
+        "title": "Welp, my thesis problem is probably solved now",
+        "discussion_url": "https://news.ycombinator.com/item?id=51144680",
+        "score": 241,
+        "comments": 201,
+        "created_at": "2027-01-01T09:35:36Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://juliptic.github.io/posts/2026/12/welp/",
+      "status": 200,
+      "title": "welp",
+      "description": "My thesis problem is probably solved now.",
+      "og_image": "",
+      "favicon": "https://juliptic.github.io/images/apple-touch-icon-180x180.png",
+      "text_excerpt": "Julie Shields Blog Posts Math Posts welp 4 minute read Published: December 31, 2026 My thesis problem is probably solved now. (Please forgive this writing not being particularly interesting. I hope it at least is a measured summary of where the field is devoid of hyperbole and speculation. I have sligtly funnier thoughts if you ask me online or in person) To be honest for the last few months I knew this was coming. One can cope but you cannot deny the change you see in front of your eyes. Now I sit asking myself again what I will do. When OpenAI published hundreds of results in October I scanned through most of the number theory papers, looking to see if they were doing anything related to my work. Even though I found nothing I expected the end to come eventually and with the results posted today I am quite confident that the work I would’ve spent years on is just a simple corrolary of the machine. Technically there is still hope that the results I want to show aren’t implied by anything these labs have spit out yet but I think it would be naive to cling on to that hope. Basically every question that a grad student would spend years working on is probably solvable by AI in a day. I don’t know if its wrong but knowing that the work of most mathematicians have been completely generalized beyond what any person could’ve done gives me a strange comfort. The questions I sit with are facing every other grad student, post doc and early professor. I hope I can continue to pursue an academic career in math but I don’t know what the future holds. Will the NSF still give grants to mathematicians. Will deparments care in hiring if your results were proved by AI beforehand. Hell, will we still be working in five years. Aside: I’m somewhat doubtful that the age of miracles in medicine and technology is upon us. The results in biology don’t seem to promising and I am doubtful of the gains in efficiency from using AI in most jobs. Despite those facts AI has done more math than I, o"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.92,
+      "category": "Blog",
+      "category_confidence": 0.97
+    }
+  },
+  {
+    "canonical_url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+    "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51142878",
+        "title": "The Joy of Kintsugi",
+        "discussion_url": "https://news.ycombinator.com/item?id=51142878",
+        "score": 119,
+        "comments": 32,
+        "created_at": "2027-01-01T04:28:53Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "status": 200,
+      "title": "The Joy of Kintsugi",
+      "description": "I usually find that broken things have a sad energy. I notice them as I pass, and am reminded of the accident the broke them, or the lack of resources to replace them, or the lack of bothering to dispose of them.\n\n\nBut there is another option: the repair that",
+      "og_image": "https://www.autodidacts.io/content/images/2026/11/kintsugi.jpg",
+      "favicon": "https://www.autodidacts.io/content/images/size/w256h256/2022/10/autodidacts-logo-small.png",
+      "text_excerpt": "The Autodidacts EXPLORING THE UNIVERSE FROM THE INSIDE OUT NEURO TECH ESSAYS ABOUT CONTACT The Joy of Kintsugi Posted by Curiositry on November 28th, 2026 Tagged 100DaysToOffload, Right to Repair, Self Reliance Iusually find that broken things have a sad energy. I notice them as I pass, and am reminded of the accident the broke them, or the lack of resources to replace them, or the lack of bothering to dispose of them. But there is another option: the repair that makes them better. This is Kintsugi, except rather than beauty-in-brokenness, it’s the beauty of re-enforcement and resilience. (I could go on about how muscles get torn in order to grow stronger, and all that inspiring stuff. But I won’t.) Instead, I’ll tell you about things I fixed and the joy it brought me. My main laptop for ~7 years was a dated-but-high-end Thinkpad that I bought on eBay. I got it for a pittance, $250 for a bundle of two, because it had been dropped from a considerable height, and the corner was smashed. So I bought the laptop, a spare set of hinges, and a tube of J-B Weld. My brother, who was getting the second one, helped me install the new hinge, drill into the chassis and add a screw for reinforcement, and lather the area in J-B Weld. The repair held for hundreds or thousands of lid openings, as long as I had the laptop. And every time I saw it, I didn’t think, poor me using a broken laptop. I thought, man, that tiny repair saved hundreds of dollars, and I get to use a laptop with hinges that are stronger than they were when they left the factory! Yesterday, the Super (aka Windows) key on my new laptop failed. Since that key isn’t used that much, it’s what I chose as the basis for most of my custom shortcuts, so I pound away on that thing all day. Instead of bemoaning the early demise of my keyboard, brought on by the damp and hard-wearing life of a digital nomad, or the declining build quality of modern laptops, I remapped Caps Lock to Super. Now I don’t need to replace my keyboar"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.15,
+      "category": "Blog",
+      "category_confidence": 0.97
+    }
+  },
+  {
+    "canonical_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51141937",
+        "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+        "discussion_url": "https://news.ycombinator.com/item?id=51141937",
+        "score": 105,
+        "comments": 5,
+        "created_at": "2027-01-01T02:25:31Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "status": 200,
+      "title": "Chat titles and location data erroneously shared with our fraud prevention provider | Claude Help Center",
+      "description": "",
+      "og_image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+      "favicon": "https://support.claude.com/assets/favicon",
+      "text_excerpt": "Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude Pro, Max, and Ultra plans Team and Enterprise plans Identity management (SSO, JIT, SCIM) Claude Cowork Claude Code Claude Desktop Claude Mobile apps Claude API and Console Connectors Claude in Chrome Claude for Education Privacy and legal Where can I learn more about Anthropic's Privacy practices? Business Associate Agreements (BAA) for Commercial Customers What Certifications has Anthropic obtained? What is Anthropic’s policy for handling governmental requests for user information? Why am I receiving an 'Output blocked by content filtering policy' error? I think a user is infringing my copyright. How do I report it? How do I view and sign your Data Processing Addendum (DPA)? Why am I receiving an 'Output blocked by content filtering policy' error? Updates to our Acceptable Use Policy (now “Usage Policy”), Consumer Terms of Service, and Privacy Policy Consumer Terms of Service Updates Terms of Service Updates Official Anthropic marketing email addresses Report, block, and remove content from Claude Does Anthropic crawl data from the web, and how can site owners block the crawler? Point of Contact for Authorities and Regulators Claude 4 Invite Sweepstakes Official Rules Designated point of contact for users in the EU Can I use my Outputs to train an AI model? Report a concern: Australian DIS Standard compliance Unauthorized Anthropic stock sales and investment scams Covered Models Covered Models under a Business Associate Agreement (BAA) Using Claude for Legal Work: Privilege, Confidentiality, and How to Think About Configuration Claude for Teachers: your data and our terms How Claude marks AI-generated content How do Anthropic-hosted browsers identify themselves when they browse the web on a user's behalf? Removing a fraud prevention test from Claude Chat titles and location data erron"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.6,
+      "category": "News",
+      "category_confidence": 0.6
+    }
+  },
+  {
+    "canonical_url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+    "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51139488",
+        "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+        "discussion_url": "https://news.ycombinator.com/item?id=51139488",
+        "score": 102,
+        "comments": 24,
+        "created_at": "2026-12-31T22:13:04Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+      "status": 200,
+      "title": "Satoshi’s miner, the PS3, and a 17-year-old memory leak",
+      "description": "Why I went back to the Patoshi pattern On 2 December the NSA told operators of national security systems to move to post-quantum cryptography right away, and to flag every elliptic curve other than…",
+      "og_image": "https://bitslog.com/wp-content/uploads/2026/12/image-c9742c4c.png",
+      "favicon": "https://s0.wp.com/i/favicon.ico?m=1713425267i",
+      "text_excerpt": "Words on Bitcoin Design, Privacy, Security and Crypto, by Sergio Demian Lerner Bitslog Home About Blog Index Contributions to Bitcoin and the cryptocurrency field HC Family of Block Cipher modes « Merged mining (Part I) Satoshi’s miner, the PS3, and a 17-year-old memory leak Why I went back to the Patoshi pattern On 2 December the NSA told operators of national security systems to move to post-quantum cryptography right away, and to flag every elliptic curve other than P-384 and P-521 (CSO Online). The NSA didn’t say any curve was broken. Many cryptographers still read it as a sign that 256-bit curves are weaker than we thought, and Bitcoin’s secp256k1 is a 256-bit curve. That makes an old question urgent: what should the Bitcoin community do with Satoshi’s coins if he doesn’t move them before a catastrophic break? The debate about vulnerable coins centres on Satoshi because most of the dormant ones are his. About 1.7 million BTC sit in old pay-to-public-key (P2PK) outputs, and roughly 1.1 million of those are attributed to Satoshi (PostQuantum). So lately I’ve been getting lots of questions about the Patoshi pattern, the trace left by the blocks Satoshi mined (bitslog, 2019). I no longer had some of the datasets I used between 2013 and 2020, so I rebuilt them, this time with AI speeding things up. Unlike many journalists, I’m not trying to unmask Satoshi. In fact, the only time I found a lead towards his identity, I dropped it. Like Jameson Lopp, organofcorti, TechMix and others, what draws me in is chain archaeology. It’s a logic game, a bit like a detective story: scattered clues and careful reasoning let you rebuild a strange, distant event in surprising detail. Two puzzles from 2013 Two questions have been open since 2013. Why did Satoshi run five threads and not, say, a power of two? And why did he restart his miner every few days, sending the extraNonce counter back to zero? My answer to the first used to be simple: five threads were enough to keep the expect"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.78,
+      "category": "Blog",
+      "category_confidence": 0.91
+    }
+  },
+  {
+    "canonical_url": "https://bigwide.net/",
+    "url": "https://bigwide.net/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51135410",
+        "title": "Show HN: Big Wide – A social network built on RSS",
+        "discussion_url": "https://news.ycombinator.com/item?id=51135410",
+        "score": 138,
+        "comments": 41,
+        "created_at": "2026-12-31T16:57:51Z"
+      },
+      {
+        "name": "pinboard",
+        "title": "Big Wide · Give RSS a reply button"
+      }
+    ],
+    "page": {
+      "final_url": "https://bigwide.net/",
+      "status": 200,
+      "title": "Big Wide · Give RSS a reply button",
+      "description": "Big Wide is a vision for a decentralized social network built on existing RSS and JSON feeds. No gatekeepers. You own your data and decide what you see. Simple, open protocols let you switch apps and hosts.",
+      "og_image": "https://bigwide.net/images/big-wide.png",
+      "favicon": "https://bigwide.net/images/logo.svg",
+      "text_excerpt": "Big Wide Intro For publishers Developers Software For readers Help Try it now GitHub ↗ Give RSS a reply button. Big Wide is a vision for a decentralized social network built on RSS, where running your own server is simple. No platform in the middle. Big Wide extends RSS with replies, likes, profiles, discussions, and photo and video feeds, right in your feed reader. You can try it today. Help us build a future with social media that is not controlled by Big Tech. Try it now See how it works → For publishers For developers How you can help Where Big Wide stands Works today Downread, the first reader with Big Wide support: follow sites, post, reply, react and get notified; supports cards and actions. Free hosted handles, or your own domain with PUPS Comments, reactions and discussion groups with rssmention A WordPress plugin, available for testing: profile, cards, comments and reactions Complete draft specifications, with guides for developers Still missing More feed readers and podcast apps that support it Plugins for Ghost, Hugo and other CMSs Many more sites to follow and talk to Hosting providers that set it up for you Why we need Big Wide In 2012, Anil Dash wrote about the web we lost, a web where you owned your identity and could take your content with you. Since then, the big platforms have only tightened their grip. Twitter ended free access to its API in 2023, which broke thousands of apps and tools overnight. Facebook started charging for some links. And Reddit, one of the last big platforms that still offered RSS feeds, switched them off this November. Big Wide gives that control back to the people who publish. Your posts and your community stay on your own site, and anyone can read them. Why not Bluesky or Mastodon? Bluesky and Mastodon are good alternatives to X, but they're networks built around apps and accounts. Big Wide builds on the web we already have: millions of sites that already publish feeds. Why not build on the Fediverse or Bluesky? How to ge"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.95,
+      "category": "Social Networking",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://vivianvoss.net/blog/freebsd-2038",
+    "url": "https://vivianvoss.net/blog/freebsd-2038",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "hn",
+        "id": "51132961",
+        "title": "FreeBSD Is Ready for 2038",
+        "discussion_url": "https://news.ycombinator.com/item?id=51132961",
+        "score": 111,
+        "comments": 69,
+        "created_at": "2026-12-31T14:10:22Z"
+      }
+    ],
+    "page": {
+      "final_url": "https://vivianvoss.net/blog/freebsd-2038",
+      "status": 200,
+      "title": "FreeBSD Is Ready for 2038 — Vivian Voss",
+      "description": "IT Philosophy. How long the 2038 fix takes depends on how many owners stand between the kernel and the program. FreeBSD has one, and it needed one commit in 2017. Debian renamed about 495 libraries and finished in August 2025.",
+      "og_image": "https://vivianvoss.net/assets/images/vivianvossnet-logo-short.png",
+      "favicon": "https://vivianvoss.net/assets/images/favicon.svg",
+      "text_excerpt": "Skip to content Vivian Voss Home About Projects Print Blog RSS Dictionary Contact Game 31 December 2026 ■ Read on LinkedIn FreeBSD Is Ready for 2038 Tonight the world counts down ten seconds. A great many machines are counting down rather more: eleven years, and a few weeks, to the moment their clock runs out of digits. How long a fix takes depends less on the size of the bug than on how many owners stand between the kernel and the program. FreeBSD has one, and it was done years ago. IT Philosophy. it philosophy freebsd y2038 time_t Somewhere tonight a crowd will shout ten, nine, eight, and a router in the cupboard under the stairs will take no notice whatsoever. It keeps its own count. Since 1 January 1970 it has added one to a number every second, and on a great many small devices that number lives in 32 bits with a sign in front. The largest value it can hold is 2,147,483,647. The router reaches it on 19 January 2038, at 03:14:07 UTC, and one second later the counter wraps round and reports, with perfect confidence, that it is Friday 13 December 1901. Nobody will be shouting at 03:14. That is rather the trouble with this particular date: it arrives at an hour when the only witnesses are log files. The 2038 clock in four numbers 2,147,483,647 largest signed 32-bit time_t seconds since 1 January 1970 03:14:07 UTC 19 January 2038, the last second one second later: 13 December 1901 8 bytes time_t, FreeBSD 15.1 amd64, native own probe, 31 December 2026 4 bytes same probe as a 32-bit i386 program the compatibility interface for old programs What the counter knows The number is called time_t, and it is less a value than an agreement. The kernel writes it, the C library hands it on, and every program, file format and database column that stores a timestamp has to agree on how wide it is. Widen it to 64 bits and the clock runs for another 292 billion years, which should see out most support contracts. The arithmetic was settled long ago. What remains is everything downstr"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.7,
+      "category": "Software Engineering",
+      "category_confidence": 0.59
+    }
+  },
+  {
+    "canonical_url": "https://randsinrepose.com/archives/badge-commandments/",
+    "url": "https://randsinrepose.com/archives/badge-commandments/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "10 Badge Commandments – Rands in Repose"
+      }
+    ],
+    "page": {
+      "final_url": "https://randsinrepose.com/archives/badge-commandments/",
+      "status": 200,
+      "title": "10 Badge Commandments",
+      "description": "Badges are meant to give you at-a-glance insight into where you should focus your time. If you don't pay attention to those little red badges, this rant will…",
+      "og_image": "https://randsinrepose.com/wp-content/uploads/2026/12/badge-commandments.png",
+      "favicon": "https://randsinrepose.com/nitropack_static/pYcrXSmzMTYaBCajyDlByLkiWOiRWpVF/assets/images/optimized/rev-36b4e9b/randsinrepose.com/wp-content/uploads/2025/08/cropped-rands-favicon-1-32x32.png",
+      "text_excerpt": "Skip to content archives ask about books slack guides podcast speaking tech life where you should focus your time 10 Badge Commandments Badges are meant to give you at-a-glance insight into where you should focus your time. If you don’t pay attention to those little red badges, this rant will make little sense to you. Thou shalt not badge an icon for anything except an action I need to take. Ads are not badge-worthy — ever. Thou shalt make it clear what a badge counts. Blended badge counts must be trivial to introspect. Thou shalt badge with a number that is reflected precisely. Simple inspection inside the application will reflect this number. Thou shalt give the means to address said badges with a single click in the application. Thou shalt support a consistent badge count across many devices. Thou shalt fix phantom badges expediently. Thou shalt never badge within a badge. Whereas badges with large numbers are silly, thou shalt make it trivial to mark said badges complete. Thou shalt not shame the user with huge badge numbers. Thou shalt make it trivial for badges to be completely hidden from the user even though this means they are lost to us. # december 10, 2026 mac iphone notifications 1 comment · leave a reply BOOKS The leadership trilogy is complete. Practice becoming a better leader. Daily. Chaos is an Opportunity. Tales of leadership from the Silicon Valley. MERCH Rands Schwag: Leadership leading with the letter R. They don't want a solution; they want to be heard. the leadership newsletter Email address Subscribe new from rands A Day in the Life of a Senior Leader order it → © 2002-2027 · Rands in Repose Crafted by Alex King"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.2,
+      "category": "Blog",
+      "category_confidence": 0.85
+    }
+  },
+  {
+    "canonical_url": "https://archiveofourown.org/works/98898516",
+    "url": "https://archiveofourown.org/works/98898516",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Just Give Me a Reason - Kach_wow - Heated Rivalry (TV), Game Changers | Heated Rivalry - All Media Types [Archive of Our Own]"
+      }
+    ],
+    "page": {
+      "final_url": "https://archiveofourown.org/works/98898516",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://archiveofourown.org/favicon.ico",
+      "text_excerpt": "Archive of Our Own Shields are up! We apologize for the interruption, please prove that you are not a robot: Ray ID: a738fbd80c03f9d6 // Your IP: Show IP"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.2,
+      "category": "Entertainment",
+      "category_confidence": 0.67
+    }
+  },
+  {
+    "canonical_url": "https://www.youtube.com/watch?v=kb2Z0mZryNI",
+    "url": "https://www.youtube.com/watch?v=kb2Z0mZryNI",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "How to Actually Use Local AI - Full Guide for Beginners"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.youtube.com/watch?v=kb2Z0mZryNI",
+      "status": 200,
+      "title": "How to Actually Use Local AI - Full Guide for Beginners - YouTube",
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "og_image": "",
+      "favicon": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon.ico",
+      "text_excerpt": "Skip navigation Sign in Sign in to confirm you’re not a bot This helps protect our community Sign in Learn more How to Actually Use Local AI - Full Guide for Beginners Tech With Tim 2.14M subscribers Join Subscribe 1.7K 129K views 7d ago #LMStudio #LocalAI #Udacity Check out Udacity's programs, including Agentic AI, AI Programming with Python and Intro to Programming: https://udacityus.onepath.io/3kn9vd … more 23:10 Before You Spend Thousands on Local AI, Watch This Manolo Remiddi 1M 1mo ago 2:02:36 How to Actually Code with AI (ft. Matt Pocock) NetworkChuck and Matt Pocock 1.1M 1mo ago 35:11 Qwen 4, but 100% uncensored... it's insane David Ondrej 904K 3w ago 3:33:09 Claude AI Crash Course | From Beginner to Building AI Tools (with Projects) Mayank Aggarwal 257K 9mo ago 24:27 Local AI Explained: How to Run AI Models on Your Computer Tech With Tim 1.5M 4mo ago 30:50 My F-You To Sam Altman Linus Tech Tips 8.5M 1mo ago 37:25 Building AI Agents in Pure Python - Beginner Course Tech With Tim 298K 4mo ago 3:35:31 Databricks Tutorial | Databricks Free Edition Tutorial with End-to-End Data + AI Project codebasics 805K 1y ago 24:57 Local AI Explained: The Full Beginner Course (Master In 25 Minutes) Bart Explains Local AI and Bart Slodyczka 571K 1mo ago"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.3,
+      "category": "Education",
+      "category_confidence": 0.48
+    }
+  },
+  {
+    "canonical_url": "https://www.youtube.com/watch?v=C8V-cF25djg",
+    "url": "https://www.youtube.com/watch?v=C8V-cF25djg",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Anthropic Just Killed Chain of Thought - YouTube"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.youtube.com/watch?v=C8V-cF25djg",
+      "status": 200,
+      "title": "Anthropic May Have Just Killed Reasoning LLMs - YouTube",
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "og_image": "",
+      "favicon": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon.ico",
+      "text_excerpt": "Skip navigation Sign in Sign in to confirm you’re not a bot This helps protect our community Sign in Learn more Anthropic May Have Just Killed Reasoning LLMs Pourya Kordi 27.1K subscribers Join Subscribe 1K 74K views 1d ago 24K hype points Try Brilliant's tutor for free: https://brilliant.org/PouryaKordi/ You’ll also get 20% off an annual Premium subscription. … more 21:54 New They pulled it off… Matthew Berman 139K 9h ago 24:48 New AI Bubble: ‘Next year will be a bloodbath’ | Ed Zitron The Tech Report 359K 16h ago 12:55 New Anthropic Situation got worse The PrimeTime 412K 11h ago 23:04 New Grok 5 Is INSANE! Greatest AI Model Ever?! Beats Opus 5.5 & GPT! (Fully Tested) WorldofAI 15K 2h ago 24:39 New AI Just Exposed a Nobel Prize Winner Mr. Gulfstream 133K 3d ago 1:15:14 New Levent Alpöge Is Freaking Everyone Out Curt Jaimungal 438K 4d ago"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.72,
+      "category": "Technology",
+      "category_confidence": 0.49
+    }
+  },
+  {
+    "canonical_url": "https://edconway.substack.com/p/what-i-learnt-from-a-year-of-building",
+    "url": "https://edconway.substack.com/p/what-i-learnt-from-a-year-of-building",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "What I learnt from a year of building apps: I don't want to build apps"
+      }
+    ],
+    "page": {
+      "final_url": "https://edconway.substack.com/p/what-i-learnt-from-a-year-of-building",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://edconway.substack.com/favicon.ico",
+      "text_excerpt": "edconway.substack.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a738fbe318ca7d68 Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.33,
+      "category": "Blog",
+      "category_confidence": 0.73
+    }
+  },
+  {
+    "canonical_url": "https://x.com/samwho/status/2138314134546440269",
+    "url": "https://x.com/samwho/status/2138314134546440269",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "samwho: Tips for Better Interactive/Visual Blog Posts"
+      }
+    ],
+    "page": {
+      "final_url": "https://x.com/samwho/status/2138314134546440269",
+      "status": 403,
+      "title": "",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://x.com/favicon.ico",
+      "text_excerpt": ""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.8,
+      "category": "Blog",
+      "category_confidence": 0.49
+    }
+  },
+  {
+    "canonical_url": "https://james.cridland.net/blog/2026/robots-ai-scrapers-in-2026/",
+    "url": "https://james.cridland.net/blog/2026/robots-ai-scrapers-in-2026/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The state of robots, AI tools and web scrapers in 2026 | James Cridland - radio futurologist"
+      }
+    ],
+    "page": {
+      "final_url": "https://james.cridland.net/blog/2026/robots-ai-scrapers-in-2026/",
+      "status": 200,
+      "title": "The state of robots, AI tools and web scrapers in 2026",
+      "description": "It's becoming quite hard to run a website",
+      "og_image": "https://james.cridland.net/images/rubbish_4810226264_o_hu_ecd077962e55db04.jpg",
+      "favicon": "https://james.cridland.net/favicon.ico",
+      "text_excerpt": "Radioland Blog Speaking Biography Contact me Privacy James Cridland Speaking Biography Blog Contact me BLOG The state of robots, AI tools and web scrapers in 2026 December 30, 2026 · 4 minutes to read It’s becoming quite hard to run a website. Shifting to Cloudflare for all my hosting has meant that I’m able to spend longer that’s healthy looking at exactly what is pulling files from my webservers, thanks to the excellent analytics Cloudflare offers. It’s not a pretty sight. Well-behaved scrapers and bots are fine. I welcome those. If you’re doing something with my data that’ll eventually get me more visibility then great - have at it. But, increasingly, I’m not seeing that. Instead, I’m seeing… Repeating the same file request over and over again Here, for example, is a set of “Baiduspider” scrapers behind the Chinese 202.46.61.x range, part of Baidu. These are all 404 redirects - for the same image file - being requested more than four times every second, again and again. As you can see, virtually none of these have come from my server, since Cloudflare has cached the redirect. It’s also correctly blocked about a third of these. (I’ve since put a rule in place to automatically 401 redirect these requests anyway, without it hitting my server). I’m cool with this spider pulling the file. Once. But there’s, surely, no point to pulling the same file more than 169,000 times in less than a day. Requesting files even though you’ve been told not to This is Google-Podcast, from Google’s IP range. It’s not a very well-known bot from Google, and doesn’t exist on their official list of bots. But it is one; and it’s very much alive. It grabs anything that looks like an RSS feed, including an RSS proxy that I run to help browsers display latest episode titles. This proxy is explicitly blocked in my robots.txt, and has an opaque address. The response had a header of “X-Robots-Tag: none” as well. Google has all the signals that it shouldn’t be looking at it in the first place. The"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.4,
+      "category": "Blog",
+      "category_confidence": 0.8
+    }
+  },
+  {
+    "canonical_url": "https://livelaugh.blog/posts/done-counting-sheep/",
+    "url": "https://livelaugh.blog/posts/done-counting-sheep/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "live laugh blog | i'm done counting sheep"
+      }
+    ],
+    "page": {
+      "final_url": "https://livelaugh.blog/posts/done-counting-sheep/",
+      "status": 200,
+      "title": "i'm done counting sheep",
+      "description": "hi, i'm jenn schiffer and this is my lifestyle blog",
+      "og_image": "https://livelaugh.blog/static/_images/social.png",
+      "favicon": "https://livelaugh.blog/static/_images/favicon.jpg",
+      "text_excerpt": "jenn schiffer's live laugh blog about archive reading list support me subscribe 🔍 🌞 i'm done counting sheep close your eyes and imagine this: you work on a product that lets people - including yourself- run arbitrary code on the internet. then you stop working on it, it shuts down, and you need to move your code to another product that lets people - including yourself - run arbitrary code on the internet. it shuts down, etc etc. it's both a tale as old as time cloud, and a cycle that i'm not longer going to be the hamster in the wheel about for a bot that counts sheep. tl;dr: on january 10th when val.town shuts down, my bluesky bot @countingsheep will have counted its last sheep. rip to both services. i want to make it clear that this post isn't simply about announcing that some bot that hardly anyone pays attention to is shutting down. all the bot does is increment every 15 minutes! this post is a eulogy to a zirpish time before consumer ai products when the rewards for allowing people to run arbitrary code on the internet far outweighed the risks and costs. it would be unfair of me to lay all the blame on ai for this moment because as far as hosting user generated content goes, it's always been a battlefield out there - even for the creative fun spaces - and, at least as i write this, behind every ai at some point is a human. i've handled nation-state sponsored attacks against military federal unions, reports of child exploitation (\"fortunately\" very rare), scoldings from media companies who act like the illegal streaming of their services on your platform shares priority with reports of child exploitation, and then there's the attacks against our own platform for often no known reason. i have had to interact with entities across the board to handle these attacks - from trust and safety workers at companies like roblox and discord to the fbi. this was the loneliest part of the work. engineers would graciously offer help to me, then after a few weeks ask their mana"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.71,
+      "category": "Blog",
+      "category_confidence": 0.93
+    }
+  },
+  {
+    "canonical_url": "https://mjtsai.com/blog/2026/12/30/1password-autofill-leaked-info/",
+    "url": "https://mjtsai.com/blog/2026/12/30/1password-autofill-leaked-info/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Michael Tsai - Blog - 1Password AutoFill Leaked Info"
+      }
+    ],
+    "page": {
+      "final_url": "https://mjtsai.com/blog/2026/12/30/1password-autofill-leaked-info/",
+      "status": 200,
+      "title": "Michael Tsai - Blog  -  1Password AutoFill Leaked Info",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://mjtsai.com/favicon.ico",
+      "text_excerpt": "Wednesday, December 30, 2026 1Password AutoFill Leaked Info Oren Yomtov (via Hacker News): We found that 1Password’s autofill menu leaked your name, your email addresses and the first and last four digits of every saved card to any web page you visited while your vault was unlocked. A page could do all of it in the background, with its field and the 1Password menu completely hidden. 1Password fixed leaking the card digits in version 8.12.48.25 and the names in version 8.12.50.20, but email addresses still leak on default settings. […] The inline menu is the drop-down the 1Password browser extension shows under a name, email or card field, offering to fill it. The extension draws it inside a closed shadow root, a part of the page that the page’s own JavaScript cannot look into, so the entries stay unreadable to the page. […] The page writes a guess and checks if the menu is still there. If the menu is gone, nothing you saved contains that guess, and the page drops it. If the menu is still there, something you saved does, and the page adds one more character and tries again. Each try takes a single frame of rendering. […] It’s a simple brute force, but it’s fast. I keep saying that I don’t like browser extensions being used for password managers. Apple now offers Credential Provider Extensions, but from what I gather the feature set and compatibility with third-party browsers are limited. Previously: 1Password Breach 1Password Browser Extension Code Injection Password Manager Browser Extension Clickjacking 1Password iOS iOS 27 iOS App JavaScript Mac Mac App macOS 27 Golden Gate Passwords Privacy Safari Extensions Web 16 Comments RSS · Twitter · Mastodon Chuck Harper December 30, 2026 6:36 PM How many more times does AgileBits have to eff up before people abandon their crap product? gildarts December 30, 2026 8:25 PM Well, Chuck, seeing as you think their product is “crap” I eagerly await your far superior offering. I’m not super happy with 1Password, but I’ve yet to f"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.21,
+      "category": "Blog",
+      "category_confidence": 0.66
+    }
+  },
+  {
+    "canonical_url": "https://www.cbc.ca/news/science/battery-integrated-fast-ev-chargers-9.7466020",
+    "url": "https://www.cbc.ca/news/science/battery-integrated-fast-ev-chargers-9.7466020",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "How to put EV fast chargers almost anywhere? Add a battery | CBC Climate Change News"
+      }
+    ],
+    "error": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.cbc.ca/news/science/battery-integrated-fast-ev-chargers-9.7466020"
+  },
+  {
+    "canonical_url": "https://www.library.upenn.edu/news/basira",
+    "url": "https://www.library.upenn.edu/news/basira",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Search Thousands of Works of Art With BASIRA: Books as Symbols in Renaissance Art | Penn Libraries"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.library.upenn.edu/news/basira",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.library.upenn.edu/favicon.ico",
+      "text_excerpt": "www.library.upenn.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a738fbfdc967c9bb Performance and Security by Cloudflare Privacy"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.29,
+      "category": "Research",
+      "category_confidence": 0.34
+    }
+  },
+  {
+    "canonical_url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement | The Verge"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "status": 200,
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "description": "Snap will let teens turn off a personalized feed.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "favicon": "https://www.theverge.com/static-assets/icons/favicon.ico",
+      "text_excerpt": "SKIP TO MAIN CONTENT The homepage SUBSCRIBE SIGN IN Tech Reviews Science Entertainment AI Policy Snapchat will add a 90-minute time limit for teens as part of child safety settlement 28 TECH NEWS POLICY Snapchat will add a 90-minute time limit for teens as part of child safety settlement Snapchat’s up-to-$500 million settlement also adds nighttime restrictions, algorithmic feed controls, and age verification for teens. by Emma Roth Dec 30, 2026, 3:23 PM UTC 28 28 Comments (All New) Image: Alex Castro / The Verge Part Of Social media on trial: tech giants face lawsuits over addiction, safety, and mental health SEE ALL UPDATES Emma Roth is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO. Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are participating in the nationwide lawsuit, but notes that it could reach $500 million if more states join the agreement. The lawsuit accuses Snapchat and other social media platforms, including Meta’s Facebook and Instagram, Google’s YouTube, and TikTok, of making their platforms “addictive” to kids by design. Meta agreed to settle the claims in August and committed to implementing new safeguards for teens, such as adding a cumulative, two-hour daily time limit across Instagram and Facebook, a non-personalized feed option, and age assurance. Though Meta agreed to pay a total of $17.1 billion to participating states, it says $5.3 billion of this amount will be paid out only if TikTok and YouTube pay the same amount and implement daily time limits and other safeguards, which hasn’t happened yet. In a statement on X, Meta says it’s “encouraged to see Snap join us in sett"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.45,
+      "category": "News",
+      "category_confidence": 0.86
+    }
+  },
+  {
+    "canonical_url": "https://data.pewdiepie.com/",
+    "url": "https://data.pewdiepie.com/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Ajax"
+      }
+    ],
+    "page": {
+      "final_url": "https://data.pewdiepie.com/",
+      "status": 200,
+      "title": "Ajax",
+      "description": "Ajax is a small model but a strong agent, made for Odysseus.",
+      "og_image": "",
+      "favicon": "https://data.pewdiepie.com/favicon.ico",
+      "text_excerpt": "Odysseus ↗ A small model but a strong agent Ajax is a fine-tuned Qwen 3.5 9B. It is better at searching the web, reading pages and files, and calling tools through the Odysseus harness, and it runs entirely on your own hardware. 9B parameters, small enough to serve from a single GPU 26.2 → 54.7% GAIA score, from the untuned base in the stock OpenClaw harness to Ajax: +13.5 points from the Odysseus harness (26.2 → 39.7%), then +15.0 from training (39.7 → 54.7%) 4-bit A smaller version with little loss: 52.2% on GAIA, against 54.7% at full size (−2.5 ±4.3, within the margin of error). BrowseComp 35.3%, WideSearch 49.3 Where the gain came from 0 20 40 60 26.2 +13.5 +15.0 +28.5 harness + training 54.7% GAIA accuracy 8.0 +5.0 +18.0 +23.0 harness + training 31.0% BrowseComp accuracy 32.3 +12.0 +7.0 +19.0 harness + training 51.3 WideSearch item F1 Base model (ablated Qwen 3.5 9B, no training) in OpenClaw Odysseus harness Training (weights) How it was made How to download"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.96,
+      "category": "Developer Tools",
+      "category_confidence": 0.61
+    }
+  },
+  {
+    "canonical_url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+    "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "The Verge: Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "status": 200,
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "description": "New year, new entries to the public domain.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0%2C16.70357013263%2C100%2C66.592859734739&w=1200",
+      "favicon": "https://www.theverge.com/static-assets/icons/favicon.ico",
+      "text_excerpt": "SKIP TO MAIN CONTENT The homepage SUBSCRIBE SIGN IN Tech Reviews Science Entertainment AI Policy Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain 3 POLICY ENTERTAINMENT LAW Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain Public Domain Day 2027 adds the film depiction of Dr. Jekyll and Mr. Hyde, too. by Emma Roth Jan 1, 2027, 2:00 PM UTC 3 3 Comments (All New) Bela Lugosi as the titular vampire in the 1931 film Dracula. Image: Getty Images Emma Roth is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO. The new year marks a new beginning — not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is a big year for monsters, with the depictions of Dracula, Frankenstein, and Dr. Jekyll and Mr. Hyde on the big screen entering the public domain. Duke Law School’s Center for the Study of the Public Domain and copyright attorney Aaron Moss have each shared lists of some of the most well-known works that are now free to use. Here are some of the most noteworthy additions to the public domain. City Lights, the silent film starring and directed by Charlie Chaplin The Public Enemy, the gangster film directed by William A. Wellman The lyrics and music of “Minnie the Moocher,” the jazz song written by Cab Calloway, Irving Mills, and Clarence Gaskill Virginia Woolf’s novel The Waves Pearl S. Buck’s novel The Good Earth William Faulkner’s novel Sanctuary Carolyn Keene’s Nancy Drew novel The Secret of Shadow Ranch Dorothy Parker’s poetry collection Death and Taxes The first edition of Irma S. Rombauer’s cookbook The Joy of Cooking Frida Kahlo’s portrait Frieda and Diego Rivera Louis Armstrong and His Hot Five’s “Heebie Jee"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.67,
+      "category": "News",
+      "category_confidence": 0.92
+    }
+  },
+  {
+    "canonical_url": "https://www.theatlantic.com/ideas/2027/01/iphone-storage-photos-deleting/689927/",
+    "url": "https://www.theatlantic.com/ideas/2027/01/iphone-storage-photos-deleting/689927/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Photographs Do Not Exist Anymore - The Atlantic"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theatlantic.com/ideas/2027/01/iphone-storage-photos-deleting/689927/",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://www.theatlantic.com/favicon.ico",
+      "text_excerpt": "Please hold a moment… We’re just confirming your site connection is secure. This helps protect our site and our users. Thanks for your patience. Cloudflare Ray ID: a738fc12087d0a90 Back to The Atlantic"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.3,
+      "category": "Magazines, Newspapers & Newsletter",
+      "category_confidence": 0.82
+    }
+  },
+  {
+    "canonical_url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur | AI (artificial intelligence) | The Guardian"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+      "status": 200,
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "description": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’",
+      "og_image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=56d6c8511b10661b9fcf6ef547799e40",
+      "favicon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg",
+      "text_excerpt": "Skip to main content Skip to navigation Support the Guardian Fund the free press Support us Print subscriptions Newsletters Sign in US The Guardian - Back to home The Guardian News Opinion Sport Culture Lifestyle Show more UK US politics World Climate crisis Middle East Ukraine Football Newsletters Business Environment UK politics Science Tech Global development Obituaries View image in fullscreen Alexandr Wang speaks during the Meta Connect conference on 23 September 2026 in Menlo Park, California. Photograph: Jeff Chiu/AP AI (artificial intelligence) Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Dara Kerr Wed 30 Dec 2026 14.53 EST Share Prefer the Guardian on Google Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society. The 29-year-old, who was speaking at a private event last summer, called humans “stupid” and “retards”. “I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me,” Wang posted on X. “I also understand people might see these statements as confirming all of their worst opinions of me and AI.” The New York Times obtained a recording of Wang’s remarks, in which he spoke for 45 minutes to a room of startup founders saying that AI could become a “siphon” that “slowly hollowed out the entirety of human society”. Wang said humans will have to work to make themselves relevant in a world dominated by AI and that a handful of AI companies would soon control the world economy. Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026 Read more Wang listed possibilities in which AI could assist humans in their own demise: “There are a lot of ways that humanity could just totally fuck ourselves along the way: bio-risk, societal collapse, macro war wi"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.42,
+      "category": "News",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://braydenpetersen.com/",
+    "url": "https://braydenpetersen.com/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Brayden Petersen"
+      }
+    ],
+    "page": {
+      "final_url": "https://braydenpetersen.com/",
+      "status": 200,
+      "title": "Brayden Petersen",
+      "description": "Creative direction at Datacurve. Brand, product and things you can hold.",
+      "og_image": "https://braydenpetersen.com/og/home.jpg?v=fd63683a",
+      "favicon": "https://braydenpetersen.com/favicon.ico?favicon.95829164.ico",
+      "text_excerpt": "Brayden 嘉鿋 Petersen Info Archive Brayden Petersen Creative direction at Datacurve. I’m in my fourth year of Systems Design Engineering at Waterloo, where I co-founded Design Waterloo and I’m in the inaugural cohort of Figma Campus Leaders. Previously I was the first design engineering intern at Shopify and at ODF, where I branded its spin-off, Solo Founders. I also worked as a consultant at NorthGuide, did two terms at the Government of Ontario, and hosted Socratica. Twitter LinkedIn Email Datacurve Supply for DatacurveInternship 001 Dwell Live Save Dwell Product hotspots Duvet cover Pillow Add Flagship Themes for ShopifyInternship 002 Figma at Waterloo for Figma 003 Datacurve for DatacurveInternship 004 Design Waterloo for Design Waterloo 005 Andy for Silicon Valley School of Design 006 Solo for Solo FoundersInternship 007 Socratica for Socratica 008 Builder Sundays for ShopifyInternship 009 Lumen for my parents 010 ODF for ODFInternship 011 Waterloo Commons for Design Waterloo 012 hi@braydenpetersen.com Copy Work Info Archive Twitter LinkedIn Thanks for stopping by my corner of the internet. Made with my friends Claude and Codex. Built with Next.js, Three.js and Sanity, set in ABC Areal, and served by Cloudflare. 嘉鿋 2027"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.07,
+      "category": "Art & Design",
+      "category_confidence": 0.89
+    }
+  },
+  {
+    "canonical_url": "https://surfingcomplexity.blog/2026/12/27/honeycomb-incident-nov-25-2026/",
+    "url": "https://surfingcomplexity.blog/2026/12/27/honeycomb-incident-nov-25-2026/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Honeycomb Incident – Nov 25, 2026 – Surfing Complexity"
+      }
+    ],
+    "page": {
+      "final_url": "https://surfingcomplexity.blog/2026/12/27/honeycomb-incident-nov-25-2026/",
+      "status": 200,
+      "title": "Honeycomb Incident – Nov 25, 2026",
+      "description": "Today in “Lorin explains an incident”, we have a Honeycomb incident report about an outage they had back in November. Hoo boy, is this one ever a doozy. You know when an incident leads …",
+      "og_image": "https://surfingcomplexity.blog/wp-content/uploads/2026/12/image-24.png",
+      "favicon": "https://surfingcomplexity.blog/wp-content/uploads/2020/05/surfer_1f3c4.png?w=32",
+      "text_excerpt": "Skip to content Surfing Complexity Lorin Hochstein's ramblings about software, complex systems, and incidents. Honeycomb Incident – Nov 25, 2026 Lorin Hochstein incidents December 27, 2026 24 Minutes Today in “Lorin explains an incident”, we have a Honeycomb incident report about an outage they had back in November. Hoo boy, is this one ever a doozy. You know when an incident leads to the reporting of upstream issues in Kafka and Go, it’s going to be good. It took me a while to wrap my head around this one. For the impatient, these upstream issues reported by Honeycomb engineers in the wake of this incident are: [KAFKA-21676] Broker never responds to Produce request with null records, stalling the connection (regression in 3.8.0) – ASF Jira sync: RWMutex leaves a woken writer waiting ~60µs for a P while it holds the lock; throughput cliff at moderate write rates · Issue #83472 · golang/go runtime: with the live heap at the memory limit, every allocating P sweeps the whole heap and they contend on the unswept span set · Issue #83553 · golang/go And the resulting upstream fix proposals (many of which have already been merged): kgo: leave a batch that failed out of its produce request by twmb · Pull Request #1609 · twmb/franz-go sync: hand off the P to the writer woken by RUnlock (868181) · Gerrit Code Review runtime: take spans for sweep assists in batches (868625) · Gerrit Code Review runtime: register sweep assists as sweepers once per call (868624) · Gerrit Code Review runtime: track outstanding sweepers per P (868981) · Gerrit Code Review runtime: count sweeping in the GC CPU limiter (868862) · Gerrit Code Review The writeup is very detailed, including a lot about both the technical aspects of the failure mode and the human aspects of the response. This isn’t surprising given the authors: Fred Hebert (a board member of the Resilience in Software Foundation), Morgan Schryver (a former teammate of mine on the CORE team at Netflix) and Liz Fong-Jones (a giant in the "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.97,
+      "category": "Software Engineering",
+      "category_confidence": 0.77
+    }
+  },
+  {
+    "canonical_url": "https://news.ycombinator.com/item?id=51120884",
+    "url": "https://news.ycombinator.com/item?id=51120884",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "How LLMs work, an intuitive and visual guide | Hacker News"
+      }
+    ],
+    "page": {
+      "final_url": "https://news.ycombinator.com/item?id=51120884",
+      "status": 200,
+      "title": "How LLMs work, an intuitive and visual guide | Hacker News",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://news.ycombinator.com/y18.svg",
+      "text_excerpt": "Hacker Newsnew | past | comments | ask | show | jobs | submit login How LLMs work, an intuitive and visual guide (jonathanlhuang.com) 1150 points by jonathanhuang 2 days ago | past | favorite | 248 comments help eps 2 days ago | next [–] > The capital of France is ... How this is answered has been clear for ages. What I don't understand is how LLMs answer \"How much baking soda and vinegar do I need to make 456 ml of CO2?\" reply Uehreka 2 days ago | parent | next [–] The underlying mechanics of how/why CoT and later looped transformers work can be pretty complicated, however the overall intuition is this: LLMs are trained to predict the next token, and because of how excellent the Transformer architecture is, it turns out that they can get really really good at predicting the next token as long as you have enough weights. If you feed it the text of a detective story and end at \"It's elementary! The identity of the killer is _____\", then a well-trained LLM should be able to predict the next token, even if the story wasn't in its training data. But surely that would require understanding how to combine evidence with a deep understanding of the world, right? Like, the LLM would need to know things about the occupations of different characters, what materials those people would have access to, where they live and how far apart those places are, and perhaps cultural knowledge not included in the story. Well, what researchers are finding is that many \"structures\" that the LLM would need to know about appear to exist in the weights and form as a result of extensive training. Stuff like the orders of days of the week, the distances between well-known geographical locations, all kinds of complex relationships and hierarchies. These things aren't easy to pull out and use on their own or anything, but their existence demonstrates that the \"world knowledge\" that an LLM would need to answer a question like the one you posed does in fact get created inside the weights as part of t"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.78,
+      "category": "Technology",
+      "category_confidence": 0.31
+    }
+  },
+  {
+    "canonical_url": "https://archiveofourown.org/works/95660001",
+    "url": "https://archiveofourown.org/works/95660001",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "I Wish Sex Was Real And Not Made Up So Smut Writers Had Something To Write About - Green_drawer"
+      }
+    ],
+    "page": {
+      "final_url": "https://archiveofourown.org/works/95660001",
+      "status": 403,
+      "title": "Just a moment...",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://archiveofourown.org/favicon.ico",
+      "text_excerpt": "Archive of Our Own Shields are up! We apologize for the interruption, please prove that you are not a robot: Ray ID: a738fc44cd3bf9d6 // Your IP: Show IP"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.2,
+      "category": "Entertainment",
+      "category_confidence": 0.49
+    }
+  },
+  {
+    "canonical_url": "https://robotics.growbotics.ai/",
+    "url": "https://robotics.growbotics.ai/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Open Source Robotics"
+      }
+    ],
+    "page": {
+      "final_url": "https://robotics.growbotics.ai/",
+      "status": 200,
+      "title": "Discover Open Source Robots — Projects, BOMs & Guides | Open Source Robotics",
+      "description": "Curated catalog of open-source robots: arms, humanoids, mobile robots, drones. Specs, priced BOMs, assembly guides, research papers and part suppliers.",
+      "og_image": "https://robotics.growbotics.ai/og-image.png",
+      "favicon": "https://robotics.growbotics.ai/favicon.svg",
+      "text_excerpt": "Skip to main content Open Source Robotics Projects Research News Community Suppliers Use Cases More Suggest English Sign In Open Source Robotics A curated collection of high-quality open source robotics projects, tools, and software to propel the robotics community forward. Search Hardware Software Foundation Models Datasets Simulators Benchmarks Papers Milestones Books Courses Guides Universities Academic Search YouTube Instagram TikTok Podcasts Reddit Blogs Companies Curated Lists Events News People Suppliers Use Cases Glossary Latest Projects Recently added open source robotics projects from the community UPDATED SSG48 Adaptive Electric Gripper Hardware Robot Hands SSG-48: Source Robotics' open-source 3D-printed parallel gripper with a BLDC motor, 48 mm stroke, 8 to 80 N grip force and CAN control. 198 +1 CERN-OHL-S-2.0 Gripper Parallel Gripper Electric Gripper Force Control +6 more Added last month Code render cuRobo Software Motion Planning cuRobo is NVIDIA's CUDA-accelerated robot library: GPU kinematics, inverse kinematics, collision checking and collision-free motion planning. 2.1K +1 Apache-2.0 GPU Cuda Trajectory Optimization Inverse Kinematics +2 more Added last month Code UPDATED text-card Pinocchio Software Motion Planning Pinocchio is a C++ library with Python bindings for robot kinematics and dynamics, with analytical derivatives for control, planning and learning. 4K +1 BSD-2-Clause Rigid Body Dynamics Kinematics Dynamics C++ +3 more Added last month Code Explore Projects Research Spotlight The latest papers driving robotics forward Preprint 2026 Learning Heterogeneous Tactile Representation for General Dexterous Manipulation Bing Han, Yichuan Peng +17 more 2026 • 876 +1 Tactile Sensing Dexterous Manipulation Foundation Model +4 more Tactile sensing is an indispensable modality for contact-rich dexterous manipulation, a capability that hints at the ultimate frontiers of embodied intelligence. However, commercially available tactile sensors are still "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.57,
+      "category": "Engineering",
+      "category_confidence": 0.77
+    }
+  },
+  {
+    "canonical_url": "https://archive.org/details/rave-tapes-1988-1991",
+    "url": "https://archive.org/details/rave-tapes-1988-1991",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Rave Tapes (1988-1991) : Free Download, Borrow, and Streaming : Internet Archive"
+      }
+    ],
+    "page": {
+      "final_url": "https://archive.org/details/rave-tapes-1988-1991",
+      "status": 200,
+      "title": "Rave Tapes (1988-1991) : Free Download, Borrow, and Streaming : Internet Archive",
+      "description": "It's recommended to download this collection rather than stream it because the Internet Archive player doesn't display the event names, dates, or embedded flyer images.190 UK rave tapes from 1988 to the end of 1991. Everything is arranged in chronological order with filenames following a standard...",
+      "og_image": "https://archive.org/services/img/rave-tapes-1988-1991/full/pct:500/0/default.jpg",
+      "favicon": "https://archive.org/favicon.ico",
+      "text_excerpt": "Skip to main content Close banner Thank you so much for helping us close out our 2026 fundraiser. Our patrons' generosity allows us to survive, thrive, and grow—and with your support, we'll accomplish even more in 2027. Have a wonderful New Year, and enjoy the archive! —The Internet Archive Team Continue Remind Me TEXTS VIDEO AUDIO SOFTWARE IMAGES SIGN UP | LOG IN UPLOAD Sign up for free Log in ABOUT BLOG EVENTS PROJECTS HELP DONATE CONTACT JOBS VOLUNTEER Rave Tapes (1988-1991) Audio With External Links Item Preview Page — (0/0) Favorite Share Flag audio Rave Tapes (1988-1991) Topics rave tapes, rave, acid house, breakbeat hardcore Item Size 12.9G It's recommended to download this collection rather than stream it because the Internet Archive player doesn't display the event names, dates, or embedded flyer images. 190 UK rave tapes from 1988 to the end of 1991. Everything is arranged in chronological order with filenames following a standard format including dates, event names, and venues. All tracks have full ID3 tags and all flyers (where I could find them) have been embedded in each MP3 as album art. Track numbers follow the original order of the tape packs as released. I've tried not to add any information I wasn't sure of, so some of the details are a bit patchy in the early years. Thanks to everyone who originally ripped/uploaded the tapes, scanned and uploaded the flyers (particularly Phatmedia), and pieced together tracklists (especially the Rolldabeats forum). This collection wouldn't have been possible without their efforts. Enjoy :) My other rave tape uploads: Rave Tapes (1992) Rave Tapes (1993) Rave Tapes (1994) Rave Tapes (1995) Addeddate 2026-11-15 12:08:04 Collection_added folksoundomy Identifier rave-tapes-1988-1991 Scanner Internet Archive HTML5 Uploader 1.7.0 plus-circle Add Review comment Reviews (3) 16 Views 170 Favorites 3 Reviews DOWNLOAD OPTIONS download 1 file ITEM TILE download download 1 file PNG download download 1 file TORRENT download dow"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.06,
+      "category": "Music",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://blick.gallery/",
+    "url": "https://blick.gallery/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Blick - The Digital Art Gallery"
+      }
+    ],
+    "page": {
+      "final_url": "https://blick.gallery/",
+      "status": 200,
+      "title": "Blick - The Digital Art Gallery",
+      "description": "An infinite gallery made for the modern age. Explore nearly 2,000 paintings from over 14 eras and 700 years. Zoom in close enough to see even the smallest brushstrokes.",
+      "og_image": "https://blick.gallery/og.jpg?v=2",
+      "favicon": "https://blick.gallery/favicon.svg",
+      "text_excerpt": "Blick All Renaissance Baroque Rococo Impressionism Others Century Gothic Northern Renaissance Mannerism Dutch Golden Age British 18th Century Neoclassicism Romanticism Realism Post-Impressionism 1200-1300 1300-1400 1400-1500 1500-1600 1600-1700 1700-1800 1800-1900 About Support us Privacy Blick, the digital art gallery Impressionism 1870"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.18,
+      "category": "Art & Design",
+      "category_confidence": 1.0
+    }
+  },
+  {
+    "canonical_url": "https://getdos95.com/",
+    "url": "https://getdos95.com/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "DOS95 - a light, modern desktop operating system"
+      }
+    ],
+    "page": {
+      "final_url": "https://getdos95.com/",
+      "status": 200,
+      "title": "DOS95",
+      "description": "A light, modern desktop\n      operating system: its own kernel, IceWM themes, Windows programs\n      through Wine 11, an App Store with LibreOffice, GIMP and Blender.",
+      "og_image": "https://getdos95.com/img/shot-hero.png",
+      "favicon": "https://getdos95.com/img/logo.svg",
+      "text_excerpt": "Skip to content DOS95 Videos Desktop Themes App Store DOS · Windows · Mac Specs Get DOS95 A NEW 32-BIT OPERATING SYSTEM The light, modern desktop that runs everything. DOS95 is a real operating system with its own kernel and its own window system — not Linux, not an emulator. A polished desktop with crisp, smooth text, full-colour icons and HD wallpapers, IceWM themes as its Windows themes, today's Windows programs through Wine 11, and an App Store with LibreOffice, GIMP, Blender and Unreal Tournament. Get DOS95 Take the tour Own kernel 32-bit, multi-core, preemptive Wine 11 Windows programs, 16- to 64-bit DOS · Windows · Mac on one desktop, all at once 32 MB is enough to run it VIDEOS See it run Short demos from the GETDOS95 channel on YouTube, recorded on DOS95 itself. Click one to play it here. 0:32 Booting DOS95 From DOS to its desktop in under three seconds. 4:18 IceWM themes The look you want, for the whole desktop. 3:35 The App Store The built-in App Store, and DOS95's live updates. 4:01 Its own AI chatbot No servers, no GPU, no cloud logs: all on the PC. 1:43 Windows 3.1 and Mac A Windows 3.1 session and Mac programs on one desktop. 3:29 Twisted Metal 2 in 3D 3D acceleration at work, in a game. More videos on YouTube: @GETDOS95 A REAL OPERATING SYSTEM Polished like Windows 2000. Light like Windows 95. The taskbar, Start menu and Explorer you already know, drawn with today's care: smoothed fonts, gradient title bars, high-resolution icons and photographs. Underneath, a system of its own. Its own 32-bit kernel Preemptive and multi-core with a run queue per processor, demand paging, drivers loaded by device ID and TCP/IP built in. On a BIOS PC it starts from MS-DOS, the way Windows 95 did; on a UEFI PC it starts itself, with Secure Boot on or off. Its own window system A window server, shell and desktop written for DOS95: Explorer, Control Panel, Recycle Bin, shortcuts, Alt+Tab, Quick Launch and the tray, and a Task Manager with a graph for every core. Windows "
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.71,
+      "category": "Technology",
+      "category_confidence": 0.63
+    }
+  },
+  {
+    "canonical_url": "https://latent-space-programming.github.io/",
+    "url": "https://latent-space-programming.github.io/",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Latent Space Programming: Frontier LLMs such as Astra can program generative models directly in latent space. (Carnegie Mellon)"
+      }
+    ],
+    "page": {
+      "final_url": "https://latent-space-programming.github.io/",
+      "status": 200,
+      "title": "Latent Space Programming",
+      "description": "Frontier LLMs like Astra can program frozen generative models directly in latent space across modalities. Change the physics of a filmed scene, turn photos into interactive worlds, edit audio and even steer protein structure predictions. No additional training required.",
+      "og_image": "https://latent-space-programming.github.io/media/teaser-light.jpg?v=80a366d4ee",
+      "favicon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'/%3E",
+      "text_excerpt": "Latent Space Programming AUTHORS Shantanu Jaiswal, Anurag Bagchi, Martial Hebert, Deepak Pathak AFFILIATION Carnegie Mellon University PUBLISHED Dec 29, 2026 FULL PAPER Coming soon · Cite ↗ 0:00 0:00 1× Unmute Takeoff Turn Catch Weave Generated from 28 movie frames. Not real time. Image and audio references from Harry Potter and the Philosopher’s Stone. Enable audio 1 / 19 Quidditch CMU SCS walk Voice swap Chess Egocentric Protein folding Robot data Cell staining Starship Spider-Man Ball path Painting Camera orbit Newton’s cradle Cup and ball Magnetic braking Cooking Audio Robot policy Contents 01 Introduction 02 How it works 2.1 Latent skills 03 Better physics 04 Long sequences 05 Video editing 5.1 Egocentric data 5.2 Robot data 06 Beyond video 6.1 Audio 6.2 Protein folding 6.3 Cell imaging 6.4 Robot policies 6.5 Image 07 Limitations 08 Outlook 09 References 01 Programming a generative model TL;DR Frontier LLMs such as Astra can program generative models directly in latent space. This combines the LLM’s reasoning and coding abilities with the generative model’s learned priors across modalities such as video, audio, biological structures and robotic actions, all without additional training. Our results suggest that learned representations can serve as an effective programming medium for LLMs. Recent work on Weight-Space Programming has shown that frontier LLMs such as GPT-6 Astra can infer what a neural network was trained to do from its weights and directly edit those weights to change its behavior. Beyond weight space, another intriguing possibility is to program the latent space of generative models. Diffusion and flow models, for example, learn rich, modality-specific priors over continuous signals such as video, audio, robotic actions and biological structures. By programming in latent space, an LLM could use its reasoning and coding capabilities to specify and enforce precise constraints on a generation, while leveraging these learned priors to synthesize deta"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 2.46,
+      "category": "Research",
+      "category_confidence": 0.99
+    }
+  },
+  {
+    "canonical_url": "https://news.ycombinator.com/item?id=51148415",
+    "url": "https://news.ycombinator.com/item?id=51148415",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "6K Monitors | Hacker News"
+      }
+    ],
+    "page": {
+      "final_url": "https://news.ycombinator.com/item?id=51148415",
+      "status": 200,
+      "title": "6K Monitors | Hacker News",
+      "description": "",
+      "og_image": "",
+      "favicon": "https://news.ycombinator.com/y18.svg",
+      "text_excerpt": "Hacker Newsnew | past | comments | ask | show | jobs | submit login 6K Monitors (coker.com.au) 107 points by edward 12 hours ago | past | favorite | 136 comments help zamadatix 11 hours ago | next [–] My ideal monitor would probably be ~6k at ~36\" at ~16:9 with 120+Hz, 1000+ nits fullscreen sustained HDR, no curve, and at least 100% P3 coverage. Unfortunately several come close across the board but never together. There are plenty of 34-38\" monitors with crap specs and plenty of high specced 27\" and 32\" monitors though. reply wheels 10 hours ago | parent | next [–] I've gotten used to a 42\" 4k. Got it 7 years ago for €650-ish. 5 years later, there's still nothing reasonable with higher pixel density for productivity work. Working with a screen that big is a slightly different mode. You do use the periphery differently, but I'll use that for stuff like tailing logs, compile jobs, delivery status, etc. And sometimes you want the whole thing. reply chocochunks 9 hours ago | root | parent | next [–] 42\" 4K is big, but it's not that high pixel density. It's basically 4 21\" 1080p monitors sans bezels. A lot of real estate but not really sharp. reply etbe 6 hours ago | root | parent | next [–] To some extent you can adjust the distance to match the DPI. When I had 27\" 4K monitors on my desk (because my employer flatly refused to buy larger monitors) I had them really close and leaned in. Right now with a 40\" 5120*2160 monitor I have it halfway back on my desk and I'm leaning back in my chair, so I stretch my arms out and my fingertips are about 10cm from the monitor. reply MaulingMonkey 7 hours ago | root | parent | prev | next [–] It's high enough pixel density for me to no longer prefer minimum font sizes, which means more density won't fit more text on screen, which means I've hit the limit for my primary use case for more pixel density. I'd consider a 80\" 8K for living room shenannigans though. reply n0n0n4t0r 7 hours ago | root | parent | prev | next [–] I tried a 42\""
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.66,
+      "category": "Technology",
+      "category_confidence": 0.48
+    }
+  },
+  {
+    "canonical_url": "https://www.gutenberg.org/ebooks/28696",
+    "url": "https://www.gutenberg.org/ebooks/28696",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "Symbolic Logic by Lewis Carroll | Project Gutenberg"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.gutenberg.org/ebooks/28696",
+      "status": 200,
+      "title": "Symbolic Logic by Lewis Carroll",
+      "description": "Symbolic Logic by Lewis Carroll. Free eBook digitized and proofread by volunteers.",
+      "og_image": "https://www.gutenberg.org/cache/epub/28696/pg28696.cover.medium.jpg",
+      "favicon": "https://www.gutenberg.org/gutenberg/favicon.ico",
+      "text_excerpt": "Skip to main content Go! Donate About ▼ About Project Gutenberg Contact Us History & Philosophy Help Pages Offline Catalogs Donate How to Read Popular Main Categories Reading Lists Search Options Project Gutenberg 79,824 free eBooks 38 by Lewis Carroll Symbolic Logic by Lewis Carroll QR code \"Symbolic Logic\" by Lewis Carroll is a work on logic and reasoning, likely written in the late 19th century. The book serves as an introduction to the principles of symbolic logic, providing readers with a framework to understand logical propositions and arguments through structured methods. Carroll aims to make the study of logic accessible and engaging, attempting to appeal to a youthful audience. The opening of \"Symbolic Logic\" features an explanation of ... Read more Read online now Download for free For your e-reader or reading app — Kindle, Kobo, Apple Books, Calibre etc. EPUB3 ★ Recommended for most devices 360 kB Kindle → Use Send-to-Kindle Kobo, Nook etc. → Transfer via USB Phone, Tablet or Computer → Online or Reading App Other formats & older devices Readers also downloaded Philosophy Philosophy & Ethics About this eBook Author Carroll, Lewis, 1832-1898 Title Symbolic Logic Credits Produced by Tony Browne, Geetu Melwani, Greg Weeks, L. Lynn Smith and the Online Distributed Proofreading Team at www.pgdp.net Reading Level Reading ease score: 82.4 (6th grade). Easy to read. Language English LoC Class BC: Philosophy, Psychology, Religion: Logic Subject Logic, Symbolic and mathematical Category Text eBook-No. 28696 ISBN (HTML) 979-8-238-28696-9 Release Date May 5, 2009 Last Update Jan 5, 2021 Copyright Public domain in the USA. Downloads 4959 downloads in the last 30 days. Project Gutenberg eBooks are always free! About Project Gutenberg Privacy policy Permissions Terms of Use Accessibility Contact Us Help"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 1.02,
+      "category": "Books",
+      "category_confidence": 0.98
+    }
+  },
+  {
+    "canonical_url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+    "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+    "found_at": "2027-01-02T10:11:40+00:00",
+    "sources": [
+      {
+        "name": "pinboard",
+        "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008 | Smoking | The Guardian"
+      }
+    ],
+    "page": {
+      "final_url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+      "status": 200,
+      "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+      "description": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation",
+      "og_image": "https://i.guim.co.uk/img/media/c03d132e8ab9b1ec9f0165ccbcbc49fb9858ccf8/695_0_3542_2832/master/3542.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dc9a0a7563fc92d9e86bfcb42963064a",
+      "favicon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg",
+      "text_excerpt": "Skip to main content Skip to navigation Support the Guardian Fund the free press Support us Print subscriptions Newsletters Sign in US The Guardian - Back to home The Guardian News Opinion Sport Culture Lifestyle Show more UK UK politics Education Media Society Law Scotland Wales Northern Ireland View image in fullscreen The ban on selling tobacco products to anyone born on or after 1 January 2009 came into force on Friday. Photograph: EyeEm/Alamy Smoking UK bans sale of cigarettes and other tobacco products to anyone born after 2008 Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation Andrew Gregory Health editor Fri 1 Jan 2027 00.00 EST Share Prefer the Guardian on Google The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for public health, becoming only the second country in the world to launch a generational ban on tobacco sales. On Friday, it became illegal to sell cigarettes and other tobacco products, herbal smoking products and cigarette papers to anyone born on or after 1 January 2009. The move, approved by parliament last April, aims to create the nation’s first “smoke-free generation”. Doctors, health leaders and charities described the law coming into force as a major milestone that would spare millions of people from addiction, disease and avoidable death in the decades to come. Five million people aged 18 or over still smoke in the UK – about 10% of adults. Smoking is responsible for about 75,000 deaths every year, making it the leading preventable cause of death, disability and ill health. Smoking also costs the UK tens of billions of pounds annually, including through lost productivity and healthcare costs, and exacerbates health inequalities. “Smoking has been the greatest preventable health disaster short of war over the last 150 years,” said Prof Sir Chris Whitty, the chief medical officer for England. “Lives have been cut short, and a m"
+    },
+    "verdict": {
+      "model": "jev-1.13.0",
+      "score": 0.38,
+      "category": "News",
+      "category_confidence": 0.89
+    }
+  }
+]
